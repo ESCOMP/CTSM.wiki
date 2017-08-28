@@ -1,0 +1,7 @@
+We should adapt the guidelines given here
+
+https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions
+
+as well as the "List of common problems to watch out for" given here
+
+https://wiki.ucar.edu/pages/viewpage.action?pageId=306743106
