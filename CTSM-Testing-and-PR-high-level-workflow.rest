@@ -61,9 +61,14 @@ When it's your turn to merge to master:
 
 - Update to latest ctsm master tag
 
-  - Do this by merging master into your branch, NOT rebasing, in order to
-    maintain a record of exactly what testing you have run, and to keep the
-    commits referenced in the PR
+  - You can determine if you are up-to-date with the latest ctsm master
+    tag with: ``git log your_branch..latest_ctsm_master_tag``. If this
+    shows nothing, then you are up-to-date with that tag already.
+
+  - If you are not up-to-date with the latest version of master, do this
+    update by merging master into your branch, NOT rebasing, in order to
+    maintain a record of exactly what testing you have run, and to keep
+    the commits referenced in the PR.
 
 - Run full test suite
 
