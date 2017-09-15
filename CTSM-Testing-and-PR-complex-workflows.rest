@@ -48,5 +48,5 @@ branch2. The best way to handle this is to:
 #. Merge branch2 to master
 
 
-`This <CTSM-Testing-and-PR-high-level-workflow.rest>`__
+`This <CTSM-Testing-and-PR-high-level-workflow.html>`__
 
