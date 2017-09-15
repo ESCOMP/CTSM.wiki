@@ -46,7 +46,3 @@ branch2. The best way to handle this is to:
    generated from the last test run done on branch1)
 
 #. Merge branch2 to master
-
-
-`This <CTSM-Testing-and-PR-high-level-workflow>`__
-
