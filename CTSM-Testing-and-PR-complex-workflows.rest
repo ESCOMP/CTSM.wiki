@@ -13,6 +13,9 @@ This section lays out some workflows you can use for doing separate PRs
 and test suite runs for these two branches, when branch2 depends on
 changes in branch1.
 
+(The images here were generated via the 'git gui' command, with the menu
+command, 'Repository: Visualize All Branch History'.)
+
 General workflow
 ================
 
@@ -61,3 +64,30 @@ your PRs, then the workflow simplifies to this:
    :scale: 25 %
    :alt: Branch off branch simplified workflow
 
+Alternative workflow to reduce testing
+======================================
+
+Now we're back to the general scenario where changes were requested on
+both branches. If you want to only do one final run of the test suite
+rather than two, then you can use the following workflow.
+
+**This workflow is only allowed if both branches are bit-for-bit. If
+either or both branches change answers, then they should be tested and
+merged separately.**
+
+.. figure::
+   images/CTSM-Testing-and-PR-complex-workflows/branch_off_branch_alternative_workflow.jpg
+   :scale: 25 %
+   :alt: Branch off branch alternative workflow
+
+Here, the workflow following the PR reviews is:
+
+#. Change branch 1 as per reviewer comments
+
+#. Change branch 2 as per reviewer comments
+
+#. Merge branch2 into branch 1
+
+#. Run testing on branch1
+
+#. Merge branch1 to master
