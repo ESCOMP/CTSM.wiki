@@ -1,0 +1,51 @@
+=====================================
+ Workflows for a branch-off-a-branch
+=====================================
+
+In many cases, it's best to start each feature branch off of the latest
+version of the ctsm master branch. However, there are some cases where
+you have two separate developments (or two stages of one development),
+where the second depends on changes in the first. This often happens
+when you are separating your answer changes from your bit-for-bit
+refactoring.
+
+This section lays out some workflows you can use for doing separate PRs
+and test suite runs for these two branches, when branch2 depends on
+changes in branch1.
+
+General workflow
+================
+
+.. figure::
+   images/CTSM-Testing-and-PR-complex-workflows/branch_off_branch_general_workflow.jpg
+   :scale: 25 %
+   :alt: Branch off branch general workflow
+
+   Branch off branch general workflow
+
+Here, the initial development happened on branch1. Testing was run on
+this branch and a PR was submitted. Then branch2 had some separate but
+related developments, so started from the head of branch1. Separate
+testing was run on branch2 (with comparisons against the baselines
+generated from branch1), and a separate PR was submitted.
+
+In the PR reviews, changes were requested for both branch1 and
+branch2. The best way to handle this is to:
+
+#. Change branch1 as per reviewer comments
+
+#. Rerun testing on branch1
+
+#. Merge branch1 to master
+
+#. Change branch2 as per reviewer comments
+
+#. Merge new master into branch2
+
+#. Rerun testing on branch2 (with comparisons against the baselines
+   generated from the last test run done on branch1)
+
+#. Merge branch2 to master
+
+
+
