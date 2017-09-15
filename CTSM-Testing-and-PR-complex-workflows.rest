@@ -82,11 +82,11 @@ merged separately.**
 
 Here, the workflow following the PR reviews is:
 
-#. Change branch 1 as per reviewer comments
+#. Change branch1 as per reviewer comments
 
-#. Change branch 2 as per reviewer comments
+#. Change branch2 as per reviewer comments
 
-#. Merge branch2 into branch 1
+#. Merge branch2 into branch1
 
 #. Run testing on branch1
 
