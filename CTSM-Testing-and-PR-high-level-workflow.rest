@@ -70,6 +70,14 @@ When it's your turn to merge to master:
     maintain a record of exactly what testing you have run, and to keep
     the commits referenced in the PR.
 
+    - (Bill Sacks note) I'm not sure if this is important. It seems like
+      github PRs are pretty smart about handling rebases. It's still a
+      very good idea not to rebase if someone else may have based
+      changes off of yours, or if you have a record of what testing you
+      did on earlier commits. For these reasons, I tend to use a merging
+      rather than rebasing workflow. But I'd be open to allowing people
+      to rebase if others think it's preferable.
+
 - Run full test suite
 
   - Exception: If you were already up-to-date with the latest ctsm master tag,
