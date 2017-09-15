@@ -21,8 +21,6 @@ General workflow
    :scale: 25 %
    :alt: Branch off branch general workflow
 
-   Branch off branch general workflow
-
 Here, the initial development happened on branch1. Testing was run on
 this branch and a PR was submitted. Then branch2 had some separate but
 related developments, so started from the head of branch1. Separate
@@ -46,3 +44,20 @@ branch2. The best way to handle this is to:
    generated from the last test run done on branch1)
 
 #. Merge branch2 to master
+
+Simplified workflow when no additional testing is needed
+========================================================
+
+As is `pointed out here <CTSM-Testing-and-PR-high-level-workflow>`__,
+you can skip the final round of testing if you already ran testing when
+submitting your PR, and no substantive changes were requested as part of
+the PR review.
+
+If you were lucky enough that no changes were requested on either of
+your PRs, then the workflow simplifies to this:
+
+.. figure::
+   images/CTSM-Testing-and-PR-complex-workflows/branch_off_branch_simplified_workflow.jpg
+   :scale: 25 %
+   :alt: Branch off branch simplified workflow
+
