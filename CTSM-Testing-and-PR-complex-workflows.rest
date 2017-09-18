@@ -30,6 +30,12 @@ related developments, so started from the head of branch1. Separate
 testing was run on branch2 (with comparisons against the baselines
 generated from branch1), and a separate PR was submitted.
 
+**Note that, when creating the PR for branch2, you should select branch1
+as the 'base' branch.** This way, the diffs shown in the PR are just
+those diffs that are unique to branch2. (If you select 'master' as the
+base branch, then the branch2 PR will show all diffs on both branch1 and
+branch2.)
+
 In the PR reviews, changes were requested for both branch1 and
 branch2. The best way to handle this is to:
 
@@ -38,6 +44,10 @@ branch2. The best way to handle this is to:
 #. Rerun testing on branch1
 
 #. Merge branch1 to master
+
+#. Change the base branch for the branch2 PR to be master (this is
+   important so that the big green "Merge" button in the PR acts to
+   merge branch2 into master rather than into branch1).
 
 #. Change branch2 as per reviewer comments
 
@@ -79,6 +89,9 @@ merged separately.**
    images/CTSM-Testing-and-PR-complex-workflows/branch_off_branch_alternative_workflow.jpg
    :scale: 25 %
    :alt: Branch off branch alternative workflow
+
+As suggested in `General workflow`_, the 'base' branch for the branch2
+PR should be branch1.
 
 Here, the workflow following the PR reviews is:
 
