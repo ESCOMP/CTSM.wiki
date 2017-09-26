@@ -38,4 +38,136 @@ System tests are useful for:
     * Answer-changing modifications that are as small as possible, and
       so can be carefully reviewed
 
+========================
+ Anatomy of a test name
+========================
 
+Basic test name specification
+=============================
+
+A test name looks like this; bracketed components are optional::
+
+  Testtype[_Testopt].Resolution.Compset.Machine_Compiler[.Testmod]
+
+(There may be more than one Testopt, separated by underscores.)
+
+Notice that this string specifies all required options to
+``create_newcase``.
+
+An example is::
+
+  SMS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default
+
+Meaning of the elements of a test name
+======================================
+
+``Testtype``: code specifying the type of test to run; common test types
+are given in the table below. The ``SMS`` test in the above example is a
+basic smoke test.
+
+``Testopt``: One or more options modifying some high-level configuration
+options. In the above example, we are compiling in debug mode (``_D``),
+and running for 3 days (``_Ld3``).
+
+``Resolution``: Any resolution that you would typically specify via the
+``--res`` argument to ``create_newcase``. In the above example, we are
+using the ``f10_f10_musgs`` resolution, which is a coarse-resolution
+global grid that is good for testing.
+
+``Compset``: Any compset that you would typically specify via the
+``--compset`` option to ``create_newcase``. In the above example, we are
+using the ``I1850Clm50BgcCrop`` compset.
+
+``Machine``: The name of the machine you are running on (``cheyenne`` in
+the above example).
+
+``Compiler``: The name of the compiler to use (``intel`` in the above
+example).
+
+``Testmod``: A directory containing arbitrary ``user_nl_*`` contents and
+``xmlchange`` commands. See below for more details.
+
+Common test types
+=================
+
+The following are the most commonly used test types and their meaning:
+
+``SMS``: Basic smoke test: Just does a single run
+
+``ERS``: Exact restart test: Compares two runs, ensuring that they give
+bit-for-bit identical results:
+
+#. Straight-through run, which writes a restart file just over half-way
+   through
+
+#. Restart run starting from the restart file written by (1)
+
+``ERP``: Exact restart with changed processor count: This covers the
+exact restart functionality of the ``ERS`` test, and also halves the
+processor count in run (2). In addition, if multiple threads are used,
+it also halves the thread count in run (2). Thus, in addition to
+ensuring that restarts are bit-for-bit, it also ensures that answers do
+not depend on processor count, and optionally that answers do not depend
+on threading. This is nice in that a single test can verify a few of our
+most important system requirements. However, when the test fails, it can
+sometimes be harder to track down the cause for the problem. (To debug a
+failed ERP test, you can run the same configuration in an ERS, PEM
+and/or PET test.)
+
+Common test options
+===================
+
+The following are the most commonly used test options (optional strings
+appearing after the test type, separated by ``_``):
+
+``_D``: Compile in debug mode. Exactly what this does depends on the
+compiler. Typically, this turns on checks for array bounds and various
+floating point traps. The model will run significantly slower with this
+option.
+
+``_L``: Specifies the length of the run. The default for most tests is 5
+days. Examples are ``_Ld3`` (3 days), ``_Lm6`` (6 months), and ``_Ly5``
+(5 years).
+
+``_P``: Specifies the processor count of the run. Syntax is ``_PNxM``
+where ``N`` is the number of tasks and ``M`` is the number of threads
+per task. For example, ``_P32x2`` runs with 32 tasks and 2 threads per
+task. Default layouts of standalone CTSM all have just 1 thread per
+task, but the ability to run with threading (and get bit-for-bit
+identical answers) is an important requirement. Thus, many of our tests
+(and particularly ERP tests) specify processor layouts that use 2
+threads per task.
+
+Testmods
+========
+
+Few CTSM tests simply run an out-of-the-box compset without any other
+modifications. `Testmods` provide a facility to make arbitrary changes
+to xml and namelist variables for this particular test. They typically
+serve two purposes:
+
+#. Adding more frequent history output, additional history streams,
+   and/or additional history variables. The more frequent history output
+   is particularly important, since otherwise a short (e.g., 5-day) test
+   would not produce any CTSM diagnostic output (since the default
+   output frequency is monthly).
+
+#. Making configuration changes specific to this test, such as turning
+   on a non-default parameterization option.
+
+Testmods directories are assumed to be in
+``cime_config/testdefs/testmods_dirs``. Dashes are used in place of
+slashes in the path relative to that directory. So a testmod of
+``clm-default`` is found in
+``cime_config/testdefs/testmods_dirs/clm/default/``.
+
+Testmods directories can contain three types of files:
+
+* ``user_nl_*`` files: The contents of these files are copied into the
+  appropriate ``user_nl`` file (e.g., ``user_nl_clm``) in the case
+  directory. This allows you to set namelist options.
+
+* ``shell_commands``: This file can contain xmlchange commands that
+  change the values of xml variables in the case.
+
+* ``include_user_mods``: 
