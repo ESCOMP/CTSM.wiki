@@ -7,22 +7,35 @@ System tests are useful for:
 * Verifying various requirements
 
   * Runs to completion
+
   * Restarts bit-for-bit
+
   * Results independent of processor count
+
   * Threading
+
   * Compilation with debug flags, e.g., to pick up:
 
     * Array bounds problems
+
     * Floating point errors
 
   * And other specialty tests (e.g., init_interp)
 
-* Ensuring that you didn't break any other functionality
+* Verifying those requirements across a wide range of model
+  configurations (e.g., making sure CTSM still works when you turn on
+  prognostic crops)
 
-  * Make sure other model configurations still work (e.g., make sure
-    CTSM still works when you turn on prognostic crops)
-  * If you expect a set of changes to maintain identical answers, make
-    sure that's true
+* Making sure that you haven't introduced a bug that changes answers in
+  some configurations, when answer changes are unexpected
 
+  * This is one of the most powerful aspects of the system tests
+
+  * For this to work best, you should try to separate your changes into:
+
+    * Bit-for-bit refactoring
+
+    * Answer-changing modifications that are as small as possible, and
+      so can be carefully reviewed
 
 
