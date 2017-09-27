@@ -170,4 +170,23 @@ Testmods directories can contain three types of files:
 * ``shell_commands``: This file can contain xmlchange commands that
   change the values of xml variables in the case.
 
-* ``include_user_mods``: 
+* ``include_user_mods``: Often you want a testmod that is basically the
+  same as some other testmod, but with a few extra changes. For example,
+  many of our testmods use the `default` testmod as a starting point,
+  then add a few things on top of that. ``include_user_mods`` allows you
+  to set up these relationships without resorting to unmaintainable copy
+  & paste. This file contains the relative path to another testmod
+  directory to include; for example, its contents may be::
+
+    ../default
+
+  First, the ``user_nl_*`` and ``shell_commands`` contents from the
+  included testmod are applied, then the contents from the current
+  testmod are applied. (So changes from the current testmod take
+  precedence in case of conflicts.)
+
+  These includes are applied recursively, if you include a directory
+  that itself has an ``include_user_mods`` file. Also, in principle, an
+  ``include_user_mods`` file can include multiple testmods (one per
+  line), but in practice we rarely do that, because it tends to be more
+  confusing than helpful.
