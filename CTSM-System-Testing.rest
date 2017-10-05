@@ -190,3 +190,101 @@ Testmods directories can contain three types of files:
   ``include_user_mods`` file can include multiple testmods (one per
   line), but in practice we rarely do that, because it tends to be more
   confusing than helpful.
+
+=========================
+ Basic create_test usage
+=========================
+
+Running a single test
+=====================
+
+Running a single test is as simple as doing the following from
+``cime/scripts``::
+
+  ./create_test TESTNAME
+
+For example::
+
+  ./create_test SMS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default
+
+In contrast to ``create_newcase``, ``create_test`` automatically runs
+``case.setup``, ``case.build`` and ``case.submit`` for you - so that
+single ``create_test`` command will build and run your case.
+
+Options to create_test
+======================
+
+A full list of possible options to ``create_test`` can be viewed by
+running ``create_test -h``. Here are some of the most useful options:
+
+* ``--test-root /path/to/test/root``: By default, the test's case
+  directory is placed in the directory given by ``CIME_OUTPUT_ROOT``
+  (e.g., ``/glade/scratch/$USER`` on cheyenne). This has the benefit
+  that the ``bld`` and ``run`` directories are nested under the case
+  directory. However, if your scratch space is cluttered, this can make
+  it hard to find your test cases later. If you specify a different
+  directory with the ``--test-root`` option, your test cases will appear
+  there, instead. Specifying ``--test-root .`` will put your test cases
+  in the current directory (analogous to the operation of
+  ``create_newcase``). This option is particularly useful when running
+  large test suites: We often find it useful to put all tests within a
+  given test suite within a subdirectory of ``CIME_OUTPUT_ROOT`` - for
+  example, ``--test-root
+  /glade/scratch/$USER/HELPFULLY_NAMED_SUBDIRECTORY``.
+
+* ``--walltime HH:MM``: By default, the maximum queue wallclock time for
+  each test is generally the maximum allowed for the machine. Since
+  tests are generally short, using this default may result in your jobs
+  sitting in the queue longer than is necessary. You can use the
+  ``--walltime`` option to specify a shorter queue wallclock time, thus
+  allowing your jobs to get through the queue faster. However, note that
+  all tests will use the same maximum walltime, so be sure to pick a
+  time long enough for the longest test in a test suite. (Note: If you
+  are running a full test suite with the xml options documented below,
+  walltime limits may already be specified on a per-test basis. However,
+  as of the time of this writing, this capability is not yet used for
+  the CTSM test suites.)
+
+Parsing test output
+===================
+
+As a test runs through its various phases (setup, build, run, etc.), it
+updates a file named ``TestStatus`` in the test's case directory. After
+a test completes, a typical ``TestStatus`` file will look like this::
+
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default CREATE_NEWCASE
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default XML
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default SETUP
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default SHAREDLIB_BUILD time=175
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default NLCOMP
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default MODEL_BUILD time=96
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default SUBMIT
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default RUN time=606
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default COMPARE_base_rest
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default BASELINE ctsm_n11_clm4_5_16_r249
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default TPUTCOMP
+  PASS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default MEMLEAK insuffiencient data for memleak test
+
+(This is from a test that had comparisons with baselines, which we have
+not described yet.)
+
+The three possible status codes you may see are:
+
+* ``PASS``: This phase finished successfully
+
+* ``FAIL``: This phase finished with an error
+
+* ``PEND``: This phase is currently running, or has not yet started. (If
+  a given phase is listed as ``PEND``, subsequent phases may not be
+  listed yet in the ``TestStatus`` file.)
+
+By the time a test completes, you should typically see all ``PASS``
+status values to indicate that the test completed successfully. However,
+we often ignore ``FAIL`` values for ``TPUTCOMP`` and ``MEMCOMP`` (which
+compare throughput and memory usage with the baseline), because system
+variability can cause these to fail even when there isn't a real
+problem.
+
+More detailed test output can be found in the file named
+``TestStatus.log`` in the test's case directory. This is the first place
+you should look if a test has failed.
