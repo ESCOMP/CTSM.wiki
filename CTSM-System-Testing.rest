@@ -369,5 +369,5 @@ information. Most of what you need, though, can be determined via:
       RMS CH4_SURF_AERE_UNSAT              1.2635E-22            NORMALIZED  5.1519E-13
       ...
 
-Notice that this lists all fields that differ, along with their spatial
-RMS and normalized RMS differences.
+Notice that this lists all fields that differ, along with their RMS and
+normalized RMS differences.
