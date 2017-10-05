@@ -292,3 +292,82 @@ problem.
 More detailed test output can be found in the file named
 ``TestStatus.log`` in the test's case directory. This is the first place
 you should look if a test has failed.
+
+Finding more details on failed comparisons
+==========================================
+
+Many test types perform two runs and then compare the output from the
+two, expecting bit-for-bit identical output. For example, an ``ERS``
+test compares a straight-through run with a restart run. The comparison
+is done by comparing the last set of history files from each run. (If,
+for example, there are h0 and h1 history files, then this will compare
+both the last h0 file and the last h1 file.) These comparisons are done
+via a custom tool named ``cprnc``, which compares each field and, if
+differences are found, computes various statistics on these differences.
+
+If any one of these comparisons fails, you will see a line like::
+
+  FAIL ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default COMPARE_base_rest
+
+As usual, more details can be found in ``TestStatus.log``, where you
+will find output like this::
+
+  2017-09-26 10:10:24: Comparing hists for case 'ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud' dir1='/glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run', suffix1='base',  dir2='/glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run' suffix2='rest'
+    comparing model 'datm'
+      no hist files found for model datm
+    comparing model 'clm'
+      /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h0.0001-01-04-00000.nc.base did NOT match /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h0.0001-01-04-00000.nc.rest
+      cat /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h0.0001-01-04-00000.nc.base.cprnc.out
+      /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h1.0001-01-04-00000.nc.base did NOT match /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h1.0001-01-04-00000.nc.rest
+      cat /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h1.0001-01-04-00000.nc.base.cprnc.out
+    comparing model 'sice'
+      no hist files found for model sice
+    comparing model 'socn'
+      no hist files found for model socn
+    comparing model 'mosart'
+      no hist files found for model mosart
+    comparing model 'cism'
+      no hist files found for model cism
+    comparing model 'swav'
+      no hist files found for model swav
+    comparing model 'cpl'
+      /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.cpl.hi.0001-01-04-00000.nc.base did NOT match /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.cpl.hi.0001-01-04-00000.nc.rest
+      cat /glade/scratch/sacks/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud/run/ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.cpl.hi.0001-01-04-00000.nc.base.cprnc.out
+  FAIL
+
+Notice the lines that say ``did NOT match``. Also notice the lines
+pointing you to various ``*.cprnc.out`` files. (For convenience,
+``*.cprnc.out`` files from failed comparisons are also copied to the
+case directory.) These output files from ``cprnc`` contain a lot of
+information. Most of what you need, though, can be determined via:
+
+#. Examining the last 10 or so lines::
+
+     $ tail -10 ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h0.0001-01-04-00000.nc.base.cprnc.out
+
+     SUMMARY of cprnc:
+      A total number of    487 fields were compared
+               of which    340 had non-zero differences
+                    and      0 had differences in fill patterns
+                    and      0 had different dimension sizes
+      A total number of      2 fields could not be analyzed
+      A total number of      0 fields on file 1 were not found on file2.
+       diff_test: the two files seem to be DIFFERENT
+
+#. Looking for lines referencing RMS errors::
+
+     $ grep RMS ERS_D_Ld3.f10_f10_musgs.I1850Clm50BgcCrop.cheyenne_intel.clm-default.20170926_095505_cqrqud.clm2.h0.0001-01-04-00000.nc.base.cprnc.out
+      RMS ACTUAL_IMMOB                     3.4138E-11            NORMALIZED  1.1947E-04
+      RMS AGNPP                            3.9135E-14            NORMALIZED  1.0836E-08
+      RMS AR                               1.4793E-10            NORMALIZED  1.2585E-05
+      RMS BAF_PEATF                        6.9713E-23            NORMALIZED  2.4249E-12
+      RMS BGNPP                            3.2774E-14            NORMALIZED  9.1966E-09
+      RMS BTRAN2                           2.5167E-07            NORMALIZED  2.7111E-07
+      RMS BTRANMN                          2.5532E-07            NORMALIZED  6.0307E-07
+      RMS CH4PROD                          1.3658E-15            NORMALIZED  7.5109E-08
+      RMS CH4_SURF_AERE_SAT                6.6191E-12            NORMALIZED  1.6114E-04
+      RMS CH4_SURF_AERE_UNSAT              1.2635E-22            NORMALIZED  5.1519E-13
+      ...
+
+Notice that this lists all fields that differ, along with their spatial
+RMS and normalized RMS differences.
