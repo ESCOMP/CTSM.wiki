@@ -41,3 +41,15 @@ front of you in your terminal at all times. This is where "git prompt"
 comes in.
 
 For example, I have configured my prompt to look like this:
+
+.. figure::
+   images/Recommended-git-setup/clean.jpg
+   :scale: 25 %
+   :alt: git prompt - clean state
+
+or:
+
+.. figure::
+   images/Recommended-git-setup/dirty.jpg
+   :scale: 25 %
+   :alt: git prompt - dirty state
