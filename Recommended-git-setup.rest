@@ -25,19 +25,24 @@ similar things you can do on other systems.
 To just install bash completion for git, you can copy
 https://github.com/git/git/blob/master/contrib/completion/git-completion.bash
 to some location on your system, then add the following to your
-``.bashrc`` file::
+``.bashrc`` file:
 
-  source /path/to/git-completion.bash
+.. code-block:: bash
+
+   source /path/to/git-completion.bash
 
 Git prompt
 ==========
+
+Overview and example
+--------------------
 
 It can sometimes be hard to keep track of the state of your working
 copy: you could have changes that are committed but not yet pushed,
 changes that have been staged but not committed, and/or changes that
 have not yet been staged. There are git commands to show you these
 things, but it can be more convenient to have that information right in
-front of you in your terminal at all times. This is where "git prompt"
+front of you in your terminal at all times. This is where git-prompt
 comes in.
 
 For example, I have configured my prompt to look like this:
@@ -53,3 +58,77 @@ or:
    images/Recommended-git-setup/dirty.jpg
    :width: 250
    :alt: git prompt - dirty state
+
+The magenta line shows the git information. This shows:
+
+* What branch I'm on (master)
+
+* Whether there are changes that have not yet been staged with ``git
+  add``, indicated by a ``*``
+
+* Whether there are chagnes that have been staged but not yet committed,
+  indicated by a ``+``
+
+* If the current branch has an upstream tracking branch: Whether this
+  branch is up-to-date with the upstream branch (indicated by ``=``),
+  ahead of the upstream branch (indicated by ``>``: in this case, you
+  should do a ``git push`` at some point), or behind the upstream branch
+  (indicated by ``<`` - for example, if you have fetched from the
+  upstream but not yet merged into your local branch). (It's also
+  possible to see ``<>``, in which case there are some commits that
+  exist only in your local branch and some other commits that exist only
+  in the upstream branch; this can happen after a rebase.)
+
+The git prompt can be configured in many ways to suit your needs. In my
+case, I have the entire path in my standard bash prompt, so I wanted the
+git prompt on a separate line to avoid having an even longer prompt
+line.
+
+Installing and configuring git-prompt
+-------------------------------------
+
+You can obtain git-prompt.sh from
+https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh
+. Put this anywhere on your system, then add the following in your
+``.bashrc`` file:
+
+.. code-block:: bash
+
+   source /path/to/git-prompt.sh
+
+There are a number of environment variables that you can set to control
+git-prompt. The two I find most useful are these (which I have in my
+``.bashrc`` file after the above ``source`` command):
+
+.. code-block:: bash
+
+   export GIT_PS1_SHOWDIRTYSTATE=1
+   export GIT_PS1_SHOWUPSTREAM="auto"
+
+Finally, you need to set your prompt variable. I use:
+
+.. code-block:: bash
+
+   export PS1='\[\e[1m\]\[\e[35m\]$(__git_ps1 "(%s)\n\[ \b\]")\[\e[0m\][\h:\w]\$ '
+
+Here are details on the above prompt, if you're interested:
+
+* The key part is ``__git_ps1``, which inserts the prompt from
+  git-prompt.
+
+* My basic prompt is given by ``[\h:\w]\$``, which prints the hostname
+  and current working directory in square brackets, followed by ``$``.
+
+* Inserting a newline in a pretty way was tricky. I managed to
+  accomplish this by giving git-prompt the formatting argument
+  ``(%s)\n\[ \b\]``: ``\n`` is a newline, but without anything following
+  the newline character, the newline didn't appear for some reason. You
+  can fix this simply by putting a space after the newline, but I didn't
+  like that, aesthetically. Putting a backspace (``\b``) after the space
+  fixed that problem, but resulted in problems with line
+  wrapping. Enclosing the space and backspace in ``\[ ... \]`` fixed the
+  line wrapping problem (treating the combination as a non-printing
+  character, I think).
+
+* Most of the rest of the prompt controls the colors
+
