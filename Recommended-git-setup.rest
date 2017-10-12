@@ -105,6 +105,9 @@ git-prompt. The two I find most useful are these (which I have in my
    export GIT_PS1_SHOWDIRTYSTATE=1
    export GIT_PS1_SHOWUPSTREAM="auto"
 
+**Caution: I recommend NOT setting GIT_PS1_SHOWDIRTYSTATE on
+super-computers with slow file systems (e.g., cheyenne).**
+
 Finally, you need to set your prompt variable. I use:
 
 .. code-block:: bash
