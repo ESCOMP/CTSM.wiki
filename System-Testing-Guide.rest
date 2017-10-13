@@ -415,7 +415,7 @@ Then run ``create_test`` with the ``-f`` (or ``--testfile``) option::
 
 (where ``TESTFILE`` gives the path to the file you just created).
 
-The ``-r`` and ``-walltime`` options described in `Options to
+The ``-r`` and ``--walltime`` options described in `Options to
 create_test`_ are useful here, too. The ``-r`` option is particularly
 helpful for putting all of the tests in the test suite together in their
 own directory.
@@ -621,9 +621,9 @@ Baseline comparisons step 3: Compare against baselines
 
 Comparison against baselines is done similarly to generation (as
 described in `Baseline comparisons step 2: Generate baselines, if
-needed`_), but now you should use the ``-compare COMPARE_NAME`` flag to
+needed`_), but now you should use the ``-c-ompare COMPARE_NAME`` flag to
 ``create_test``. You should still specify ``--baseline-root
-/PATH/TO/BASELINE/ROOT``. You can optionally specify ``-generate
+/PATH/TO/BASELINE/ROOT``. You can optionally specify ``--generate
 GENERATE_NAME``, but if you do, make sure that ``GENERATE_NAME`` differs
 from ``COMPARE_NAME``! (In this case, ``create_test`` will compare
 against some previous baselines while also generating new baselines for
