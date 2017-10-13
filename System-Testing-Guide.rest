@@ -522,6 +522,10 @@ a pre-defined test suite might look like this::
 
   nohup nice -n 19 ./create_test --xml-category aux_clm --xml-machine cheyenne --xml-compiler intel -r /glade/scratch/$USER/HELPFULLY_NAMED_SUBDIRECTORY --parallel-jobs 6
 
+To determine what pre-defined test suites are available and what tests
+they contain, you can run ``cime/scripts/query_testlists`` (run
+``query_testlists -h`` for usage information).
+
 ======================
  Baseline comparisons
 ======================
