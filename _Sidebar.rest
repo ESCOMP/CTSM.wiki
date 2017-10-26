@@ -1,0 +1,7 @@
+* Meetings
+
+  * `2017 meeting agendas
+    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Agendas-2017>`_
+
+  * `2017 meeting notes
+    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Notes-2017>`_
