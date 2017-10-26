@@ -4,3 +4,77 @@
  October 26, 2017
 ==================
 
+git tutorial
+============
+
+Dave L: Should include some stuff about workflow, related to issues,
+PRs, etc. i.e., what's our new workflow with github.
+
+Some things that could be done to improve ease of use
+=====================================================
+
+Mike: A big piece is the toolchain for generating the right input
+datasets
+
+* Also including more flexibility in input dataset generation -
+  particularly in terms of subgrid configurations
+
+Mike wrote a script to convert WRF input to a CTSM input file
+
+Sean: Would like to give more flexibility in terms of number of
+PFTs. Dave agrees: Would like to make it easier to create new PFTs.
+
+Dave: Feels LILAC should be responsible for this sort of spatial
+flexibility discussed above
+
+Some other things we'd find useful
+==================================
+
+* Pulling out more parameters to facilitate parameter estimation efforts
+
+* Better profiling to see where the code spends its time;
+  accuracy-efficiency tradeoff
+
+Priorities for the remainder of the year
+========================================
+
+For Bill:
+
+* Feeling is that highest next priority should be base flow, so we can
+  come closer to wrapping up the soil hydrology work. (Work on this
+  before getting into stuff more useful for isotopes.)
+
+* Next canopy hydrology (for the sake of isotopes)
+
+  * Maybe in conjunction with Ben: let's talk about who will lead this
+    when we get closer to starting it
+
+Martyn: Will be able to return to some of the numerical methods
+implementations
+
+Mike:
+
+* Soil hydrology
+
+* Snow
+
+Better energy accounting
+========================
+
+Sean asks: will CTSM work lend itself to better energy accounting,
+particularly of energy in water?
+
+Feeling is that CTSM work will help somewhat, but there's a lot more
+work that would need to happen for that.
+
+More on snow
+============
+
+Can we mimic what was done for SoilHydrology with snow hydrology?
+
+Or would it make sense to just start with the Noah-MP snow model,
+bypassing the CLM implementation? General feeling is that that may not
+be ideal.
+
+We could start by talking about snow structure in some ctsm meetings, to
+figure out what kind of design we want to shoot for.
