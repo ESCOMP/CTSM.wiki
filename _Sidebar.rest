@@ -25,3 +25,6 @@
 
   * `2017 meeting notes
     <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Notes-2017>`_
+
+  * `2016 meeting notes
+    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Notes-2016>`_
