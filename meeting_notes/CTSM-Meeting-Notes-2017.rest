@@ -2,6 +2,48 @@
    :depth: 1
 
 ==================
+ November 9, 2017
+==================
+
+Possible needs for consistency with WRF boundary layer schemes
+==============================================================
+
+Some boundary layer schemes need temperature and exchange coefficients
+rather than just fluxes.
+
+This is an issue when you have multiple tiles: do you make up a
+temperature and exchange coefficient that reproduces the average flux?
+
+The way it was implemented in the old CLM-WRF seems wrong.
+
+With CTSM we're not going to do anything with exchange coefficients that
+WRF may send it.
+
+However, it's probably important that we deal with the need of sending
+exchange coefficients from CTSM to WRF. This will require some thought:
+There are a number of edge cases in how Noah-MP handles it that aren't
+ideal, and probably need to be rethought (particularly with respect to
+calculating the gridcell-average exchange coefficients).
+
+We also may need to send emissivity and skin temperature rather than
+longwave radiation itself. It turns out this is actually challenging to
+do in CLM.
+
+Dave: Let's not sweat this until we have a broader sense of needs from
+different atmosphere groups.
+
+Martyn asks if we need to worry about this in the (re)design of
+vegetation fluxes, etc. We don't have a good sense of this, but feeling
+is: let's proceed without worrying about it, then circle back later if
+needed.
+
+Other notes on LILAC
+====================
+
+LILAC would also have standalone driver capability (through a data
+atmosphere). e.g., LIS.
+
+==================
  October 26, 2017
 ==================
 
