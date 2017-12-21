@@ -4,6 +4,14 @@
  December 21, 2017
 ==================
 
+#. Git migration status: https://github.com/escomp/ctsm
+
+#. First step for bringing together different drainage methods: bringing
+   in the hillslope version of LateralFlowPowerLaw
+
+   * Sean: Can you describe a test case that I can run to verify that
+     I'm not breaking anything?
+
 #. Beginning work on merging together different drainage methods
 
    * Should I modularize everything that is currently in Drainage /
