@@ -9,6 +9,10 @@
 #. First step for bringing together different drainage methods: bringing
    in the hillslope version of LateralFlowPowerLaw
 
+   * Is the code for rising water table (rsub_top positive) inherently
+     linked to use_hillslope, or should that new code apply always in
+     LateralFlowPowerLaw?
+
    * Sean: Can you describe a test case that I can run to verify that
      I'm not breaking anything?
 
