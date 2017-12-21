@@ -2,6 +2,70 @@
    :depth: 1
 
 ==================
+ December 21, 2017
+==================
+
+LateralFlowPowerLaw
+===================
+
+We could have different methods for computing rsub_top. So we have the
+LateralFlowPowerLaw method for computing rsub_top, and we have the
+hillslope method for computing rsub_top.
+
+Once we remove all the rsub_top stuff, LateralFlow becomes about a state
+update.
+
+Eventually (stage 2), we'd jetison the LateralFlow routine and move it
+to a more formal state update.
+
+Note that rsub_top is essentially net lateral flow.
+
+In previous methods, before hillslope, qin was 0 (so didn't appear at
+all).
+
+So really what we have is: different methods have different ways of
+computing qout (i.e., qflx_latflow_out) from each column. Adding
+hillslopes means that columns also have a non-zero qin.
+
+So we can have multiple methods for computing qflx_latflow_out. First we
+compute qflx_latflow_out for all columns, using whatever method is
+chosen. Then, if you have an upstream neighbor, set qflx_latflow_in.
+
+Next steps for hillslope
+========================
+
+Should we bring the whole hillslope implementation to master?
+
+No. For now, Bill will reconcile LateralFlowHillslope and do testing
+both on hillslope and ctsm branch.
+
+WaterTable
+==========
+
+To some extent, this has already been modularized.
+
+I could make separately-selectable routines for computing zwt and
+zwt_perched. But note that zwt_perched should actually be done the same
+right now for both clm45 and clm50. So the only thing that should differ
+is how zwt is computed in clm45 vs clm50.
+
+LateralFlow
+===========
+
+PerchedLateralFlow should be the same in clm45 and clm50 (but check
+this).
+
+So then we'll have something like::
+
+  call PerchedLateralFlow
+
+  if (use_aquifer_layer) then
+     call LateralFlowCLM45
+  else
+     call LateralFlowPowerLaw
+
+
+==================
  November 9, 2017
 ==================
 
