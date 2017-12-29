@@ -1,1 +1,1 @@
-Welcome to the clm-ctsm wiki!
+Welcome to the CTSM wiki!
