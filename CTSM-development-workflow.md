@@ -3,15 +3,15 @@
 ## ONE-TIME Configuration of git and creating a fork
 
 1. See [one time setup](https://github.com/esmci/cime/wiki/CIME-Git-Workflow#configure-git-one-time) if you have not configured git on your machine (user name, email address, ssh keys).
-1. In a web browser, go to: `https://github.com/NCAR/clm-ctsm`
+1. In a web browser, go to: `https://github.com/ESCOMP/ctsm`
 1. In the upper right corner, there is a 'Fork' button. Click it and select your user account.
-* You should now have your own fork at `https://github.com/YOUR_USER_NAME/clm-ctsm`
+* You should now have your own fork at `https://github.com/YOUR_USER_NAME/ctsm`
 
 ## Clone from github to your development machine
 
-* In a web browser, go to `https://github.com/YOUR_USER_NAME/clm-ctsm`
+* In a web browser, go to `https://github.com/YOUR_USER_NAME/ctsm`
 * In the upper right hand side, there is a green button 'Clone or Download`. Click it and copy the url.
-* On your local machine, run: `git clone git@github.com:YOUR_USER_NAME/clm-ctsm.git`
+* On your local machine, run: `git clone git@github.com:YOUR_USER_NAME/ctsm.git`
 
 
 # Testing Protocols for Developers and Scientists
@@ -56,7 +56,7 @@ set TEST-ROOT=testrootexample
 ### Test Results
 from tests output directory ${TEST_ROOT}:
 ```SH
- /${PATH_TO_GIT_CTSM}/clm-ctsm/parse_cime.cs.status -s cs.status*
+ /${PATH_TO_GIT_CTSM}/ctsm/parse_cime.cs.status -s cs.status*
 ```
 
 ## Single tests
@@ -111,7 +111,7 @@ PR_NUM=$1
 PR_REPO=$2
 PR_BRANCH=$3
 
-REF_REPO=git@github.NCAR/clm-ctsm.git
+REF_REPO=git@github.ESCOMP/ctsm.git
 
 PR_DIR=pr${PR_NUM}
 mkdir -p ${PR_DIR}
@@ -119,7 +119,7 @@ mkdir -p ${PR_DIR}
 cd ${PR_DIR}
 git clone ${REF_REPO}
 
-cd clm-ctsm
+cd ctsm
 git remote add pr ${PR_REPO}
 git fetch pr
 git checkout ${PR_BRANCH}
@@ -130,7 +130,7 @@ git merge --no-ff ${PR_BRANCH}
 * Initiate the merge:
 
 ```SHELL
-ctsm-pr.sh PR_NUM git@github.com:SOME_USER/clm-ctsm.git some_branch
+ctsm-pr.sh PR_NUM git@github.com:SOME_USER/ctsm.git some_branch
 # The PR should merge cleanly. Enter a minimal commit message.
 ```
 
@@ -169,6 +169,6 @@ git clone ssh://MYNAME@yellowstone.ucar.edu/PATH/TO/SOMEWHERE/prXYZ/clm-cstm prX
 
 * Push to central repo master.
 
-* Determine the changeset id of the new master. Rename the baselines on cheyenne and hobart: `mv clm-ctsm-prXYZ ctsm-CHANGESET_ID`.
+* Determine the changeset id of the new master. Rename the baselines on cheyenne and hobart: `mv ctsm-prXYZ ctsm-CHANGESET_ID`.
 
 
