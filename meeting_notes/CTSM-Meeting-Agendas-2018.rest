@@ -1,0 +1,9 @@
+.. contents::
+
+==================
+ January 4, 2018
+==================
+
+#. Git migration follow-up: see email from Bill before the holidays
+
+#. No meeting next week
