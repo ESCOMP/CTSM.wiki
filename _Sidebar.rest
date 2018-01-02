@@ -1,36 +1,36 @@
 * Development guides
 
   * `Recommended git setup
-    <https://github.com/NCAR/clm-ctsm/wiki/Recommended-git-setup>`_
+    <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_
 
   * `Coding guidelines
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-coding-guidelines>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-coding-guidelines>`_
 
   * `System testing guide
-    <https://github.com/NCAR/clm-ctsm/wiki/System-Testing-Guide>`_
+    <https://github.com/ESCOMP/ctsm/wiki/System-Testing-Guide>`_
 
   * `Development workflow (work in progress)
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-development-workflow>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-development-workflow>`_
 
   * `Testing and PR high-level workflow
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Testing-and-PR-high-level-workflow>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Testing-and-PR-high-level-workflow>`_
 
   * `Testing and PR complex workflows
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Testing-and-PR-complex-workflows>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Testing-and-PR-complex-workflows>`_
 
 * Meetings
 
   * `2018 meeting agendas
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Agendas-2018>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Agendas-2018>`_
 
   * `2018 meeting notes
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Notes-2018>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Notes-2018>`_
 
   * `2017 meeting agendas
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Agendas-2017>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Agendas-2017>`_
 
   * `2017 meeting notes
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Notes-2017>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Notes-2017>`_
 
   * `2016 meeting notes
-    <https://github.com/NCAR/clm-ctsm/wiki/CTSM-Meeting-Notes-2016>`_
+    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Notes-2016>`_
