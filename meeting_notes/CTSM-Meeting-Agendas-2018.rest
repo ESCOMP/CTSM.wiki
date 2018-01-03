@@ -4,6 +4,8 @@
  January 4, 2018
 ==================
 
+#. No meeting next week
+
 #. Git migration follow-up: see email from Bill before the holidays
 
-#. No meeting next week
+#. Ditching origflag
