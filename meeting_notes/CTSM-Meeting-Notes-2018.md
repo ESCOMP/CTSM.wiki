@@ -1,3 +1,15 @@
+# January 4, 2018
+
+## Agenda
+
+[ ] Agendas now stored in the notes
+
+[ ] Git migration follow-up: see email from Bill before the holidays
+
+[ ] Ditching origflag
+
+[ ] Status of lateral flow modularization
+
 # January 3, 2018 - Software Meeting
 
 Present: Dave Lawrence, Rosie Fisher, Ben Andre, Mariana Vertenstein,
