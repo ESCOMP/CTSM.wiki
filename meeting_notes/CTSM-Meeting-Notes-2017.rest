@@ -5,6 +5,53 @@
  December 21, 2017
 ==================
 
+Agenda
+======
+
+#. Git migration status: https://github.com/escomp/ctsm
+
+#. First step for bringing together different drainage methods: bringing
+   in the hillslope version of LateralFlowPowerLaw
+
+   * Is the code for rising water table (rsub_top positive) inherently
+     linked to use_hillslope, or should that new code apply always in
+     LateralFlowPowerLaw?
+
+   * Sean: Can you describe a test case that I can run to verify that
+     I'm not breaking anything?
+
+#. Beginning work on merging together different drainage methods
+
+   * Should I modularize everything that is currently in Drainage /
+     (PerchedLateralFlow + LateralFlowPowerLaw)?
+
+   * Currently the choice of using Drainage vs. (PerchedLateralFlow +
+     LateralFlowPowerLaw) is based on use_aquifer_layer().
+
+     * Is that the logic we want to keep? Or should we make this
+       separately namelist controlled?
+
+     * Will it ALWAYS be the case that you would want to use (a) the
+       stuff in Drainage or (b) the stuff in PerchedLateralFlow +
+       LateralFlowPowerLaw? Or might you want to mix and match?
+
+   * Should I also work on modularizing WaterTable /
+     (PerchedWaterTable + ThetaBasedWaterTable + RenewCondensation)? It
+     looks like these are tied somewhat to the above.
+
+     * Again, what choices are linked vs. independent?
+
+   * Overall question: What choices should be available, and how should
+     they be structured?
+
+     * For example, should we have a top-level choice of whether you're
+       using an aquifer layer, and then, based on the answer to that,
+       we'd have various other choices for different methods for
+       computing fluxes?
+
+     * I'd like to answer this question partly based on what Noah-MP
+       will want to plug in.
+
 LateralFlowPowerLaw
 ===================
 
