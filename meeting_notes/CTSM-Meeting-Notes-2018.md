@@ -2,13 +2,13 @@
 
 ## Agenda
 
-[ ] Agendas now stored in the notes
+- [ ] Agendas now stored in the notes
 
-[ ] Git migration follow-up: see email from Bill before the holidays
+- [ ] Git migration follow-up: see email from Bill before the holidays
 
-[ ] Ditching origflag
+- [ ] Ditching origflag
 
-[ ] Status of lateral flow modularization
+- [ ] Status of lateral flow modularization
 
 # January 3, 2018 - Software Meeting
 
