@@ -1,15 +1,9 @@
-.. contents::
-   :depth: 1
-
-====================================
- January 3, 2018 - Software Meeting
-====================================
+# January 3, 2018 - Software Meeting
 
 Present: Dave Lawrence, Rosie Fisher, Ben Andre, Mariana Vertenstein,
 Bill Sacks, Erik Kluzek.
 
-git transition
-==============
+## git transition
 
 We don't want to switch over to git until we're ready to totally drop
 the svn trunk
@@ -27,8 +21,7 @@ head of the branch in pr #189.
 People feel that the svn to git migration is good to go: we won't need
 to redo this. So it's safe to base other changes off of what's there.
 
-tagging
--------
+### tagging
 
 What is the workflow for tagging once we've moved to git? Do we want to
 make a tag every time a PR is merged to master, or make less frequent
@@ -45,10 +38,9 @@ Dave points out that our whole tag numbering will need to change with
 CTSM, since it is a multi-model system - so the science version is kind
 of meaningless.
 
-PDF of tech note?
-=================
+## PDF of tech note?
 
-You should be able to do ``make latexpdf``. You need the right tools
+You should be able to do `make latexpdf`. You need the right tools
 installed for that to work, though. One problem is that the tech note
 and User's Guide may be bundled into one pdf.
 
