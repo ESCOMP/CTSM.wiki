@@ -2,6 +2,12 @@
 
 * [ ] Meetings: do we want to maintain separate meetings for CLM software and science vs. CTSM or combine those? Also, bigger CTSM meetings?
 
+# January 8th, 2018
+
+DML - Single point on Cheyenne
+ebk -- RTM/mosart issue #1, missing history file with gnu compiler
+ebk -- note ran yellowstone_pgi test list on both cheyenne_intel/cheyenne_gnu worked find outside of above issue with gnu for rtm/mosart.
+ebk -- moving to new testlist format (also allows wallclock time, and memleak fraction), and for mosart/rtm. Some of those tests weren't being run because they weren't changed from aux_clm45 to aux_clm. Some machines are gone now: janus, hopper. There was a testlist for "aux_clm_ys_pgi", I don't think that applies anymore.
 
 # January 4, 2018
 
