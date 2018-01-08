@@ -4,10 +4,107 @@
 
 # January 8th, 2018
 
-DML - Single point on Cheyenne
-ebk -- RTM/mosart issue #1, missing history file with gnu compiler
-ebk -- note ran yellowstone_pgi test list on both cheyenne_intel/cheyenne_gnu worked find outside of above issue with gnu for rtm/mosart.
-ebk -- moving to new testlist format (also allows wallclock time, and memleak fraction), and for mosart/rtm. Some of those tests weren't being run because they weren't changed from aux_clm45 to aux_clm. Some machines are gone now: janus, hopper. There was a testlist for "aux_clm_ys_pgi", I don't think that applies anymore.
+Present: Dave Lawrence, Rosie Fisher, Ben Andre, Mariana Vertenstein,
+Bill Sacks, Erik Kluzek
+
+## Agenda
+
+* [x] DML - Single point on Cheyenne
+
+* [x] ebk -- RTM/mosart issue #1, missing history file with gnu compiler
+
+* [x] ebk -- note ran `yellowstone_pgi` test list on both `cheyenne_intel`/`cheyenne_gnu` worked fine outside of above issue with gnu for rtm/mosart.
+
+* [x] ebk -- moving to new testlist format (also allows wallclock time, and
+  memleak fraction), and for mosart/rtm. Some of those tests weren't
+  being run because they weren't changed from `aux_clm45` to `aux_clm`. Some
+  machines are gone now: janus, hopper. There was a testlist for
+  "`aux_clm_ys_pgi`", I don't think that applies anymore.
+  
+* [x] dml - tag for diagnostic skin temperature
+
+* [x] dml - moving forcing data to cisl's data archives
+
+* [x] bja - branch migration for git
+
+## Replacement for trello for managing tags?
+
+We can use github projects for this
+
+## Single point on cheyenne
+
+Can you do a single-point run using slurm, going to geyser/caldera?
+
+Currently, no way to do this from cheyenne: on cheyenne, you end up
+using a full node.
+
+You could login to caldera and set up a yellowstone case
+
+But we can set things up to use the share queue. Bill will do that.
+
+## RTM / MOSART ERP decStart restart case fails
+
+Just with gnu
+
+See https://github.com/ESCOMP/mosart/issues/3
+
+Feeling is: let's determine if this is decStart, but then let's not
+worry about this for right now. Let's just move this to intel.
+
+## Hosting forcing data with CISL
+
+Dave suggested starting by moving cru/ncep forcing data over. If that
+seems to work well, we could move gswp3 over.
+
+These are data that have been stored in inputdata.
+
+This is not providing a way for others to download the data - it's just
+an alternative place to store the data locally so it's not filling up
+our quota.
+
+Side-note: Mark Moore has been talking about setting up a gridFTP server
+to replace svn inputdata.
+
+Need to make sym links from the old place to the new so old tags
+continue to work.
+
+Is it an issue that we won't have backups of these data? The GSWP3 and
+cru-ncep data are in the svn inputdata repo. The WATCH data won't be
+backed up, which is probably okay: we just want to make sure that the
+scripts are backed up.
+
+## Managing development post-clm5 release
+
+CTSM development will be incremental development from the CLM5 release -
+won't break things like FATES integration.
+
+How will we deal with big changes coming in - documenting / notifying
+people?
+
+Feeling is that we'll use the tag/version numbers to denote these
+significant developments that users may be interested in.
+
+Tag numbers will just refer to ctsm numbers - not clm version numbers.
+
+We'll maintain the ability to revert to clm5.0 namelist options. We'll
+have ability to use clm5.0 or "current". As CLM evolves (clm5.1, clm5.2,
+etc.) you would not (e.g.) be able to go back to clm5.1 with a single
+setting, though you could go back to clm5.0.
+
+How do we want to document bug fixes that affect the science of certain
+versions? No clear answer....
+
+## Presentation at LMWG meeting
+
+Dave requests that we have a 20-min presentation at the LMWG meeting
+walking people through the new workflow, where to get the new version of
+ctsm, etc.
+
+This could be a live demo as opposed to a presentation.
+
+Ben points out: could be useful to have a quick start slide with key
+commands.
+
 
 # January 4, 2018
 
