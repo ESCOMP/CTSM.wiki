@@ -2,6 +2,14 @@
 
 * [ ] Meetings: do we want to maintain separate meetings for CLM software and science vs. CTSM or combine those? Also, bigger CTSM meetings?
 
+# January 19th, 2018
+
+Present:
+
+## Agenda
+
+* [ ] DML - We will need aerosol deposition fields from coupler history output from fully coupled transient runs (historical and future)
+
 # January 8th, 2018
 
 Present: Dave Lawrence, Rosie Fisher, Ben Andre, Mariana Vertenstein,
