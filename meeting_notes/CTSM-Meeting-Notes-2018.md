@@ -9,6 +9,7 @@ Present:
 ## Agenda
 
 * [ ] DML - We will need aerosol deposition fields from coupler history output from fully coupled transient runs (historical and future)
+* [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over to a team on CTSM? How should we handle teams and collaborators for CTSM?
 
 # January 8th, 2018
 
