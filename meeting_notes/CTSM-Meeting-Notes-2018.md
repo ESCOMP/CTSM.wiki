@@ -10,6 +10,7 @@ Present:
 
 * [ ] DML - We will need aerosol deposition fields from coupler history output from fully coupled transient runs (historical and future)
 * [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over to a team on CTSM? How should we handle teams and collaborators for CTSM?
+* [ ] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag
 
 # January 8th, 2018
 
