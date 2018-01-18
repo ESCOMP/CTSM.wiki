@@ -1,7 +1,3 @@
-# Next CTSM meeting
-
-* [ ] Meetings: do we want to maintain separate meetings for CLM software and science vs. CTSM or combine those? Also, bigger CTSM meetings?
-
 # January 19th, 2018
 
 Present:
@@ -12,6 +8,13 @@ Present:
 * [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over to a team on CTSM? How should we handle teams and collaborators for CTSM? WJS: it looks like people at least need to be members of the ESCOMP organization to be assigned to issues, etc. I'm not sure what that means in terms of teams, though.
 * [ ] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag
 * [ ] WJS - go through critical and high-priority bugs; determine what needs to be fixed for release
+
+# January 18, 2018
+
+* [ ] Meetings: do we want to maintain separate meetings for CLM software and science vs. CTSM or combine those? Also, bigger CTSM meetings?
+
+* [ ] wjs: status: I haven't been able to spend much time on the lateral flow refactor. The extraction of the power law routine is done. Need to put in the hillslope version and the clm4.5 version, then finish cleaning up the routine in SoilHydrologyMod. Hillslope branch moved to git.
+
 
 # January 8th, 2018
 
