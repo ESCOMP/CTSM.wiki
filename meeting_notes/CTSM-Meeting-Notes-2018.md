@@ -8,21 +8,94 @@ Present:
 * [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over to a team on CTSM? How should we handle teams and collaborators for CTSM? WJS: it looks like people at least need to be members of the ESCOMP organization to be assigned to issues, etc. I'm not sure what that means in terms of teams, though.
 * [ ] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag
 * [ ] WJS - go through critical and high-priority bugs; determine what needs to be fixed for release
+* [ ] WJS - develop vs. master plans from Jan 18 meeting
 
 # January 18, 2018
+
+Present: Dave Lawrence, Mike Barlage, Sean Swenson, Martyn Clark, Bill
+Sacks
 
 ## Agenda
 
 * [ ] Meetings: do we want to maintain separate meetings for CLM
   software and science vs. CTSM or combine those? Also, bigger CTSM
   meetings?
+  
+  * We are deferring this item
 
-* [ ] wjs: status: I haven't been able to spend much time on the lateral
+* [x] wjs: status: I haven't been able to spend much time on the lateral
   flow refactor. The extraction of the power law routine is done-ish
   (need to figure out cause for answer changes). Need to put in the
   hillslope version and the clm4.5 version, then finish cleaning up the
   routine in SoilHydrologyMod. Hillslope branch moved to git.
+  
+## Model naming for participation in MIPs
 
+Martyn asks: For branding, will we call it CLM or CTSM?
+
+Do we want to do something like "CTSM-CLM5"? People think that could
+work.
+
+Dave: For CESM, you're supposed to do something like "CESM2 (list of
+things that differ from default)" - e.g., "CESM2 (WACCM)"
+
+Martyn feels it's important to include "CTSM". Dave thinks we need to
+keep the "CLM" brand, at least for now. So something like "CTSM-CLM" is
+probably best, at least for now.
+
+For the short-term: Dave is comfortable with "CTSM-CLM5", but is a bit
+hesitant because we haven't published anything with CTSM yet. He's happy
+as long as it has CLM somewhere in the name.
+
+## Publication strategy
+
+Feeling that we'd like to get something out there sooner rather than
+later.
+
+Martyn: One option would be to start with a vision paper, then follow up
+with a more detailed technical paper. Or should we start with the more
+detailed technical paper?
+
+Dave: JAMES probably wants to see a working model. Maybe something short
+like a GEWEX or EOS article.
+
+Martyn: May be able to do a commentary in JAMES. He'll look into this.
+
+Dave: This could be a way to get some things out there like naming
+convention, version control, etc. - kind of boring, but stuff we should
+get out there.
+
+## Questions about github workflow, and master/develop/release branches
+
+Bill: For the most part, developments will happen in people's forks
+
+Mike: Does it make sense to have some collaborative development via
+people's forks rather than the main fork?
+
+Bill thinks that can definitely make sense, though prefers that things
+get integrated into the main repository more frequently so that things
+don't get too out-of-sync.
+
+How do we want to handle releases - particularly, how to point people to
+the right version of the code they should be using?
+
+Martyn asks if we want separate master vs. develop for that. Or Sean
+suggests having a "release" branch.
+
+Feeling is: Let's have "master" and "develop".
+
+* develop will take the place of our current trunk. Things need to pass
+  all tests before coming to develop.
+  
+* master is where releases are made and tagged. This contains blessed
+  versions. This will be the default that people get when they clone.
+  
+Bill: I think this is roughly equivalent to
+http://nvie.com/posts/a-successful-git-branching-model/
+
+In the short-term, before the CLM5 release, we won't have a master
+branch. The first existence of the master branch (and the first tag
+along that) will be the CLM5 release.
 
 # January 8th, 2018
 
