@@ -11,9 +11,17 @@ Present:
 
 # January 18, 2018
 
-* [ ] Meetings: do we want to maintain separate meetings for CLM software and science vs. CTSM or combine those? Also, bigger CTSM meetings?
+## Agenda
 
-* [ ] wjs: status: I haven't been able to spend much time on the lateral flow refactor. The extraction of the power law routine is done. Need to put in the hillslope version and the clm4.5 version, then finish cleaning up the routine in SoilHydrologyMod. Hillslope branch moved to git.
+* [ ] Meetings: do we want to maintain separate meetings for CLM
+  software and science vs. CTSM or combine those? Also, bigger CTSM
+  meetings?
+
+* [ ] wjs: status: I haven't been able to spend much time on the lateral
+  flow refactor. The extraction of the power law routine is done-ish
+  (need to figure out cause for answer changes). Need to put in the
+  hillslope version and the clm4.5 version, then finish cleaning up the
+  routine in SoilHydrologyMod. Hillslope branch moved to git.
 
 
 # January 8th, 2018
