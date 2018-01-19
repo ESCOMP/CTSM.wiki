@@ -6,7 +6,14 @@ Present:
 
 * [ ] DML - We will need aerosol deposition fields from coupler history output from fully coupled transient runs (historical and future)
 * [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over to a team on CTSM? How should we handle teams and collaborators for CTSM?
-  * WJS: it looks like people at least need to be members of the ESCOMP organization to be assigned to issues, etc. I'm not sure what that means in terms of teams, though. Based on https://help.github.com/articles/repository-permission-levels-for-an-organization/ it looks like people need write permission to have access to some conveniences around issues and PRs - though that's more a convenience than a necessity. There's a trade-off between that convenience and the risk that someone will accidentally mess something up (e.g., delete or overwrite a tag).
+  * WJS: it looks like people at least need to be members of the ESCOMP organization to be assigned to issues, so I think that anyone who is a potential issue assignee should be on a team with at least read permission. Based on https://help.github.com/articles/repository-permission-levels-for-an-organization/ it looks like people need write permission to have access to some conveniences around issues and PRs - though that's more a convenience than a necessity. There's a trade-off between that convenience and the risk that someone will accidentally mess something up (e.g., delete or overwrite a tag). The key conveniences that come with write access (in addition to being able to write to the repo) are:
+    * Request PR review
+    * Close, reopen and assign issues
+    * Apply labels and milestones
+    * Create project boards
+  * WJS: I think we want at least two groups:
+    * Admin group
+    * Larger group of core CTSM developers, with either read or write permission
 * [ ] WJS: if we expand write permissions (and maybe even if we don't), I'm thinking we should ask Mark to expand the backup strategy to keep a few years of backups - in case (for example) some old tag gets overwritten and we don't notice it for a while
 * [ ] WJS - go through critical and high-priority bugs; determine what needs to be fixed for release
 * [ ] WJS - develop vs. master plans from Jan 18 meeting
