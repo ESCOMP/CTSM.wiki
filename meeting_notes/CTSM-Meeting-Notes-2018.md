@@ -17,6 +17,10 @@ Present:
 * [ ] WJS: if we expand write permissions (and maybe even if we don't), I'm thinking we should ask Mark to expand the backup strategy to keep a few years of backups - in case (for example) some old tag gets overwritten and we don't notice it for a while
 * [ ] WJS - go through critical and high-priority bugs; determine what needs to be fixed for release
 * [ ] WJS - develop vs. master plans from Jan 18 meeting
+  * Basic plan is to use gitflow: http://nvie.com/posts/a-successful-git-branching-model/
+  * However, in contrast to some descriptions where 'develop' is potentially unstable, we'll treat 'develop' like svn trunk: Branches can only come to develop after the full test suite passes. When we do releases on 'master' is more subjective and based on scientific readiness.
+  * What should the default branch be? Tension between what we'd want users to get ('master') and the default we'd want for PRs ('develop'). Probably go with 'master'.
+  * (Further reading, with discussions of when gitflow is too complex: http://scottchacon.com/2011/08/31/github-flow.html)
 * [ ] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag
 * [ ] WJS - Ben: should we do anything more on manage_externals for v1, or make v1 with what we have? When we're ready, can you pull it into the andre-standalone branch (or show me how)?
 
