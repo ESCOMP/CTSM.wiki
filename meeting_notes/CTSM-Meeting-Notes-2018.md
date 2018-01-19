@@ -24,6 +24,49 @@ Present:
 * [ ] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag
 * [ ] WJS - Ben: should we do anything more on manage_externals for v1, or make v1 with what we have? When we're ready, can you pull it into the andre-standalone branch (or show me how)?
 
+## Github workflow / branching model
+
+### Notes from Bill's email
+
+At yesterday's ctsm meeting, we discussed what kind of github workflow /
+branching model we want in order to support development and
+releases. I'd like to discuss this further at today's clm-cmt meeting to
+make sure everyone is on board with this.
+
+The key aspect of yesterday's proposal is that we'd have two main,
+long-lived branches:
+
+* develop: This would take the place of our current trunk. Most branches
+  branch off of develop and get merged back into develop. A key
+  difference for us (compared with what's suggested in the blog post)
+  would be that branches only get merged to develop after they are run
+  through the full test suite – so from a pure software engineering
+  standpoint, all commits on develop are "production-ready".
+
+* master: This would be the branch along which releases are tagged. The
+  only commits that go on master are merges from release branches, when
+  we're ready to make a release.
+
+This is the "gitflow" workflow, which is presented here:
+
+http://nvie.com/posts/a-successful-git-branching-model/
+
+The core elements are illustrated nicely in the figure at the top of
+that page. If you aren't familiar with gitflow, it would be helpful if
+you could at least look at that figure to familiarize yourself with
+it. The discussion in the rest of that post is also worthwhile to read
+at some point – I think we would adopt most of the workflow as described
+there.
+
+I was initially hesitant to adopt this relatively complex branching
+model. (e.g., http://scottchacon.com/2011/08/31/github-flow.html argues
+for a simpler workflow in many cases.) However, the requirement to
+distinguish "blessed" versions (which may be released, say, every few
+months) makes me feel like gitflow is probably the right choice for
+us. The downsides are that this more complex workflow will involve a bit
+more overhead and carries a larger risk of mistakes.
+
+
 # January 18, 2018
 
 Present: Dave Lawrence, Mike Barlage, Sean Swenson, Martyn Clark, Bill
