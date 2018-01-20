@@ -2,21 +2,48 @@
 
 ## Agenda
 
-* [ ] DML - We will need aerosol deposition fields from coupler history output from fully coupled transient runs (historical and future)
-* [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over to a team on CTSM? How should we handle teams and collaborators for CTSM?
-  * WJS: it looks like people at least need to be members of the ESCOMP organization to be assigned to issues, so I think that anyone who is a potential issue assignee should be on a team with at least read permission. Based on https://help.github.com/articles/repository-permission-levels-for-an-organization/ it looks like people need write permission to have access to some conveniences around issues and PRs - though that's more a convenience than a necessity. There's a trade-off between that convenience and the risk that someone will accidentally mess something up (e.g., delete or overwrite a tag). The key conveniences that come with write access (in addition to being able to write to the repo) are:
+* [ ] DML - We will need aerosol deposition fields from coupler history
+  output from fully coupled transient runs (historical and future)
+* [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over
+  to a team on CTSM? How should we handle teams and collaborators for
+  CTSM?
+  * WJS: it looks like people at least need to be members of the ESCOMP
+    organization to be assigned to issues, so I think that anyone who is
+    a potential issue assignee should be on a team with at least read
+    permission. Based on
+    https://help.github.com/articles/repository-permission-levels-for-an-organization/
+    it looks like people need write permission to have access to some
+    conveniences around issues and PRs - though that's more a
+    convenience than a necessity. There's a trade-off between that
+    convenience and the risk that someone will accidentally mess
+    something up (e.g., delete or overwrite a tag). The key conveniences
+    that come with write access (in addition to being able to write to
+    the repo) are:
     * Request PR review
     * Close, reopen and assign issues
     * Apply labels and milestones
     * Create project boards
   * WJS: I think we want at least two groups:
     * Admin group
-    * Larger group of core CTSM developers, with either read or write permission
-* [ ] WJS: if we expand write permissions (and maybe even if we don't), I'm thinking we should ask Mark to expand the backup strategy to keep a few years of backups - in case (for example) some old tag gets overwritten and we don't notice it for a while
-* [ ] EBK - what are the requirements for us to say "the release is done"? Testing, list of machines tested on, bugs fixed, cleanup tasks to do, UG, Tech note, list of things to do, who does each of these? What is the name going to be for the release?
-* [ ] EBK -- Are we still putting planning on trello? Should we archive meeting notes?
-* [ ] EBK - Process for mosart and rtm tags? I just created one for each. Did a PR, ran testing. Didn't ask for review since changes small enough. I think we should in general ask for review. I do need to make another mosart tag to remove aux_clm from mosart (intended to do that, but didn't get it in)
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in the middle of simulations. What should we do about it?
+    * Larger group of core CTSM developers, with either read or write
+      permission
+* [ ] WJS: if we expand write permissions (and maybe even if we don't),
+  I'm thinking we should ask Mark to expand the backup strategy to keep
+  a few years of backups - in case (for example) some old tag gets
+  overwritten and we don't notice it for a while
+* [ ] EBK - what are the requirements for us to say "the release is
+  done"? Testing, list of machines tested on, bugs fixed, cleanup tasks
+  to do, UG, Tech note, list of things to do, who does each of these?
+  What is the name going to be for the release?
+* [ ] EBK -- Are we still putting planning on trello? Should we archive
+  meeting notes?
+* [ ] EBK - Process for mosart and rtm tags? I just created one for
+  each. Did a PR, ran testing. Didn't ask for review since changes small
+  enough. I think we should in general ask for review. I do need to make
+  another mosart tag to remove aux_clm from mosart (intended to do that,
+  but didn't get it in)
+* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
+  the middle of simulations. What should we do about it?
 * [ ] EBK -- SSP3-7 datasets for clm50?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
 
@@ -28,16 +55,38 @@ Oleson, Rosie Fisher
 
 ## Agenda
 
-* [x] WJS - go through critical and high-priority bugs; determine what needs to be fixed for release
+* [x] WJS - go through critical and high-priority bugs; determine what
+  needs to be fixed for release
 * [x] WJS - develop vs. master plans from Jan 18 meeting
-  * Basic plan is to use gitflow: http://nvie.com/posts/a-successful-git-branching-model/
-  * However, in contrast to some descriptions where 'develop' is potentially unstable, we'll treat 'develop' like svn trunk: Branches can only come to develop after the full test suite passes. When we do releases on 'master' is more subjective and based on scientific readiness.
-  * What should the default branch be? Tension between what we'd want users to get ('master') and the default we'd want for PRs ('develop'). At yesterday's meeting, we said we'd use 'master' as the default. The risk there is that we might periodically mistakenly merge PRs into master, which would need to be reverted.
-  * EBK -- Do we do the part of the process for hotfix branches? And reserve those branch names?
-  * (Further reading, with discussions of when gitflow is too complex: http://scottchacon.com/2011/08/31/github-flow.html)
-  * EBK -- Do we both make tags and do PR's? Right now we mostly do not do code reviews, which is bad IMHO. I hope we do more reviews in git. When do we ask for reviews? Also should allow PR's that don't touch code, so they can be combined with other changes. What is the process for a develop tag to move over to release? How often do we do release tags on master? Still need to decide on naming convention.
-* [x] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag (ebk likes this, but it will need someone responsible to make it happen)
-* [x] WJS - Ben: should we do anything more on manage_externals for v1, or make v1 with what we have? When we're ready, can you pull it into the andre-standalone branch (or show me how)?
+  * Basic plan is to use gitflow:
+    http://nvie.com/posts/a-successful-git-branching-model/
+  * However, in contrast to some descriptions where 'develop' is
+    potentially unstable, we'll treat 'develop' like svn trunk: Branches
+    can only come to develop after the full test suite passes. When we
+    do releases on 'master' is more subjective and based on scientific
+    readiness.
+  * What should the default branch be? Tension between what we'd want
+    users to get ('master') and the default we'd want for PRs
+    ('develop'). At yesterday's meeting, we said we'd use 'master' as
+    the default. The risk there is that we might periodically mistakenly
+    merge PRs into master, which would need to be reverted.
+  * EBK -- Do we do the part of the process for hotfix branches? And
+    reserve those branch names?
+  * (Further reading, with discussions of when gitflow is too complex:
+    http://scottchacon.com/2011/08/31/github-flow.html)
+  * EBK -- Do we both make tags and do PR's? Right now we mostly do not
+    do code reviews, which is bad IMHO. I hope we do more reviews in
+    git. When do we ask for reviews? Also should allow PR's that don't
+    touch code, so they can be combined with other changes. What is the
+    process for a develop tag to move over to release? How often do we
+    do release tags on master? Still need to decide on naming
+    convention.
+* [x] WJS - Worth having a simple_bfb tag for issues? Point is: could
+  help us find issues that could be combined into a bfb tag (ebk likes
+  this, but it will need someone responsible to make it happen)
+* [x] WJS - Ben: should we do anything more on manage_externals for v1,
+  or make v1 with what we have? When we're ready, can you pull it into
+  the andre-standalone branch (or show me how)?
 
 ## Bugs we absolutely want to fix for the release (and release plans)
 
@@ -255,7 +304,9 @@ Bill Sacks, Erik Kluzek
 
 * [x] ebk -- RTM/mosart issue #1, missing history file with gnu compiler
 
-* [x] ebk -- note ran `yellowstone_pgi` test list on both `cheyenne_intel`/`cheyenne_gnu` worked fine outside of above issue with gnu for rtm/mosart.
+* [x] ebk -- note ran `yellowstone_pgi` test list on both
+  `cheyenne_intel`/`cheyenne_gnu` worked fine outside of above issue
+  with gnu for rtm/mosart.
 
 * [x] ebk -- moving to new testlist format (also allows wallclock time, and
   memleak fraction), and for mosart/rtm. Some of those tests weren't
