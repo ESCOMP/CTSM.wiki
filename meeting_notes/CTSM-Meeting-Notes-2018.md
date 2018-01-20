@@ -1,6 +1,4 @@
-# January 19th, 2018
-
-Present:
+# January 24, 2018 - Software Meeting
 
 ## Agenda
 
@@ -15,22 +13,50 @@ Present:
     * Admin group
     * Larger group of core CTSM developers, with either read or write permission
 * [ ] WJS: if we expand write permissions (and maybe even if we don't), I'm thinking we should ask Mark to expand the backup strategy to keep a few years of backups - in case (for example) some old tag gets overwritten and we don't notice it for a while
-* [ ] WJS - go through critical and high-priority bugs; determine what needs to be fixed for release
-* [ ] WBK - what are the requirements for us to say "the release is done"? Testing, list of machines tested on, bugs fixed, cleanup tasks to do, UG, Tech note, list of things to do, who does each of these? What is the name going to be for the release?
-* [ ] WJS - develop vs. master plans from Jan 18 meeting
+* [ ] EBK - what are the requirements for us to say "the release is done"? Testing, list of machines tested on, bugs fixed, cleanup tasks to do, UG, Tech note, list of things to do, who does each of these? What is the name going to be for the release?
+* [ ] EBK -- Are we still putting planning on trello? Should we archive meeting notes?
+* [ ] EBK - Process for mosart and rtm tags? I just created one for each. Did a PR, ran testing. Didn't ask for review since changes small enough. I think we should in general ask for review. I do need to make another mosart tag to remove aux_clm from mosart (intended to do that, but didn't get it in)
+* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in the middle of simulations. What should we do about it?
+* [ ] EBK -- SSP3-7 datasets for clm50?
+* [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
+
+
+# January 19, 2018 - Software Meeting
+
+Present: Dave Lawrence, Ben Andre, Erik Kluzek, Bill Sacks, Keith
+Oleson, Rosie Fisher
+
+## Agenda
+
+* [x] WJS - go through critical and high-priority bugs; determine what needs to be fixed for release
+* [x] WJS - develop vs. master plans from Jan 18 meeting
   * Basic plan is to use gitflow: http://nvie.com/posts/a-successful-git-branching-model/
   * However, in contrast to some descriptions where 'develop' is potentially unstable, we'll treat 'develop' like svn trunk: Branches can only come to develop after the full test suite passes. When we do releases on 'master' is more subjective and based on scientific readiness.
   * What should the default branch be? Tension between what we'd want users to get ('master') and the default we'd want for PRs ('develop'). At yesterday's meeting, we said we'd use 'master' as the default. The risk there is that we might periodically mistakenly merge PRs into master, which would need to be reverted.
   * EBK -- Do we do the part of the process for hotfix branches? And reserve those branch names?
   * (Further reading, with discussions of when gitflow is too complex: http://scottchacon.com/2011/08/31/github-flow.html)
   * EBK -- Do we both make tags and do PR's? Right now we mostly do not do code reviews, which is bad IMHO. I hope we do more reviews in git. When do we ask for reviews? Also should allow PR's that don't touch code, so they can be combined with other changes. What is the process for a develop tag to move over to release? How often do we do release tags on master? Still need to decide on naming convention.
-* [ ] EBK -- Are we still putting planning on trello? Should we archive meeting notes?
-* [ ] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag (ebk likes this, but it will need someone responsible to make it happen)
-* [ ] WJS - Ben: should we do anything more on manage_externals for v1, or make v1 with what we have? When we're ready, can you pull it into the andre-standalone branch (or show me how)?
-* [ ] EBK - Process for mosart and rtm tags? I just created one for each. Did a PR, ran testing. Didn't ask for review since changes small enough. I think we should in general ask for review. I do need to make another mosart tag to remove aux_clm from mosart (intended to do that, but didn't get it in)
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in the middle of simulations. What should we do about it?
-* [ ] EBK -- SSP3-7 datasets for clm50?
-* [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
+* [x] WJS - Worth having a simple_bfb tag for issues? Point is: could help us find issues that could be combined into a bfb tag (ebk likes this, but it will need someone responsible to make it happen)
+* [x] WJS - Ben: should we do anything more on manage_externals for v1, or make v1 with what we have? When we're ready, can you pull it into the andre-standalone branch (or show me how)?
+
+## Bugs we absolutely want to fix for the release (and release plans)
+
+Dave: Feels we should be a little more lenient about what we mean by
+release, and how much needs to be fixed for that. There's a lot of
+positive benefit to releasing before the meeting. We can always put out
+a release update via a new tag on master.
+
+Bill & Ben: Feel that there are still some big issues that should be
+fixed before release.
+
+Only machines that need to be supported in the release are cheyenne and
+hobart. We should explicitly mention the machines/compilers known to
+work.
+
+Erik: For tools, we just test on cheyenne; feels we can expand that for
+the cesm2 release.
+
+We'll probably have a release update that comes with the CESM2 release
 
 ## Github workflow / branching model
 
@@ -74,6 +100,62 @@ months) makes me feel like gitflow is probably the right choice for
 us. The downsides are that this more complex workflow will involve a bit
 more overhead and carries a larger risk of mistakes.
 
+### Discussion
+
+People are generally happy with the gitflow workflow.
+
+However, don't like the names develop vs. master.
+
+Suggest using "master" for what used to be trunk, and something like
+"release" or "production" or "stable".
+
+General consensus is for "production".
+
+Feeling is that we want to merge latest master into a dev branch before
+doing final testing (similarly to our svn workflow), in order to catch
+integration issues. However, need to make sure to use '--no-ff' when
+doing the merge.
+
+Feeling is that we shouldn't recommend rebasing to scientists. One
+reason is that, if you've done any science from your branch, the
+provenance is lost if you rebase.
+
+## Documentation for release
+
+General feeling is that we don't want to duplicate information that's
+elsewhere, because it's easier to maintain.
+
+Rosie suggests hosting a webpage with the relevant information. The
+README.rst file in the repo will then just point to that. Ben suggests
+adding some other links in the README.rst, too - like pointing to cime
+user's guide.
+
+Probably point to
+http://cesm-development.github.io/cime/doc/build/html/quickstart.html -
+though we aren't sure if it's going to stay there or move to
+esmci.github.io.
+
+There's currently more documentation here http://esmci.github.io/cime/
+
+## Naming: CLM vs. CTSM
+
+e.g., this applies to naming for cfg files for manage_externals.
+
+Let's keep things named CLM for now, until post-release.
+
+## RTM / MOSART documentation
+
+https://escomp.github.io/mosart/doc/build/html/tech_note/MOSART/CLM50_Tech_Note_MOSART.html
+is incorrect, according to Ben.
+
+Dave/Keith think we should just point to the CLM tech note for this.
+
+## simple_bfb tag
+
+Bill: We didn't discuss this, but based on Erik's feedback on the
+agenda, I have added a "simple bfb" tag for issues. The idea is: this
+tag can be used to find issues that can be relatively easily pulled in
+to a larger bfb tag, to combine multiple changes in one set of testing.
 
 # January 18, 2018
 
@@ -82,7 +164,7 @@ Sacks
 
 ## Agenda
 
-* [ ] Meetings: do we want to maintain separate meetings for CLM
+* [x] Meetings: do we want to maintain separate meetings for CLM
   software and science vs. CTSM or combine those? Also, bigger CTSM
   meetings?
   
@@ -162,7 +244,7 @@ In the short-term, before the CLM5 release, we won't have a master
 branch. The first existence of the master branch (and the first tag
 along that) will be the CLM5 release.
 
-# January 8th, 2018
+# January 8, 2018 - Software Meeting
 
 Present: Dave Lawrence, Rosie Fisher, Ben Andre, Mariana Vertenstein,
 Bill Sacks, Erik Kluzek
