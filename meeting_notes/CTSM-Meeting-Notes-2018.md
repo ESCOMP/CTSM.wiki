@@ -47,8 +47,11 @@
   the middle of simulations. What should we do about it?
 * [ ] EBK -- SSP3-7 datasets for clm50?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
-* [ ] WJS - LMWG presentation: Okay to skip workflow of contributing back?
-
+* [ ] WJS - LMWG presentation:
+    * Dave: Okay to skip workflow of contributing back, as others have
+      suggested?
+    * Should I include how to get CESM, as Mariana suggested? Or is that
+      premature before the CESM release is out?
 
 # January 19, 2018 - Software Meeting
 
