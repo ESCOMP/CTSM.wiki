@@ -2,6 +2,7 @@
 
 ## Agenda
 
+* [ ] WJS - final decision on branch names
 * [ ] DML - We will need aerosol deposition fields from coupler history
   output from fully coupled transient runs (historical and future)
 * [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over
@@ -46,6 +47,7 @@
   the middle of simulations. What should we do about it?
 * [ ] EBK -- SSP3-7 datasets for clm50?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
+* [ ] WJS - LMWG presentation: Okay to skip workflow of contributing back?
 
 
 # January 19, 2018 - Software Meeting
