@@ -32,6 +32,12 @@
   I'm thinking we should ask Mark to expand the backup strategy to keep
   a few years of backups - in case (for example) some old tag gets
   overwritten and we don't notice it for a while
+  * I also was wondering if we should have some optional mechanism in
+    manage_externals that allows you to list the SHA-1 along with the
+    tag. (This would be used only when doing a checkout: after checking
+    out the tag, it would check the checked-out SHA-1; if they don't
+    match, it would abort with an error.) But I'm leaning towards
+    thinking that this is overly paranoid of me....
 * [ ] EBK - what are the requirements for us to say "the release is
   done"? Testing, list of machines tested on, bugs fixed, cleanup tasks
   to do, UG, Tech note, list of things to do, who does each of these?
