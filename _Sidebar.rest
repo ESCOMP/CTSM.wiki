@@ -6,6 +6,8 @@
   * `Coding guidelines
     <https://github.com/ESCOMP/ctsm/wiki/CTSM-coding-guidelines>`_
 
+  * `Issue labels <https://github.com/ESCOMP/ctsm/wiki/Issue-Labels>`_
+
   * `System testing guide
     <https://github.com/ESCOMP/ctsm/wiki/System-Testing-Guide>`_
 
