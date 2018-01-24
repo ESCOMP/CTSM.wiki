@@ -1,11 +1,31 @@
-# January 24, 2018 - Software Meeting
+# January 29, 2018 - Software Meeting
 
 ## Agenda
 
-* [ ] WJS - final decision on branch names
-* [ ] DML - We will need aerosol deposition fields from coupler history
+* [ ] EBK - Process for mosart and rtm tags? I just created two for
+  each. Did a PR, ran testing. Didn't ask for review since changes small
+  enough. I think we should in general ask for review.
+* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
+  the middle of simulations. What should we do about it? I do have a ticket in with
+  cisl for the problem I've been seeing with the FATES spinup.
+* [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC
+  files for users or should users spinup?
+* [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
+
+# January 25, 2018
+
+## Agenda
+
+# January 24, 2018 - Software Meeting
+
+Present: Dave Lawrence, Erik Kluzek, Ben Andre, Bill Sacks
+
+## Agenda
+
+* [x] WJS - final decision on branch names
+* [x] DML - We will need aerosol deposition fields from coupler history
   output from fully coupled transient runs (historical and future)
-* [ ] EBK - We have the CLM team on NCAR/CLM, should we move them over
+* [x] EBK - We have the CLM team on NCAR/CLM, should we move them over
   to a team on CTSM? How should we handle teams and collaborators for
   CTSM?
   * WJS: it looks like people at least need to be members of the ESCOMP
@@ -28,7 +48,7 @@
     * Admin group
     * Larger group of core CTSM developers, with either read or write
       permission
-* [ ] WJS: if we expand write permissions (and maybe even if we don't),
+* [x] WJS: if we expand write permissions (and maybe even if we don't),
   I'm thinking we should ask Mark to expand the backup strategy to keep
   a few years of backups - in case (for example) some old tag gets
   overwritten and we don't notice it for a while
@@ -38,25 +58,115 @@
     out the tag, it would check the checked-out SHA-1; if they don't
     match, it would abort with an error.) But I'm leaning towards
     thinking that this is overly paranoid of me....
-* [ ] EBK - what are the requirements for us to say "the release is
+* [x] EBK - what are the requirements for us to say "the release is
   done"? Testing, list of machines tested on, bugs fixed, cleanup tasks
   to do, UG, Tech note, list of things to do, who does each of these?
   What is the name going to be for the release? -- from last week there
   are only a few requirements as well as being before the LMWG meeting.
-* [ ] EBK -- Are we still putting planning on trello? Should we archive
+* [x] EBK -- Are we still putting planning on trello? Should we archive
   meeting notes?
-* [ ] EBK - Process for mosart and rtm tags? I just created two for
-  each. Did a PR, ran testing. Didn't ask for review since changes small
-  enough. I think we should in general ask for review.
-    * bja - also need to update copyright date in license file for rtm, mosart, ptclm
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
-  the middle of simulations. What should we do about it? I do have a ticket in with
-  cisl for the problem I've been seeing with the FATES spinup.
-* [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC files for users or should users spinup?
-* [ ] EBK -- SSP3-7 datasets for clm50? Peter made, priority for general ability to do this?
-* [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
-* [ ] bja - git branch conversion upon request....
-* [ ] bja - still not clear to me what is desired for #215
+* [x] bja - also need to update copyright date in license file for rtm, mosart, ptclm
+* [x] EBK -- SSP3-7 datasets for clm50? Peter made, priority for general ability to do this?
+* [x] bja - git branch conversion upon request....
+* [x] bja - still not clear to me what is desired for #215
+
+## Final decision on branch names
+
+Main argument for "master": it follows the standard git convention, so
+appears in git tutorials, documentation, etc.
+
+Main argument for "develop": it makes it more explicit that this is for
+development.
+
+Dave points out there are other reasons for "master": it's consistent
+with FATES; also, it avoids naming confusion with individuals'
+development branches.
+
+Final decision: "master".
+
+What about a long-lived production branch? If we have one, we'll call it
+"production". Update: we changed our mind on this: see below.
+
+It's not clear if there's strong benefit to having a long-lived
+production branch (that outweighs the complexity). We'll come back to
+this if/when needed.
+
+For now we can create a release branch: release-clm5.0
+
+Then we can instruct people to do:
+
+```
+git clone -b release-clm5.0 https://github.com/ESCOMP/ctsm.git
+cd ctsm
+./manage_externals/checkout_externals
+```
+
+Dave points out: It could be confusing to have "production" and
+"release". Feeling is: let's use "release" for everything, not have
+anything labeled "production".
+
+**Summary: Development will happen on "master". We may or may not have a
+single, long-lived "release" branch, from which all releases are made
+(either directly on the "release" branch or from branches off of the
+"release" branch). If we don't have a single "release"branch, then we'd
+still have individual release branches for each release; they would just
+come off of "master" in this case.**
+
+## Where will we direct people for help?
+
+Should we direct people to the bulletin board or the issues tracker?
+
+Maybe for now (until CTSM is a thing independent of CESM) continue to
+use the bulletin board.
+
+## User's Guide
+
+We should sit down for a couple of hours to determine what we can cut
+from the User's Guide.
+
+Suggestion that Erik starts with a quick take at this, then we can go
+through it as a group.
+
+## PDF version of tech note
+
+Ben thinks it's possible to have a link to the pdf from the html
+documentation... it may be a two-step process.
+
+Mariana: not sure if we want to commit the pdf to the repo. May want to
+host the pdf from somewhere else for now.
+
+## Teams on github
+
+Feeling is: let's have 3 teams:
+
+* CTSM-Admin
+
+* CTSM-Write
+
+* CTSM-Read
+
+The admin team will be very small. Others will start on the Read team,
+and then can graduate to Write.
+
+## Automated tag emails
+
+We'll think about an automated solution. For now send out email manually
+to clm-dev.
+
+## Tag names
+
+Bill: Would be good to prefix tags to make it clear the distinction
+between dev tags and release tags. e.g., maybe prefix dev tags with
+"dev"??
+
+Branch: release-clm5.0
+
+Tags: release-clm5.0.0, release-clm5.0.1, etc.
+
+## Critical bugs?
+
+Feeling is: let's do what we can get done by next Friday, even if it
+means that we'll need a release update soon afterwards.
 
 # January 19, 2018 - Software Meeting
 
