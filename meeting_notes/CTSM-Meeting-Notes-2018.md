@@ -49,10 +49,13 @@
   enough. I think we should in general ask for review. I do need to make
   another mosart tag to remove aux_clm from mosart (intended to do that,
   but didn't get it in)
+    * bja - also need to update copyright date in license file for rtm, mosart, ptclm
 * [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
   the middle of simulations. What should we do about it?
 * [ ] EBK -- SSP3-7 datasets for clm50?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
+* [ ] bja - git branch conversion upon request....
+* [ ] bja - still not clear to me what is desired for #215
 
 # January 19, 2018 - Software Meeting
 
