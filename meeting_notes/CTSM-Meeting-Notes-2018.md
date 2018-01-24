@@ -41,18 +41,19 @@
 * [ ] EBK - what are the requirements for us to say "the release is
   done"? Testing, list of machines tested on, bugs fixed, cleanup tasks
   to do, UG, Tech note, list of things to do, who does each of these?
-  What is the name going to be for the release?
+  What is the name going to be for the release? -- from last week there
+  are only a few requirements as well as being before the LMWG meeting.
 * [ ] EBK -- Are we still putting planning on trello? Should we archive
   meeting notes?
-* [ ] EBK - Process for mosart and rtm tags? I just created one for
+* [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
-  enough. I think we should in general ask for review. I do need to make
-  another mosart tag to remove aux_clm from mosart (intended to do that,
-  but didn't get it in)
+  enough. I think we should in general ask for review.
     * bja - also need to update copyright date in license file for rtm, mosart, ptclm
 * [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
-  the middle of simulations. What should we do about it?
-* [ ] EBK -- SSP3-7 datasets for clm50?
+  the middle of simulations. What should we do about it? I do have a ticket in with
+  cisl for the problem I've been seeing with the FATES spinup.
+* [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC files for users or should users spinup?
+* [ ] EBK -- SSP3-7 datasets for clm50? Peter made, priority for general ability to do this?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
 * [ ] bja - git branch conversion upon request....
 * [ ] bja - still not clear to me what is desired for #215
