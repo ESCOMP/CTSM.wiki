@@ -20,6 +20,11 @@
   * `Testing and PR complex workflows
     <https://github.com/ESCOMP/ctsm/wiki/CTSM-Testing-and-PR-complex-workflows>`_
 
+* Notes
+
+  * `Performance notes
+    <https://github.com/ESCOMP/ctsm/wiki/Performance-Notes>`_
+
 * Meetings
 
   * `2018 meeting notes
