@@ -16,6 +16,22 @@
 
 ## Agenda
 
+* [ ] wjs - Project board for hillslope hydrology:
+  https://github.com/ESCOMP/ctsm/projects/3
+    * I don't particularly like github projects for this purpose:
+        * Hard to see an overview, since all of the note is shown at
+          once, rather than just the title
+        * Limit on number of characters in notes
+        * Seems better for tracking and organizing existing issues
+    * If we want projects organized around issues, there are various
+      value-added services like ZenHub (free), maybe Zube (if pricing is
+      low or free... it's possible this allows more than just github
+      issues), and others
+    * Maybe just use individual issues for this purpose?:
+      https://github.com/ESCOMP/ctsm/issues/222
+
+* [ ] wjs - Update on hillslope integration
+
 # January 24, 2018 - Software Meeting
 
 Present: Dave Lawrence, Erik Kluzek, Ben Andre, Bill Sacks
