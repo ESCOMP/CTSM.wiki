@@ -14,9 +14,14 @@
 
 # January 25, 2018
 
+Present: Dave Lawrence, Martyn Clark, Sean Swenson, Mike Barlage, Bill
+Sacks
+
 ## Agenda
 
-* [ ] wjs - Project board for hillslope hydrology:
+* [x] Martyn - Update on paper
+
+* [x] wjs - Project board for hillslope hydrology:
   https://github.com/ESCOMP/ctsm/projects/3
     * I don't particularly like github projects for this purpose:
         * Hard to see an overview, since all of the note is shown at
@@ -30,7 +35,56 @@
     * Maybe just use individual issues for this purpose?:
       https://github.com/ESCOMP/ctsm/issues/222
 
-* [ ] wjs - Update on hillslope integration
+* [x] wjs - Update on hillslope integration
+
+* [x] Mike - timing tests
+
+## Update on paper
+
+Martyn talked with Paul Dirmeyer about the possibility of having a
+commentary in JAMES. He thought that could be great.
+
+Balance between not wanting to put something out too early vs. getting
+something out that people can reference.
+
+This could be part of the CESM special issue
+
+Should we include details on what will be included - e.g., which
+parameterizations, and from where? This could be a lot of
+details... maybe include in appendix? General feeling is to keep this
+higher-level.
+
+## github project boards
+
+Feeling is that, for now, let's try using individual issues for science
+enhancements. If that gets cumbersome, we can explore breaking things
+into separate issues (with projects) or some other solution
+
+## hillslope hydrology integration
+
+Martyn asks if we can reduce all the argument passing. e.g., inline some
+things, or introduce overall structures holding a bunch of the common
+arguments.
+
+Bill sees pros & cons, but is open to this. If we want to package
+various things together, we could introduce a new locally-defined type
+for this, or just package them into the lateral_outflow ("this") object.
+
+* Martyn asked if this can be done with 'associate'. Bill doesn't think
+  so.
+  
+* Could copy data around, though there's performance overhead with that,
+  and risk that you'd forget to do the copy. This risk is especially
+  great for output arguments that you need to copy out (but we don't
+  have many or any of those right now).
+  
+* Could have pointers to the appropriate data, though pointers can have
+  performance issues
+  
+Bill likes Martyn's idea of having some packages that contain
+commonly-grouped data - e.g., combining bounds, col, grc, etc. into one
+higher-level structure; maybe making a higher-level hydrology structure;
+etc.
 
 # January 24, 2018 - Software Meeting
 
