@@ -22,11 +22,15 @@ one of these type labels:
   things that are not strictly documentation-related but have no impact
   on the running of the code, such as changing `.gitignore` files.
   
-* `type: enhancement`: New features or additions to existing features.
-
 * `type: question`: This issue's resolution just involves discussion
   within the github issue page.
+
+* `type: science enhancement`: New science capabilities or
+  additions/modifications to existing science capabilities
   
+* `type: software enhancement`: New software features or additions to
+  existing features
+
 ### priority
 
 This label describes where this issue should fall on the priority list -
