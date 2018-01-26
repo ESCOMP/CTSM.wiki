@@ -11,6 +11,14 @@
 * [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC
   files for users or should users spinup?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
+* [ ] wjs - Do we still need to maintain a list of changed files in the
+  ChangeLog?
+    * With git, it's easier to get a definitive version of this than it
+      was with svn (using git diff and `git log --first-parent
+      filename`).
+    * I'm fine keeping it if people really want it, but I
+      wonder whether it will be useful enough moving forward to be worth
+      the effort it takes to maintain it.
 
 # January 25, 2018
 
