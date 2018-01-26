@@ -22,8 +22,17 @@ one of these type labels:
   things that are not strictly documentation-related but have no impact
   on the running of the code, such as changing `.gitignore` files.
   
+* `type: needs investigation`: A task that involves some
+  investigation. For example, this could involve performance
+  evaluations. As opposed to `type: question`, there will often be
+  significant work needed to close this issue. Once this is resolved,
+  other issues (enhancements or bugs) may be opened based on the
+  findings.
+
 * `type: question`: This issue's resolution just involves discussion
-  within the github issue page.
+  within the github issue page. As opposed to `type: needs
+  investigation`, questions typically can and should be answered
+  quickly (within a matter of days of their being opened).
 
 * `type: science enhancement`: New science capabilities or
   additions/modifications to existing science capabilities
