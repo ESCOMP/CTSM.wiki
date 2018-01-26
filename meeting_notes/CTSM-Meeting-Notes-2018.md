@@ -11,6 +11,8 @@
 * [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC
   files for users or should users spinup?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
+* [ ] DML -- Can we use the "LND_TUNING_MODE" feature in env_run.xml to handle the nitrogen deposition for coupled runs 
+  versus offline runs?
 
 # January 25, 2018
 
