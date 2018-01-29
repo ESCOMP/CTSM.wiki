@@ -41,7 +41,8 @@
    to, setting up single-point cases with tower data, and how to spinup are the two most important that
    they need help with. And if we don't document it, we have to email them what to do rather than just point to
    a web-link.
-   .
+ * [ ] EBK - can reseed_dead_plants, spinup_state, and snowic, be set or changed on a branch? Should these only be allowed for startup or hybrid?
+ * [ ] EBK Need to make a clm branch for cesm2_0_beta08.
 
 # January 25, 2018
 
