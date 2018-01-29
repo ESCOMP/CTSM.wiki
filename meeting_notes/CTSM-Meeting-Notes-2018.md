@@ -1,12 +1,7 @@
-# January 29, 2018 - Software Meeting
+# Next Software Meeting
 
 ## Agenda
 
- * [ ] EBK - can reseed_dead_plants, spinup_state, reset_snow, reset_snow_glc, reset_snow_glc_ela, be set or changed on a branch? Should these only be allowed for startup or hybrid?
- * [ ] EBK Need to make a clm branch for cesm2_0_beta08. The problem is that config_compsets.xml is specifying a hybrid startup for B cases, but changes in CLM mean these files need to be interpolated rather than used without
-interpolation. So either config_compsets need to change, or CLM has to figure out that these files need to be interpolated.
-* [ ] EBK -- upcoming priority after clm branch tag? UG, new-IC files, bugs-list?
-* [ ] EBK -- changes coming down from CLM teamwork page? What do we do? Move into ctsm github issues?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
@@ -17,11 +12,8 @@ interpolation. So either config_compsets need to change, or CLM has to figure ou
   cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
   says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
   I haven't tried vanilla mpt2.15.
-* [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC
-  files for users or should users spinup?
-* [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will meet with Colin Z. in a few weeks.
-* [ ] DML -- Can we use the "LND_TUNING_MODE" feature in env_run.xml to handle the nitrogen deposition for coupled runs  -- ebk, we didn't want to move to 1850 CMIP6 ndep until we have both 1850, and hist ndep
-  versus offline runs
+* [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will
+  meet with Colin Z. in a few weeks.
 * [ ] wjs - Do we still need to maintain a list of changed files in the
   ChangeLog?
     * With git, it's easier to get a definitive version of this than it
@@ -37,20 +29,95 @@ interpolation. So either config_compsets need to change, or CLM has to figure ou
       part though is looking in the ChangeLog for when a specific file was
       changed. Having it in the ChangeLog allowed you to do it without network
       access. Since git is distributed we may not need that mechanism anymore.
- * [ ] EBK - User's Guide. Working on some global changes. Some sections can be
-   removed now since the cime documentation is better. For the root of the CLM
-   directory plan to use an env variable $CLM_ROOT_DIR to illustrate paths, since
-   there are two allowed directories now (. and components/clm). So I'll have a section
-   at the top talking about the two locations for $CLM_ROOT_DIR. We still need the tools
-   and single-point chapters. And special cases (such as spinup) and examples are important.
-   I think talking about the namelist xml files is important as well. As a user the most important sections are the quick-start, what's new since last version and the examples. For a new user talking about creating cases is important,
-   but I think this section can be trimmed because the cime documentation is better. But, it's still
-   good to have specific CLM examples. I think I can remove most or all of the troubleshooting section
-   and point to cime's chapter. Since CO2 is now a namelist item, it's example can be removed. In terms of things that people do that need documentation to point
-   to, setting up single-point cases with tower data, and how to spinup are the two most important that
-   they need help with. And if we don't document it, we have to email them what to do rather than just point to
-   a web-link.
- * [ ] EBK -- exact planning for CLM release sequence? What is the tag name?
+* [ ] EBK - User's Guide. Working on some global changes. Some sections
+  can be removed now since the cime documentation is better. For the
+  root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
+  to illustrate paths, since there are two allowed directories now
+  (. and components/clm). So I'll have a section at the top talking
+  about the two locations for `$CLM_ROOT_DIR`. We still need the tools
+  and single-point chapters. And special cases (such as spinup) and
+  examples are important.  I think talking about the namelist xml files
+  is important as well. As a user the most important sections are the
+  quick-start, what's new since last version and the examples. For a new
+  user talking about creating cases is important, but I think this
+  section can be trimmed because the cime documentation is better. But,
+  it's still good to have specific CLM examples. I think I can remove
+  most or all of the troubleshooting section and point to cime's
+  chapter. Since CO2 is now a namelist item, it's example can be
+  removed. In terms of things that people do that need documentation to
+  point to, setting up single-point cases with tower data, and how to
+  spinup are the two most important that they need help with. And if we
+  don't document it, we have to email them what to do rather than just
+  point to a web-link.
+* [ ] EBK -- exact planning for CLM release sequence? What is the tag name?
+
+# January 29, 2018 - Software Meeting
+
+## Agenda
+
+* [x] EBK - can reseed_dead_plants, spinup_state, reset_snow,
+  reset_snow_glc, reset_snow_glc_ela, be set or changed on a branch?
+  Should these only be allowed for startup or hybrid?
+* [x] EBK Need to make a clm branch for `cesm2_0_beta08`. The problem is
+  that `config_compsets.xml` is specifying a hybrid startup for B cases,
+  but changes in CLM mean these files need to be interpolated rather
+  than used without interpolation. So either `config_compsets` need to
+  change, or CLM has to figure out that these files need to be
+  interpolated.
+* [x] EBK -- upcoming priority after clm branch tag? UG, new-IC files,
+  bugs-list?
+* [x] EBK -- changes coming down from CLM teamwork page? What do we do?
+  Move into ctsm github issues?
+* [x] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC
+  files for users or should users spinup?
+* [x] DML -- Can we use the "LND_TUNING_MODE" feature in env_run.xml to
+  handle the nitrogen deposition for coupled runs -- ebk, we didn't want
+  to move to 1850 CMIP6 ndep until we have both 1850, and hist ndep
+  versus offline runs
+
+## github projects
+
+This could be a useful thing for some of our needs.
+
+How to do tag planning? One idea is to have a project like "upcoming
+tags". Then could have notes for each upcoming tag.
+
+How to plan which issues go in a tag? We could do that with projects,
+too: Have a project for each tag, with the issues that will be included
+in that tag. Then the above notes could point to the appropriate project
+as a link.
+
+## `reseed_dead_plants` on a branch run?
+
+It causes issues to set `reseed_dead_plants` on a branch run - since it
+violates the rule that answers shouldn't change in a branch run if your
+namelist hasn't changed. Would someone ever want to do
+`reseed_dead_plants` in a branch run?
+* Dave feels that this isn't really needed
+* Erik will make it so this doesn't operate on a branch run, maybe
+  throwing an error in that case.
+    * Mariana: You're not allowed to throw an error in this case: you
+      need to be able to kick off a branch run with the same namelist as
+      the initial run. So write out a warning that says we're ignoring
+      this.
+
+The `reset_snow` options already don't do anything on a branch.
+
+What about `spinup_state`? Erik will talk to Keith about that. Dave is
+less inclined to stop allowing a branch run in that case.
+
+## Branch needed for `cesm2_0_beta08`
+
+Right now, the hybrid case pointed to for B1850 has incompatible initial
+conditions. The logic in CLM says to have `use_init_interp` false for
+hybrid runs.
+
+Let's make a refcase with a new initial conditions file. Can take an
+initial conditions file from one of Cecile's recent cases (e.g. finidat
+used for
+`/glade/p/cesmdata/cseg/runs/cesm2_0/b.e20.B1850.f09_g17.pi_control.all.266`)
+
+Fix for branch cases with `reseed_dead_plants` less critical.
 
 # January 25, 2018
 
