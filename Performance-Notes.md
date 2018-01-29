@@ -65,4 +65,14 @@ Note that (by construction), multiplying the above factors, we get
 `2.70*1.35*1.074*1.31*2.27*1.045 = 12.2` - which is the total cost
 increase from CLM4CN to the present default configuration.
 
+# List of expected and potentially unavoidable cost increases
 
+(From Dave Lawrence 2015-11-11)
+
+- Lake model (6x more lake points, though some of these replace wetland: 2.5x more (lake+wetland))
+
+- Methane (new model, could it be optimized?)
+
+- Crop model (new capability will incur a cost, but could potentially be reduced)
+
+- Nearly 2x more urban columns
