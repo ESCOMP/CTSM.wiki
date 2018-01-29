@@ -2,6 +2,10 @@
 
 ## Agenda
 
+ * [ ] EBK - can reseed_dead_plants, spinup_state, reset_snow, reset_snow_glc, reset_snow_glc_ela, be set or changed on a branch? Should these only be allowed for startup or hybrid?
+ * [ ] EBK Need to make a clm branch for cesm2_0_beta08. The problem is that config_compsets.xml is specifying a hybrid startup for B cases, but changes in CLM mean these files need to be interpolated rather than used without
+interpolation. So either config_compsets need to change, or CLM has to figure out that these files need to be interpolated.
+* [ ] EBK -- upcoming priority after clm branch tag? UG, new-IC files, bugs-list?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
@@ -9,7 +13,9 @@
   to make annotated the default in git config?
 * [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
   the middle of simulations. What should we do about it? I do have a ticket in with
-  cisl for the problem I've been seeing with the FATES spinup.
+  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
+  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
+  I haven't tried vanilla mpt2.15.
 * [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC
   files for users or should users spinup?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will meet with Colin Z. in a few weeks.
@@ -43,10 +49,6 @@
    to, setting up single-point cases with tower data, and how to spinup are the two most important that
    they need help with. And if we don't document it, we have to email them what to do rather than just point to
    a web-link.
- * [ ] EBK - can reseed_dead_plants, spinup_state, reset_snow, reset_snow_glc, reset_snow_glc_ela, be set or changed on a branch? Should these only be allowed for startup or hybrid?
- * [ ] EBK Need to make a clm branch for cesm2_0_beta08. The problem is that config_compsets.xml is specifying a hybrid startup for B cases, but changes in CLM mean these files need to be interpolated rather than used without
-interpolation. So either config_compsets need to change, or CLM has to figure out that these files need to be interpolated.
- * [ ] EBK -- upcoming priority after clm branch tag? UG, new-IC files, bugs-list?
  * [ ] EBK -- exact planning for CLM release sequence? What is the tag name?
 
 # January 25, 2018
