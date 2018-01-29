@@ -21,6 +21,27 @@
     * I'm fine keeping it if people really want it, but I
       wonder whether it will be useful enough moving forward to be worth
       the effort it takes to maintain it.
+    * ebk -- there were two parts to this that I found useful. The first
+      part is that documenting the changes per file caused me to do my own
+      code review, and that step has shown to be vital. git's PR mechanism
+      does a better job of this and makes it public to everyone. The second
+      part though is looking in the ChangeLog for when a specific file was
+      changed. Having it in the ChangeLog allowed you to do it without network
+      access. Since git is distributed we may not need that mechanism anymore.
+ * [ ] EBK - User's Guide. Working on some global changes. Some sections can be
+   removed now since the cime documentation is better. For the root of the CLM
+   directory plan to use an env variable $CLM_ROOT_DIR to illustrate paths, since
+   there are two allowed directories now (. and components/clm). So I'll have a section
+   at the top talking about the two locations for $CLM_ROOT_DIR. We still need the tools
+   and single-point chapters. And special cases (such as spinup) and examples are important.
+   I think talking about the namelist xml files is important as well. As a user the most important sections are the quick-start, what's new since last version and the examples. For a new user talking about creating cases is important,
+   but I think this section can be trimmed because the cime documentation is better. But, it's still
+   good to have specific CLM examples. I think I can remove most or all of the troubleshooting section
+   and point to cime's chapter. Since CO2 is now a namelist item, it's example can be removed. In terms of things that people do that need documentation to point
+   to, setting up single-point cases with tower data, and how to spinup are the two most important that
+   they need help with. And if we don't document it, we have to email them what to do rather than just point to
+   a web-link.
+   .
 
 # January 25, 2018
 
