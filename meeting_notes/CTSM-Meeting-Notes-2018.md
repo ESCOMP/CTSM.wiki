@@ -6,6 +6,7 @@
  * [ ] EBK Need to make a clm branch for cesm2_0_beta08. The problem is that config_compsets.xml is specifying a hybrid startup for B cases, but changes in CLM mean these files need to be interpolated rather than used without
 interpolation. So either config_compsets need to change, or CLM has to figure out that these files need to be interpolated.
 * [ ] EBK -- upcoming priority after clm branch tag? UG, new-IC files, bugs-list?
+* [ ] EBK -- changes coming down from CLM teamwork page? What do we do? Move into ctsm github issues?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
