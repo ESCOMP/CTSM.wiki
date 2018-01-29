@@ -4,15 +4,17 @@
 
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
-  enough. I think we should in general ask for review.
+  enough. I think we should in general ask for review. Also, my first few
+  tags have been lightweight tags, should I redo as annotated? Is it possible
+  to make annotated the default in git config?
 * [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
   the middle of simulations. What should we do about it? I do have a ticket in with
   cisl for the problem I've been seeing with the FATES spinup.
 * [ ] EBK -- FATES IC files (for both clm45 and clm50?) Do you want IC
   files for users or should users spinup?
-* [ ] EBK -- Surfdata for new conus and physgrid options for CAM?
-* [ ] DML -- Can we use the "LND_TUNING_MODE" feature in env_run.xml to handle the nitrogen deposition for coupled runs 
-  versus offline runs?
+* [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will meet with Colin Z. in a few weeks.
+* [ ] DML -- Can we use the "LND_TUNING_MODE" feature in env_run.xml to handle the nitrogen deposition for coupled runs  -- ebk, we didn't want to move to 1850 CMIP6 ndep until we have both 1850, and hist ndep
+  versus offline runs
 * [ ] wjs - Do we still need to maintain a list of changed files in the
   ChangeLog?
     * With git, it's easier to get a definitive version of this than it
@@ -43,6 +45,8 @@
    a web-link.
  * [ ] EBK - can reseed_dead_plants, spinup_state, reset_snow, reset_snow_glc, reset_snow_glc_ela, be set or changed on a branch? Should these only be allowed for startup or hybrid?
  * [ ] EBK Need to make a clm branch for cesm2_0_beta08.
+ * [ ] EBK -- upcoming priority after clm branch tag? UG, new-IC files, bugs-list?
+ * [ ] EBK -- exact planning for CLM release sequence? What is the tag name?
 
 # January 25, 2018
 
