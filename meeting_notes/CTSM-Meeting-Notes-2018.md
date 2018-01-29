@@ -44,7 +44,8 @@
    they need help with. And if we don't document it, we have to email them what to do rather than just point to
    a web-link.
  * [ ] EBK - can reseed_dead_plants, spinup_state, reset_snow, reset_snow_glc, reset_snow_glc_ela, be set or changed on a branch? Should these only be allowed for startup or hybrid?
- * [ ] EBK Need to make a clm branch for cesm2_0_beta08.
+ * [ ] EBK Need to make a clm branch for cesm2_0_beta08. The problem is that config_compsets.xml is specifying a hybrid startup for B cases, but changes in CLM mean these files need to be interpolated rather than used without
+interpolation. So either config_compsets need to change, or CLM has to figure out that these files need to be interpolated.
  * [ ] EBK -- upcoming priority after clm branch tag? UG, new-IC files, bugs-list?
  * [ ] EBK -- exact planning for CLM release sequence? What is the tag name?
 
