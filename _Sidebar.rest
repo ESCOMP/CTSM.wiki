@@ -25,6 +25,22 @@
   * `Performance notes
     <https://github.com/ESCOMP/ctsm/wiki/Performance-Notes>`_
 
+* Editing documentation (tech note, user's guide)
+
+  * `Directions for editing documentation
+    <https://github.com/ESCOMP/ctsm/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx>`_
+
+  * `Directions for linking between chapters/sections
+    <https://github.com/ESCOMP/ctsm/wiki/Directions-for-linking-between-chapters-sections-and-linking-to-a-reference-in-Restructured-Text>`_
+
+  * `Directions for math
+    <https://github.com/ESCOMP/ctsm/wiki/Directions-for-Math>`_
+
+  * `Directions for using an R tool to create simple rst tables
+    <https://github.com/ESCOMP/ctsm/wiki/Using-R-tool-to-generate-simple-rst-tables>`_
+
+  * `CLM5 tech note organization and writing assignments <https://github.com/ESCOMP/ctsm/wiki/CLM5-Technical-Note---Organization-and-Writing-Assignments>`_
+
 * Meetings
 
   * `2018 meeting notes
