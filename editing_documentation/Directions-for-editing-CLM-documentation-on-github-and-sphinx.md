@@ -98,7 +98,7 @@ Once he's done, the resulting URL with the html generated pages is:
 
   > make -f Makefile.tech_note latexpdf
 
-  > make -f Makefile.tech_note latexpdf   Yes, do this twice
+  > make -f Makefile.tech_note latexpdf
 
   The pdf will be here doc/build/tech_note/latex/clmdoc.pdf
 
@@ -108,7 +108,7 @@ Once he's done, the resulting URL with the html generated pages is:
 
   > make -f Makefile.users_guide latexpdf
 
-  > make -f Makefile.users_guide latexpdf  Yes, do this twice
+  > make -f Makefile.users_guide latexpdf
 
   The pdf will be here build/users_guide/latex/clmdoc.pdf
 
