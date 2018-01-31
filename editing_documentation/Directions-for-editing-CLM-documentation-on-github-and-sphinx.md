@@ -5,10 +5,10 @@ ReStructuredText is a markup language, like HTML, markdown or latex.
 
 Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
 
-The CLM documentation is stored in the gh-pages branch of the ESCOMP/ctsm repository.
-The sphinx generated HTML pages are accessible from URL [http://escomp.github.io/ctsm/doc/build/html/index.html](http://escomp.github.io/ctsm/doc/build/html/index.html)
+The CLM documentation is stored in the gh-pages branch of the ESCOMP/ctsm-docs repository.
+The sphinx generated HTML pages are accessible from URL [http://escomp.github.io/ctsm-docs/doc/build/html/index.html](http://escomp.github.io/ctsm-docs/doc/build/html/index.html)
 
-Here are the steps for working with the ESCOMP/ctsm documentation:
+Here are the steps for working with the ESCOMP/ctsm-docs documentation:
 
 * Official CIME github wiki is: https://github.com/ESMCI/cime/wiki/CIME-Git-Workflow  
 **NOTE: THE ABOVE DOCUMENT GIVES SOME ADVICE IN TERMS OF ONE TIME CONFIG SETTINGS YOU SHOULD DO ON EACH MACHINE YOU’LL BE USING. IF YOU DON’T CONFIGURE, GIT WILL COMPLAIN WITH EACH COMMIT.  YOU SHOULDN'T HAVE TO WORRY ABOUT THIS IF YOU ARE WORKING ON CGD MACHINES**
@@ -26,7 +26,7 @@ See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for d
 
 * Get the current source from github by cloning the gh-pages branch to your local machine, this will create the directory `CLM_Doc` (note that the User's Guide as well as the Tech Note are in this repository). Note that you should only have to do this once.  `CLM_Doc` will act as your sandbox.
 
-  > git clone -b gh-pages https://github.com/ESCOMP/ctsm.git CLM_Doc
+  > git clone -b gh-pages https://github.com/ESCOMP/ctsm-docs.git CLM_Doc
 
 * You will want to make sure you are up to date with changes made to gh-pages before you actually begin making your changes.  To do this:
 
@@ -90,7 +90,7 @@ See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for d
 
 Once he's done, the resulting URL with the html generated pages is:
 
-[http://escomp.github.io/ctsm/doc/build/html/index.html](http://escomp.github.io/ctsm/doc/build/html/index.html)
+[http://escomp.github.io/ctsm-docs/doc/build/html/index.html](http://escomp.github.io/ctsm-docs/doc/build/html/index.html)
 ***
 
 Here are some resources for learning markup with reStructuredText and using Sphinx.
