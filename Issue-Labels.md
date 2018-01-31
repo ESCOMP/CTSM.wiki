@@ -21,6 +21,12 @@ one of these type labels:
   will require testing. This `documentation` label can be used for other
   things that are not strictly documentation-related but have no impact
   on the running of the code, such as changing `.gitignore` files.
+
+* `type: enhance - science`: New science capabilities or
+  additions/modifications to existing science capabilities
+  
+* `type: enhance - software`: New software features or additions to
+  existing features
   
 * `type: needs investigation`: A task that involves some
   investigation. For example, this could involve performance
@@ -33,12 +39,6 @@ one of these type labels:
   within the github issue page. As opposed to `type: needs
   investigation`, questions typically can and should be answered
   quickly (within a matter of days of their being opened).
-
-* `type: science enhancement`: New science capabilities or
-  additions/modifications to existing science capabilities
-  
-* `type: software enhancement`: New software features or additions to
-  existing features
 
 ### priority
 
