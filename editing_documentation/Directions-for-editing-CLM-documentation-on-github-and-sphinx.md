@@ -13,7 +13,7 @@ Here are the steps for working with the ESCOMP/ctsm-docs documentation:
 * Official CIME github wiki is: https://github.com/ESMCI/cime/wiki/CIME-Git-Workflow  
 **NOTE: THE ABOVE DOCUMENT GIVES SOME ADVICE IN TERMS OF ONE TIME CONFIG SETTINGS YOU SHOULD DO ON EACH MACHINE YOU’LL BE USING. IF YOU DON’T CONFIGURE, GIT WILL COMPLAIN WITH EACH COMMIT.  YOU SHOULDN'T HAVE TO WORRY ABOUT THIS IF YOU ARE WORKING ON CGD MACHINES**
 
-* If you have access to the CGD systems, then you should use the CGD linux systems to do this work (redcloud.cgd.ucar.edu and thorodin.cgd.ucar.edu are known to work properly).  If you don't have access, then you will need python/sphinx installed on your machine (see below).  DO NOT USE yellowstone/cheyenne/geyser/caldera.
+* If you have access to the CGD systems, then you should use the CGD linux systems to do this work (sunshine.cgd.ucar.edu or thorodin.cgd.ucar.edu are known to work properly).  If you don't have access, then you will need python/sphinx installed on your machine (see below).  DO NOT USE yellowstone/cheyenne/geyser/caldera.
 
 * You can also get python/sphinx installed for your laptop. The document below tells you how, or you can get help from CGD ISG if you are at NCAR.
 https://github.com/ESMCI/cime/wiki/Getting-Started-with-Sphinx-and-reStructuredText
