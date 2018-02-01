@@ -10,17 +10,19 @@ one of these type labels:
 * `type: bug`: Something is working incorrectly.
 
 * `type: code cleanup`: This won't change behavior in any way, but will
-  improve the internal code structure. This can include edits needed to
-  comments in the code.
-  
-* `type: documentation`: Additions or edits needed in the
+  improve the internal code structure.
+
+* `type: docs - code`: Additions or edits needed in in-code
+  documentation. This includes comments in Fortran code, python code,
+  xml files, etc. - any file whose changes require testing.
+
+* `type: docs - non-code`: Additions or edits needed in non-code
   documentation. This includes the user's guide, tech note and
   wiki. Issues given this label should have no impact on the running of
-  the code, and should not require testing. Edits to code comments
-  should instead be given the label, `type: code cleanup`, because they
-  will require testing. This `documentation` label can be used for other
-  things that are not strictly documentation-related but have no impact
-  on the running of the code, such as changing `.gitignore` files.
+  the code, and should not require testing. This `documentation` label
+  can be used for other things that are not strictly
+  documentation-related but have no impact on the running of the code,
+  such as changing `.gitignore` files.
 
 * `type: enhance - science`: New science capabilities or
   additions/modifications to existing science capabilities
