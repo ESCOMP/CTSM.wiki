@@ -1,1 +1,20 @@
-**Placeholder... need to fill this in**
+.. sectnum::
+
+.. contents::
+
+========================================
+ Getting started with using CTSM in git
+========================================
+
+
+
+=============================================
+ Getting started with developing CTSM in git
+=============================================
+
+First, make sure you have set up your GitHub and git environments, as
+described in `Recommended git setup
+<https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_. If you
+have used GitHub and git for other projects, it's likely that you've
+already done everything necessary in this respect.
+

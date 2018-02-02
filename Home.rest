@@ -5,8 +5,8 @@ See the sidebar for links to pages.
 Two particularly useful pages for getting started are:
 
 * `Recommended git setup
-<https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_
+  <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_
 
 * `Getting started with CTSM in git
-<https://github.com/ESCOMP/ctsm/wiki/Getting-started-with-CTSM-in-git>`_
+  <https://github.com/ESCOMP/ctsm/wiki/Getting-started-with-CTSM-in-git>`_
 
