@@ -63,7 +63,74 @@ described in `Recommended git setup
 have used GitHub and git for other projects, it's likely that you've
 already done everything necessary in this respect.
 
+Setting up your clone for development
+=====================================
+
+The main CTSM repository (https://github.com/escomp/ctsm) is read-only
+for most people. Thus, to do development that you want to share with
+others (or share with yourself easily across machines), you will need to
+create a fork of this repository on GitHub. To do so, click the "Fork"
+button at the top of https://github.com/escomp/ctsm, and create a fork
+in your personal GitHub user account.
+
+You should start by cloning the ESCOMP version of CTSM [1]_, as described in
+`Quick Start`_.
+
+.. [1] Doing the initial clone of the main ESCOMP repository (rather
+       than of your personal fork) ensures that the master branch is set
+       up to track ESCOMP's CTSM master branch. This connection to
+       ESCOMP's master branch is typically what you want: there is
+       little benefit and much room for confusion and error if you try
+       to work with the master branch on your fork.
+
+Fork.
+
+Basic development workflow
+==========================
+
+FIXME: write this
+
+Create branches early and often. It's perfectly fine to create
+throw-away branches that you never plan to share with others.
+
+Do *not* work on master. You will create many headaches for yourself if
+your version of master diverges from the "real" master branch.
+
+If you're running any long simulations from a branch, then you should
+have a separate clone for that branch, rather than checking out
+different branches in the same clone. Note that ``git worktree`` can
+help here.
+
 Rerunning ``checkout_externals``
 ================================
 
-**Rerun ``checkout_externals`` after (fill this in)**
+**You need to rerun** ``checkout_externals`` **whenever Externals.cfg
+has changed** (unless you have already manually updated the relevant
+external(s) to have the correct branch/tag checked out). Common times
+when this is needed are:
+
+* After checking out a new CTSM branch/tag
+
+* After merging some other CTSM branch/tag into your currently
+  checked-out branch
+
+Submitting a Pull Request
+=========================
+
+FIXME: Write this
+
+============================
+ Getting more help with git
+============================
+
+We highly recommend the free pdf book `Pro Git
+<https://git-scm.com/book/en/v2>`_. The first three chapters, along with
+sections 6.1 and 6.2 on GitHub, are particularly useful if you're
+getting started with git.
+
+Git also offers extensive built-in help, although it can be hard to
+understand until you are familiar with basic git concepts::
+
+  git help
+  git help COMMAND
+
