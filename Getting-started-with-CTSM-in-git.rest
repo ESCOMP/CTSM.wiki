@@ -86,11 +86,11 @@ You should start by cloning the ESCOMP version of CTSM [1]_::
        with the master branch on your fork can create confusion and
        errors.
 
-Then add a remote pointing to your fork [2]_::
+Then add a remote pointing to your fork::
 
   git remote add GITUSER git@github.com:GITUSER/ctsm.git
 
-replacing "GITUSER" with your git username.
+replacing "GITUSER" with your git username. [2]_
 
 .. [2] The URL used here assumes that you have set up ssh keys, as
        described in `Recommended git setup
@@ -99,8 +99,21 @@ replacing "GITUSER" with your git username.
        ``https://github.com/GITUSER/ctsm.git``.
 
 Finally, I recommend renaming the remote that points to the ESCOMP
-version of CTSM.
+version of CTSM::
 
+  git remote rename origin escomp
+
+This way you'll have two remotes whose names have unambiguous meanings:
+one named ``escomp`` that points to the main repository, and one named
+with your git user name. [3]_
+
+.. [3] Many git tutorials refer to remotes named ``origin`` and
+       ``upstream``. With the above recommendations, ``escomp``
+       corresponds to ``upstream``, and the remote named with your user
+       name corresponds to ``origin``. Of course, feel free to use
+       ``origin`` and ``upstream`` if you prefer, but I prefer my
+       remotes to be named explicitly with their GitHub user name or
+       organization name.
 
 Basic development workflow
 ==========================
