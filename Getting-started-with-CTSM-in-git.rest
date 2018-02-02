@@ -16,12 +16,14 @@ execute the following commands::
   cd clm5.0
   ./manage_externals/checkout_externals
 
-**If you later switch the version you have checked out by running**
-``git checkout``, **be sure to rerun**
-``./manage_externals/checkout_externals`` **in order to obtain the
-correct versions of the external components.**
+.. warning::
 
-For documentation, quick start, diagnostics, model output and
+   If you later switch the version you have checked out by running ``git
+   checkout``, be sure to rerun
+   ``./manage_externals/checkout_externals`` in order to obtain the
+   correct versions of the external components.
+
+For further documentation, quick start, diagnostics, model output and
 references, see
 
 http://www.cesm.ucar.edu/models/cesm2.0/land/
@@ -54,10 +56,16 @@ your CTSM directory.
  Getting started with developing CTSM in git
 =============================================
 
+Setting up git
+==============
+
 First, make sure you have set up your GitHub and git environments, as
 described in `Recommended git setup
 <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_. If you
 have used GitHub and git for other projects, it's likely that you've
 already done everything necessary in this respect.
+
+Rerunning ``checkout_externals``
+================================
 
 **Rerun ``checkout_externals`` after (fill this in)**
