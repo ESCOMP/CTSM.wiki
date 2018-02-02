@@ -79,8 +79,6 @@ You should start by cloning the ESCOMP version of CTSM [1]_::
   cd ctsm
   ./manage_externals/checkout_externals
 
-
-
 .. [1] Doing the initial clone of the main ESCOMP repository (rather
        than of your personal fork) ensures that the master branch is set
        up to track ESCOMP's CTSM master branch. This connection to
@@ -88,7 +86,21 @@ You should start by cloning the ESCOMP version of CTSM [1]_::
        with the master branch on your fork can create confusion and
        errors.
 
-Fork.
+Then add a remote pointing to your fork [2]_::
+
+  git remote add GITUSER git@github.com:GITUSER/ctsm.git
+
+replacing "GITUSER" with your git username.
+
+.. [2] The URL used here assumes that you have set up ssh keys, as
+       described in `Recommended git setup
+       <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_. If
+       you have not done so, you can use the URL
+       ``https://github.com/GITUSER/ctsm.git``.
+
+Finally, I recommend renaming the remote that points to the ESCOMP
+version of CTSM.
+
 
 Basic development workflow
 ==========================
