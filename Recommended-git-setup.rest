@@ -2,6 +2,29 @@
 
 .. contents::
 
+=====================
+ Working with GitHub
+=====================
+
+Do I need a GitHub account?
+===========================
+
+You do not need a GitHub account to simply clone and run CTSM. However,
+you will need a GitHub account in order to contribute changes back.
+
+Setting up SSH keys on GitHub
+=============================
+
+If you will be pushing changes to GitHub (either to your own fork or to
+shared forks), or if you will be pulling changes from private
+repositories on GitHub, then it's worth the time to set up ssh keys for
+each machine you'll be using. By doing so, you won't have to enter your
+password when pushing to or pulling from GitHub.
+
+See https://help.github.com/articles/connecting-to-github-with-ssh/ for
+instructions. After doing this, you can use the ssh form of GitHub URLs
+(e.g., ``git@github.com:ESCOMP/ctsm.git``) in place of the https form.
+
 ============================
  One-time git configuration
 ============================
@@ -58,29 +81,6 @@ with a typical workflow of doing ``git pull`` in order to update your
 local copy of master::
 
   git config --global pull.ff only
-
-=====================
- Working with GitHub
-=====================
-
-Do I need a GitHub account?
-===========================
-
-You do not need a GitHub account to simply clone and run CTSM. However,
-you will need a GitHub account in order to contribute changes back.
-
-Setting up SSH keys on GitHub
-=============================
-
-If you will be pushing changes to GitHub (either to your own fork or to
-shared forks), or if you will be pulling changes from private
-repositories on GitHub, then it's worth the time to set up ssh keys for
-each machine you'll be using. By doing so, you won't have to enter your
-password when pushing to or pulling from GitHub.
-
-See https://help.github.com/articles/connecting-to-github-with-ssh/ for
-instructions. After doing this, you can use the ssh form of GitHub URLs
-(e.g., ``git@github.com:ESCOMP/ctsm.git``) in place of the https form.
 
 =============
  Git in Bash
