@@ -1,3 +1,6 @@
+**This is a work in progress, and should be viewed as just a
+place-holder for now.**
+
 # Basic git commands:
 
 ## ONE-TIME Configuration of git and creating a fork
