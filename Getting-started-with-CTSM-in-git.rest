@@ -16,12 +16,10 @@ execute the following commands::
   cd clm5.0
   ./manage_externals/checkout_externals
 
-.. warning::
-
-   If you later switch the version you have checked out by running ``git
-   checkout``, be sure to rerun
-   ``./manage_externals/checkout_externals`` in order to obtain the
-   correct versions of the external components.
+**If you later switch the version you have checked out by running**
+``git checkout``, **be sure to rerun**
+``./manage_externals/checkout_externals`` **in order to obtain the
+correct versions of the external components.**
 
 For further documentation, quick start, diagnostics, model output and
 references, see
