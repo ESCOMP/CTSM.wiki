@@ -73,15 +73,20 @@ create a fork of this repository on GitHub. To do so, click the "Fork"
 button at the top of https://github.com/escomp/ctsm, and create a fork
 in your personal GitHub user account.
 
-You should start by cloning the ESCOMP version of CTSM [1]_, as described in
-`Quick Start`_.
+You should start by cloning the ESCOMP version of CTSM [1]_::
+
+  git clone https://github.com/ESCOMP/ctsm.git
+  cd ctsm
+  ./manage_externals/checkout_externals
+
+
 
 .. [1] Doing the initial clone of the main ESCOMP repository (rather
        than of your personal fork) ensures that the master branch is set
        up to track ESCOMP's CTSM master branch. This connection to
-       ESCOMP's master branch is typically what you want: there is
-       little benefit and much room for confusion and error if you try
-       to work with the master branch on your fork.
+       ESCOMP's master branch is typically what you want: trying to work
+       with the master branch on your fork can create confusion and
+       errors.
 
 Fork.
 
@@ -89,6 +94,11 @@ Basic development workflow
 ==========================
 
 FIXME: write this
+
+Branch off of master::
+
+  git fetch escomp
+  git checkout -b mybranch escomp/master``
 
 Create branches early and often. It's perfectly fine to create
 throw-away branches that you never plan to share with others.
