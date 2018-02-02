@@ -54,6 +54,20 @@ your CTSM directory.
  Getting started with developing CTSM in git
 =============================================
 
+Learning git
+============
+
+If you are new to git, we highly recommend the free pdf book `Pro Git
+<https://git-scm.com/book/en/v2>`_. The first three chapters, along with
+sections 6.1 and 6.2 on GitHub, are particularly useful if you're
+getting started with git.
+
+Git also offers extensive built-in help, although it can be hard to
+understand until you are familiar with basic git concepts::
+
+  git help
+  git help COMMAND
+
 Setting up git
 ==============
 
@@ -83,7 +97,7 @@ Then add a remote pointing to your fork::
 
   git remote add GITUSER git@github.com:GITUSER/ctsm.git
 
-replacing "GITUSER" with your GitHub username. [2]_
+replacing ``GITUSER`` with your GitHub username. [2]_
 
 Finally, I recommend renaming the remote that points to the ESCOMP
 version of CTSM::
@@ -118,23 +132,60 @@ with your GitHub username. [3]_
 Basic development workflow
 ==========================
 
-FIXME: write this
+With git, your mantra should be: **"Branch early. Branch often."** If
+you find yourself making any changes to the code, make a branch in your
+local repository. You can choose later whether to share this branch with
+others, delete it, etc. **Do not commit changes directly to the master
+branch** (or any similar branches that you got from ESCOMP/ctsm, such as
+release branches). While we have set up safeguards to ensure that you
+cannot accidentally push your changes back to the ESCOMP repository, you
+will create headaches for yourself if your version of master diverges
+from the true master branch.
 
-Branch off of master::
+To create a new branch from master and check it out, do the following::
 
   git fetch escomp
-  git checkout -b mybranch escomp/master``
+  git checkout -b MYBRANCH escomp/master
+  ./manage_externals/checkout_externals
 
-Create branches early and often. It's perfectly fine to create
-throw-away branches that you never plan to share with others.
+(where you should use some descriptive name in place of ``MYBRANCH``). [4]_
 
-Do *not* work on master. You will create many headaches for yourself if
-your version of master diverges from the "real" master branch.
+You can then use the standard git workflow to commit your changes::
+
+  [Make some changes]
+  git status
+  git add ...
+  git commit
+
+If/when you want to share your changes, you can do so with [5]_::
+
+  git push -u GITUSER MYBRANCH
 
 If you're running any long simulations from a branch, then you should
 have a separate clone for that branch, rather than checking out
-different branches in the same clone. Note that ``git worktree`` can
-help here.
+different branches in the same clone. (Checking out a different branch
+could interfere with a running case, and can make it hard to reproduce
+what you've done later.) An alternative is to use `git worktree
+<https://git-scm.com/docs/git-worktree>`_. This gives you an independent
+working directory that shares branches, remotes, etc. with your original
+clone.
+
+.. [4] This assumes that you want to create your branch starting from
+       the latest version of the master branch. The master branch
+       contains the latest development code, and is often the best
+       starting point for new developments. However, in some cases you
+       may want to branch off of a release branch. For example, you may
+       have run a control simulation from the ``release-5.0`` branch,
+       and now you want to run a modified version. In that case, you can
+       replace ``escomp/master`` with ``escomp/release-5.0`` in the
+       ``git checkout -b`` command. Alternatively, you may want to
+       branch from a particular tag. In this case, you can use the tag
+       name in place of ``escomp/master``.
+
+.. [5] The ``-u`` (or ``--set-upstream``) argument to ``git push`` sets
+       the upstream of MYBRANCH to GITUSER/MYBRANCH. This way, you can
+       run ``git push`` and ``git pull`` from this branch in the future
+       without having to specify any other arguments.
 
 Rerunning ``checkout_externals``
 ================================
@@ -153,19 +204,3 @@ Submitting a Pull Request
 =========================
 
 FIXME: Write this
-
-============================
- Getting more help with git
-============================
-
-We highly recommend the free pdf book `Pro Git
-<https://git-scm.com/book/en/v2>`_. The first three chapters, along with
-sections 6.1 and 6.2 on GitHub, are particularly useful if you're
-getting started with git.
-
-Git also offers extensive built-in help, although it can be hard to
-understand until you are familiar with basic git concepts::
-
-  git help
-  git help COMMAND
-
