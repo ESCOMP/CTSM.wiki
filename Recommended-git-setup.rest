@@ -2,6 +2,85 @@
 
 .. contents::
 
+============================
+ One-time git configuration
+============================
+
+There are a number of required settings and a number of other helpful
+settings to streamline your git experience. These settings need to be
+made once per machine. They apply for all git repositories that you work
+with on that machine.
+
+Required settings
+=================
+
+The following settings are used to add author information to your
+commits::
+
+  git config --global user.name "Your Name"
+
+  git config --global user.email you@yourdomain.com
+
+Convenient (but not required) settings
+======================================
+
+You can set which editor to use for log messages, etc., with::
+
+  git config --global core.editor [editor of your choice: emacs, vi, vim, etc]
+
+This setting generates better patches than the default::
+
+  git config --global diff.algorithm histogram
+
+This setting is unnecessary for Git 2.0 or later, but helps when using
+an older version. This ensures that only the currently checked-out local
+branch will be pushed to the remote repository (e.g., your GitHub fork)::
+
+  git config --global push.default simple
+
+
+Additional recommended settings for integrators
+===============================================
+
+The following settings are mainly useful for integrators - that is,
+people who are making changes to the master branch.
+
+This is important when merging a branch to master, in order to create
+actual merge commits; it is equivalent to specifying ``--no-ff`` when
+doing a merge::
+
+  git config --global merge.ff false
+
+This prevents you from using ``git pull`` if your local branch has
+evolved. This is particularly important when working with master, with a
+typical workflow of doing ``git pull`` in order to update your local
+copy of master::
+
+  git config --global pull.ff only
+
+=====================
+ Working with GitHub
+=====================
+
+Do I need a GitHub account?
+===========================
+
+You do not need a GitHub account to simply clone and run CTSM. However,
+you will need a GitHub account in order to contribute changes back.
+
+Setting up SSH keys on GitHub
+=============================
+
+If you will be pushing changes to GitHub (either to your own fork or to
+shared forks), or if you will be pulling changes from private
+repositories on GitHub, then it's worth the time to set up ssh keys for
+each machine you'll be using. By doing so, you won't have to enter your
+password when pushing to or pulling from GitHub.
+
+See https://help.github.com/articles/connecting-to-github-with-ssh/ for
+instructions. After doing this, you can use the ssh form of GitHub URLs
+(e.g., ``git@github.com:ESCOMP/ctsm.git``) in place of the https form.
+
 =============
  Git in Bash
 =============
@@ -134,4 +213,19 @@ Here are details on the above prompt, if you're interested:
   character, I think).
 
 * Most of the rest of the prompt controls the colors
+
+============================
+ Getting more help with git
+============================
+
+We highly recommend the free pdf book `Pro Git
+<https://git-scm.com/book/en/v2>`_. The first three chapters, along with
+sections 6.1 and 6.2 on GitHub, are particularly useful if you're
+getting started with git.
+
+Git also offers extensive built-in help, although it can be hard to
+understand until you are familiar with basic git concepts::
+
+  git help
+  git help COMMAND
 
