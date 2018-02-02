@@ -28,13 +28,14 @@ You can set which editor to use for log messages, etc., with::
 
   git config --global core.editor [editor of your choice: emacs, vi, vim, etc]
 
-This setting generates better patches than the default::
+The following setting generates better patches than the default::
 
   git config --global diff.algorithm histogram
 
-This setting is unnecessary for Git 2.0 or later, but helps when using
-an older version. This ensures that only the currently checked-out local
-branch will be pushed to the remote repository (e.g., your GitHub fork)::
+The following setting is unnecessary for Git 2.0 or later, but helps
+when using an older version. This ensures that only the currently
+checked-out local branch will be pushed to the remote repository (e.g.,
+your GitHub fork)::
 
   git config --global push.default simple
 
@@ -45,16 +46,16 @@ Additional recommended settings for integrators
 The following settings are mainly useful for integrators - that is,
 people who are making changes to the master branch.
 
-This is important when merging a branch to master, in order to create
-actual merge commits; it is equivalent to specifying ``--no-ff`` when
-doing a merge::
+The following is important when merging a branch to master, in order to
+create actual merge commits; it is equivalent to specifying ``--no-ff``
+when doing a merge::
 
   git config --global merge.ff false
 
-This prevents you from using ``git pull`` if your local branch has
-evolved. This is particularly important when working with master, with a
-typical workflow of doing ``git pull`` in order to update your local
-copy of master::
+The following prevents you from using ``git pull`` if your local branch
+has evolved. This is particularly important when working with master,
+with a typical workflow of doing ``git pull`` in order to update your
+local copy of master::
 
   git config --global pull.ff only
 
@@ -86,7 +87,8 @@ instructions. After doing this, you can use the ssh form of GitHub URLs
 =============
 
 There are two helpful things you can do to streamline your use of git if
-you use the bash shell. These are also documented here:
+you use the bash shell. These are completely optional, but improve your
+git experience. These are also documented here:
 https://git-scm.com/book/en/v2/Appendix-A%3A-Git-in-Other-Environments-Git-in-Bash
 
 Bash completion
