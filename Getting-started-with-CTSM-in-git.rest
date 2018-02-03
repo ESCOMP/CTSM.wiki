@@ -9,7 +9,7 @@
 Quick start
 ===========
 
-To download and start using CTSM, pointing to the latest release code,
+To download and start using CTSM, pointing to the latest release code [#]_,
 execute the following commands::
 
   git clone -b release-clm5.0 https://github.com/ESCOMP/ctsm.git clm5.0
@@ -30,11 +30,14 @@ and
 
 https://escomp.github.io/ctsm-docs/
 
+.. [#] As of 2018-02-03, this release branch isn't quite ready yet. It
+       will be available soon.
+
 Details on these commands
 =========================
 
-The above ``git clone`` command will checkout the ``release-clm5.0``
-branch (you can confirm this by running ``git branch`` from inside the
+The above ``git clone`` command checks out the ``release-clm5.0`` branch
+(you can confirm this by running ``git branch`` from inside the
 ``clm5.0`` directory). If you'd prefer to use the latest development
 version, you can leave off ``-b release-clm5.0``; this will give you the
 ``master`` branch by default. The ``master`` branch is a good starting
@@ -44,7 +47,7 @@ scientific production runs. After cloning the code, you can also run
 out. However, note that tags prior to ``clm4_5_18_r273`` will not run
 (they are included only for historical reference).
 
-The ``checkout_externals`` command will download the external components
+The ``checkout_externals`` command downloads the external components
 needed to build and run CTSM: CIME, MOSART, FATES, etc. For more details
 on this tool, including instructions for changing the versions of these
 externals, see the file ``README_EXTERNALS.rst`` at the top level of
@@ -72,8 +75,8 @@ understand until you are familiar with basic git concepts::
        you have more experience with git. It's easy to cause problems
        for yourself or others with rebasing. Furthermore, we recommend
        avoiding rebasing if you have done any scientific runs with a
-       branch: rebasing rewrites history, which makes it impossible to
-       reproduce exactly what you've done before.
+       branch: rebasing rewrites history, which can make it impossible
+       to reproduce exactly what you've done before.
 
 Setting up git
 ==============
@@ -176,7 +179,7 @@ have a separate clone for that branch, rather than checking out
 different branches in the same clone. (Checking out a different branch
 could interfere with a running case, and can make it hard to reproduce
 what you've done later.) An alternative is to use `git worktree
-<https://git-scm.com/docs/git-worktree>`_. This gives you an independent
+<https://git-scm.com/docs/git-worktree>`_. This gives you a separate
 working directory that shares branches, remotes, etc. with your original
 clone.
 
@@ -230,7 +233,7 @@ need to submit a GitHub Pull Request. To do this:
 
 5. In the "Open a pull request" page, confirm the forks and branches
    being used for the pull request. On the left you should see "base
-   fork: ESCOMP/ctsm" and "base: master"; on the right you should see
+   fork: ESCOMP/ctsm" and "base: master". On the right you should see
    "head fork: GITUSER/ctsm" and "compare: MYBRANCH" (where GITUSER will
    be your git username, and MYBRANCH will be the branch you'd like
    brought to master).
