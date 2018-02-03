@@ -84,8 +84,8 @@ The main CTSM repository (https://github.com/escomp/ctsm) is read-only
 for most people. Thus, to do development that you want to share with
 others (or share with yourself easily across machines), you will need to
 create a fork of this repository on GitHub. To do so, click the "Fork"
-button at the top of https://github.com/escomp/ctsm, and create a fork
-in your personal GitHub user account.
+button at the top right of https://github.com/escomp/ctsm, and create a
+fork in your personal GitHub user account.
 
 You should start by cloning the ESCOMP version of CTSM [1]_::
 
@@ -203,4 +203,37 @@ when this is needed are:
 Submitting a Pull Request
 =========================
 
-FIXME: Write this
+If you'd like to get your developments onto the master branch, you will
+need to submit a GitHub Pull Request. To do this:
+
+1. Push the latest version of your branch to your fork, as described in
+   `Basic development workflow`_
+
+2. Navigate to your fork on github
+   (``https://github.com/GITUSER/ctsm``)
+
+3. In the "Branch" pull-down menu on the right, select the correct
+   branch
+
+4. Next to the "Branch" pull-down menu, click the button labeled, "New
+   pull request"
+
+5. In the "Open a pull request" page, confirm the forks and branches
+   being used for the pull request. On the left you should see "base
+   fork: ESCOMP/ctsm" and "base: master"; on the right you should see
+   "head fork: GITUSER/ctsm" and "compare: MYBRANCH" (where GITUSER will
+   be your git username, and MYBRANCH will be the branch you'd like
+   brought to master).
+
+6. Enter a short but descriptive title for this pull request
+
+7. In the comment box, give a more detailed description of this pull
+   request
+
+8. Click the green "Create pull request" button
+
+9. Optionally, once the pull request is created, you can comment on
+   individual lines. To do this, click on "Files changed" (just below
+   the title of the pull request). As you hover over changed code,
+   you'll see a blue button with a "+" appear; if you click this, you
+   can enter a comment for that specific change.
