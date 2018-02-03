@@ -77,8 +77,8 @@ described in `Recommended git setup
 have used GitHub and git for other projects, it's likely that you've
 already done everything necessary in this respect.
 
-Setting up your clone for development
-=====================================
+Creating a fork
+===============
 
 The main CTSM repository (https://github.com/escomp/ctsm) is read-only
 for most people. Thus, to do development that you want to share with
@@ -86,6 +86,9 @@ others (or share with yourself easily across machines), you will need to
 create a fork of this repository on GitHub. To do so, click the "Fork"
 button at the top right of https://github.com/escomp/ctsm, and create a
 fork in your personal GitHub user account.
+
+Setting up your clone for development
+=====================================
 
 You should start by cloning the ESCOMP version of CTSM [1]_::
 

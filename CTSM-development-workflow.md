@@ -1,21 +1,7 @@
+# This is a work in progress
+
 **This is a work in progress, and should be viewed as just a
 place-holder for now.**
-
-# Basic git commands:
-
-## ONE-TIME Configuration of git and creating a fork
-
-1. See [one time setup](https://github.com/esmci/cime/wiki/CIME-Git-Workflow#configure-git-one-time) if you have not configured git on your machine (user name, email address, ssh keys).
-1. In a web browser, go to: `https://github.com/ESCOMP/ctsm`
-1. In the upper right corner, there is a 'Fork' button. Click it and select your user account.
-* You should now have your own fork at `https://github.com/YOUR_USER_NAME/ctsm`
-
-## Clone from github to your development machine
-
-* In a web browser, go to `https://github.com/YOUR_USER_NAME/ctsm`
-* In the upper right hand side, there is a green button 'Clone or Download`. Click it and copy the url.
-* On your local machine, run: `git clone git@github.com:YOUR_USER_NAME/ctsm.git`
-
 
 # Testing Protocols for Developers and Scientists
 
