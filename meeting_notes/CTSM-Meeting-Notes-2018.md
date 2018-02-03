@@ -50,6 +50,10 @@
   don't document it, we have to email them what to do rather than just
   point to a web-link.
 * [ ] EBK -- exact planning for CLM release sequence? What is the tag name?
+* [ ] wjs - Erik, I see you started making all tags into github
+  "pre-releases". What's the advantage of doing this? (I'm not saying we
+  shouldn't do it; I just want to understand that it's serving some
+  worthwhile purpose before we add that to our tag-making process.)
 
 # January 29, 2018 - Software Meeting
 
