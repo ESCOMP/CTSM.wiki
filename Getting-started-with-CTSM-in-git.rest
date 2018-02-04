@@ -95,7 +95,19 @@ for most people. Thus, to do development that you want to share with
 others (or share with yourself easily across machines), you will need to
 create a fork of this repository on GitHub. To do so, click the "Fork"
 button at the top right of https://github.com/escomp/ctsm, and create a
-fork in your personal GitHub user account.
+fork in your personal GitHub user account. [#]_
+
+.. [#] The ESCOMP CTSM repository is public. This means that your fork
+       will also be publicly readable (but only writeable by you, unless
+       you add collaborators). If you want to keep your developments
+       private for some time, you can avoid pushing them to your
+       fork. In fact, since git is a distributed version control system,
+       you can get its full benefits without pushing your changes at
+       all: you can just commit them to the local repository that exists
+       on your machine and wait to push them until you're ready to share
+       them. If you want to share them with a small group of people, you
+       can create a private repository on GitHub or elsewhere - but you
+       cannot use GitHub's "fork" functionality to do this.
 
 Setting up your clone for development
 =====================================
