@@ -30,9 +30,6 @@ and
 
 https://escomp.github.io/ctsm-docs/
 
-.. [#] As of 2018-02-03, this release branch isn't quite ready yet. It
-       will be available soon.
-
 Details on these commands
 =========================
 
@@ -112,7 +109,7 @@ fork in your personal GitHub user account. [#]_
 Setting up your clone for development
 =====================================
 
-You should start by cloning the ESCOMP version of CTSM [#]_::
+You should start by cloning the ESCOMP version of CTSM ::
 
   git clone https://github.com/ESCOMP/ctsm.git
   cd ctsm
