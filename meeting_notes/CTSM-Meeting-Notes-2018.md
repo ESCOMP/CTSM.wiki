@@ -74,6 +74,8 @@
   figure out which important issues affect a given tag they are using?
  * [ ] EBK -- I think we should do a tag with an update to beta08 with a cime branch. And likewise we
   should shortly after that do a beta09 tag.
+ * [ ] EBK -- for doing my tag I pushed changes for the ChangeLog directly to ESCOMP/master. I'm not
+  sure that's a good thing.
 
 # January 29, 2018 - Software Meeting
 
