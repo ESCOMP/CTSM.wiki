@@ -29,6 +29,7 @@
       part though is looking in the ChangeLog for when a specific file was
       changed. Having it in the ChangeLog allowed you to do it without network
       access. Since git is distributed we may not need that mechanism anymore.
+    * ebk -- in my latest tag I replaced that section with a listing of the PR's.
 * [ ] EBK - User's Guide. Working on some global changes. Some sections
   can be removed now since the cime documentation is better. For the
   root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
@@ -49,11 +50,30 @@
   spinup are the two most important that they need help with. And if we
   don't document it, we have to email them what to do rather than just
   point to a web-link.
-* [ ] EBK -- exact planning for CLM release sequence? What is the tag name?
+* [ ] EBK -- exact planning for CLM release sequence? Do we give tagnames
+  to release versions -- even if identical to non-release? Since, tags
+  are different in git than in svn, I'm not sure we really want to make
+  a release tag for each tag on master.
 * [ ] wjs - Erik, I see you started making all tags into github
   "pre-releases". What's the advantage of doing this? (I'm not saying we
   shouldn't do it; I just want to understand that it's serving some
-  worthwhile purpose before we add that to our tag-making process.)
+  worthwhile purpose before we add that to our tag-making process.) 
+  * ebk -- I wanted
+  to document at the top the versions that actually work in git. And figured
+  the "pre-release" tag was a good indicator that this is a tag not to use.
+  I also added notes about the last tag that doesn't work in git, and called
+  it a prerelease. I think a good reason for these notes is to document problems
+  that you find out after a tag is made (a DO-NOT-USE note kind of thing). That's
+  one thing I tried to put in the notes about the tag that required CIME_MODEL to be set
+  for example. In terms of viewing things on github, these notes are useful in that they
+  are what you see in the web-site. The main reason I did it now, is as I said to document
+  the versions that people can't use or the pre-release versions before the version that has
+  everything we want in place. In the long run, we may want to ONLY do this for the tags
+  that go on the release branch.
+ * [ ] EBK -- KnownBugs and KnownLimitation files, what should be done with them? How do people
+  figure out which important issues affect a given tag they are using?
+ * [ ] EBK -- I think we should do a tag with an update to beta08 with a cime branch. And likewise we
+  should shortly after that do a beta09 tag.
 
 # January 29, 2018 - Software Meeting
 
