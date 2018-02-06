@@ -9,7 +9,7 @@
 Quick start
 ===========
 
-To download and start using CTSM, pointing to the latest release code [#]_,
+To download and start using CTSM, pointing to the latest release code,
 execute the following commands::
 
   git clone -b release-clm5.0 https://github.com/ESCOMP/ctsm.git clm5.0
@@ -109,7 +109,7 @@ fork in your personal GitHub user account. [#]_
 Setting up your clone for development
 =====================================
 
-You should start by cloning the ESCOMP version of CTSM ::
+You should start by cloning the ESCOMP version of CTSM [#]_::
 
   git clone https://github.com/ESCOMP/ctsm.git
   cd ctsm
