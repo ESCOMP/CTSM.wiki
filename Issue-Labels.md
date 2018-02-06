@@ -37,10 +37,11 @@ one of these type labels:
   other issues (enhancements or bugs) may be opened based on the
   findings.
 
-* `type: question`: This issue's resolution just involves discussion
-  within the github issue page. As opposed to `type: needs
-  investigation`, questions typically can and should be answered
-  quickly (within a matter of days of their being opened).
+* `type: question/support`: This issue's resolution just involves
+  discussion within the github issue page. As opposed to `type: needs
+  investigation`, questions typically can and should be answered quickly
+  (within a matter of days of their being opened). This label is also
+  used when a user needs support with getting something to work.
 
 ### priority
 
