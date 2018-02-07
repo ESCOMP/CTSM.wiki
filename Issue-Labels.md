@@ -10,7 +10,10 @@ one of these type labels:
 * `type: bug`: Something is working incorrectly.
 
 * `type: code cleanup`: This won't change behavior in any way, but will
-  improve the internal code structure.
+  improve the internal code structure
+
+* `type: discussion`: This issue's resolution involves discussion within
+  the github issue page
 
 * `type: docs - code`: Additions or edits needed in in-code
   documentation. This includes comments in Fortran code, python code,
@@ -19,10 +22,10 @@ one of these type labels:
 * `type: docs - non-code`: Additions or edits needed in non-code
   documentation. This includes the user's guide, tech note and
   wiki. Issues given this label should have no impact on the running of
-  the code, and should not require testing. This `documentation` label
-  can be used for other things that are not strictly
-  documentation-related but have no impact on the running of the code,
-  such as changing `.gitignore` files.
+  the code, and should not require testing. This label can be used for
+  other things that are not strictly documentation-related but have no
+  impact on the running of the code, such as changing `.gitignore`
+  files.
 
 * `type: enhance - science`: New science capabilities or
   additions/modifications to existing science capabilities
@@ -32,16 +35,13 @@ one of these type labels:
   
 * `type: needs investigation`: A task that involves some
   investigation. For example, this could involve performance
-  evaluations. As opposed to `type: question`, there will often be
+  evaluations. As opposed to `type: discussion`, there will often be
   significant work needed to close this issue. Once this is resolved,
   other issues (enhancements or bugs) may be opened based on the
   findings.
 
-* `type: question/support`: This issue's resolution just involves
-  discussion within the github issue page. As opposed to `type: needs
-  investigation`, questions typically can and should be answered quickly
-  (within a matter of days of their being opened). This label is also
-  used when a user needs support with getting something to work.
+* `type: support needed`: A user or developer has run into trouble or
+  needs support with getting something to work
 
 ### priority
 
@@ -75,6 +75,9 @@ fixed.
   may have thought there was a bug, but in fact the code is operating as
   intended or there was user error.
   
+* `status: moved`: This is an issue with some other component, so the
+  issue has been moved to a different repository.
+
 * `status: wontfix`: We have decided not to fix this bug, not to
   implement this enhancement, etc.
   
