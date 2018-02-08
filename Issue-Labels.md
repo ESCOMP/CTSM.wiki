@@ -10,7 +10,7 @@ one of these type labels:
 * `type: bug`: Something is working incorrectly.
 
 * `type: code cleanup`: This won't change behavior in any way, but will
-  improve the internal code structure
+  improve the internal code structure (i.e., refactoring)
 
 * `type: discussion`: This issue's resolution involves discussion within
   the github issue page
