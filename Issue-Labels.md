@@ -5,9 +5,22 @@ optional.
 ### type
 
 This label defines what type of issue it is; all issues should be given
-one of these type labels:
+one of these type labels. Note that the assignment of these labels can
+be somewhat subjective - e.g., the difference between `type: bug -
+impacts science` and `type: bug - other`. We do our best to assign the
+most appropriate label, but can't guarantee that (for example) all known
+bugs that affect the science of a particular configuration of interest
+are labeled with `type: bug - impacts science`.
 
-* `type: bug`: Something is working incorrectly.
+* `type: bug - impacts science`: Something is working incorrectly. This
+  causes significantly incorrect results in the model's science, at
+  least in some configurations.
+
+* `type: bug - other`: Something is working incorrectly. This does not
+  cause incorrect results in the model's science, but has some other
+  impact, such as the model crashing. (Or this may produce slightly
+  incorrect results in some diagnostic fields, but doesn't have a
+  significant scientific impact.)
 
 * `type: code cleanup`: This won't change behavior in any way, but will
   improve the internal code structure (i.e., refactoring)
