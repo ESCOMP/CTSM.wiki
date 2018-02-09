@@ -47,8 +47,8 @@ are labeled with `type: bug - impacts science`.
 
 * `type: enhance - software`: Code additions/modifications that do not
   require science development. Issues with this label generally involve
-  some change in behavior, in contrast to the behavior-preserving `code
-  cleanup` label.
+  a potential change in behavior, in contrast to the behavior-preserving
+  `code cleanup` label.
 
 * `type: needs investigation`: A task that involves some
   investigation. For example, this could involve performance
