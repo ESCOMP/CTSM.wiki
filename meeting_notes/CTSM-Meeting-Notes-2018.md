@@ -1,7 +1,7 @@
 # Next Software Meeting
 
 ## Agenda
-
+* [ ] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline for LILAC?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
