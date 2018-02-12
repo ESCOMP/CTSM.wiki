@@ -72,10 +72,12 @@
   that go on the release branch.
  * [ ] EBK -- KnownBugs and KnownLimitation files, what should be done with them? How do people
   figure out which important issues affect a given tag they are using?
- * [ ] EBK -- I think we should do a tag with an update to beta08 with a cime branch. And likewise we
-  should shortly after that do a beta09 tag.
+ * [ ] EBK -- I think we should do a tag with an update to beta08/beta09 with a cime branch.
  * [ ] EBK -- for doing my tag I pushed changes for the ChangeLog directly to ESCOMP/master. I'm not
   sure that's a good thing.
+ * [ ] EBK -- Current priorities for tags, README, UG, SSP timeseries etc.?
+ * [ ] EBK -- Issue #262 hirespft option?, #258 code of conduct, #249 data assim
+ * [ ] EBK -- Branches to move over to git?
 
 # January 29, 2018 - Software Meeting
 
