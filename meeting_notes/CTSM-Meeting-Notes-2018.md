@@ -1,17 +1,20 @@
 # Next Software Meeting
 
 ## Agenda
-* [ ] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline for LILAC?
+* [ ] EBK -- KnownBugs and KnownLimitation files, what should be done with them? How do people
+  figure out which important issues affect a given tag they are using?
+* [ ] EBK -- I think we should do a tag with an update to beta08/beta09 with a cime branch.
+* [ ] EBK -- for doing my tag I pushed changes for the ChangeLog directly to ESCOMP/master. I'm not
+  sure that's a good thing.
+* [ ] EBK -- Current priorities for tags, README, UG, SSP timeseries etc.?
+* [ ] EBK -- Issue #262 hirespft option?, #258 code of conduct, #249 data assim
+* [ ] EBK -- Branches to move over to git?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
   tags have been lightweight tags, should I redo as annotated? Is it possible
   to make annotated the default in git config?
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
-  the middle of simulations. What should we do about it? I do have a ticket in with
-  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
-  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
-  I haven't tried vanilla mpt2.15.
+* [ ] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline for LILAC?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will
   meet with Colin Z. in a few weeks.
 * [ ] wjs - Do we still need to maintain a list of changed files in the
@@ -70,14 +73,11 @@
   the versions that people can't use or the pre-release versions before the version that has
   everything we want in place. In the long run, we may want to ONLY do this for the tags
   that go on the release branch.
- * [ ] EBK -- KnownBugs and KnownLimitation files, what should be done with them? How do people
-  figure out which important issues affect a given tag they are using?
- * [ ] EBK -- I think we should do a tag with an update to beta08/beta09 with a cime branch.
- * [ ] EBK -- for doing my tag I pushed changes for the ChangeLog directly to ESCOMP/master. I'm not
-  sure that's a good thing.
- * [ ] EBK -- Current priorities for tags, README, UG, SSP timeseries etc.?
- * [ ] EBK -- Issue #262 hirespft option?, #258 code of conduct, #249 data assim
- * [ ] EBK -- Branches to move over to git?
+* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
+  the middle of simulations. What should we do about it? I do have a ticket in with
+  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
+  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
+  I haven't tried vanilla mpt2.15.
 
 # January 29, 2018 - Software Meeting
 
