@@ -22,15 +22,15 @@ are labeled with `type: bug - impacts science`.
   incorrect results in some diagnostic fields, but doesn't have a
   significant scientific impact.)
 
-* `type: code cleanup`: This won't change behavior in any way, but will
-  improve the internal code structure (i.e., refactoring)
+* `type: code cleanup/docs`: This won't change behavior in any way, but
+  will improve the internal code structure (i.e., refactoring). This
+  also includes additions or edits needed in in-code documentation
+  (comments in Fortran code, python code, xml files, etc.: any file
+  whose changes require testing, in contrast to `type: docs -
+  non-code`).
 
 * `type: discussion`: This issue's resolution involves discussion within
   the github issue page
-
-* `type: docs - code`: Additions or edits needed in in-code
-  documentation. This includes comments in Fortran code, python code,
-  xml files, etc. - any file whose changes require testing.
 
 * `type: docs - non-code`: Additions or edits needed in non-code
   documentation. This includes the user's guide, tech note and
@@ -48,7 +48,7 @@ are labeled with `type: bug - impacts science`.
 * `type: enhance - software`: Code additions/modifications that do not
   require science development. Issues with this label generally involve
   a potential change in behavior, in contrast to the behavior-preserving
-  `code cleanup` label.
+  `code cleanup/docs` label.
 
 * `type: needs investigation`: A task that involves some
   investigation. For example, this could involve performance
