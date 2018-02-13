@@ -1,14 +1,6 @@
 # Next Software Meeting
 
 ## Agenda
-* [ ] EBK -- KnownBugs and KnownLimitation files, what should be done with them? How do people
-  figure out which important issues affect a given tag they are using?
-* [ ] EBK -- I think we should do a tag with an update to beta08/beta09 with a cime branch.
-* [ ] EBK -- for doing my tag I pushed changes for the ChangeLog directly to ESCOMP/master. I'm not
-  sure that's a good thing.
-* [ ] EBK -- Current priorities for tags, README, UG, SSP timeseries etc.?
-* [ ] EBK -- Issue #262 hirespft option?, #258 code of conduct, #249 data assim
-* [ ] EBK -- Branches to move over to git?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
@@ -17,22 +9,6 @@
 * [ ] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline for LILAC?
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will
   meet with Colin Z. in a few weeks.
-* [ ] wjs - Do we still need to maintain a list of changed files in the
-  ChangeLog?
-    * With git, it's easier to get a definitive version of this than it
-      was with svn (using git diff and `git log --first-parent
-      filename`).
-    * I'm fine keeping it if people really want it, but I
-      wonder whether it will be useful enough moving forward to be worth
-      the effort it takes to maintain it.
-    * ebk -- there were two parts to this that I found useful. The first
-      part is that documenting the changes per file caused me to do my own
-      code review, and that step has shown to be vital. git's PR mechanism
-      does a better job of this and makes it public to everyone. The second
-      part though is looking in the ChangeLog for when a specific file was
-      changed. Having it in the ChangeLog allowed you to do it without network
-      access. Since git is distributed we may not need that mechanism anymore.
-    * ebk -- in my latest tag I replaced that section with a listing of the PR's.
 * [ ] EBK - User's Guide. Working on some global changes. Some sections
   can be removed now since the cime documentation is better. For the
   root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
@@ -53,11 +29,44 @@
   spinup are the two most important that they need help with. And if we
   don't document it, we have to email them what to do rather than just
   point to a web-link.
-* [ ] EBK -- exact planning for CLM release sequence? Do we give tagnames
+* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
+  the middle of simulations. What should we do about it? I do have a ticket in with
+  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
+  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
+  I haven't tried vanilla mpt2.15.
+
+# February 12, 2018 - Software Meeting
+
+## Agenda
+* [x] EBK -- KnownBugs and KnownLimitation files, what should be done with them? How do people
+  figure out which important issues affect a given tag they are using?
+* [x] EBK -- I think we should do a tag with an update to beta08/beta09 with a cime branch.
+* [x] EBK -- for doing my tag I pushed changes for the ChangeLog directly to ESCOMP/master. I'm not
+  sure that's a good thing.
+* [x] EBK -- Current priorities for tags, README, UG, SSP timeseries etc.?
+* [x] EBK -- Issue #262 hirespft option?, #258 code of conduct, #249 data assim
+* [x] EBK -- Branches to move over to git?
+* [x] wjs - Do we still need to maintain a list of changed files in the
+  ChangeLog?
+    * With git, it's easier to get a definitive version of this than it
+      was with svn (using git diff and `git log --first-parent
+      filename`).
+    * I'm fine keeping it if people really want it, but I
+      wonder whether it will be useful enough moving forward to be worth
+      the effort it takes to maintain it.
+    * ebk -- there were two parts to this that I found useful. The first
+      part is that documenting the changes per file caused me to do my own
+      code review, and that step has shown to be vital. git's PR mechanism
+      does a better job of this and makes it public to everyone. The second
+      part though is looking in the ChangeLog for when a specific file was
+      changed. Having it in the ChangeLog allowed you to do it without network
+      access. Since git is distributed we may not need that mechanism anymore.
+    * ebk -- in my latest tag I replaced that section with a listing of the PR's.
+* [x] EBK -- exact planning for CLM release sequence? Do we give tagnames
   to release versions -- even if identical to non-release? Since, tags
   are different in git than in svn, I'm not sure we really want to make
   a release tag for each tag on master.
-* [ ] wjs - Erik, I see you started making all tags into github
+* [x] wjs - Erik, I see you started making all tags into github
   "pre-releases". What's the advantage of doing this? (I'm not saying we
   shouldn't do it; I just want to understand that it's serving some
   worthwhile purpose before we add that to our tag-making process.) 
@@ -73,11 +82,67 @@
   the versions that people can't use or the pre-release versions before the version that has
   everything we want in place. In the long run, we may want to ONLY do this for the tags
   that go on the release branch.
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
-  the middle of simulations. What should we do about it? I do have a ticket in with
-  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
-  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
-  I haven't tried vanilla mpt2.15.
+  
+## KnownBugs and KnownLimitations
+
+Erik has tried to keep these up-to-date in releases.
+
+Maintaining a document is problematic because it's a static document
+that's hard to keep up to date.
+
+However, there isn't a good way from the issues page to see what issues
+apply to a given release version.
+
+Dave feels it isn't worth maintaining this list. We can point people to
+the issues page and let them search as needed.
+
+## Pushing directly to master
+
+Feeling is it's okay to push things like ChangeLog updates directly to
+master.
+
+## Tracking upcoming tags
+
+How to track upcoming tags with github projects? In particular, how to
+include tags that include various issues?
+
+(See also notes from a couple of weeks ago.)
+
+Ben's idea: We can open a place-holder PR linking to the various issues
+that will be addressed.
+
+## Documenting specific changes in ChangeLog
+
+Feeling is we don't need to list specific files changed. But let's
+include a list of PRs in each tag.
+
+Make sure to have good commit messages.
+
+## Should we be tagging everything on the release branch?
+
+The only thing that should go onto the release branch is merges
+
+Every merge commit on the release branch should be tagged (often this
+may include a few changes together).
+
+Feeling is that we should create a release tag tagging what's there
+right now: release-clm5.0.00.
+
+We might have multiple tags on master before making the next release
+tag. e.g., we could get up to clm5.0.003 and then that would be
+equivalent to release-clm5.0.01.
+
+Do we want some other way to distinguish between release and dev tags,
+to avoid confusion - since the numbers won't align?
+
+We'll plan to have releases tagged like release-clm5.0.01, and dev tags
+like clm5.0.dev001.
+
+Labeling tags on github: Plan is to label all tags on release branches
+as a release. We won't do anything for tags on master: leave them as
+just plain tags without release notes. (So we won't use pre-release for
+them moving forward.)
+
 
 # January 29, 2018 - Software Meeting
 
