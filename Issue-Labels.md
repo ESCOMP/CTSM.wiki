@@ -22,12 +22,14 @@ are labeled with `type: bug - impacts science`.
   incorrect results in some diagnostic fields, but doesn't have a
   significant scientific impact.)
 
-* `type: code cleanup/docs`: This won't change behavior in any way, but
-  will improve the internal code structure (i.e., refactoring). This
-  also includes additions or edits needed in in-code documentation
-  (comments in Fortran code, python code, xml files, etc.: any file
-  whose changes require testing, in contrast to `type: docs -
-  non-code`).
+* `type: code cleanup/docs`: Code changes whose primary purpose is to
+  improve the internal code structure (i.e., refactoring). These may
+  result in behavior changes (e.g., answer changes due to reordering
+  calculations), but these behavior changes are incidental rather than
+  the main purpose of the code changes. This also includes additions or
+  edits needed in in-code documentation (comments in Fortran code,
+  python code, xml files, etc.: any file whose changes require testing,
+  in contrast to `type: docs - non-code`).
 
 * `type: discussion`: This issue's resolution involves discussion within
   the github issue page
@@ -45,10 +47,11 @@ are labeled with `type: bug - impacts science`.
   to `type: enhance - software`, an issue with this label will require
   some science development.
 
-* `type: enhance - software`: Code additions/modifications that do not
-  require science development. Issues with this label generally involve
-  a potential change in behavior, in contrast to the behavior-preserving
-  `code cleanup/docs` label.
+* `type: enhance - software`: Code additions/modifications that involve
+  some change in behavior, but do not require science development. The
+  behavior changes are the primary purpose here, in contrast to `type:
+  code cleanup/docs`, where any behavior changes are incidental rather
+  than the main purpose.
 
 * `type: needs investigation`: A task that involves some
   investigation. For example, this could involve performance
