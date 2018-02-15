@@ -1,3 +1,10 @@
+# February 15, 2018
+
+## Agenda
+
+* [ ] wjs - Next steps for performance work?
+  https://github.com/ESCOMP/ctsm/projects/4
+
 # Next Software Meeting
 
 ## Agenda
