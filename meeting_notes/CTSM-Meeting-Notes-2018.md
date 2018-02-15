@@ -2,8 +2,33 @@
 
 ## Agenda
 
-* [ ] wjs - Next steps for performance work?
+* [x] wjs - Next steps for performance work?
   https://github.com/ESCOMP/ctsm/projects/4
+
+* [x] Follow-ups from LMWG
+
+* [x] Any developments on the Noah-MP side?
+
+## Mike's "fair performance comparison"
+
+In order to do a more fair comparison between Noah-MP and CTSM, Mike set
+up CTSM runs with just one PFT and one bare. Initial results were a 10x
+difference. By only allocating memory in CTSM where needed, we can get
+down to 4x. It looks like we have some more low-hanging fruits that
+could bring CTSM more in line with Noah-MP.
+
+## What should we do about memory allocation
+
+The easy first thing would be to make it so that we only allocate memory
+for the necessary PFTs in non-transient runs.
+
+## Developments on the Noah-MP side
+
+The National Water Model has two SEs tasked with modularizing
+it. They're looking at it top-down.
+
+Mike and Bill talked about what approach we could take that might make
+it easier to transition from Noah-MP to CTSM in the future.
 
 # Next Software Meeting
 
