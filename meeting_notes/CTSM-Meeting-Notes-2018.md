@@ -35,6 +35,7 @@ it easier to transition from Noah-MP to CTSM in the future.
 ## Agenda
 * [ ] EBK - CPLHIST cases. I added a test case, but it can only run on cheyenne. Do we want
   to be able to run it elsewhere?
+* [ ] EBK -- When moving over from svn do we rebase or merge?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
