@@ -1,3 +1,52 @@
+# Next software meeting
+* [ ] EBK - CPLHIST cases. I added a test case, but it can only run on cheyenne. Do we want
+  to be able to run it elsewhere?
+* [ ] EBK -- When moving over from svn do we rebase or merge?
+* [ ] EBK - Process for mosart and rtm tags? I just created two for
+  each. Did a PR, ran testing. Didn't ask for review since changes small
+  enough. I think we should in general ask for review. Also, my first few
+  tags have been lightweight tags, should I redo as annotated? Is it possible
+  to make annotated the default in git config?
+* [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will
+  meet with Colin Z. in a few weeks.
+* [ ] EBK - User's Guide. Working on some global changes. Some sections
+  can be removed now since the cime documentation is better. For the
+  root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
+  to illustrate paths, since there are two allowed directories now
+  (. and components/clm). So I'll have a section at the top talking
+  about the two locations for `$CLM_ROOT_DIR`. We still need the tools
+  and single-point chapters. And special cases (such as spinup) and
+  examples are important.  I think talking about the namelist xml files
+  is important as well. As a user the most important sections are the
+  quick-start, what's new since last version and the examples. For a new
+  user talking about creating cases is important, but I think this
+  section can be trimmed because the cime documentation is better. But,
+  it's still good to have specific CLM examples. I think I can remove
+  most or all of the troubleshooting section and point to cime's
+  chapter. Since CO2 is now a namelist item, it's example can be
+  removed. In terms of things that people do that need documentation to
+  point to, setting up single-point cases with tower data, and how to
+  spinup are the two most important that they need help with. And if we
+  don't document it, we have to email them what to do rather than just
+  point to a web-link.
+* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
+  the middle of simulations. What should we do about it? I do have a ticket in with
+  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
+  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
+  I haven't tried vanilla mpt2.15.
+
+# February 21, 2018 - Software meeting
+
+## Agenda
+* [x] bja - push converted branches to escomp/ctsm or personal repo? If
+  ctsm, are we deleting when pulled by devs?
+* [x] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline
+  for LILAC? - bja - discussed with DML and MV 'end of year'.
+  
+## Where should migrated branches go?
+
+Ben will put them in his fork, then have people move it to their own fork
+
 # February 15, 2018
 
 ## Agenda
@@ -29,47 +78,6 @@ it. They're looking at it top-down.
 
 Mike and Bill talked about what approach we could take that might make
 it easier to transition from Noah-MP to CTSM in the future.
-
-# Next Software Meeting
-
-## Agenda
-* [ ] EBK - CPLHIST cases. I added a test case, but it can only run on cheyenne. Do we want
-  to be able to run it elsewhere?
-* [ ] EBK -- When moving over from svn do we rebase or merge?
-* [ ] bja - push converted branches to escomp/ctsm or personal repo? If ctsm, are we deleting when pulled by devs?
-* [ ] EBK - Process for mosart and rtm tags? I just created two for
-  each. Did a PR, ran testing. Didn't ask for review since changes small
-  enough. I think we should in general ask for review. Also, my first few
-  tags have been lightweight tags, should I redo as annotated? Is it possible
-  to make annotated the default in git config?
-* [x] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline for LILAC? - bja - discussed with DML and MV 'end of year'.
-* [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will
-  meet with Colin Z. in a few weeks.
-* [ ] EBK - User's Guide. Working on some global changes. Some sections
-  can be removed now since the cime documentation is better. For the
-  root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
-  to illustrate paths, since there are two allowed directories now
-  (. and components/clm). So I'll have a section at the top talking
-  about the two locations for `$CLM_ROOT_DIR`. We still need the tools
-  and single-point chapters. And special cases (such as spinup) and
-  examples are important.  I think talking about the namelist xml files
-  is important as well. As a user the most important sections are the
-  quick-start, what's new since last version and the examples. For a new
-  user talking about creating cases is important, but I think this
-  section can be trimmed because the cime documentation is better. But,
-  it's still good to have specific CLM examples. I think I can remove
-  most or all of the troubleshooting section and point to cime's
-  chapter. Since CO2 is now a namelist item, it's example can be
-  removed. In terms of things that people do that need documentation to
-  point to, setting up single-point cases with tower data, and how to
-  spinup are the two most important that they need help with. And if we
-  don't document it, we have to email them what to do rather than just
-  point to a web-link.
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
-  the middle of simulations. What should we do about it? I do have a ticket in with
-  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
-  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
-  I haven't tried vanilla mpt2.15.
 
 # February 12, 2018 - Software Meeting
 
