@@ -36,12 +36,13 @@ it easier to transition from Noah-MP to CTSM in the future.
 * [ ] EBK - CPLHIST cases. I added a test case, but it can only run on cheyenne. Do we want
   to be able to run it elsewhere?
 * [ ] EBK -- When moving over from svn do we rebase or merge?
+* [ ] bja - push converted branches to escomp/ctsm or personal repo? If ctsm, are we deleting when pulled by devs?
 * [ ] EBK - Process for mosart and rtm tags? I just created two for
   each. Did a PR, ran testing. Didn't ask for review since changes small
   enough. I think we should in general ask for review. Also, my first few
   tags have been lightweight tags, should I redo as annotated? Is it possible
   to make annotated the default in git config?
-* [ ] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline for LILAC?
+* [x] DML - Inevitable question at LMWG about CLM-WRF.  Discuss timeline for LILAC? - bja - discussed with DML and MV 'end of year'.
 * [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will
   meet with Colin Z. in a few weeks.
 * [ ] EBK - User's Guide. Working on some global changes. Some sections
