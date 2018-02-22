@@ -1,4 +1,5 @@
 # Next software meeting
+* [ ] DML - user_mods CMIP6 behavior by default.
 * [ ] EBK - CPLHIST cases. I added a test case, but it can only run on cheyenne. Do we want
   to be able to run it elsewhere?
 * [ ] EBK -- When moving over from svn do we rebase or merge?
