@@ -11,4 +11,4 @@ Two particularly useful pages for getting started are:
   <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_
 
 * `To sign up for email regarding issues with development as well as getting notices of each CTSM tag
-  <http://mailman.cgd.ucar.edu/mailman/listinfo/clm-dev>
+  <http://mailman.cgd.ucar.edu/mailman/listinfo/clm-dev>`_
