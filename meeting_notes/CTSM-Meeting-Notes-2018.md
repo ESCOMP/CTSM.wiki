@@ -1,15 +1,7 @@
 # Next software meeting
+
+## Agenda
 * [ ] DML - user_mods CMIP6 behavior by default.
-* [ ] EBK - CPLHIST cases. I added a test case, but it can only run on cheyenne. Do we want
-  to be able to run it elsewhere?
-* [ ] EBK -- When moving over from svn do we rebase or merge?
-* [ ] EBK - Process for mosart and rtm tags? I just created two for
-  each. Did a PR, ran testing. Didn't ask for review since changes small
-  enough. I think we should in general ask for review. Also, my first few
-  tags have been lightweight tags, should I redo as annotated? Is it possible
-  to make annotated the default in git config?
-* [ ] EBK -- Surfdata for new conus and physgrid options for CAM? Will
-  meet with Colin Z. in a few weeks.
 * [ ] EBK - User's Guide. Working on some global changes. Some sections
   can be removed now since the cime documentation is better. For the
   root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
@@ -35,6 +27,86 @@
   cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
   says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
   I haven't tried vanilla mpt2.15.
+
+# February 28, 2018 - Software meeting
+
+## Agenda
+
+* [x] EBK - CPLHIST cases. I added a test case, but it can only run on cheyenne. Do we want
+  to be able to run it elsewhere?
+* [x] EBK -- When moving over from svn do we rebase or merge?
+* [x] EBK - Process for mosart and rtm tags? I just created two for
+  each. Did a PR, ran testing. Didn't ask for review since changes small
+  enough. I think we should in general ask for review. Also, my first few
+  tags have been lightweight tags, should I redo as annotated? Is it possible
+  to make annotated the default in git config?
+* [x] EBK -- Surfdata for new conus and physgrid options for CAM? Will
+  meet with Colin Z. in a few weeks.
+* [x] wjs - git tutorial?
+* [x] bja - Keith's documentation question for mosart
+
+## cplhist cases
+
+Currently, the path to the data is hard-coded in the test xmlchange
+command, so we can only run this test on cheyenne.
+
+Currently this is just a problem for testing. But Erik wonders if this
+is a problem for users.
+
+If we want to support this out-of-the-box, want to put it in inputdata,
+at which point we can use `$DIN_LOC_ROOT`. For now, we won't worry about
+this.
+
+## Migrating branches from svn
+
+Should we do a rebase or merge when bringing things over from svn and
+then bringing things up to date with latest master?
+
+Ben: If you're just bringing over the latest (r272), doesn't matter. If
+you're pulling over the whole history, do a merge.
+
+## Process for mosart and rtm
+
+Should we always get a PR review? Feeling is: get one if you feel it's
+warranted, but not required.
+
+Tagging: Use annotated tags moving forward, but don't go back and change
+previous tags
+
+## MOSART and RTM documentation
+
+Let's delete the MOSART and RTM repos in NCAR, and for MOSART just put
+in links pointing to the appropriate chapter in the CTSM documentation.
+
+For RTM, could point to the CLM45 tech note.
+
+## git tutorial
+
+Let's include some workflow and best practice-related things like:
+- Whether to do cleanup before submitting PR
+- Create branches rather than SourceMods
+
+We do need some basics (like how to create a branch).
+
+Would like this to be hands-on: actually create a branch, commit it
+back, etc.
+
+We might want to split this as:
+- Brian gives a hands-on general git tutorial (but targeted to
+  CTSM-specific workflows)
+- We give some CTSM-specific workflow things
+
+Remote participants? We should probably allow it, but we won't be able
+to provide support very easily.
+
+Probably reserve a 3-hour block, but maybe aim for 2-ish hours.
+
+Could also be helpful to include a bit on the testing workflow, too:
+e.g., create an SMS_D test and verify that it passes. Point is: this is
+really part of the process.
+- Creating a failing test could be nice, too.
+
+We can probably assume that people know basics of CESM, though.
 
 # February 21, 2018 - Software meeting
 
