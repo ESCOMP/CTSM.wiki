@@ -1,3 +1,45 @@
+# March 1, 2018
+
+Present: Martyn Clark, Mike Barlage, Sean Swenson, Bill Sacks
+
+## Mike's redone timing runs
+
+30-km CONUS
+
+72 proc (might try scaling back to 36, because Noah-MP might saturate
+beyond 36).
+
+What number should we focus on for total? Probably clm_run. This
+includes history output, which eventually we could probably reduce
+substantially - so we'll keep that in mind when looking at the results.
+
+Note that the control run has special landunits, whereas others do
+not. Sean suggests an intermediate run that uses all pfts but no special
+landunits.
+
+Just grass + bare compared with control: 55% reduction in time.
+
+Also memory reduction: further 60% reduction.
+
+Also going to 4 soil layers: further 22% reduction. About a 70%
+reduction in `hydro_without_drainage` and soiltemperature.
+
+Combining all these, relative to control: 86% reduction compared with
+control. So now we're maybe at about 2x Noah-MP cost - but Mike wants to
+redo the Noah-MP timings.
+
+Changing number of CanopyFlux iterations from 40 to 20 (consistent with
+Noah-MP), and also changing another number of iterations from 40 to 3
+(consistent with Noah-MP): little effect - though maybe would get more
+effect if you had trees rather than just grasses.
+
+With all of these combined, other than the iteration changes: big
+culprit is canflux (nearly half of the time), second most bgflux (bare
+ground). Together those two account for nearly 75% of the time.
+
+Note: To get more detailed timing information, probably need to change
+`TIMER_DETAIL` and maybe `TIMER_LEVEL` `env_run.xml` variables.
+
 # Next software meeting
 
 ## Agenda
