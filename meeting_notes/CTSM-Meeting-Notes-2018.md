@@ -44,6 +44,7 @@ Note: To get more detailed timing information, probably need to change
 
 ## Agenda
 * [ ] DML - user_mods CMIP6 behavior by default.
+* [ ] bja - discussion of Erik's email regarding remotes, naming, manage_externals, etc. 
 * [ ] EBK - User's Guide. Working on some global changes. Some sections
   can be removed now since the cime documentation is better. For the
   root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
