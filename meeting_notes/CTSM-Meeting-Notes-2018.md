@@ -70,6 +70,8 @@ Note: To get more detailed timing information, probably need to change
   cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
   says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
   I haven't tried vanilla mpt2.15.
+* [ ] wjs - Considering interpolating all out-of-the-box initial
+  conditions files
 
 # February 28, 2018 - Software meeting
 
