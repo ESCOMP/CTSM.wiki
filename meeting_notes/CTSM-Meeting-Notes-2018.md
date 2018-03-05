@@ -1,9 +1,9 @@
 # March 5, 2018 - Software Meeting
 
 ## Agenda
-* [ ] DML - user_mods CMIP6 behavior by default.
-* [ ] bja - discussion of Erik's email regarding remotes, naming, manage_externals, etc. 
-* [ ] EBK - User's Guide. Working on some global changes. Some sections
+* [x] DML - user_mods CMIP6 behavior by default.
+* [x] bja - discussion of Erik's email regarding remotes, naming, manage_externals, etc. 
+* [x] EBK - User's Guide. Working on some global changes. Some sections
   can be removed now since the cime documentation is better. For the
   root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
   to illustrate paths, since there are two allowed directories now
@@ -23,21 +23,68 @@
   spinup are the two most important that they need help with. And if we
   don't document it, we have to email them what to do rather than just
   point to a web-link.
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
+* [x] EBK -- cheyenne shepherd problem still killing jobs and even in
   the middle of simulations. What should we do about it? I do have a ticket in with
   cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
   says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
   I haven't tried vanilla mpt2.15.
-* [ ] wjs - Considering interpolating all out-of-the-box initial
+* [x] wjs - Considering interpolating all out-of-the-box initial
   conditions files. Won't do this if there are plans to redo all initial
   conditions soon anyway.
-* [ ] wjs - Should my performance changes come onto the clm5.0 release
+* [x] wjs - Should my performance changes come onto the clm5.0 release
   branch? Note that this will force everyone to interpolate their
   initial conditions. If so: Is the process right now to bring it to
   master, then at some point we'll bring things from the master branch
   to the release branch? (I forget: is the intention that the clm5.0
   release branch will be used for cesm2, or that we'll be at a new
   clm5.1 release branch by then?)
+* [x] wjs - cmip6 usermods discussion at cseg meeting
+
+## CMIP6 output
+
+From discussion at cseg meeting: We'll move ahead with usermods
+directories. Not clear whether we'll (1) define a few usermods that are
+used for all cmip6 runs, or (2) have user_nl auto-generated separately
+for every experiment. CSEG needs to work this out more.
+
+Dave: it seems like we may need different sets of output for different
+periods of runs - e.g., need high-freq output for the last few decades
+of the historical run.
+
+## Initial conditions associated with decreased memory use
+
+Probably go ahead and regenerate initial conditions files. Should be
+able to use the file name to determine the configuration to run to
+interpolate each file. (But see email from Keith.)
+
+What to do about FATES tests that use initial conditions? For now, maybe
+just set `run_zero_weight_urban` in the testmods directories? Actually:
+check with Ryan to see what's needed to regenerate initial conditions
+that could be used for testing.
+
+## Should decreased memory use be in clm5.0 or clm5.1?
+
+Some other things we have: bug fixes for energy balance, N bug fix, new
+N dep... need to determine which of those will come to the release
+branch.
+
+For now, I'll bring my change to master.
+
+## git documentation
+
+What should we recommend remotes be named? Bill and Ben both prefer
+naming remotes explicitly, like "escomp", "billsacks", etc. - rather
+than generic "origin", "upstream".
+
+Erik: part of the motivation here is consistency with the FATES
+workflow.
+
+Rosie: How should we include FATES workflow pieces? Bill suggests having
+a chapter 3 in
+https://github.com/ESCOMP/ctsm/wiki/Getting-started-with-CTSM-in-git
+that is "Working with FATES in CTSM". Erik points out that the same
+workflow applies to any external (MOSART, etc.), but FATES has the
+largest user community.
 
 # March 1, 2018
 
