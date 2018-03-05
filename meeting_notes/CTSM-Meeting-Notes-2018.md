@@ -1,3 +1,42 @@
+# March 5, 2018 - Software Meeting
+
+## Agenda
+* [ ] DML - user_mods CMIP6 behavior by default.
+* [ ] bja - discussion of Erik's email regarding remotes, naming, manage_externals, etc. 
+* [ ] EBK - User's Guide. Working on some global changes. Some sections
+  can be removed now since the cime documentation is better. For the
+  root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
+  to illustrate paths, since there are two allowed directories now
+  (. and components/clm). So I'll have a section at the top talking
+  about the two locations for `$CLM_ROOT_DIR`. We still need the tools
+  and single-point chapters. And special cases (such as spinup) and
+  examples are important.  I think talking about the namelist xml files
+  is important as well. As a user the most important sections are the
+  quick-start, what's new since last version and the examples. For a new
+  user talking about creating cases is important, but I think this
+  section can be trimmed because the cime documentation is better. But,
+  it's still good to have specific CLM examples. I think I can remove
+  most or all of the troubleshooting section and point to cime's
+  chapter. Since CO2 is now a namelist item, it's example can be
+  removed. In terms of things that people do that need documentation to
+  point to, setting up single-point cases with tower data, and how to
+  spinup are the two most important that they need help with. And if we
+  don't document it, we have to email them what to do rather than just
+  point to a web-link.
+* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
+  the middle of simulations. What should we do about it? I do have a ticket in with
+  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
+  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
+  I haven't tried vanilla mpt2.15.
+* [ ] wjs - Considering interpolating all out-of-the-box initial
+  conditions files. Won't do this if there are plans to redo all initial
+  conditions soon anyway.
+* [ ] wjs - Should my performance changes come onto the clm5.0 release
+  branch? Note that this will force everyone to interpolate their
+  initial conditions. (I forget: is the intention that the clm5.0
+  release branch will be used for cesm2, or that we'll be at a new
+  clm5.1 release branch by then?)
+
 # March 1, 2018
 
 Present: Martyn Clark, Mike Barlage, Sean Swenson, Bill Sacks
@@ -39,39 +78,6 @@ ground). Together those two account for nearly 75% of the time.
 
 Note: To get more detailed timing information, probably need to change
 `TIMER_DETAIL` and maybe `TIMER_LEVEL` `env_run.xml` variables.
-
-# Next software meeting
-
-## Agenda
-* [ ] DML - user_mods CMIP6 behavior by default.
-* [ ] bja - discussion of Erik's email regarding remotes, naming, manage_externals, etc. 
-* [ ] EBK - User's Guide. Working on some global changes. Some sections
-  can be removed now since the cime documentation is better. For the
-  root of the CLM directory plan to use an env variable `$CLM_ROOT_DIR`
-  to illustrate paths, since there are two allowed directories now
-  (. and components/clm). So I'll have a section at the top talking
-  about the two locations for `$CLM_ROOT_DIR`. We still need the tools
-  and single-point chapters. And special cases (such as spinup) and
-  examples are important.  I think talking about the namelist xml files
-  is important as well. As a user the most important sections are the
-  quick-start, what's new since last version and the examples. For a new
-  user talking about creating cases is important, but I think this
-  section can be trimmed because the cime documentation is better. But,
-  it's still good to have specific CLM examples. I think I can remove
-  most or all of the troubleshooting section and point to cime's
-  chapter. Since CO2 is now a namelist item, it's example can be
-  removed. In terms of things that people do that need documentation to
-  point to, setting up single-point cases with tower data, and how to
-  spinup are the two most important that they need help with. And if we
-  don't document it, we have to email them what to do rather than just
-  point to a web-link.
-* [ ] EBK -- cheyenne shepherd problem still killing jobs and even in
-  the middle of simulations. What should we do about it? I do have a ticket in with
-  cisl for the problem I've been seeing with the FATES spinup. Apparantly, Cecile
-  says using mpt2.15 (rather than mpt2.16) fixes it for her. CLM is using mpt2.15f right now,
-  I haven't tried vanilla mpt2.15.
-* [ ] wjs - Considering interpolating all out-of-the-box initial
-  conditions files
 
 # February 28, 2018 - Software meeting
 
