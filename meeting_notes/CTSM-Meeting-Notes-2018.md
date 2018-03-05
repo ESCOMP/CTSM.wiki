@@ -33,7 +33,9 @@
   conditions soon anyway.
 * [ ] wjs - Should my performance changes come onto the clm5.0 release
   branch? Note that this will force everyone to interpolate their
-  initial conditions. (I forget: is the intention that the clm5.0
+  initial conditions. If so: Is the process right now to bring it to
+  master, then at some point we'll bring things from the master branch
+  to the release branch? (I forget: is the intention that the clm5.0
   release branch will be used for cesm2, or that we'll be at a new
   clm5.1 release branch by then?)
 
