@@ -1,3 +1,9 @@
+# March 12, 2018 - Software Meeting
+
+## Agenda
+* [ ] wjs - Erik: status of testing / baseline generation for 003 tag?
+  If not complete, what should I do when the machine comes back up?
+
 # March 5, 2018 - Software Meeting
 
 ## Agenda
