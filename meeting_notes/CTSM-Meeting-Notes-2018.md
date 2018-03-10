@@ -3,13 +3,20 @@
 ## Agenda
 * [ ] wjs - Erik: status of testing / baseline generation for 003 tag?
   If not complete, what should I do when the machine comes back up?
-* [ ] wjs - Tutorial: We're tentatively structuring it as git basics -
-  not assuming much prior knowledge. If we want to cover testing, too,
-  that won't let us get much beyond git basics. Is this a problem, given
-  that many people may have already figured out the basics by then?
-  Alternatives would be to cut testing, or assume more background
-  knowledge so that we could skip or breeze through the basics, covering
-  some slightly more advanced git things.
+* [ ] wjs - Tutorial: 
+  - We're tentatively structuring it as git basics - not assuming much
+    prior knowledge. If we want to cover testing, too, that won't let us
+    get much beyond git basics. Is this a problem, given that many
+    people may have already figured out the basics by then?
+    Alternatives would be to cut testing, or assume more background
+    knowledge so that we could skip or breeze through the basics,
+    covering some slightly more advanced git things.
+  - Brief agenda for tutorial
+  - What we'll ask people to do ahead of time
+    - Have a github account
+    - Do basic git setup on their machine (username & email, at the very
+      least) - see recommended git setup document
+    
 
 # March 5, 2018 - Software Meeting
 
