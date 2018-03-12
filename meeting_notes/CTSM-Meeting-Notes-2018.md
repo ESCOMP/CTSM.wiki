@@ -1,7 +1,13 @@
 # March 12, 2018 - Software Meeting
 
 ## Agenda
-* [ ] ebk -- what do we need to do about cmip6? We had some discussion of this at the mornings CSEG meeting. Marians was going to explain something to us.
+* [ ] wjs - Inputdata currently requires authentication (so requires
+  registering for CESM release access). Are we okay with this, or would
+  we like to request that this be changed to allow anonymous read
+  access? (Mark confirmed he'd be okay with the latter if we want it.)
+* [ ] ebk -- what do we need to do about cmip6? We had some discussion
+  of this at the mornings CSEG meeting. Marians was going to explain
+  something to us.
 * [ ] wjs - Erik: status of testing / baseline generation for 003 tag?
   If not complete, what should I do when the machine comes back up?
 * [ ] wjs - Tutorial: 
