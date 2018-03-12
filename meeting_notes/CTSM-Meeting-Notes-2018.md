@@ -1,6 +1,7 @@
 # March 12, 2018 - Software Meeting
 
 ## Agenda
+* [ ] ebk -- what do we need to do about cmip6? We had some discussion of this at the mornings CSEG meeting. Marians was going to explain something to us.
 * [ ] wjs - Erik: status of testing / baseline generation for 003 tag?
   If not complete, what should I do when the machine comes back up?
 * [ ] wjs - Tutorial: 
@@ -16,6 +17,8 @@
     - Have a github account
     - Do basic git setup on their machine (username & email, at the very
       least) - see recommended git setup document
+* [ ] ebk -- Next weeks meeting? I'll be in Arizona, but probably could call in.
+
     
 
 # March 5, 2018 - Software Meeting
