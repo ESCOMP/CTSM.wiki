@@ -6,8 +6,8 @@
   we like to request that this be changed to allow anonymous read
   access? (Mark confirmed he'd be okay with the latter if we want it.)
 * [ ] ebk -- what do we need to do about cmip6? We had some discussion
-  of this at the mornings CSEG meeting. Marians was going to explain
-  something to us.
+  of this at the mornings CSEG meeting. Mariana was going to explain
+  something to us, or was that inputdata?
 * [ ] wjs - Erik: status of testing / baseline generation for 003 tag?
   If not complete, what should I do when the machine comes back up?
 * [ ] wjs - Tutorial: 
