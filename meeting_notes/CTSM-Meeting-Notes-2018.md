@@ -1,16 +1,16 @@
 # March 12, 2018 - Software Meeting
 
 ## Agenda
-* [ ] wjs - Inputdata currently requires authentication (so requires
+* [x] wjs - Inputdata currently requires authentication (so requires
   registering for CESM release access). Are we okay with this, or would
   we like to request that this be changed to allow anonymous read
   access? (Mark confirmed he'd be okay with the latter if we want it.)
-* [ ] ebk -- what do we need to do about cmip6? We had some discussion
-  of this at the mornings CSEG meeting. Marians was going to explain
+* [x] ebk -- what do we need to do about cmip6? We had some discussion
+  of this at the mornings CSEG meeting. Mariana was going to explain
   something to us.
-* [ ] wjs - Erik: status of testing / baseline generation for 003 tag?
+* [x] wjs - Erik: status of testing / baseline generation for 003 tag?
   If not complete, what should I do when the machine comes back up?
-* [ ] wjs - Tutorial: 
+* [x] wjs - Tutorial: 
   - We're tentatively structuring it as git basics - not assuming much
     prior knowledge. If we want to cover testing, too, that won't let us
     get much beyond git basics. Is this a problem, given that many
@@ -23,9 +23,73 @@
     - Have a github account
     - Do basic git setup on their machine (username & email, at the very
       least) - see recommended git setup document
-* [ ] ebk -- Next weeks meeting? I'll be in Arizona, but probably could call in.
+* [x] wjs - testing on my reduce-allocation branch is mostly good,
+  except I'm getting some failures due to running init_interp. An LII
+  test that I think should be passing is failing.
+* [x] ebk -- Next weeks meeting? I'll be in Arizona, but probably could
+  call in.
+* [x] potential bug in quadratic
 
-    
+## CMIP6
+
+Dave feels that we're going to want to keep most / all of the current
+default variable list.
+
+Sheri will send out what her script is producing for historical and
+preindustrial simulations - i.e., which output variables are needed, and
+the implications for data volume.
+
+Keith has put together a user_nl with what we think we need for all
+daily, hourly, etc.
+
+## Re-testing 003
+
+Bill will redo testing for 003 once cheyenne is back up (hobart testing
+is done). Expect tests to pass, baseline comparisons to fail relative to
+002.
+
+## Tutorial
+
+Dave: Don't dwell on the basics. But Erik thinks there's still a fair
+amount of confusion - especially around the distributed nature. Maybe
+going through some of this at a conceptual level (pictures?) would help.
+
+Going through an exercise that involves managing remotes would be
+helpful. Also, an example where two people need to collaborate on a
+branch. This is something a lot of people need and don't know how to do.
+- Include how to do this in github (including adding collaborators)
+
+Comparison / contrast with subversion could actually be useful
+
+Let's just let ourselves stretch to 3 hours.
+
+Also include recommended workflow for doing science with this - moving
+away from using SourceMods. Ben, Erik and Bill should meet with Brian to
+discuss this.
+
+Include conflicts - at least "don't panic" (and maybe how to get
+yourself out of this).
+
+Still try to keep some time on testing workflow - e.g., clm_short.
+
+## Inputdata
+
+Mariana feels we can make this totally open for read.
+
+It would help for CTSM to have inputdata totally open.
+
+Bill will clear this with Gokhan.
+
+## clm-dev email list
+
+Will make it so that only a few people can post, to avoid spam.
+
+Dave: it would be nice if emails to LMWG also went to clm-dev. Is there
+a way to set this up? We wonder if it's possible to add clm-dev as a
+member of the LMWG mailing list. Otherwise, may need to add this as a
+recipient whenever emails go out to LMWG.
+
+We should rename clm-dev to ctsm-dev.
 
 # March 5, 2018 - Software Meeting
 
