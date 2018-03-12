@@ -24,6 +24,7 @@
     - Do basic git setup on their machine (username & email, at the very
       least) - see recommended git setup document
 * [ ] ebk -- Next weeks meeting? I'll be in Arizona, but probably could call in.
+* [ ] ebk -- clm-dev email list. New world for spam, and openness. Still email clm tags to it?
 
     
 
