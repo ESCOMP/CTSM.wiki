@@ -28,6 +28,8 @@
   test that I think should be passing is failing.
 * [x] ebk -- Next weeks meeting? I'll be in Arizona, but probably could
   call in.
+* [x] ebk -- clm-dev email list. New world for spam, and openness. Still
+  email clm tags to it?
 * [x] potential bug in quadratic
 
 ## CMIP6
