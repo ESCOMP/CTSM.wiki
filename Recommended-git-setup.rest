@@ -51,6 +51,9 @@ You can set which editor to use for log messages, etc., with::
 
   git config --global core.editor [editor of your choice: emacs, vi, vim, etc]
 
+(See http://swcarpentry.github.io/git-novice/02-setup/ for specific settings to use for
+many common editor choices.)
+
 The following setting generates better patches than the default::
 
   git config --global diff.algorithm histogram
