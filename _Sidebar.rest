@@ -11,8 +11,6 @@
 
   * `Issue labels <https://github.com/ESCOMP/ctsm/wiki/Issue-Labels>`_
 
-  * `Parameterizations that can cause non-local interactions <https://github.com/ESCOMP/ctsm/wiki/Parameterizations-that-can-cause-nonlocal-interactions>`_
-
   * `System testing guide
     <https://github.com/ESCOMP/ctsm/wiki/System-Testing-Guide>`_
 
@@ -26,6 +24,8 @@
     <https://github.com/ESCOMP/ctsm/wiki/CTSM-Testing-and-PR-complex-workflows>`_
 
 * Notes
+
+  * `Parameterizations that can cause non-local interactions <https://github.com/ESCOMP/ctsm/wiki/Parameterizations-that-can-cause-nonlocal-interactions>`_
 
   * `Performance notes
     <https://github.com/ESCOMP/ctsm/wiki/Performance-Notes>`_
