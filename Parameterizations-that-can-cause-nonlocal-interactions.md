@@ -66,6 +66,15 @@ interactions between columns within a grid cell:
 
 - Hillslope hydrology (not yet available on master)
 
+- Urban columns that make up a given urban landunit interact non-linearly with each other 
+  through longwave and shortwave radiation reflection and absorption.  Consequently, 
+  the landunit-level variables are oftentimes not simple combinations of the column quantities.
+  Hence, there is a need for special scaling or special code (e.g., "if urban") to compute 
+  landunit-level fluxes and states from the column-level quantities (e.g., the urbanf and
+  urbans scaling in subgridAveMod.F90 needed to handle extensive and intensive
+  state and flux variables).  Fluxes from urban columns are also combined in the code itself to solve
+  for landunit-level urban canopy air temperature and humidity for example.
+
 - Others? The above may not be a complete list at this point.
 
 ## Interactions between patches within a grid cell
