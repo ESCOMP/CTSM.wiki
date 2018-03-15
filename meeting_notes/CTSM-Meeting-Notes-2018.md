@@ -1,3 +1,9 @@
+# March 15, 2018
+
+## Agenda
+* [ ] wjs - Brief update (stuck on some baseline failures)
+* [ ] wjs - Protocol for reviewing PRs
+
 # March 12, 2018 - Software Meeting
 
 ## Agenda
