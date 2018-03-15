@@ -16,7 +16,7 @@ Here are the steps for working with the ESCOMP/ctsm-docs documentation:
 * If you have access to the CGD systems, then you should use the CGD linux systems to do this work (sunshine.cgd.ucar.edu or thorodin.cgd.ucar.edu are known to work properly).  If you don't have access, then you will need python/sphinx installed on your machine (see below).  DO NOT USE yellowstone/cheyenne/geyser/caldera.
 
 * You can also get python/sphinx installed for your laptop. The document below tells you how, or you can get help from CGD ISG if you are at NCAR.
-https://github.com/ESMCI/cime/wiki/Getting-Started-with-Sphinx-and-reStructuredText
+https://github.com/ESMCI/cime/wiki/Working-with-Sphinx-and-reStructuredText
 
 * If you are using your local machine, make sure sphinx is installed. 
 See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
