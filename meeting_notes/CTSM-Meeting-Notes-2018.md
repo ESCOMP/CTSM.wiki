@@ -1,8 +1,79 @@
+# March 22, 2018
+* [ ] wjs - Protocol for reviewing PRs
+
 # March 15, 2018
 
 ## Agenda
-* [ ] wjs - Brief update (stuck on some baseline failures)
-* [ ] wjs - Protocol for reviewing PRs
+* [x] wjs - Brief update (stuck on some baseline failures)
+
+## Sean's timing studies
+
+### Canopy iterations
+
+Sean changed the number of canopy iterations from 40 to 2. This gave
+close to a factor of 2 difference in the timing of canflux /
+can_iter. Note that most of the time spent there is in photosynthesis.
+
+There was some unexplained variability here. These runs were on
+hobart. One hypothesis is that the runs executed on different nodes
+which might have different hardware. Or there could be day-to-day
+variability. Or Martyn suggests that a science change in one place could
+make other code take longer. One idea to deal with this is to run a few
+ensemble members for each experiment. Another idea is to ensure that the
+two runs use the same hobart nodes.
+
+It might be worth trying the timing without PHS.
+
+Sean is doing some work on heat capacity that should help with this.
+
+It could be worth looking at maps of how many iterations it takes in
+various places, at various times of day.
+
+### Nested calls in setting up matrices
+
+He also tried undoing the deeply nested calls in setting up some
+matrices for SoilTemperature(?). This improved the timing of that
+particular part of the code by about 1/3.
+
+Maybe we can revert this back to something intermediate between what was
+there before and the current code - to maintain some modularity, but not
+the over-modularity of the current code.
+
+### Loops over all soil layers
+
+A lot of the pieces of code that loop over all soil layers have
+similarly large costs. This might be worth investigating further to
+determine if we can identify some common things that can be done to
+improve performance of these loops over soil layers.
+
+## Integrating a network-based routing model
+
+One big decision for bringing this into CESM: Do we want to (1) improve
+the modularization of the current MOSART code so that we can pull the
+new routing model into this code base as an alternative (reusing
+existing code for decomposition and other infrastructure), or (2) bring
+in the new model separately - which may involve copying some of the
+infrastructure code from MOSART/RTM (which currently have a lot of
+copied code between the two of them).
+
+At a high-level, three steps for integration with CESM:
+
+1. Get ESMF tools working with the polygon-based schemes (Joe Hamman is
+   working on this)
+   
+2. Better understand similarities and differences between MOSART/RTM and
+   the network-based models
+   
+3. Determine what can/should be done by the MOSART code, and what should
+   be done by the new code. May involve some refactoring of the MOSART
+   code to allow slotting in an alternative model.
+   
+In parallel, there will be work to generalize the current US-applicable
+models to global.
+
+Once those are done, we can work on the lake / reservoir piece, and how
+the coupling happens between the river model and the rest of the system
+in that respect.
 
 # March 12, 2018 - Software Meeting
 
