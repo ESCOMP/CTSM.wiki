@@ -1,4 +1,6 @@
 # March 22, 2018
+* [ ] wjs - More debriefing of LIS discussion (Mariana wants to be
+  present for this)
 * [ ] wjs - Protocol for reviewing PRs
 
 # March 15, 2018
