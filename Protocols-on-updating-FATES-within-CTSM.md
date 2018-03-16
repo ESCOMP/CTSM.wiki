@@ -1,0 +1,1 @@
+The FATES code is an external to CTSM and an optional configuration. 
