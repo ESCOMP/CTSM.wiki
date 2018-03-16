@@ -23,6 +23,9 @@
   * `Testing and PR complex workflows
     <https://github.com/ESCOMP/ctsm/wiki/CTSM-Testing-and-PR-complex-workflows>`_
 
+  * `Protocols for updating FATES
+    <https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM>`_
+
 * Notes
 
   * `Parameterizations that can cause non-local interactions <https://github.com/ESCOMP/ctsm/wiki/Parameterizations-that-can-cause-nonlocal-interactions>`_
