@@ -1,14 +1,36 @@
 # March 22, 2018
-* [ ] Bill - More debriefing of LIS discussion (Mariana wants to be
+
+## Agenda
+* [x] Bill - More debriefing of LIS discussion (Mariana wants to be
   present for this)
   - Mariana's questions:
-    - What exactly is LIS?
-    - Would getting CTSM working in WRF address LIS's requirements for
-      atmosphere-CTSM coupling?
+      - What exactly is LIS?
+      - Would getting CTSM working in WRF address LIS's requirements for
+        atmosphere-CTSM coupling?
+      - NOTE: We did *not* address Mariana's questions at today's meeting
       
-* [ ] Martyn - Reporting requirements
+* [x] Martyn - Reporting requirements
   
-* [ ] Bill - Protocol for reviewing PRs
+* [x] Bill - Protocol for reviewing PRs
+
+## Protocol for reviewing PRs
+
+Can add one or more reviewers to the PR. 
+
+If you are a reviewer, you can:
+- Add a review. In the end, you should either "approve" or "request
+  changes" on the PR. Then you can see if a PR is fully approved by
+  ensuring that there's a green check by all reviewers' names.
+- Remove yourself as a reviewer, if you're happy to defer to the other
+  reviewers.
+
+## Review board?
+
+Mike asks if there is a review board that vets things that come in. Dave
+answers that CLM hasn't had something formal, though we've done this
+informally. Authors need to be invested enough to stick with us through
+the process of getting their developments working globally, meet our
+software standards, and as we get all tests passing.
 
 # March 15, 2018
 
