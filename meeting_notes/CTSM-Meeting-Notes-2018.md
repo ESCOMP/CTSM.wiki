@@ -1,7 +1,14 @@
 # March 22, 2018
-* [ ] wjs - More debriefing of LIS discussion (Mariana wants to be
+* [ ] Bill - More debriefing of LIS discussion (Mariana wants to be
   present for this)
-* [ ] wjs - Protocol for reviewing PRs
+  - Mariana's questions:
+    - What exactly is LIS?
+    - Would getting CTSM working in WRF address LIS's requirements for
+      atmosphere-CTSM coupling?
+      
+* [ ] Martyn - Reporting requirements
+  
+* [ ] Bill - Protocol for reviewing PRs
 
 # March 15, 2018
 
