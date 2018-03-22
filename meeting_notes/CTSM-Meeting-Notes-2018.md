@@ -1,4 +1,71 @@
-# March 22, 2018
+# March 22, 2018 - Large meeting
+
+## CTSM review
+
+Martyn gave an overview presentation. The following are notes from the
+discussion:
+
+One big challenge moving forward will be governance - how to pull
+together multiple communities.
+
+Ned raises the point that it would be good to have a more robust,
+easier-to-use system for 1-d simulations.
+
+Tim Hoar: Will you be able to do ensemble data assimilation via LILAC?
+e.g., in CESM you can use the multi-instance capabilities; will there be
+something similar via LILAC? We need to look at this - e.g., look at how
+this is done for WRF-Hydro, and make sure CTSM-LILAC will fit into this?
+
+Will LILAC be usable for more simple-to-use data atmosphere-forced (land
+only) runs? Current plan is to continue to use cime/CESM for this, with
+the data atmosphere-LILAC piece just being used for software testing. In
+principle, we could use LILAC for this, but the plan is to add more
+capabilities / simplicity to the cime/CESM infrastructure for this
+purpose.
+
+Isotopes is a near-term application area where the software redesign for
+CTSM will be a big benefit.
+
+Besides model structure, another reason why CLM hasn't been used in many
+application areas in the past has been efficiency. This has driven one
+of the key focus areas of the recent CTSM work, which Mike will talk
+about.
+
+## Model construction / code management
+
+Some notes from discussion:
+
+How do you select different options? There will be some high-level
+selection of (e.g.) CLM5 physics, or a certain Noah-MP package. But then
+you can mix and match - e.g., mainly use CLM5 physics, but
+parameterization X from Noah-MP.
+
+Request for some API documentation of different parameterizations. e.g.,
+things along the line of what's required of a parameterization - does it
+need to compute derivatives, for example?
+- There is some documentation along these lines within the code, but
+  there is more that can be done here.
+
+What are the near-term steps?
+- A high priority is bringing in the Noah-MP parameterizations. Along
+  those lines, SoilHydrology has been the top priority.
+- Isotope development is driving some other priorities; first piece
+  there will be CanopyHydrology.
+
+Request for more visibility of the planned course. In part, these
+monthly meetings will address this.
+
+There are some areas in which we've departed from the original plan:
+- Migration to git/GitHub: this took a large amount of time, but has
+  been hugely beneficial
+- Work on performance, to make sure CTSM won't be substantially slower
+  than Noah-MP
+
+## Model efficiency
+
+(Deferred to the next meeting.)
+
+# March 22, 2018 - weekly meeting
 
 ## Agenda
 * [x] Bill - More debriefing of LIS discussion (Mariana wants to be
