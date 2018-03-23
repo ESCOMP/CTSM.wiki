@@ -1,7 +1,13 @@
 # March 23, 2018 - Software meeting
 
+Agenda:
 [ ] EBK -- FATES process
+
 [ ] EBK -- Status of cheyenne and our tags?
+
+[ ] EBK -- Anything from yesterdays meeting to discuss here?
+
+[ ] EBK -- Was able to add ucar addresses to ctsm-dev, I have trouble with non-ucar addresses. Contacted CISL, they can add, suggested I use a different browser and/or the direct add option.
 
 # March 22, 2018 - Large meeting
 
