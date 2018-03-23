@@ -4,6 +4,13 @@ The FATES code is an external to CTSM and an optional configuration. The version
 
 ## FATES user -- updating FATES for your own use
 
+When a FATES user wants to point to a different version of FATES than CTSM is pointing to. The following steps are taken:
+
+1. $EDITOR Externals_CLM.cfg
+2. Change repo_url to your fork or to the NGEET fork and/or change the tag pointed to for FATES 
+(or replace tag = <tagname> with branch = <branchname>).
+3. manage_externals/checkout_externals
+
 ## CTSM Developer -- updating to a newer FATES version (without an API change)
 
 ## CTSM/FATES Developer -- updating to a newer FATES version WITH an API change
