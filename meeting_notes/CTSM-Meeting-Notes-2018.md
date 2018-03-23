@@ -1,3 +1,8 @@
+# March 23, 2018 - Software meeting
+
+[ ] EBK -- FATES process
+[ ] EBK -- Status of cheyenne and our tags?
+
 # March 22, 2018 - Large meeting
 
 ## CTSM review
