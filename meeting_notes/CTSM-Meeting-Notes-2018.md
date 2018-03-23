@@ -1,10 +1,79 @@
 # March 23, 2018 - Software meeting
 
-Agenda:
-* [ ] EBK -- FATES process
-* [ ] EBK -- Status of cheyenne and our tags?
-* [ ] EBK -- Anything from yesterdays meeting to discuss here?
-* [ ] EBK -- Was able to add ucar addresses to ctsm-dev, I have trouble with non-ucar addresses. Contacted CISL, they can add, suggested I use a different browser and/or the direct add option.
+## Agenda
+* [x] EBK -- FATES process
+* [x] EBK -- Status of cheyenne and our tags?
+* [x] EBK -- Anything from yesterdays meeting to discuss here?
+* [x] EBK -- Was able to add ucar addresses to ctsm-dev, I have trouble
+  with non-ucar addresses. Contacted CISL, they can add, suggested I use
+  a different browser and/or the direct add option.
+* [x] Bill - status
+* [x] ben - how to incorporate ctsm into cam
+* [x] Bill - manage_externals
+
+## How to incorporate CTSM into CAM
+
+For people who want to do coupled runs, which do we recommend?
+
+1. Adding CAM and CICE to the externals file in a CTSM checkout
+
+    - Advantage: easier for development
+    
+    - Disadvantage: may run into external dependency problems
+      (difficulty finding a working set)
+      
+    - Disadvantage: need to get your paths just right
+    
+2. Start with a CESM or CAM checkout, replacing clm/ctsm with your branch
+
+We lean towards (2) - probably easier on balance
+
+## manage_externals
+
+Ben has some patches. Up to components to pull them in when you want
+them.
+
+Erik points out that we can pull this into CTSM master at any point via
+a PR. Ben will issue a PR once 1.0.2 is ready.
+
+## FATES process
+
+Tentative plan: Have a long-lived branch called fates-next-api. Changes
+to the api can go into there, and that branch would periodically be
+merged into master.
+
+Point of having a long-lived branch is because there are multiple
+developers and having a stably-named branch can help people know where
+to look.
+
+Ben points out that there would be some advantages to their having this
+in their own fork, so they'd have more control (over who has write
+access, etc.). But he's okay with the tentative plan if others want to
+go that way.
+
+Bill doesn't want a proliferation of long-lived branches in the main
+repo, but is okay with the tentative plan since FATES is a large enough
+project.
+
+## Robustness of setting up single-point cases
+
+Rosie raised the question of how we can ensure that setting up
+single-point simulations remains working and robust.
+
+We have PTCLM, but some problems with it are:
+- Feels overly complex
+- Periodically breaks
+
+Many people have their own scripts to do this. We want to get some
+people together to determine the use cases and requirements, and then
+evaluate how to proceed. Some possibilities are:
+- Improve PTCLM and make sure it really keeps working moving forward
+- Ditch PTCLM. Start with our favorite of someone else's scripts and
+  make sure that's tested and maintained moving forward.
+  
+Yesterday, Ned raised a somewhat related point: desire for more robust
+SCAM capabilities. e.g., can't do restarts... probably not a big
+fundamental problem, but need to prioritize getting it working.
 
 # March 22, 2018 - Large meeting
 
@@ -17,7 +86,7 @@ One big challenge moving forward will be governance - how to pull
 together multiple communities.
 
 Ned raises the point that it would be good to have a more robust,
-easier-to-use system for 1-d simulations.
+easier-to-use system for 1-d land-atmosphere simulations.
 
 Tim Hoar: Will you be able to do ensemble data assimilation via LILAC?
 e.g., in CESM you can use the multi-instance capabilities; will there be
