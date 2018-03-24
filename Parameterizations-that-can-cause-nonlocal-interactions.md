@@ -53,10 +53,13 @@ each other. However, the following parameterizations can lead to
 interactions between columns within a grid cell:
 
 - Downscaling of incoming longwave radiation in glacier-covered regions,
-  if `glcmec_downscale_longwave` is `.true.` (which is the
-  default): This downscaling is done in a way to conserve energy across
-  the grid cell, which means that the downscaling in one column can
-  affect other columns after the final normalization is performed.
+  if `glcmec_downscale_longwave` is `.true.` (which is the default):
+  This downscaling is done in a way to conserve energy across the grid
+  cell, which means that the downscaling in one column (which depends on
+  the column's topographic height) can affect other columns after the
+  final normalization is performed. Furthermore, the normalization of
+  longwave radiation can mean that answers are sensitive to
+  roundoff-level changes in column weights on the gridcell.
 
 - Dynamic column areas, via transient crops or dynamic glaciers: Some
   state variables in growing columns depend on the state in shrinking
