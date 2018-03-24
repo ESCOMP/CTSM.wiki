@@ -1,3 +1,10 @@
+# April 2, 2018 - Software meeting
+
+## Agenda
+* [ ] Bill - okay to bring my init_interp fixes to master now, given
+  that they'll change answers (slightly) in cases that use
+  `init_interp`?
+
 # March 23, 2018 - Software meeting
 
 ## Agenda
