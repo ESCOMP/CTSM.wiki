@@ -1,7 +1,7 @@
 * [Introduction](#introduction)
 * [FATES User](#fates-user)
 * [CTSM Developer -- FATES update](#ctsm-developer)
-* [FATES Developer -- FATES update from NCAR/fates-release](#fates-develoepr)
+* [FATES Developer -- FATES update from NCAR/fates-release](#fates-developer)
 * [CTSM/FATES Developer -- API update](#ctsmfates-developer)
 
 # Introduction:
