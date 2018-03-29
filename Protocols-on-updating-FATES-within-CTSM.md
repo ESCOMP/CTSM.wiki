@@ -1,3 +1,9 @@
+* [Introduction](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM#introduction)
+* [FATES User](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
+* [CTSM Developer -- FATES update](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
+* [CESM/FATES Developer -- API update](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
+* ]FATES Developer -- FATES update from NCAR/fates-release](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
+
 # Introduction:
 
 The FATES code is an external to CTSM and an optional configuration. The version of FATES that CTSM points to is a version under the NCAR/fates-release repository. Only major tags are brought to this repository from the main NGEET/fates repository. The version of FATES brought into CTSM will also undergo normal CTSM testing and as such may contain small bug fixes as needed to the FATES NGEET versions. Those bug fixes and changes will then make their way to the NGEET fates repository. FATES users and developers however, may have need to update the default version of FATES pointed to in CTSM tags and will need to update their FATES external pointed to in CTSM to a tag or branch in the NGEET FATES fork, as well as their own fork of FATES. Some of the core CTSM developers are also responsible to update the version of FATES pointed to by default CTSM as well as do the needed testing with the new version of FATES for CTSM. Core FATES developers then will also take any changes that go into NCAR/fates-release and bring it into the FATES NGEET repository. So this guide is divided into those three functions. Updating the FATES version for one's own use, update FATES for CTSM tags, and bringing FATES changes in NCAR/fates-release to the NGEET/fates repository.
