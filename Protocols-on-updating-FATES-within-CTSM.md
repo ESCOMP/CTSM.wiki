@@ -67,7 +67,7 @@ When new FATES tags have gone into NGEET and we want to bring those changes into
 
 ## Updating to a newer FATES version (with an API change)
 
-The same steps as above are followed, but the Pull Request is created from the fates_next_api branch according to the steps under the last section below [on updating a newer FATES version WITH an API change] (#ctsmfates-developer).
+The same steps as above are followed, but the Pull Request is created from the fates_next_api branch according to the steps under the last section below [on updating a newer FATES version WITH an API change](#ctsmfates-developer).
 
 # FATES Developer
 
