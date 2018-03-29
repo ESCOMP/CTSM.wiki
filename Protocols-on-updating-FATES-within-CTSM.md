@@ -1,8 +1,8 @@
 * [Introduction](#introduction)
 * [FATES User](#fates-user)
 * [CTSM Developer -- FATES update](#ctsm-developer)
-* [FATES Developer -- FATES update from NCAR/fates-release](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
-* [CTSM/FATES Developer -- API update](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
+* [FATES Developer -- FATES update from NCAR/fates-release](#fates-develoepr)
+* [CTSM/FATES Developer -- API update](#ctsmfates-developer)
 
 # Introduction:
 
@@ -12,44 +12,50 @@ The FATES code is an external to CTSM and an optional configuration. The version
 
 What we will show here are steps that keep the FATES version that manage_externals is pointing to in sync with what is in your fates clone under "src/fates". You don't HAVE to do this, but it makes it easier when it's time to actually run manage_externals. Note, that typically you don't really need to run manage_externals, except the first time you create a clone, and if you are updating to a newer CTSM tag that contains externals updates. If you aren't updating tags or externals, for a given clone, you don't really need to keep manage_externals up to date, with what you are doing in your FATES clone.
 
-## FATES user -- updating FATES for your own use
+# FATES user 
+
+## Updating FATES for your own use
 
 When a FATES user wants to point to a different version of FATES than CTSM is pointing to. The following steps are taken. The first list are the steps you do to update your CTSM clone to point to a different NGEET FATES version.
 
-1. $EDITOR Externals_CLM.cfg
-2. Change repo_url to the NGEET fork (repo_url = \https://github.com/NGEET/fates)
-3. Change the tag pointed to for FATES (or replace tag = <tagname> with branch = <branchname>).
-4. manage_externals/checkout_externals (will add a remote for fates called NGEET_fates)
-5. cd src/fates
-6. git remote rename origin NCAR_fates    # Rename origin
-7. git remote add $GITUSER \https://github.com/$GITUSER/fates.git  # Add a remote for your fork
+1. `$EDITOR Externals_CLM.cfg`
+2. `Change repo_url to the NGEET fork (repo_url = https://github.com/NGEET/fates)`
+3. `Change the tag pointed to for FATES (or replace tag = <tagname> with branch = <branchname>).`
+4. `manage_externals/checkout_externals (will add a remote for fates called NGEET_fates)`
+5. `cd src/fates`
+6. `git remote rename origin NCAR_fates    # Rename origin`
+7. `git remote add $GITUSER https://github.com/$GITUSER/fates.git  # Add a remote for your fork`
+
+## Creating a branch on your fork
 
 These next steps are what you do to create a new FATES branch from your fork, to checkin changes that you are working on. It does assume you did all of the previous steps. This includes the step of creating a new branch, if you already have a branch on your fork, you can skip that step. To create a branch to work on...
 
-1. cd src/fates
-2. Create branch from NGEET_fates branch or tag:
-i.e. git checkout -b <newbranch> NGEET_fates/master
-3. Send the new branch to your fork
-i.e. git push -u $GITUSER <newbranch>  # Note, assumes step 7 above
-4. cd ../..
-5. $EDITOR Externals_CLM.cfg
-6. Change repo_url to your fork (repo_url = https://github.com/$GITUSER/fates)
-7. Remove tag/branch and add branch keyword for the new branch you made (branch = <newbranch>)
-8. ./manage_externals/checkout_externals   # Fates will now point to your branch as a DETACHED HEAD
-9. $EDITOR Externals_CLM.cfg
-10. Now change the repo_url to be your local clone (repo_url = .)
-11. ./manage_externals/checkout_externals
-12. cd src/fates
-13. git checkout <newbranch>   # Do a git checkout of the branch, so you can checkin and no longer in DETACHED HEAD state
+1. `cd src/fates`
+2. `Create branch from NGEET_fates branch or tag:
+i.e. git checkout -b <newbranch> NGEET_fates/master`
+3. `Send the new branch to your fork
+i.e. git push -u $GITUSER <newbranch>  # Note, assumes step 7 above`
+4. `cd ../..`
+5. `$EDITOR Externals_CLM.cfg`
+6. `Change repo_url to your fork (repo_url = https://github.com/$GITUSER/fates)`
+7. `Remove tag/branch and add branch keyword for the new branch you made (branch = <newbranch>)`
+8. `./manage_externals/checkout_externals   # Fates will now point to your branch as a DETACHED HEAD`
+9. `$EDITOR Externals_CLM.cfg`
+10. `Now change the repo_url to be your local clone (repo_url = .)`
+11. `./manage_externals/checkout_externals`
+12. `cd src/fates`
+13. `git checkout <newbranch>   # Do a git checkout of the branch, so you can checkin and no longer in DETACHED HEAD state`
 
 Then make changes and commit to your clone as normal.
 
 To push commits on your clone to your fork.
 
-1. cd src/fates
-2. git push -u $GITUSER <newbranch>
+1. `cd src/fates`
+2. `git push -u $GITUSER <newbranch>`
 
-## CTSM Developer -- updating to a newer FATES version (without an API change)
+# CTSM Developer 
+
+## Updating to a newer FATES version (without an API change)
 
 When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen.
 
@@ -59,11 +65,19 @@ When new FATES tags have gone into NGEET and we want to bring those changes into
 4. The changes are presented as Pull Request to CTSM, and approved by a CTSM developer who updates the CTSM ChangeLog and creates a CTSM tag for the update.
 5. If there are changes in the NCAR fates-release fork, those changes should be integrated into NGEET/fates as below. 
 
-## FATES Developer -- bringing changes from NCAR/fates-release to NGEET/fates
+## Updating to a newer FATES version (with an API change)
+
+The same steps as above are followed, but the Pull Request is created from the fates_next_api branch according to the steps under the last section below [on updating a newer FATES version WITH an API change] (#ctsmfates-developer).
+
+# FATES Developer
+
+## Bringing changes from NCAR/fates-release to NGEET/fates
 
 A FATES developer creates a Pull Request for any changes that went into the NCAR fates-release fork, into the NGEET fates fork. Those changes then get integrated into the NGEET master as normal for NGEET/fates. If there aren't any such changes they won't have to be brought into NGEET.
 
-## CTSM/FATES Developer -- updating to a newer FATES version WITH an API change
+# CTSM/FATES Developer
+
+## Updating to a newer FATES version WITH an API change
 
 In order to faster synchronize FATES API development we have a permanent branch in CTSM called fates_next_api that allows a development path forward for a change in FATES that also requires a change in CTSM. Eventually and periodically this branch will come to the trunk of CTSM by the normal process outlined above. But, in order for FATES development to happen faster, we have this fates branch on ESCOMP/CTSM for both FATES developers and users.
 
