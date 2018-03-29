@@ -1,8 +1,8 @@
-* [Introduction](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM#introduction)
-* [FATES User](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
-* [CTSM Developer -- FATES update](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
+* [Introduction](M#introduction)
+* [FATES User](#fates-user)
+* [CTSM Developer -- FATES update](#ctsm-developer)
 * [CESM/FATES Developer -- API update](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
-* ]FATES Developer -- FATES update from NCAR/fates-release](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
+* [FATES Developer -- FATES update from NCAR/fates-release](https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM)
 
 # Introduction:
 
@@ -57,10 +57,12 @@ When new FATES tags have gone into NGEET and we want to bring those changes into
 2. The PR is approved by the FATES/CTSM gatekeeper. And a new tag is created in the NCAR fates-release fork, 
 3. A CTSM developer runs the standard testing for the FATES update on cheyenne and hobart using both the "aux_clm" and "fates" test lists. Any changes needed for testing go into a new tag in the NCAR fates-release fork.
 4. The changes are presented as Pull Request to CTSM, and approved by a CTSM developer who updates the CTSM ChangeLog and creates a CTSM tag for the update.
-4. A FATES developer creates a Pull Request for any changes that went into the NCAR fates-release fork, into the NGEET fates fork. Those changes then get integrated into the NGEET master as normal for NGEET/fates. If there are no such changes this step can be skipped.
+5. If there are changes in the NCAR fates-release fork, those changes should be integrated into NGEET/fates as below. 
 
 ## CTSM/FATES Developer -- updating to a newer FATES version WITH an API change
 
 ## FATES Developer -- bringing changes from NCAR/fates-release to NGEET/fates
+
+A FATES developer creates a Pull Request for any changes that went into the NCAR fates-release fork, into the NGEET fates fork. Those changes then get integrated into the NGEET master as normal for NGEET/fates. If there are no such changes this step can be skipped.
 
 
