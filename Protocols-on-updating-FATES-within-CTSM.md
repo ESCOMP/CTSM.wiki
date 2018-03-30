@@ -21,7 +21,7 @@ When a FATES user wants to point to a different version of FATES than CTSM is po
 1. `$EDITOR Externals_CLM.cfg`
 2. `Change repo_url to the NGEET fork (repo_url = https://github.com/NGEET/fates)`
 3. `Change the tag pointed to for FATES (or replace tag = <tagname> with branch = <branchname>).`
-4. `manage_externals/checkout_externals (will add a remote for fates called NGEET_fates)`
+4. `./manage_externals/checkout_externals (will add a remote for fates called NGEET_fates)`
 5. `cd src/fates`
 6. `git remote rename origin NCAR_fates    # Rename origin`
 7. `git remote add $GITUSER https://github.com/$GITUSER/fates.git  # Add a remote for your fork`
