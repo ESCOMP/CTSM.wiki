@@ -4,6 +4,10 @@
 * [ ] Bill - okay to bring my init_interp fixes to master now, given
   that they'll change answers (slightly) in cases that use
   `init_interp`?
+* [ ] Bill - Plans for https://github.com/ESCOMP/ctsm/pull/331
+  - Need new landuse_timeseries files
+  - Need CLM code
+  - Should I do this? At what priority?
 
 # March 23, 2018 - Software meeting
 
