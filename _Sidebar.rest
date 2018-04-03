@@ -9,6 +9,9 @@
   * `Coding guidelines
     <https://github.com/ESCOMP/ctsm/wiki/CTSM-coding-guidelines>`_
 
+  * `List of common problems to watch out for when developing / reviewing code
+    <https://github.com/ESCOMP/ctsm/wiki/List-of-common-problems>`_
+
   * `Issue labels <https://github.com/ESCOMP/ctsm/wiki/Issue-Labels>`_
 
   * `System testing guide
