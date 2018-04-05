@@ -3,6 +3,7 @@
 * [ ] EBK -- Talk about FATES workflow...
 * [ ] EBK -- I just got a status update on svn tags...
 * [ ] EBK -- I did the manage externals update for CTSM master, Ben any other tricks we need to know about manage_externals?
+* [ ] EBK -- the testing for dev004 is done, a few things to finish up with it.
 
 # April 2, 2018 - Software meeting
 
