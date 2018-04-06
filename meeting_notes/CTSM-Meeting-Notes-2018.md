@@ -1,21 +1,29 @@
 # April 5th, 2018 -- CLM Software meeting
 
-* [ ] EBK -- Talk about FATES workflow...
-* [ ] EBK -- I just got a status update on svn tags...
-* [ ] EBK -- I did the manage externals update for CTSM master, Ben any other tricks we need to know about manage_externals?
-* [ ] EBK -- the testing for dev004 is done, a few things to finish up with it.
-* [ ] EBK -- Dave Hart and the new storage paradigm. Plan for talking with CLM folks, CESM, CGD?
-
-# April 2, 2018 - Software meeting
-
 ## Agenda
-* [ ] Bill - okay to bring my init_interp fixes to master now, given
+
+* [x] EBK -- Talk about FATES workflow...
+* [x] EBK -- Dave Hart and the new storage paradigm. Plan for talking with CLM folks, CESM, CGD?
+* [x] EBK -- I just got a status update on svn tags...
+* [x] EBK -- I did the manage externals update for CTSM master, Ben any other tricks we need to know about manage_externals?
+* [x] EBK -- the testing for dev004 is done, a few things to finish up with it.
+* [x] Bill - okay to bring my init_interp fixes to master now, given
   that they'll change answers (slightly) in cases that use
   `init_interp`?
-* [ ] Bill - Plans for https://github.com/ESCOMP/ctsm/pull/331
+* [x] Bill - Plans for https://github.com/ESCOMP/ctsm/pull/331
   - Need new landuse_timeseries files
   - Need CLM code
   - Should I do this? At what priority?
+
+## Updating version of manage_externals
+
+Key point: Pull in a branch with the actual commit itself that you
+want - do NOT pull in the annotated tag.
+
+## PR 331 (Peter's)
+
+Erik will take the lead on this. Bill will do the necessary updates to
+CTSM in a follow-on tag.
 
 # March 23, 2018 - Software meeting
 
