@@ -1,3 +1,12 @@
+# April 16, 2018 -- Software meeting
+
+## Agenda
+
+* [ ] Bill - Meaning of "known bugs introduced in this tag" in
+  ChangeLog. I interpret this to mean, "bugs that were newly-introduced
+  in this tag", whereas Erik seems to use this to list any bugs that
+  have been opened recently.
+
 # April 5th, 2018 -- CLM Software meeting
 
 ## Agenda
