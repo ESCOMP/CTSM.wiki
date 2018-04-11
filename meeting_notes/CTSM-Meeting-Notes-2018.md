@@ -2,6 +2,10 @@
 
 ## Agenda
 
+* [ ] Bill - https://github.com/ESCOMP/ctsm/issues/340
+  - Any objections to my making this change?
+  - Confirm logical to use to determine first time step, but not trigger
+    on a branch or continue run
 * [ ] Bill - Meaning of "known bugs introduced in this tag" in
   ChangeLog. I interpret this to mean, "bugs that were newly-introduced
   in this tag", whereas Erik seems to use this to list any bugs that
