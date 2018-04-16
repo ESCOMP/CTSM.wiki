@@ -10,9 +10,11 @@
   ChangeLog. I interpret this to mean, "bugs that were newly-introduced
   in this tag", whereas Erik seems to use this to list any bugs that
   have been opened recently.
+* [ ] EBK - cime and cism update change answers for clm tags (orbit)
 * [ ] EBK - Order of upcoming tags?
 * [ ] EBK - Failing test for radtemp branch, floating point exception. I think it's due to 
    something being set to NaN that shouldn't be.
+* [ ] EBK - note, model_doi_url being added to history files, creating ctsm specific env_archive.xml in our cime_config.
 
 # April 5th, 2018 -- CLM Software meeting
 
