@@ -170,7 +170,7 @@ from the true master branch.
 To create a new branch from master and check it out, do the following::
 
   git fetch escomp
-  git checkout -b MYBRANCH escomp/master
+  git checkout --no-track -b MYBRANCH escomp/master
   ./manage_externals/checkout_externals
 
 (where you should use some descriptive name in place of ``MYBRANCH``). [#]_
