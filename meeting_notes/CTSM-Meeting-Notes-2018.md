@@ -10,11 +10,14 @@
   ChangeLog. I interpret this to mean, "bugs that were newly-introduced
   in this tag", whereas Erik seems to use this to list any bugs that
   have been opened recently.
-* [ ] EBK - cime and cism update change answers for clm tags (orbit)
+* [ ] EBK - cime and cism update change answers for clm tags (cime changes because of orbit)
 * [ ] EBK - Order of upcoming tags?
 * [ ] EBK - Failing test for radtemp branch, floating point exception. I think it's due to 
    something being set to NaN that shouldn't be.
-* [ ] EBK - note, model_doi_url being added to history files, creating ctsm specific env_archive.xml in our cime_config.
+* [ ] EBK - NOTE: cesm requirement of model_doi_url being added to history files, creating ctsm specific env_archive.xml in our cime_config.
+* [ ] EBK - Should we make a release tag based on current point of master? Or wait? Should the release branch be what we give cesm2.0? Or separate branch for it? I'd prefer it to be the same.
+* [ ] EBK - FYI. meeting after this to go over Wednesday git tutorial
+* [ ] EBK - cesm recognizes that we will have an update for initial conditions. I think that might be done as a change to cesm/cime_config as a ref case? If so CLM's default would be out of sync with it.
 
 # April 5th, 2018 -- CLM Software meeting
 
