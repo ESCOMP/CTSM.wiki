@@ -2,22 +2,68 @@
 
 ## Agenda
 
-* [ ] Bill - https://github.com/ESCOMP/ctsm/issues/340
+* [x] Bill - https://github.com/ESCOMP/ctsm/issues/340
   - Any objections to my making this change?
   - Confirm logical to use to determine first time step, but not trigger
     on a branch or continue run
-* [ ] Bill - Meaning of "known bugs introduced in this tag" in
+* [x] Bill - Meaning of "known bugs introduced in this tag" in
   ChangeLog. I interpret this to mean, "bugs that were newly-introduced
   in this tag", whereas Erik seems to use this to list any bugs that
   have been opened recently.
-* [ ] EBK - cime and cism update change answers for clm tags (cime changes because of orbit)
-* [ ] EBK - Order of upcoming tags?
-* [ ] EBK - Failing test for radtemp branch, floating point exception. I think it's due to 
-   something being set to NaN that shouldn't be.
-* [ ] EBK - NOTE: cesm requirement of model_doi_url being added to history files, creating ctsm specific env_archive.xml in our cime_config.
-* [ ] EBK - Should we make a release tag based on current point of master? Or wait? Should the release branch be what we give cesm2.0? Or separate branch for it? I'd prefer it to be the same.
-* [ ] EBK - FYI. meeting after this to go over Wednesday git tutorial
-* [ ] EBK - cesm recognizes that we will have an update for initial conditions. I think that might be done as a change to cesm/cime_config as a ref case? If so CLM's default would be out of sync with it.
+* [x] EBK - cime and cism update change answers for clm tags (cime
+  changes because of orbit)
+* [x] EBK - Order of upcoming tags?
+* [x] EBK - Failing test for radtemp branch, floating point exception. I
+   think it's due to something being set to NaN that shouldn't be.
+* [x] EBK - NOTE: cesm requirement of `model_doi_url` being added to
+  history files, creating ctsm specific `env_archive.xml` in our
+  `cime_config`.
+* [x] EBK - Should we make a release tag based on current point of
+  master? Or wait? Should the release branch be what we give cesm2.0? Or
+  separate branch for it? I'd prefer it to be the same.
+* [x] EBK - FYI. meeting after this to go over Wednesday git tutorial
+* [x] EBK - cesm recognizes that we will have an update for initial
+  conditions. I think that might be done as a change to cesm/cime_config
+  as a ref case? If so CLM's default would be out of sync with it.
+
+## "Known bugs introduced in this tag"
+
+Erik will edit the ChangeLog template to separate this out into two
+things:
+
+1. Bugs that were truly just introduced in this tag
+
+2. Important bugs that were newly discovered since the last tag - even
+   if the bugs pre-date the given tag. (To find this: look for issues
+   that have been opened since last tag.)
+   
+## Release planning
+
+Erik's plan: Once we have beta10, we'll move the release branch pointer
+to point to the version in beta10 and make a new release branch tag.
+
+Question: when and who do we notify of release updates like this?
+
+Bill: This discussion makes me think that we should direct people to
+checkout a specific tag rather than the head of the release branch. This
+way we won't continuously run into the problem of, "we've changed the
+release branch; who do we need to notify?". Instead, people will have
+to be deliberate about what tag to check out; this requires more work on
+their part, but ensures that they'll get the same version of the code
+with each clone they make, if that's what they want. (If we direct them
+to checkout the release branch, then the risk is that they'll get
+different versions each time they clone, when what they really want is
+the same version each time.)
+- Dave and Erik tentatively agree, but feel we should ruminate on this a
+  bit.
+
+## Tutorial
+
+- No recording?
+
+- Lots of remote participants
+  * Use ReadyTalk chat?
+
 
 # April 5th, 2018 -- CLM Software meeting
 
