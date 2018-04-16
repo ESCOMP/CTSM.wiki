@@ -10,6 +10,9 @@
   ChangeLog. I interpret this to mean, "bugs that were newly-introduced
   in this tag", whereas Erik seems to use this to list any bugs that
   have been opened recently.
+* [ ] EBK - Order of upcoming tags?
+* [ ] EBK - Failing test for radtemp branch, floating point exception. I think it's due to 
+   something being set to NaN that shouldn't be.
 
 # April 5th, 2018 -- CLM Software meeting
 
