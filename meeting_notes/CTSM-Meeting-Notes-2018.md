@@ -1,3 +1,9 @@
+# April 19, 2018
+
+## Agenda
+
+* [ ] Bill - My upcoming priorities: back to soil hydrology or isotopes?
+
 # April 16, 2018 -- Software meeting
 
 ## Agenda
