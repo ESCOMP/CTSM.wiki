@@ -95,7 +95,8 @@ for most people. Thus, to do development that you want to share with
 others (or share with yourself easily across machines), you will need to
 create a fork of this repository on GitHub. To do so, click the "Fork"
 button at the top right of https://github.com/escomp/ctsm, and create a
-fork in your personal GitHub user account. [#]_
+fork in your personal GitHub user account. You only need to do this
+once: you'll have one GitHub fork to hold all of your branches. [#]_
 
 .. [#] The ESCOMP CTSM repository is public. This means that your fork
        will also be publicly readable (but only writeable by you, unless
@@ -109,71 +110,38 @@ fork in your personal GitHub user account. [#]_
        can create a private repository on GitHub or elsewhere - but you
        cannot use GitHub's "fork" functionality to do this.
 
-Setting up your clone for development
-=====================================
-
-You should start by cloning the ESCOMP version of CTSM [#]_::
-
-  git clone https://github.com/ESCOMP/ctsm.git
-  cd ctsm
-  ./manage_externals/checkout_externals
-
-Then add a remote pointing to your fork::
-
-  git remote add GITUSER git@github.com:GITUSER/ctsm.git
-
-replacing ``GITUSER`` with your GitHub username. [#]_
-
-Finally, I recommend renaming the remote that points to the ESCOMP
-version of CTSM::
-
-  git remote rename origin escomp
-
-This way you'll have two remotes whose names have unambiguous meanings:
-one named ``escomp`` that points to the main repository, and one named
-with your GitHub username. [#]_
-
-.. [#] Doing the initial clone of the main ESCOMP repository (rather
-       than of your personal fork) ensures that the master branch is set
-       up to track ESCOMP's CTSM master branch. This connection to
-       ESCOMP's master branch is typically what you want: trying to work
-       with the master branch on your fork can create confusion and
-       errors.
-
-.. [#] The URL used here assumes that you have set up ssh keys, as
-       described in `Recommended git setup
-       <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_. If
-       you have not done so, you can use the URL
-       ``https://github.com/GITUSER/ctsm.git``.
-
-.. [#] Many git tutorials refer to remotes named ``origin`` and
-       ``upstream``. With the above recommendations, ``escomp``
-       corresponds to ``upstream``, and the remote named with your
-       username corresponds to ``origin``. Of course, feel free to use
-       ``origin`` and ``upstream`` if you prefer, but I prefer my
-       remotes to be named explicitly with their GitHub username or
-       organization name.
-
 Basic development workflow
 ==========================
 
-With git, your mantra should be: **"Branch early. Branch often."** If
-you find yourself making any changes to the code, make a branch in your
-local repository. You can choose later whether to share this branch with
-others, delete it, etc. **Do not commit changes directly to the master
-branch** (or any similar branches that you got from ESCOMP/ctsm, such as
-release branches). While we have set up safeguards to ensure that you
-cannot accidentally push your changes back to the ESCOMP repository, you
-will create headaches for yourself if your version of master diverges
-from the true master branch.
+Git lets you manage multiple branches within a single local clone. In
+some circumstances this can be helpful. However, checking out a
+different branch in an existing clone can interfere with any ongoing
+cases that you created from that clone, and can make it hard to
+reproduce what you've done later. So, as a general rule, we recommend
+having a separate clone for each branch. [#]_
 
-To create a new branch from master and check it out, do the following::
+To create a new clone with a new branch, starting from master, do the
+following. First, make a new clone of the main repository [#]_::
 
-  git fetch escomp
-  git checkout --no-track -b MYBRANCH escomp/master
+  git clone --origin escomp https://github.com/ESCOMP/ctsm.git ctsm_MYBRANCH
+  cd ctsm_MYBRANCH
+
+(where you should use some descriptive name in place of ``MYBRANCH``).
+
+Then create a new branch for your work [#]_::
+
+  git checkout -b MYBRANCH master
+
+Finally, get the externals you'll need to run a case::
+
   ./manage_externals/checkout_externals
 
-(where you should use some descriptive name in place of ``MYBRANCH``). [#]_
+**Do not commit changes directly to the master branch** (or any similar
+branches that you got from ESCOMP/ctsm, such as release branches). While
+we have set up safeguards to ensure that you cannot accidentally push
+your changes back to the ESCOMP repository, you will create headaches
+for yourself if your version of master diverges from the true master
+branch.
 
 You can then use the standard git workflow to commit your changes::
 
@@ -184,30 +152,53 @@ You can then use the standard git workflow to commit your changes::
 
 If/when you want to share your changes, you can do so with [#]_::
 
+  git remote add GITUSER git@github.com:GITUSER/ctsm.git
   git push -u GITUSER MYBRANCH
 
-If you're running any long simulations from a branch, then you should
-have a separate clone for that branch, rather than checking out
-different branches in the same clone. (Checking out a different branch
-could interfere with a running case, and can make it hard to reproduce
-what you've done later.) An alternative is to use `git worktree
-<https://git-scm.com/docs/git-worktree>`_. This gives you a separate
-working directory that shares branches, remotes, etc. with your original
-clone.
+replacing ``GITUSER`` with your GitHub username. [#]_
+
+.. [#] Once you have become comfortable with git, a good alternative to
+       having separate clones is to use `git worktree
+       <https://git-scm.com/docs/git-worktree>`_. This gives you a
+       separate working directory that shares branches, remotes,
+       etc. with your original clone.
+
+.. [#] Doing the initial clone of the main ESCOMP repository (rather
+       than of your personal fork) ensures that the master branch is set
+       up to track ESCOMP's CTSM master branch. This connection to
+       ESCOMP's master branch is typically what you want: trying to work
+       with the master branch on your fork can create confusion and
+       errors.
+
+       The instructions here will give you two remotes whose names have
+       unambiguous meanings: one named ``escomp`` that points to the
+       main repository, and one named with your GitHub username. Many
+       git tutorials refer to remotes named ``origin`` and
+       ``upstream``. With the above recommendations, ``escomp``
+       corresponds to ``upstream``, and the remote named with your
+       username corresponds to ``origin``. Of course, feel free to use
+       ``origin`` and ``upstream`` if you prefer, but I prefer my
+       remotes to be named explicitly with their GitHub username or
+       organization name.
 
 .. [#] This assumes that you want to create your branch starting from
        the latest version of the master branch. The master branch
        contains the latest development code, and is often the best
        starting point for new developments. However, in some cases you
-       may want to branch off of a release branch. For example, you may
-       have run a control simulation from the ``release-5.0`` branch,
-       and now you want to run a modified version. In that case, you can
-       replace ``escomp/master`` with ``escomp/release-5.0`` in the
-       ``git checkout -b`` command. Alternatively, you may want to
-       branch from a particular tag. In this case, you can use the tag
-       name in place of ``escomp/master``.
+       may want to branch off of a different point. For example, you may
+       want to branch from a particular tag (for example, if you have
+       run a control simulation from that tag and now you want to run a
+       modified version). In that case, you can replace ``master`` with
+       the tag you want to start from.
 
-.. [#] The ``-u`` (or ``--set-upstream``) argument to ``git push`` sets
+.. [#] You only need to do the ``git remote add`` command once per
+       clone. The URL used here assumes that you have set up ssh keys,
+       as described in `Recommended git setup
+       <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_. If
+       you have not done so, you can use the URL
+       ``https://github.com/GITUSER/ctsm.git``.
+
+       The ``-u`` (or ``--set-upstream``) argument to ``git push`` sets
        the upstream of MYBRANCH to GITUSER/MYBRANCH. This way, you can
        run ``git push`` and ``git pull`` from this branch in the future
        without having to specify any other arguments.
