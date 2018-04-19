@@ -155,7 +155,7 @@ If/when you want to share your changes, you can do so with [#]_::
   git remote add GITUSER git@github.com:GITUSER/ctsm.git
   git push -u GITUSER MYBRANCH
 
-replacing ``GITUSER`` with your GitHub username. [#]_
+replacing ``GITUSER`` with your GitHub username.
 
 .. [#] Once you have become comfortable with git, a good alternative to
        having separate clones is to use `git worktree
