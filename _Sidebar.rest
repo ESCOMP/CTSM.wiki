@@ -29,6 +29,8 @@
   * `Protocols for updating FATES
     <https://github.com/ESCOMP/ctsm/wiki/Protocols-on-updating-FATES-within-CTSM>`_
 
+  * `Materials from past tutorials <https://github.com/ESCOMP/ctsm/wiki/Tutorials>`_
+
 * Notes
 
   * `Parameterizations that can cause non-local interactions <https://github.com/ESCOMP/ctsm/wiki/Parameterizations-that-can-cause-nonlocal-interactions>`_

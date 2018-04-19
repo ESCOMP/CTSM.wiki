@@ -1,0 +1,29 @@
+.. contents::
+
+==============================
+ April 18, 2018: Git workflow
+==============================
+
+This three-hour tutorial covered git essentials and tips on working with CTSM in git:
+
+* `Tutorial overview slides
+  <https://drive.google.com/open?id=17C8qZpC2bpSU3A8tySmGpzznn2V1x3c9>`_
+
+* Slides covering git essentials:
+
+  * `Introduction: Distributed version control with git and GitHub
+    <https://drive.google.com/open?id=16ulVxvPyVV5nMt9YPoZQAzmvVTd27UBq>`_
+
+  * `Basic development with git
+    <https://drive.google.com/open?id=1E0SiPUMtx2Xan84uxQolDmdEA9JISnVq>`_
+
+  * `Working collaboratively with git
+    <https://drive.google.com/open?id=18YLmL3PtPKmszUwCaRZ2giW0TjWQiRB3>`_
+
+* `Walkthrough of CTSM GitHub repository and basic CTSM git workflow
+  <https://drive.google.com/open?id=1HOgPuIv6DsJIi4nS6suoAvEOse6MzL9k>`_
+
+* `Slides with thoughts on when to use a git branch vs. SourceMods
+  <https://drive.google.com/open?id=1qhy1SnUt67gBVGWCXDqb-rkifb93Ntzp>`_
+
+
