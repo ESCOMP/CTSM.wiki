@@ -1,11 +1,60 @@
 # April 23, 2018 -- Software meeting
 
-* [ ] EBK -- Some FATES tests are failing for the dev007 update. I think we could use updated finidat files for the FATES science update.
-* [ ] EBK -- Cheyenne strangeness. Is there anything we can do about it?
-* [ ] EBK -- PE layouts do we want to optimize for SP vs BGC-Crop+Ciso?
-* [ ] EBK -- What configurations (compset+res) will be scientifically supported for CESM2.0? Meaning will have simulations that go along with it? We did simulations before -- do they need to be updated again?
-* [ ] EBK -- Plan to update manage_externals.
-* [ ] EBK -- Need to have a telecon with FATES developers about use of manage_externals
+* [x] EBK -- Some FATES tests are failing for the dev007 update. I think
+  we could use updated finidat files for the FATES science update.
+* [x] EBK -- Cheyenne strangeness. Is there anything we can do about it?
+* [x] EBK -- PE layouts do we want to optimize for SP vs BGC-Crop+Ciso?
+* [x] EBK -- What configurations (compset+res) will be scientifically
+  supported for CESM2.0? Meaning will have simulations that go along
+  with it? We did simulations before -- do they need to be updated
+  again?
+* [x] EBK -- Plan to update manage_externals.
+* [x] EBK -- Need to have a telecon with FATES developers about use of manage_externals
+* [x] Bill - tag status / ordering
+
+## PE layouts
+
+Dave: cost is probably more important now than speed.
+
+Would be useful to see plots of speed vs. cost for different PE layouts.
+
+Bill suggests:
+* Hypothesis: Having LND run be slightly less than ATM run is
+  "optimal". (He doesn't necessarily believe that hypothesis, but that's
+  the starting point.)
+* Test that hypothesis. e.g., one possibility is that optimality is
+  actually achieved with LND run being half the time of ATM run, due to
+  the uneven nature of atm run time.
+  
+Idea: Get an optimal ratio of "LND run" to "ATM run", figured out for
+one resolution and configuration. Hope is that we can then do a quick
+cut at other resolutions and configurations by trying to get about the
+same ratio.
+
+Dave: Should really try to get in the changes to speed up transient
+runs, since that will be a big bang for the buck.
+
+## Scientific support for CESM2.0
+
+Dave: feels we don't need to redo the simulations, but call the same
+things as before scientifically supported.
+
+Want to add science_support flag for the other configurations in Keith's
+matrix. Also want to say that transient are scientifically supported.
+
+Dave feels this science_support flag isn't as relevant for land-only
+cases, though - it really is more important for fully-coupled cases
+where things could be out of balance, etc.
+
+What does scientifically supported mean? It means that you've run a
+simulation and it's giving the science you'd expect - i.e., confirmed
+that it's not doing something crazy.
+
+Feeling is that we should list support for f09 and f19, but not coarser
+resolution. Since the land model is resolution independent, we expect
+other resolutions to be fine, too, but we'll just list f09 and f19 to be
+safe because that's what we've looked at. Erik notes that we did the
+simulations at g16, but to avoid confusion we'll list g17.
 
 # April 19, 2018
 
