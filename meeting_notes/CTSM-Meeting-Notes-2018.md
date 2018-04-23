@@ -4,6 +4,8 @@
 * [ ] EBK -- Cheyenne strangeness. Is there anything we can do about it?
 * [ ] EBK -- PE layouts do we want to optimize for SP vs BGC-Crop+Ciso?
 * [ ] EBK -- What configurations (compset+res) will be scientifically supported for CESM2.0? Meaning will have simulations that go along with it? We did simulations before -- do they need to be updated again?
+* [ ] EBK -- Plan to update manage_externals.
+* [ ] EBK -- Need to have a telecon with FATES developers about use of manage_externals
 
 # April 19, 2018
 
