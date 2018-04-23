@@ -1,6 +1,9 @@
 # April 23, 2018 -- Software meeting
 
-* [ ] EBK -- Some FATES tests are failing for the dev007 update. I think we also need updated finidat files for the FATES science update.
+* [ ] EBK -- Some FATES tests are failing for the dev007 update. I think we could use updated finidat files for the FATES science update.
+* [ ] EBK -- Cheyenne strangeness. Is there anything we can do about it?
+* [ ] EBK -- PE layouts do we want to optimize for SP vs BGC-Crop+Ciso?
+* [ ] EBK -- What configurations (compset+res) will be scientifically supported for CESM2.0? Meaning will have simulations that go along with it? We did simulations before -- do they need to be updated again?
 
 # April 19, 2018
 
