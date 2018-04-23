@@ -1,3 +1,7 @@
+# April 23, 2018 -- Software meeting
+
+* [ ] EBK -- Some FATES tests are failing for the dev007 update. I think we also need updated finidat files for the FATES science update.
+
 # April 19, 2018
 
 ## Agenda
