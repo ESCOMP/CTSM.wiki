@@ -1,3 +1,12 @@
+# April 30, 2018
+
+## Agenda
+
+* [ ] Bill - Planning to move to isotopes, even though soil hydrology is
+  only partially completed.
+* [ ] Bill - New initial conditions files for release?
+  (https://github.com/ESCOMP/ctsm/issues/312)
+
 # April 23, 2018 -- Software meeting
 
 * [x] EBK -- Some FATES tests are failing for the dev007 update. I think
@@ -55,12 +64,6 @@ resolution. Since the land model is resolution independent, we expect
 other resolutions to be fine, too, but we'll just list f09 and f19 to be
 safe because that's what we've looked at. Erik notes that we did the
 simulations at g16, but to avoid confusion we'll list g17.
-
-# April 19, 2018
-
-## Agenda
-
-* [ ] Bill - My upcoming priorities: back to soil hydrology or isotopes?
 
 # April 16, 2018 -- Software meeting
 
