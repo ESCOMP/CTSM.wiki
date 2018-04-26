@@ -519,8 +519,9 @@ Mariana suggests: Try to remove as many 'use' statements as possible. At least r
 Mariana feels Bill should NOT spend time on putting unit tests / functional unit tests
 around the refactored code for now.
 
-March 15, 2017
---------------
+================
+ March 15, 2017
+================
 
 Moving to git
 =============
