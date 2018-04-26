@@ -232,3 +232,341 @@ be ideal.
 
 We could start by talking about snow structure in some ctsm meetings, to
 figure out what kind of design we want to shoot for.
+
+=================
+ August 16, 2017
+=================
+
+Urban pervious road
+===================
+
+Bill: It's more difficult to understand and refactor the code because urban pervious roads
+are sometimes treated like other hydrologically-active columns, but sometimes treated
+differently – e.g., at the end of subroutine Infiltration. (See email thread with subject,
+"Handling qflx_surf when h2osfcflag==0"). I feel that, at some point, this should be
+reconciled, so that urban pervious roads are treated like all other hydrologically-active
+columns.
+
+Feeling is: let's have Sean, Keith & Bill talk about this to see how to reconcile these.
+
+Base flow
+=========
+
+This may be my next task, maybe working with Ben.
+
+This is partly subroutine Drainage, and partly other routines in SoilHydrologyMod.
+
+Martyn: eventually we may want to treat base flow as a sink term.
+
+Noah-MP has one equation (from Gonzalo) that has grid-to-grid transport in the base
+flow. Even incorporating the vertical piece from that may be tricky, because there's a
+moving lower boundary, rather than treating base flow as a sink term.
+
+Justin's hillslope hydrology
+============================
+
+This may be another thing to get in sooner rather than later. This could be tied in with
+base flow stuff.
+
+Update: see email (subject: "Hillslope hydrology", sent 8-16-17)
+
+===============
+ July 20, 2017
+===============
+
+Naming methods
+==============
+
+Naming methods: Always include name of first author and year. Can optionally include other
+things like equation number or generic name, like:
+
+Beven1979_Topmodel
+
+Though we may have some unpublished things.... e.g., SlaterUnpublished (or maybe just
+Slater)
+
+Fsat / fff
+==========
+
+We'll want FSAT_METHOD_NONE, which sets fsat to 0 everywhere
+
+We should probably pull fff out to a namelist parameter
+
+We might want something like this in the namelist_defaults:
+
+<fff>0.5</fff>
+<fff sat_surf_runoff_method="noah_mp_opt1">0.75</fff>
+
+Then need to make sure the order dependence is right in CLMBuildNamelist: As a general
+rule, set the string-based methods first, then set parameter values later, so that
+parameter defaults can depend on the method you're using.
+
+We may also want to ensure that fff doesn't appear in the namelist if using vichydro, to
+avoid confusion (as we do for other namelist variables that are irrelevant in some cases).
+
+Modularizing infiltration excess
+================================
+
+Probably qinmax is a good thing to allow differences in (like we allow differences in fsat
+for the saturated surface runoff).
+
+Try to reuse existing code for ice impedance:
+=============================================
+
+10._r8**(-e_ice*top_icefrac)
+
+10._r8**(-e_ice*(icefrac(c,1:3)))
+
+===============
+ July 12, 2017
+===============
+
+Rename
+======
+
+Rename qflx_sat_surf to qflx_sat_excess_surf
+
+State equations
+===============
+
+We'd like to get to some clear state equations
+
+e.g.
+
+d(Sr)/dt = (pr + sm) * (1 - Fsurf) - qsx - qix - qd
+
+may be the state equation for soil water
+
+and
+
+d(Ss)/dt = (pr + sm) * (Fsurf) + qix * (1 - Fsurf) - qd - qo
+
+may be the state equation for surface water
+
+Dealing with the partial update of h2osfc in subroutine Infiltration
+====================================================================
+
+(Bill's note to self: see also "Modularizing Infiltration" evernote)
+
+call compute_qflx_in_h2osfc(h2osfc, ...)
+
+! This could be removed if we wanted to do a straight forward Euler, and/or set things up for a more sophisticated solution method. In the latter, rather than having h2osfc_partial, we'd have some more sophisticated state estimate here
+h2osfc_partial(c) = h2osfc(c) + qflx_in_h2osfc(c) * dtime
+
+call compute_qflx_h2osfc_drain(h2osfc_partial, ...)
+
+Sometime later: Do the state update:
+
+h2osfc = h2osfc + (qflx_in_h2osfc - qflx_h2osfc_drain) * dtime
+
+One implication of this is that the inputs into the routines need to be bare arrays rather
+than derived types – because the derived types contain the pre-updated state, not the
+partially-updated state or some other state estimate.
+
+Later follow-up notes
+=====================
+
+These are some follow-up notes made by Bill Aug 22, 2017
+
+Separating answer-changes from bfb
+----------------------------------
+
+Note: to separate answer changes from bfb, I may need to first do:
+
+h2osfc = h2osfc_partial - qflx_h2osfc_drain * dtime
+
+then refactor this to the above full update of h2osfc... latter will change answers.
+
+But I may be able to get away with something like:
+
+h2osfc = (h2osfc + qflx_in_h2osfc * dtime) - qflx_h2osfc_drain * dtime
+
+and I may even be able to remove those parentheses
+
+Virtual physics state
+---------------------
+
+Mariana points out: CAM has a "virtual" physics state (or something like that), which
+stores the partially-updated version of the state as it evolves throughout the time
+step. But then (she thinks) it uses the real physics state as a starting point for
+applying the tendencies.
+
+I realized afterwards that we could do something similar by making a copy of
+waterstate_inst at the beginning of the time step. Then, as the time step progresses, we
+could update this temporary copy; the temporary copy would be used as an input in some
+parameterizations. But when it comes time to actually apply the fluxes, we'd apply them to
+the original waterstate_inst from the beginning of the time step.
+
+My inclination is to wait a bit before doing that, to see if it would be worthwhile. But
+let's keep it in mind as a possibility.
+
+What I should do next
+---------------------
+
+What I should do next: Move ahead with separating flux calculations from state updates for
+soil hydrology.
+
+Infiltration makes sense as a next step here, including:
+
+* separating surface water stuff from infiltration itself
+
+* separating flux calculations from state updates, as noted above
+
+
+===============
+ June 23, 2017
+===============
+
+Present: Martyn Clark, Mike Barlage, Dave Lawrence, Mariana Vertenstein, Bill Sacks
+
+Isotopes
+========
+
+Is it useful to have the general capability for water tracers (ties in with isotopes)?
+
+* Martyn thinks it could be.
+
+Having explicit fluxes computed as part of solving Richards equation would help with
+isotopes – i.e., separating flux calculation from state update here. Is this part of the
+plan? If not, how hard would this be?
+
+* It sounds like there is already something like this, but maybe not exactly what he
+  needs???
+
+Soil water in Noah-MP
+=====================
+
+Soil water in Noah-mp: SOILWATER
+
+Do we want to support all of these options? Not necessarily – some are very similar to what's in CLM.
+
+soilwater_moisture_form in CLM
+
+Substepping in noah-mp: niter: 1 or 3, or 6 if precipitation. In clm, compute error, and keep going until you get down to a low enough error
+
+Essentially, the solution of Richards equation (which is what we were looking at in soilwater) seems roughly the same in CLM and Noah-MP
+
+Infiltration
+============
+
+Noah-mp: PDDUM
+
+The different Noah-mp options are computing runsrf
+
+CLM: input is precip minus ET. Things are more complex due to surface water store
+
+CLM: SoilHydrologyMod
+
+We may want a class that is SurfaceRunoff – with the terms needed to compute the surface runoff
+
+2 surface runoff mechanisms:
+
+* infiltration excess is in Infiltration (but doesn't need to be there necessarily) - when precip exceeds infiltration capacity
+
+First step: modularize SurfaceRunoff (and maybe Infiltration)
+=============================================================
+
+For SurfaceRunoff, there will likely be separate routines for:
+
+1. Calculations of things at the start of SurfaceRunoff
+
+2. Calculation of Saturated Fraction
+
+3. Calculate surface runoff trivially based on fcov
+
+4. Later stuff....
+
+Update: Some of this may be inline rather than in separate routines. I still want to separate out (1), but 2 & 3, and maybe 4, can be combined as::
+
+   subroutine SurfaceRunoff
+
+     ! Compute fsat / fcov
+     select case (fsat_method)
+     case (clm_orig)
+        call fsat_clm_orig
+     case (vic)
+        call fsat_clm_vic
+     case (noah_mp_opt1)
+        call fsat_noah_mp_opt1
+     end select
+
+     do c
+        qflx_surf(c) = fcov(c) * qflx_top_soil(c)
+     end do
+
+   end subroutine SurfaceRunoff
+
+Bill asked Mike: My understanding is that we have some linked processes for SurfaceRunoff
+and InfiltrationExcess, and that these need to be connected – e.g., if we use clm_default
+option for SurfaceRunoff we should also use clm_default option for InfiltrationExcess. But
+those two routines may need to be called at different times, so we can't just have
+SurfaceRunoffAndInfiltrationExcess_clm_default. If so, then that makes me think maybe we
+should do this via polymorphism, to make clear the connection between these different
+routines.
+
+* Mike says: No: We might want to mix & match – e.g., using the clm_default for surface
+  runoff but the noah-mp option 3 for infiltration excess.
+
+Consider making a new module (class) just for Surface Runoff, which encapsulates the
+variables that are needed for that process
+
+Later conversation between Bill and Mariana
+===========================================
+
+Mariana suggests: Try to remove as many 'use' statements as possible. At least remove
+'use' statements for things like patch, col, landunit... maybe not constants for now.
+
+Mariana feels Bill should NOT spend time on putting unit tests / functional unit tests
+around the refactored code for now.
+
+March 15, 2017
+--------------
+
+Moving to git
+=============
+
+Mariana feels that it should be a priority to get CLM to git for this
+
+There are a couple of things that can make this more complicated:
+
+* Permissions
+
+  * For the short-term, Mariana suggests that we could use a workflow like marbl - copying
+    a git snapshot into svn periodically
+
+* Maintaining history
+
+  * Workflow for testing & svn externals
+
+    * Do we want to maintain the capability to have a standalone CLM checkout?
+
+    * If so, how?
+
+    * If not, how will we set up the testing workflow for CLM tags?
+
+Code work: where to begin
+=========================
+
+Richards equation: Pretty similar already between CLM and Noah-MP. But this could still be
+a good first place to start. This is in SoilWaterMovementMod
+
+Plan is to enumerate things that differ between CLM and Noah-MP
+
+* Dave: "A list is good. But even a list of 1 would be good to get going"
+
+Probably start with things that will be easy to integrate in, controlled by switches.
+
+Mike is also hoping to set up some timing benchmarks, and play with whether we can get the
+timings down to the Noah-MP timings by playing with pfts, number of soil levels, etc.
+
+Photosynthesis: Some differences in Noah-MP are:
+
+* beta parameter for water stress(?)
+
+* switch between Ball-Berry and Jarvis
+
+Some other differences are:
+
+* Radiation code
+
+* Below-canopy turbulence
