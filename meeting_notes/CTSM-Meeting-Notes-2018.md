@@ -6,6 +6,7 @@
   only partially completed.
 * [ ] Bill - New initial conditions files for release?
   (https://github.com/ESCOMP/ctsm/issues/312)
+* [ ] Dave - Repository for planning documents and meeting presentations?
 
 # April 25, 2018 -- NCAR-wide CTSM meeting
 
