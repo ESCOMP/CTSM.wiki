@@ -234,6 +234,345 @@ We could start by talking about snow structure in some ctsm meetings, to
 figure out what kind of design we want to shoot for.
 
 =================
+ October 5, 2017
+=================
+
+Some long-term thoughts
+=======================
+
+For using CLM in weather modeling applications, runtime efficiency is important.
+
+Also, coming up with a way to avoid needing to do a long spinup before doing a short
+weather modeling run.
+
+* Dave: A lot of the problem here is just that we don't know what to tell people: how long
+  of a spinup is really needed for particular applications?
+
+Coupling CTSM to WRF: There is a TAMU project to couple WRF with CLM via the CESM
+coupler. But feeling is that, long-term, we still want to go with the LILAC approach of
+coupling CLM/CTSM directly to WRF, so that land model call from WRF can occur where it
+currently does, rather than needing to be at the high level.
+
+Ben: Question about LILAC: Given that, long-term, we would be using nuopc rather than mct
+for coupling, does it really make sense to plan to use mct for LILAC? Mariana feels yes:
+we definitely don't want nuopc (it's too heavy-weight), and it doesn't really make sense
+to have our own custom interface because we'd end up building our own mct-like
+capabilities.
+
+Ice impedance for infiltration
+==============================
+
+CLM uses something like this::
+
+  qinmax_on_unsaturated_area(c) = 10._r8**(-e_ice*top_icefrac)*(qflx_in_soil(c) - rsurf_vic)
+
+whereas the new noah-mp option uses something like this::
+
+  fcr = 1._r8 - exp (-acrt) * sumsoil
+
+To what extent do we want to be able to mix & match different ice impedance options?
+Martyn points out that this is analogous to the impermeable area – i.e., different
+versions of parameterizations for impermeable area.
+
+General feeling is that we shouldn't go down that rabbit hole for now.
+
+Order of tackling modules for isotopes
+======================================
+
+Ben points out that, for the sake of isotopes, there'd be benefit to tackling them in the
+order in which they're called in a time step.
+
+====================
+ September 21, 2017
+====================
+
+How to support hierarchies of options – for example, having a higher-level option that
+turns on vic?
+
+We feel that we need an option somewhere that tells you to turn on all vic hydrology
+options by default. How should we do this?
+
+* Could use an xml variable in env_run.xml
+
+* Should we allow separate xml files for each component, so we'd have env_run_ctsm.xml, to
+  avoid having one big cumbersome xml file?
+
+  We generally like this idea.
+
+* Should we allow user_nl variables that set a suite, in addition to those corresponding
+  to single namelist options?
+
+
+For the time being, we'll hack something for vic. And we'll build up to having this for noah-mp.
+
+====================
+ September 14, 2017
+====================
+
+Most of the discussion was around PRs #12 and #14 (update: these are now
+https://github.com/ESCOMP/ctsm/pull/191 and https://github.com/ESCOMP/ctsm/pull/192). Some
+relevant notes have been incorporated into the discussion on
+
+https://github.com/NCAR/clm-ctsm/pull/14
+(update: this is now https://github.com/ESCOMP/ctsm/pull/192)
+
+One key point that emerged from the discussion was that Martyn feels that we can make
+general-purpose routines to apply an explicit Euler or implicit Euler solution method
+given just the getFlux routine. i.e., a given flux parameterization would just need to
+provide an implementation for getFlux. This would then allow moving the calls to
+implicitEuler (and similarly for explicitEuler, not yet implemented) to a shared
+location. Presumably we could then also move the select case statement (selecting between
+solution methods) to a shared location, because this would now look the same for any flux
+parameterization.
+
+One important point that enables this is the realization that, even for fluxes where we
+currently have an analytical solution for implicitEuler (like QflxH2osfcSurf), we can
+instead use the general-purpose iterative procedure, and this will amount to the same
+thing, since the iterative procedure will converge after one iteration. The only downside
+is that it will be a little bit slower, because it needs to check for convergence, etc.
+
+Martyn is going to take a stab at illustrating what this could look like.
+
+===================
+ September 7, 2017
+===================
+
+What do we want to stick in the repository?
+===========================================
+
+Suggestion of putting pdfs in github issues rather than in the repo itself.
+
+rst is preferred, but open to anything – with binaries uploaded to issues / PRs rather
+than put in repo
+
+* Bill said: I think we need to decide if we're going to accept binary files like these
+  pdfs in the repo. My preference would be to instead keep the original text-based
+  versions in the repo whenever possible. As @mvertens suggested, we may want to
+  standardize on a markup format for these text-based files. For example, if we use
+  restructuredText (.rst), then we can use sphinx to auto-generate browsable
+  documentation - and I think github will also render these rst files itself if you view
+  the file via github. The two reasons for this preference are:
+
+  * 1. Storing a text-based version in the repo makes it possible for you or others to
+    edit the file later, with useful versioning.
+
+  * 2. My impression is that storing too many (large-ish) binary files in a repo can lead
+    to repo bloat, making it take longer to clone the repo, etc.
+
+* Martyn replied: I totally agree that text-based material (e.g., markdown) is best for
+  documentation. I think that we could use gitHub issues to accomplish the intent of the
+  notes directory. That is, if we are disciplined and open an issue for each of the code
+  development thrusts, then we can upload documents/images etc. to the conversation on the
+  issue. Then we can always come back to this conversation when we want to revisit what we
+  did and write documentation/papers etc.
+
+Meeting notes? On wiki.
+
+So what goes in doc directory? Things for tech note. Maybe other supplementary stuff... with preference for rst, though we can revisit this later.
+
+Presentations: probably also on wiki.
+
+What do we want PRs to be?
+==========================
+
+Do we want to reserve PRs for something that has been tested? Feeling is that that's not
+necessary: can use PRs for discussion on in-progress things – as long as they're flagged
+with something that denotes that.
+
+Feeling is that it's also reasonable to include prototypes in the main repo for the sake
+of getting feedback on the prototypes.
+
+Where to put helpful github info?
+=================================
+
+Feeling is the wiki is good for that.
+
+Wiki organization
+=================
+
+We'll try to have subfolders for things like
+
+* workflow
+
+* meeting notes
+
+* technical documentation
+
+* presentations
+
+Technical documentation
+=======================
+
+Ideally, we'll have a rolling tech note: As you add a new parameterization, also change
+the tech note
+
+For CLM, we're only including the default parameterization. We need to figure out how to
+do that now that we have alternative parameterizations. e.g., maybe just have a table
+giving the different defaults.
+
+Testing workflow
+================
+
+Dave: One good compromise is that scientists can run a short test suite
+
+Generic implicit euler
+======================
+
+We generally like Martyn's solution in pr #12
+
+Bill and Ben wonder whether it's worth going to an object-oriented solution – either
+wrapping the function in a class that has the necessary parameters, or sticking with the
+function pointer idea, but having a "parameters" class as an input to this generic
+interface, that could contain any parameters you want (the base class would just be
+empty).
+
+e.g., Bill likes the "Type­-Bound Procedures" implementation in section 5.3 of Modern
+Fortran in Practice. (Note afterwards: from a skim, this also looks similar to the
+solution presented in section 6.2.1 of "Scientific Software Design: The Object-Oriented
+Way".)
+
+=================
+ August 24, 2017
+=================
+
+github workflow
+===============
+
+Bill: What kind of review process do we want? (1) Should I just choose one person to
+review all changes? Or multiple people? Or everyone, but you can remove yourself if you're
+not interested? (2) Want to review trivial changes, too (like the re-parenthesization of
+the vic code)? (3) Because I have changes on top of changes on top of changes,
+incorporating PR feedback on an earlier PR is a bit challenging... not sure what to do
+about this.
+
+Martyn: One solution to (3) could be to open issues for certain things rather than
+commenting on the PR. Bill agrees that could work well.
+
+Ben: Another solution to (3): Maybe also submit PR at the same time that I kick off
+testing, to give people more time to review it.
+
+Another solution to (3): Also, maybe could combine a few changes into a single bigger PR.
+
+Reviewers: Request explicit review. Maybe pick one person for science and one for
+software.
+
+* e.g., Ben for software reviews
+
+Ben also suggests coming up with review guidelines - e.g., want nit-picky stuff?
+
+Design documentation
+====================
+
+Martyn asks if there is a place for higher-level documentation.
+
+Mariana suggests sphinx-based documentation in the main repo, in (say) a doc subdirectory.
+
+Breadth vs. depth
+=================
+
+Mariana feels we can make a stronger case for future funding if we go for breadth.
+
+Bill could go for breadth while scientists dig in and rework some of the
+parameterizations, numerics, etc.
+
+Handling fractions
+==================
+
+Martyn and Sean can handle this.
+
+How do we determine if answer changes are okay?
+===============================================
+
+Context: changes to (say) the timing of state updates in the run loop – whether we do
+partial updates or wait until the end of the time step to do all updates of a given state
+variable.
+
+Dave: typically do two 10-year runs with the diagnostics package and check
+visually. Somewhat subjective....
+
+Modularization of base flow
+===========================
+
+LateralFlowPowerLaw is the main routine.
+
+The problem is that right now it computes the central flux (rsub_top(c)) along with some
+other stuff, and also does state updates all mixed in. So one goal could be separating
+this stuff. This is probably worth doing.
+
+I would do the same exercise for the other options (subroutine Drainage). One other target
+is to have a single routine with switches in the middle, rather than duplicated code.
+
+I'll want to work with Ben to integrate the hillslope stuff in LateralFlow.
+
+Ben's next steps: bringing in hillslope hydrology
+=================================================
+
+Sean suggests having an eye on whether it will run correctly if you set up a surface
+dataset with only one hillslope column: does this revert to original behavior?
+
+Ben requests a data set that can be used for exercising this.
+
+Small ctsm test suite
+=====================
+
+I'll set up a small ctsm test suite that covers essential aspects of hydrology, including
+vic and oldhyd stuff (all on cheyenne... need to add a oldhyd test on cheyenne).
+
+Ben: There's a little workflow for fates that we could borrow.
+
+Handling truncation
+===================
+
+Bill: How to handle truncation to zero? Should I put in the idea of truncating to zero if
+the new value is less than ~ 1e-14 times the old value?
+
+For now use::
+
+    !   if (abs(h2osfc(c)) < 1.e-14_r8 * abs(h2osfc_orig)) h2osfc(c) = 0._r8
+
+with 1e-14 a shared constant
+
+qinmax for schemes that don't set it explicitly
+===============================================
+
+Bill: Problem: h2osfc drainage uses qinmax. What to do when we're using a scheme that
+doesn't have infiltration excess runoff? Do we essentially assume qinmax is infinite in
+this case, and so all of h2osfc can drain into the soil? Or is this irrelevant, because no
+infiltration excess runoff will imply no h2osfc? In any case, we need to give some value
+to qinmax currently....
+
+Conclusion: Set to some huge value like 1e100 (or reuse existing constant)
+
+Vic infiltration excess runoff
+==============================
+
+Martyn's review of the vic infiltration excess runoff: Should everything that's currently
+in vic's infiltration excess runoff calculation actually go in its saturated surface
+runoff calculation, and thus its infiltration excess runoff should be 0? How does this fit
+with the current saturated excess runoff code that says that the only difference between
+schemes is in the calculation of fsat?
+
+Change so that, when using use_vichydro, we use an enormous qinmax
+
+We'll move the current vic infl excess into saturated surface excess runoff. It will no
+longer be the case that the only difference between schemes is in the calculation of fsat.
+
+Update: After a lot of discussion, feeling is that we should (for now) just whack the vic
+code currently in ComputeQinmaxVic (setting qinmax to near-infinite) and don't bother
+moving it anywhere. Martyn explained that the current Vic fsat gives the first-order
+approximation, assuming that you have the equation qsatx = f(fsat). Then what's currently
+in ComputeQinmaxVic gives a better numerical approximation, given the assumption that
+there's only one flux operating.
+
+Add a comment that for now we're jettisoning the exact analytical solution.
+
+Handling hard-coded parameters
+==============================
+
+Feeling is that, as a first step, we'll at least pull parameters out to the top of the
+relevant module, to facilitate moving them to namelist or netcdf later.
+
+=================
  August 16, 2017
 =================
 
