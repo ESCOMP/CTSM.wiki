@@ -2,11 +2,32 @@
 
 ## Agenda
 
-* [ ] Bill - Planning to move to isotopes, even though soil hydrology is
+* [x] Bill - Planning to move to isotopes, even though soil hydrology is
   only partially completed.
-* [ ] Bill - New initial conditions files for release?
+* [x] Dave - Repository for planning documents and meeting presentations?
+* [x] Bill - New initial conditions files for release?
   (https://github.com/ESCOMP/ctsm/issues/312)
-* [ ] Dave - Repository for planning documents and meeting presentations?
+
+## Repository for planning documents and meeting presentations
+
+Can we use git large file storage (LFS)? Martyn tried it about a year
+ago and found it wasn't as good as it could be.
+
+Feeling is: Let's put these on google drive with links from the wiki.
+
+We should separate software vs. science meetings. In the science
+meetings, put links to presentations that are available.
+
+We'll also have wiki pages for reports.
+
+## cheyenne mpt issues
+
+The previous version of mpt had an issue where it would sometimes change
+a bit.
+
+However, the new version (16) can abort before the run starts. Jim just
+put in a workaround that restarts the run if it detects that that's what
+happened.
 
 # April 25, 2018 -- NCAR-wide CTSM meeting
 
