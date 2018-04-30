@@ -56,11 +56,17 @@
 
 * Meetings
 
-  * `2018 meeting notes
-    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Notes-2018>`_
+  * `2018 CTSM science meeting notes
+    <https://github.com/ESCOMP/ctsm/wiki/Meeting-Notes-2018-Science>`_
 
-  * `2017 meeting notes
-    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Notes-2017>`_
+  * `2018 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/ctsm/wiki/Meeting-Notes-2018-Software>`_
 
-  * `2016 meeting notes
-    <https://github.com/ESCOMP/ctsm/wiki/CTSM-Meeting-Notes-2016>`_
+  * `2017 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/ctsm/wiki/Meeting-Notes-2017-Software>`_
+
+  * `2016 CTSM science meeting notes
+    <https://github.com/ESCOMP/ctsm/wiki/Meeting-Notes-2016-Science>`_
+
+  * `2016 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/ctsm/wiki/Meeting-Notes-2016-Software>`_
