@@ -1,3 +1,16 @@
+# CLM5 Performance/Cost as a function of NTASKS
+
+Keith Oleson did an analysis in April, 2018 of cost and performance of CLM5
+for various compsets and resolutions (1deg and 4x5).  3 ensembles of runs at 1deg
+and 1 ensemble of runs at 4x5 were conducted.  Here are the results of 
+that analysis:
+
+![Default CLM5 (NTASKS=60) Cost and LND Run time](http://www.cgd.ucar.edu/tss/clm/performance/CLM5_Performance_050118-0.png)
+
+![CLM5 Cost and Performance at 1deg](http://www.cgd.ucar.edu/tss/clm/performance/CLM5_Performance_050118-1.png)
+
+![CLM5 Cost and Performance at 4x5](http://www.cgd.ucar.edu/tss/clm/performance/CLM5_Performance_050118-2.png)
+
 # Cost increases from CLM4 to CLM5
 
 Bill Sacks did an analysis November 12, 2015 of cost increases from CLM4
