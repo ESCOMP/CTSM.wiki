@@ -3,7 +3,16 @@
 Keith Oleson did an analysis in April, 2018 of cost and performance of CLM5
 for various compsets and resolutions (1deg and 4x5).  3 ensembles of runs at 1deg
 and 1 ensemble of runs at 4x5 were conducted.  Here are the results of 
-that analysis:
+that analysis. 
+
+The first table below shows Cost and LND run time for various configurations
+and resolutions at the default setting for NTASKS (60).  
+
+The second table/plot shows Cost and TOT (total), ATM, LND run time for the BGC/Crop configuration 
+at 1 deg for various NTASKS.  Shown is the average results for three ensembles of runs. 
+
+The third table/plot shows Cost and TOT (total), ATM, LND run time for the BGC 
+configuration at 4x5 for various NTASKS (one ensemble member).
 
 ![Default CLM5 (NTASKS=60) Cost and LND Run time](http://www.cgd.ucar.edu/tss/clm/performance/CLM5_Performance_050118-0.png)
 
