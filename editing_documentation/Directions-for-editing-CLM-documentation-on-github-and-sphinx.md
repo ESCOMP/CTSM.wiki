@@ -53,14 +53,18 @@ See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for d
 * View your changes in a local browser window using:
 
   > open ~/CLM_Doc/doc/build/html/index.html &  OR
+
   > firefox ~/CLM_Doc/doc/build/html/index.html &  OR
+
   > konqueror ~/CLM_Doc/doc/build/html/index.html & 
 
 * When you're finished with your changes, from the top level directory do the following to reset the generated html to whatever it was on the remote:
 
-   >  make clean
-   >  cd ..     (to go back to the top level directory assuming you are in the doc subdirectory)   
-   >  git checkout -- doc/build
+  >  make clean
+
+  >  cd ..     (to go back to the top level directory assuming you are in the doc subdirectory) 
+  
+  >  git checkout -- doc/build
 
 * Make sure that you are still up to date with repo:
 
