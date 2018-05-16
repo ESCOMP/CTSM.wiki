@@ -1,3 +1,10 @@
+# May 17, 2018
+
+## Agenda
+
+* [ ] Bill - We may want to have a release branch for cesm2.0, since
+  we'll need to support that code long-term.
+
 # April 30, 2018
 
 ## Agenda
