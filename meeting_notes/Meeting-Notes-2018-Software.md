@@ -4,6 +4,12 @@
 
 * [ ] Bill - We may want to have a release branch for cesm2.0, since
   we'll need to support that code long-term.
+* [ ] Bill - With Matt R, have started on the work needed for water isotopes
+* [ ] Bill - Plans for master diverging from release branch?
+  - Soon I'd like to bring `unified_land_model` to master.
+  - At the point when they diverge, will we change the tag naming to
+    ctsm tags? What should the version number start with?
+* [ ] Bill - meeting times moving forward?
 
 # April 30, 2018
 
