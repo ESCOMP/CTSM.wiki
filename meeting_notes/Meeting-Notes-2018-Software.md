@@ -11,9 +11,14 @@
   - At the point when they diverge, will we change the tag naming to
     ctsm tags? What should the version number start with?
 * [ ] Bill - meeting times moving forward?
-* [ ] Erik -- ChangeLog for release branch?
+* [ ] Erik -- ChangeLog for release branch? Part of master ChangeLog? New file?
 * [ ] Erik -- need a cleanup tag that updates to externals from beta10, clean's up
   any small issues.
+* [ ] Erik -- time-stamps on files as per Dave in CLM science meeting?
+* [ ] Erik -- Can I have an "I told you so moment"? ;-) The issue with orbit is really that
+  we haven't been testing the variable year option. I brought this up as an issue, but we
+  couldn't spend time on it. Fulfilling the maxim "if you don't test it -- it's broken" we
+  ran into it as an issue (See #19, #260, and cime issues https://github.com/ESMCI/cime/issues/2044, https://github.com/ESMCI/cime/issues/2082)
 
 # April 30, 2018
 
