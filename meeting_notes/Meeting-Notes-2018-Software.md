@@ -20,7 +20,7 @@
   couldn't spend time on it. Fulfilling the maxim "if you don't test it -- it's broken" we
   ran into it as an issue (See #19, #260, and cime issues https://github.com/ESMCI/cime/issues/2044, https://github.com/ESMCI/cime/issues/2082)
 * [ ] Erik -- VIC memory issue? VIC isn't running at f09, I think it needs more memory (#384).
-* [ ] Erik -- #371? #316? #312? #276? #268? #262? #162?
+* [ ] Erik -- #371? #316? #312? #276? #268? #262? #162? #13?
 
 # April 30, 2018
 
