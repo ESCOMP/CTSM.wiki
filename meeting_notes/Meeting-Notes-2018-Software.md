@@ -2,25 +2,58 @@
 
 ## Agenda
 
-* [ ] Bill - We may want to have a release branch for cesm2.0, since
+* [x] Bill - We may want to have a release branch for cesm2.0, since
   we'll need to support that code long-term. -- Erik -- I'd like to start
   with just release-clm5.0 if there's a need to diverge we can do that.
-* [ ] Bill - With Matt R, have started on the work needed for water isotopes
-* [ ] Bill - Plans for master diverging from release branch?
+* [x] Bill - With Matt R, have started on the work needed for water isotopes
+* [x] Bill - Plans for master diverging from release branch?
   - Soon I'd like to bring `unified_land_model` to master.
   - At the point when they diverge, will we change the tag naming to
     ctsm tags? What should the version number start with?
-* [ ] Bill - meeting times moving forward?
-* [ ] Erik -- ChangeLog for release branch? Part of master ChangeLog? New file?
-* [ ] Erik -- need a cleanup tag that updates to externals from beta10, clean's up
+* [x] Bill - meeting times moving forward?
+* [x] Erik -- ChangeLog for release branch? Part of master ChangeLog? New file?
+* [x] Erik -- need a cleanup tag that updates to externals from beta10, clean's up
   any small issues.
-* [ ] Erik -- time-stamps on files as per Dave in CLM science meeting?
-* [ ] Erik -- Can I have an "I told you so moment"? ;-) The issue with orbit is really that
+* [x] Erik -- time-stamps on files as per Dave in CLM science meeting?
+* [x] Erik -- Can I have an "I told you so moment"? ;-) The issue with orbit is really that
   we haven't been testing the variable year option. I brought this up as an issue, but we
   couldn't spend time on it. Fulfilling the maxim "if you don't test it -- it's broken" we
   ran into it as an issue (See #19, #260, and cime issues https://github.com/ESMCI/cime/issues/2044, https://github.com/ESMCI/cime/issues/2082)
-* [ ] Erik -- VIC memory issue? VIC isn't running at f09, I think it needs more memory (#384).
-* [ ] Erik -- #371? #316? #312? #276? #268? #262? #162? #13?
+* [x] Erik -- VIC memory issue? VIC isn't running at f09, I think it needs more memory (#384).
+* [x] Erik -- #371? #316? #312? #276? #268? #262? #162? #13?
+
+## Tag plans
+
+Erik will do the one cleanup tag, and then Bill will bring
+`unified_land_model` to master. At that point we'll start using 'ctsm'
+tags: `ctsm1.0.dev001`.
+
+Want to add something in the ChangeLog at that point like:
+
+```
+Does this significantly change the science of:
+- CLM4.5? No
+- CLM5.0? No
+```
+
+Note that the isotope-enabled version needs to have similar science to
+the cesm2.0 version. Feeling is: For now, we'll bring the
+isotope-necessary stuff to master. If we find that we want to make a big
+science change on master, we can consider what to do at that point:
+either have diverging branches or maintain the old science via an
+option.
+
+## Removal of clm4?
+
+Erik points out that this would be helpful, so that phys options become
+runtime rather than build-time. Let's talk to Mariana about this.
+
+## Meetings moving forward
+
+For the next few months, let's keep separate meetings for the basic
+logistics (Monday PM meetings) vs. bigger-picture software meetings
+(Thurs AM meetings). We could reduce the Monday meetings to something
+like biweekly.
 
 # April 30, 2018
 
