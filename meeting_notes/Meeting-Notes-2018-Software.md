@@ -1,3 +1,41 @@
+# May 24, 2018
+
+## Agenda
+
+* [ ] (Want Mariana's input) Removal of CLM4: can we do this on master now?
+* [ ] (Want Mariana's input) Pulling more parameters out of the code
+  - Bill will give a brief overview:
+    - How we deal with parameters now, via namelist
+    - What we last discussed doing
+  - We could simply follow status quo... but that requires writing more
+    ugly and error-prone namelist-reading code, which we might
+    eventually just ditch
+    - One way to make this a little less ugly and error-prone would be
+      Ben's suggestion from a few years ago: Read the file on the master
+      task into a buffer, broadcast that to everyone, and then let all
+      procs read the namelist values from that buffer. So the interface
+      to namelist reads would include a string buffer containing the
+      namelist file contents, rather than a name of the namelist
+      file. (This avoids the need for each module to have
+      namelist-reading code, avoids the problem of needing to remember
+      to broadcast each individual value, and also is better suited for
+      unit testing.)
+  - Or should we do some infrastructure work so that things don't need
+    to be redone later
+    - Translating build-namelist to python - so that we don't write more
+      perl that then needs to be translated to python
+    - In the past, we talked about reading everything from a netcdf file
+      rather than from namelist files. Should we get that infrastructure
+      set up now, so that we don't do extra work that just needs to be
+      redone later?
+      - Introduces cime dependency on at least numpy (we could snapshot
+        in scipy.io.netcdf). Is that okay?
+      - Ideally, we would translate the perl to python before doing
+        this, but we might be able to come up with a way to call the
+        necessary python from perl short-term, to allow moving forward
+        with the netcdf-based solution before translating build-namelist
+        to python.
+
 # May 17, 2018
 
 ## Agenda
