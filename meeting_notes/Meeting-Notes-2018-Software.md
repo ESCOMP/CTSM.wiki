@@ -35,6 +35,45 @@
         necessary python from perl short-term, to allow moving forward
         with the netcdf-based solution before translating build-namelist
         to python.
+* [ ] Discuss separation of WaterStateType for water isotopes.
+
+## Separation of WaterStateType for water isotopes
+
+### Initial comments from Martyn
+
+It would be nice to cleanly separate state variables, diagnostic
+variables, fluxes, parameters etc. Based on an initial scan the
+separation that you have is not that clean.
+
+What is the path forward: (1) Do you intend to cleanly separate state
+variables, diagnostic variables, fluxes, parameters etc. into different
+types? (2) Do you intend to have an isotope type? If you are this
+specific, do you plan to define isotopes as a separate type or by
+extending more general types?
+
+### Bill's initial response (pre-meeting)
+
+I agree with Martyn to some extent. Ideally, I'd like a clean separation
+of the fundamental state variables. Long-term: For other variables, I
+see a lot of value in having fluxes and other auxiliary variables live
+in the module responsible for computing those variables, to the extent
+possible. In the case of summary variables (e.g., sum over the column,
+or variables just in the top layer), I could see introducing a new type
+like WaterStateSummaryType.
+
+I also agree that this initial split doesn't feel as clean as it could
+be. I started with the hope that a clean separation would align with the
+delineation between variables for which we need an isotope version and
+variables for which we do not. I figured that, pragmatically, this is
+what we need right now, and we could take additional steps later. But if
+Martyn or others would like, I'd be happy to take some time to sit down
+with you and try to separate variables out along the two axes of (a)
+what needs to be replicated for isotopes and other tracers vs. what does
+not, and (b) states vs. diagnostics, etc. We could use that to try come
+up with a set of types that feels right.
+
+I'm not sure I understand (2), so will get more clarification on that
+question.
 
 # May 17, 2018
 
