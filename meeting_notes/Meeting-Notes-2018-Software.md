@@ -2,10 +2,22 @@
 
 ## Agenda
 
-* [ ] (Want Mariana's input) Removal of CLM4: can we do this on master now?
+* [ ] (Want Mariana's input) Removal of CLM4: can we do this on master
+  now?
+  - One reason this could be good: allows cleaning up build-namelist
 * [ ] (Want Mariana's input) Pulling more parameters out of the code
   - Bill will give a brief overview:
-    - How we deal with parameters now, via namelist
+    - How we deal with parameters now, via namelist: show example: `soilwater_movement_method`
+      - `SoilWaterMovementMod.F90`
+      - `namelist_definition_clm4_5.xml`
+      - `namelist_defaults_clm4_5.xml`
+      - `CLMBuildNamelist.pm` (`add_default` call)
+      - Demo case:
+        - Original `lnd_in`
+        - Change via `user_nl_clm`
+        - Rerun `preview_namelists`
+      - Also: pft params in netcdf file (current solution isn't scalable
+        - e.g., merging changes from branches)
     - What we last discussed doing
   - We could simply follow status quo... but that requires writing more
     ugly and error-prone namelist-reading code, which we might
@@ -19,9 +31,10 @@
       file. (This avoids the need for each module to have
       namelist-reading code, avoids the problem of needing to remember
       to broadcast each individual value, and also is better suited for
-      unit testing.)
+      unit testing.) I feel this would be worth doing even if we have
+      just a small number of parameters left on the namelist file.
   - Or should we do some infrastructure work so that things don't need
-    to be redone later
+    to be redone later?
     - Translating build-namelist to python - so that we don't write more
       perl that then needs to be translated to python
     - In the past, we talked about reading everything from a netcdf file
@@ -36,6 +49,47 @@
         with the netcdf-based solution before translating build-namelist
         to python.
 * [ ] Discuss separation of WaterStateType for water isotopes.
+
+## Pulling more parameters out of the code
+
+### Summary of discussions from 2016/2017
+
+Early 2016: Ben Sanderson's request is that there be one way of doing
+things... which could mean going back to how things were, in that
+pft-specific parameters were in a netcdf file, and scalars in the
+namelist. What he does NOT want is having some scalars in namelist and
+some in netcdf.
+
+FATES plan (developed late 2016) was to use xml backend, netcdf
+frontend. You could modify parameters via the `user_nl` mechanism, or
+you could point to your own netcdf file with all parameters. See also
+https://docs.google.com/document/d/105p3L6981KJxcddVBN4J330S-6ECZODrha7uQW0OpfU/edit
+and
+https://docs.google.com/document/d/1SvwrrSo9ZKymY6nhasi0hqMkidmQyl3yFHrMZpTwhhs/edit#heading=h.110phbn1yf25
+and
+https://docs.google.com/document/d/1332XErcAB3-2TwrwGEhFTUxFKZdhVZlH3FS_F4VpxNw/edit#heading=h.i5i5dlq3axx9
+
+### Bill's questions
+
+* [ ] We talked about having real-valued parameters on a netcdf file and
+  logical / integer / string-based options on the namelist file. Is that
+  still what we want?
+  - This will mean that each science module potentially needs to read
+    both from the namelist file and the netcdf file; this doesn't seem
+    ideal.
+  - We probably can't be 100% consistent in applying this rule: for
+    example, there may be some discrete pft-specific options on the
+    netcdf file.
+  - Would it be better to just have netcdf all the way (with just a
+    single namelist parameter pointing to the netcdf file - which would
+    allow pointing to your own if you want)? Ben mentioned FATES was
+    planning to go this way March 6, 2017.
+  
+* [ ] I don't like working with namelists, because of the need to
+  hard-code the variable names in the `namelist` statement. If we stick
+  with text file-based input for some things, would it be worth
+  considering a different format like .cfg? (Note that CISM has a cfg
+  file reader.)
 
 ## Separation of WaterStateType for water isotopes
 
