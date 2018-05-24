@@ -2,10 +2,7 @@
 
 ## Agenda
 
-* [ ] (Want Mariana's input) Removal of CLM4: can we do this on master
-  now?
-  - One reason this could be good: allows cleaning up build-namelist
-* [ ] (Want Mariana's input) Pulling more parameters out of the code
+* [x] (Want Mariana's input) Pulling more parameters out of the code
   - Bill will give a brief overview:
     - How we deal with parameters now, via namelist: show example: `soilwater_movement_method`
       - `SoilWaterMovementMod.F90`
@@ -48,7 +45,10 @@
         necessary python from perl short-term, to allow moving forward
         with the netcdf-based solution before translating build-namelist
         to python.
-* [ ] Discuss separation of WaterStateType for water isotopes.
+* [x] (Want Mariana's input) Removal of CLM4: can we do this on master
+  now?
+  - One reason this could be good: allows cleaning up build-namelist
+* [x] Discuss separation of WaterStateType for water isotopes.
 
 ## Pulling more parameters out of the code
 
@@ -71,7 +71,7 @@ https://docs.google.com/document/d/1332XErcAB3-2TwrwGEhFTUxFKZdhVZlH3FS_F4VpxNw/
 
 ### Bill's questions
 
-* [ ] We talked about having real-valued parameters on a netcdf file and
+* [x] We talked about having real-valued parameters on a netcdf file and
   logical / integer / string-based options on the namelist file. Is that
   still what we want?
   - This will mean that each science module potentially needs to read
@@ -85,11 +85,54 @@ https://docs.google.com/document/d/1332XErcAB3-2TwrwGEhFTUxFKZdhVZlH3FS_F4VpxNw/
     allow pointing to your own if you want)? Ben mentioned FATES was
     planning to go this way March 6, 2017.
   
-* [ ] I don't like working with namelists, because of the need to
+* [x] I don't like working with namelists, because of the need to
   hard-code the variable names in the `namelist` statement. If we stick
   with text file-based input for some things, would it be worth
   considering a different format like .cfg? (Note that CISM has a cfg
   file reader.)
+  
+### Discussion
+
+Rosie: What happens in FATES: Everything other than logicals is on a
+netcdf file. They store a cdl file in the repo, which is then turned
+into a netcdf file. They don't have a mechanism for having different
+defaults for different configurations (but could do different cdl
+files). They don't yet have things like different options for a
+parameterization.
+
+Bill: Question on the table: Do we want the Fortran code to read
+parameters from netcdf, namelist, some other format like .cfg, or some
+mix of them?
+
+Rosie: In FATES, there was an overwhelming desire to have all parameters
+on netcdf.
+
+Sean: It's easier to read a text file than a netcdf file. Dave points
+out that we can put something like a ncdump of the file in your lnd_in.
+- But the ncdump still doesn't look as nice as just the lnd_in file. One
+  issue is that it's not separated by category. Might want to have some
+  attribute or just use a naming convention so that variables are
+  grouped together.
+  
+Katie asks what the user interface would be for setting pft-specific
+parameters. We talked about a few ideas; we'll come back to this.
+
+Acceptability of numpy? People generally feel that's okay. One issue
+could be NOAA operational centers - but it's probably okay for them to
+use an already-built netcdf file.
+
+#### Summary of where we want to end up long-term
+
+- People agree that we should use netcdf for numerical parameters
+- And, if we're going to have numerical parameters there, then feeling
+  is that we should have all parameters there, including integer /
+  logical switches.
+- We want to do the rewrite of build-namelist into python first - maybe
+  in the next 3 months-ish?
+  
+## Removal of CLM4?
+
+Mariana doesn't see any problem, but suggests contacting Dan Marsh.
 
 ## Separation of WaterStateType for water isotopes
 
@@ -128,6 +171,16 @@ up with a set of types that feels right.
 
 I'm not sure I understand (2), so will get more clarification on that
 question.
+
+### Discussion
+
+Mariana suggests that we have a high-level WaterType, which just
+contains some other types. Point is: pull related types together to make
+the code more understable. Bill agrees.
+
+Martyn suggests delineating states vs. diagnostic variables. Bill
+agrees. So there will be states that apply to all tracers, diagnostics
+that apply to all tracers, states that don't and diagnostics that don't.
 
 # May 17, 2018
 
