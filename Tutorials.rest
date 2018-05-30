@@ -1,5 +1,16 @@
 .. contents::
 
+==============================================
+ May 30, 2018: Using git and GitHub with CTSM
+==============================================
+
+This two-hour tutorial built on the previous tutorial, with a specific emphasis on the git
+/ GitHub workflow for CTSM, as well as some specific use cases that are commonly
+encountered by scientists working with CTSM.
+
+* `CTSM git tutorial
+  <https://drive.google.com/open?id=1twEqAW8WEne6Y5YNS5JDkk7KIRqkTx3ToXEkKQYGqOc>`_
+
 ==============================
  April 18, 2018: Git workflow
 ==============================
