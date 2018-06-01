@@ -2,6 +2,8 @@
 
   * `Presentations <https://github.com/ESCOMP/ctsm/wiki/Presentations>`_
 
+  * `Planning Documents and Reports <https://github.com/ESCOMP/ctsm/wiki/Documents>`_
+
 * Development guides
 
   * `Getting started with CTSM in git
