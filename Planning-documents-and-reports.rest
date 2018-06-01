@@ -1,1 +1,4 @@
-Page for storage of planning documents and reports
+Planning documents and reports
+
+* `CTSM git tutorial notes
+  <https://drive.google.com/open?id=1Fv66ZhrAGy9Z6zPS_ojOsNhFaPq2y9YL>`_
