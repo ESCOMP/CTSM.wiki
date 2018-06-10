@@ -1,3 +1,10 @@
+# June 14, 2018
+
+## Agenda
+
+* [ ] Bill - Go over contributing guidelines, PR template and
+  (especially) issue template
+
 # May 24, 2018
 
 ## Agenda
