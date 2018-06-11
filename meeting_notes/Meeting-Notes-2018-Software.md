@@ -2,22 +2,59 @@
 
 ## Agenda
 
-* [ ] Bill - Go over contributing guidelines, PR template and
-  (especially) issue template
-* [ ] Erik - ESMF not working on DAV cluster, and Use of cesm mapping tools. Use CIME configure for tools
-makefiles?
-* [ ] Erik - Do we want smaller tools working on hobart (mksurfdata)? mkmapdata can only fit on large memory machine like cheyenne (> 450GB of memory).
-* [ ] Erik - Fix CTSM buildnml for python 3?
-* [ ] Erik - Not ready for CLM spinup yet, but should start making it.
-* [ ] Erik - Updated README files. Since, we need to update README files and UG,
+* [ ] Bill - Go over contributing guidelines, PR template and issue
+  template
+
+# June 11, 2018
+
+Present: Erik Kluzek, Dave Lawrence, Bill Sacks
+
+## Agenda
+
+* [x] Bill - Issue template
+* [x] Erik - ESMF not working on DAV cluster, and Use of cesm mapping
+  tools. Use CIME configure for tools makefiles?
+* [x] Erik - Do we want smaller tools working on hobart (mksurfdata)?
+  mkmapdata can only fit on large memory machine like cheyenne (> 450GB
+  of memory).
+* [x] Erik - Fix CTSM buildnml for python 3?
+* [x] Erik - Not ready for CLM spinup yet, but should start making it.
+* [x] Erik - Updated README files. Since, we need to update README files and UG,
     I'd like UG to utilize README files for some of it. Doing this would mean to
     add manage_externals to UG and include the needed files from a CTSM checkout
-* [ ] Erik - CLM is all over in the code and miscellaneous files.
-* [ ] Erik - I need to start doing work on the SMB project
-* [ ] Erik - next tag will be done today.
-* [ ] Erik - when/how often do we do these meetings?
-* [ ] Erik - Code of conduct needs to go around CESM/CGD. Need to talk with Mariana
+* [x] Erik - CLM is all over in the code and miscellaneous files.
+* [x] Erik - I need to start doing work on the SMB project
+* [x] Erik - next tag will be done today.
+* [x] Erik - when/how often do we do these meetings?
+* [x] Erik - Code of conduct needs to go around CESM/CGD. Need to talk with Mariana
    about this as well.
+
+## Mapping tools on other platforms
+
+Feeling is that support for mapping on DAV cluster is low priority,
+since Erik has it working on cheyenne.
+
+Tools working on hobart?: Low priority
+
+Using cime scripts for mapping: Good to have, though not super-high
+priority.
+
+## Release branch management
+
+After dev013, we'll let master and the release branch diverge.
+
+For now, we'll just have master and this one release branch, which is
+for cesm2.0 / cesm2.1, and so can't change answers. We don't see a need
+for a second release branch at this point.
+
+## Side-note on "Upcoming tags" project
+
+Bill: Added an "awaiting triage" column, where issues / PRs appear
+automatically if you add them to this project (instead of being added to
+the "to do" column). The motivation was: When they were added to the "to
+do" column, they appeared at the top, messing with our carefully laid
+out ordering. This way it's obvious what still needs prioritization
+within the "to do" column.
 
 # May 24, 2018
 
