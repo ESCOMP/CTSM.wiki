@@ -6,7 +6,8 @@
   (especially) issue template
 * [ ] Erik - ESMF not working on DAV cluster, and Use of cesm mapping tools. Use CIME configure for tools
 makefiles?
-* [ ] Erik - Fix CTSM buildnml for python 3
+* [ ] Erik - Do we want smaller tools working on hobart (mksurfdata)? mkmapdata can only fit on large memory machine like cheyenne (> 450GB of memory).
+* [ ] Erik - Fix CTSM buildnml for python 3?
 * [ ] Erik - Not ready for CLM spinup yet, but should start making it.
 * [ ] Erik - Updated README files. Since, we need to update README files and UG,
     I'd like UG to utilize README files for some of it. Doing this would mean to
