@@ -14,6 +14,7 @@ makefiles?
 * [ ] Erik - CLM is all over in the code and miscellaneous files.
 * [ ] Erik - I need to start doing work on the SMB project
 * [ ] Erik - next tag will be done today.
+* [ ] Erik - when/how often do we do these meetings?
 
 # May 24, 2018
 
