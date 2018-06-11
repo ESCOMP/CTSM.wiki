@@ -4,7 +4,8 @@
 
 * [ ] Bill - Go over contributing guidelines, PR template and
   (especially) issue template
-* [ ] Erik - ESMF not working on DAV cluster, and Use of cesm mapping tools.
+* [ ] Erik - ESMF not working on DAV cluster, and Use of cesm mapping tools. Use CIME configure for tools
+makefiles?
 * [ ] Erik - Fix CTSM buildnml for python 3
 * [ ] Erik - Not ready for CLM spinup yet, but should start making it.
 * [ ] Erik - Updated README files. Since, we need to update README files and UG,
