@@ -15,6 +15,8 @@ makefiles?
 * [ ] Erik - I need to start doing work on the SMB project
 * [ ] Erik - next tag will be done today.
 * [ ] Erik - when/how often do we do these meetings?
+* [ ] Erik - Code of conduct needs to go around CESM/CGD. Need to talk with Mariana
+   about this as well.
 
 # May 24, 2018
 
