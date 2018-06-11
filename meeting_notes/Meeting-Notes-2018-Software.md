@@ -4,6 +4,15 @@
 
 * [ ] Bill - Go over contributing guidelines, PR template and
   (especially) issue template
+* [ ] Erik - ESMF not working on DAV cluster, and Use of cesm mapping tools.
+* [ ] Erik - Fix CTSM buildnml for python 3
+* [ ] Erik - Not ready for CLM spinup yet, but should start making it.
+* [ ] Erik - Updated README files. Since, we need to update README files and UG,
+    I'd like UG to utilize README files for some of it. Doing this would mean to
+    add manage_externals to UG and include the needed files from a CTSM checkout
+* [ ] Erik - CLM is all over in the code and miscellaneous files.
+* [ ] Erik - I need to start doing work on the SMB project
+* [ ] Erik - next tag will be done today.
 
 # May 24, 2018
 
