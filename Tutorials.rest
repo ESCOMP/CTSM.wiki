@@ -9,10 +9,10 @@ This two-hour tutorial built on the previous tutorial, with a specific emphasis 
 encountered by scientists working with CTSM.
 
 * `CTSM git tutorial notes
-  <https://drive.google.com/open?id=1twEqAW8WEne6Y5YNS5JDkk7KIRqkTx3ToXEkKQYGqOc>`_
+  <https://drive.google.com/open?id=1twEqAW8WEne6Y5YNS5JDkk7KIRqkTx3ToXEkKQYGqOc>`__
 
 * `CTSM git tutorial recording
-  <https://drive.google.com/open?id=1143QzNdzURbPsDOii66eCrO8pTI09rJF>`_
+  <https://drive.google.com/open?id=1143QzNdzURbPsDOii66eCrO8pTI09rJF>`__
 
 ==============================
  April 18, 2018: Git workflow
@@ -20,24 +20,27 @@ encountered by scientists working with CTSM.
 
 This three-hour tutorial covered git essentials and tips on working with CTSM in git:
 
-* `Tutorial overview slides
-  <https://drive.google.com/open?id=17C8qZpC2bpSU3A8tySmGpzznn2V1x3c9>`_
+* Slides and notes
 
-* Slides covering git essentials:
+  * `Tutorial overview slides
+    <https://drive.google.com/open?id=17C8qZpC2bpSU3A8tySmGpzznn2V1x3c9>`__
 
-  * `Introduction: Distributed version control with git and GitHub
-    <https://drive.google.com/open?id=16ulVxvPyVV5nMt9YPoZQAzmvVTd27UBq>`_
+  * Slides covering git essentials:
 
-  * `Basic development with git
-    <https://drive.google.com/open?id=1E0SiPUMtx2Xan84uxQolDmdEA9JISnVq>`_
+    * `Introduction: Distributed version control with git and GitHub
+      <https://drive.google.com/open?id=16ulVxvPyVV5nMt9YPoZQAzmvVTd27UBq>`__
 
-  * `Working collaboratively with git
-    <https://drive.google.com/open?id=18YLmL3PtPKmszUwCaRZ2giW0TjWQiRB3>`_
+    * `Basic development with git
+      <https://drive.google.com/open?id=1E0SiPUMtx2Xan84uxQolDmdEA9JISnVq>`__
 
-* `Walkthrough of CTSM GitHub repository and basic CTSM git workflow
-  <https://drive.google.com/open?id=1HOgPuIv6DsJIi4nS6suoAvEOse6MzL9k>`_
+    * `Working collaboratively with git
+      <https://drive.google.com/open?id=18YLmL3PtPKmszUwCaRZ2giW0TjWQiRB3>`__
 
-* `Slides with thoughts on when to use a git branch vs. SourceMods
-  <https://drive.google.com/open?id=1qhy1SnUt67gBVGWCXDqb-rkifb93Ntzp>`_
+  * `Walkthrough of CTSM GitHub repository and basic CTSM git workflow
+    <https://drive.google.com/open?id=1HOgPuIv6DsJIi4nS6suoAvEOse6MzL9k>`__
 
+  * `Slides with thoughts on when to use a git branch vs. SourceMods
+    <https://drive.google.com/open?id=1qhy1SnUt67gBVGWCXDqb-rkifb93Ntzp>`__
 
+* `Tutorial recording
+  <https://drive.google.com/open?id=1tCimUkdsFETgsXcmAL8HLVgBSISOx0zO>`__
