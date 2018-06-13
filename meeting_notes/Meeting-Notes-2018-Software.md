@@ -2,8 +2,67 @@
 
 ## Agenda
 
-* [ ] Bill - Go over contributing guidelines, PR template and issue
+* [x] Bill - Go over contributing guidelines, PR template and issue
   template
+  
+* [x] Matt/Bill - Water isotope update
+
+* [x] Martyn - what's in the CTSM presentation next week
+
+## Reviewing contributing guidelines and templates
+
+### Pull request template
+
+Rosie suggests having a link to information on how to run testing. Also,
+to avoid scaring people off, maybe say, "Testing performed, if any", to
+make it clear that it's okay to submit a PR without doing any testing.
+
+Sean: Should we distinguish between bug fixes and science enhancements,
+because the review process might be different for those? Feeling is that
+we might need to evolve towards that if we start getting a lot of
+PRs. If we start to have a lot more open PRs, we might need a system,
+like using labels and/or having a keyword at the beginning (with options
+like: bug fix, science enhancement, documentation only, etc.).
+
+Mike: could be worth having a space to add names of all people
+involved. Dave agrees. We could remove that line if it doesn't apply.
+
+### Issue template
+
+Rosie: It would be useful to explicitly mention that you can use issues
+for science discussions. It might be an empty template, but we should
+call out "Science discussion" as an option for issues.
+
+### Support requests
+
+Erik suggests that we point people to the forums for this, partly
+because that's how CESM does it.
+
+Some of us feel that it's nice to have things all in one place, and we
+don't really like the UI of the forums. But if it becomes unmanageable,
+we can revisit this.
+
+Dave: support request template should point people to the manual.
+
+Should we distinguish between users and developers? maybe if needed, not
+for now.
+
+Add to support request: Have you made any code modifications?
+
+Make it clear that this is support needed for model use. "Support needed
+for model use."
+
+## Water isotope update
+
+Matt is getting close to completing the separation of WaterStateType,
+following the design shown here: https://github.com/ESCOMP/ctsm/pull/395
+
+Next step will be separating WaterFluxType into pieces depending on
+whether a given flux is needed for isotopes.
+- Bill asks if fluxes need to be broken down into finer-grained
+  categories. Martyn says that, eventually, we may want to distinguish
+  summary fluxes from fluxes that are actually used to update state
+  variables. But we can do that later.
 
 # June 11, 2018
 
