@@ -32,7 +32,7 @@ are labeled with `type: bug - impacts science`.
   in contrast to `type: docs - non-code`).
 
 * `type: discussion`: This issue's resolution involves discussion within
-  the github issue page
+  the github issue page.
 
 * `type: docs - non-code`: Additions or edits needed in non-code
   documentation. This includes the user's guide, tech note and
@@ -61,7 +61,10 @@ are labeled with `type: bug - impacts science`.
   findings.
 
 * `type: support needed`: A user or developer has run into trouble or
-  needs support with getting something to work
+  needs support with getting something to work.
+  
+* `type: tests`: Additions or changes to tests (either unit tests or
+  system tests).
 
 ### priority
 
