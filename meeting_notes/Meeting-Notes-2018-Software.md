@@ -1,3 +1,9 @@
+# June 25, 2018
+
+## Agenda
+
+* [ ] Bill - my open PRs
+
 # June 14, 2018
 
 ## Agenda
