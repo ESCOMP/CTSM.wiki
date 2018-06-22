@@ -69,7 +69,7 @@ to longer and more comprehensive):
   <http://swcarpentry.github.io/git-novice/>`__.
 
 * For a slightly more extensive set of tutorials, see `Atlassian's git tutorials
-  <https://www.atlassian.com/git/tutorials>__.
+  <https://www.atlassian.com/git/tutorials>`__.
 
 * For a comprehensive reference, we highly recommend the free pdf book `Pro Git
   <https://git-scm.com/book/en/v2>`__. The first three chapters, along with sections 6.1
