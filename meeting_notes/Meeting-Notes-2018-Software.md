@@ -4,6 +4,9 @@
 
 * [ ] Bill - my open PRs
 * [ ] Bill - closing wontfix issues?
+* [ ] Bill - should we do a scientific test of the ctsm dev001 tag to
+  ensure same climate, or wait until other changes are included here,
+  too?
 
 # June 14, 2018
 
