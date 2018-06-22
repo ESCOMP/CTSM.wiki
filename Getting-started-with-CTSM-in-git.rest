@@ -54,16 +54,26 @@ your CTSM directory.
  Getting started with developing CTSM in git
 =============================================
 
+.. _learning-git:
+
 Learning git
 ============
 
-If you are new to git, we highly recommend the free pdf book `Pro Git
-<https://git-scm.com/book/en/v2>`_. The first three chapters, along with
-sections 6.1 and 6.2 on GitHub, are particularly useful if you're
-getting started with git. [#]_
+If you are new to git, we recommend the following resources (roughly in order from shorter
+to longer and more comprehensive):
 
-For a shorter tutorial-based introduction, we recommend `Software
-Carpentry's git tutorial <http://swcarpentry.github.io/git-novice/>`_.
+* For a glossary of common terms used in git and GitHub documentation, see the `GitHub
+  glossary <https://help.github.com/articles/github-glossary/>`__.
+
+* For a hands-on introduction, we recommend `Software Carpentry's git tutorial
+  <http://swcarpentry.github.io/git-novice/>`__.
+
+* For a slightly more extensive set of tutorials, see `Atlassian's git tutorials
+  <https://www.atlassian.com/git/tutorials>__.
+
+* For a comprehensive reference, we highly recommend the free pdf book `Pro Git
+  <https://git-scm.com/book/en/v2>`__. The first three chapters, along with sections 6.1
+  and 6.2 on GitHub, are particularly useful if you're getting started with git. [#]_
 
 Git also offers extensive built-in help, although it can be hard to
 understand until you are familiar with basic git concepts::

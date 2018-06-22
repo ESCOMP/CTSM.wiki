@@ -262,17 +262,6 @@ Here are details on the above prompt, if you're interested:
  Getting more help with git
 ============================
 
-We highly recommend the free pdf book `Pro Git
-<https://git-scm.com/book/en/v2>`_. The first three chapters, along with
-sections 6.1 and 6.2 on GitHub, are particularly useful if you're
-getting started with git.
-
-For a shorter tutorial-based introduction, we recommend `Software
-Carpentry's git tutorial <http://swcarpentry.github.io/git-novice/>`_.
-
-Git also offers extensive built-in help, although it can be hard to
-understand until you are familiar with basic git concepts::
-
-  git help
-  git help COMMAND
-
+For resources on getting more help with git, see the wiki page on `Getting started with
+CTSM in git`
+<https://github.com/ESCOMP/ctsm/wiki/Getting-started-with-CTSM-in-git#learning-git>`__
