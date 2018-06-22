@@ -3,6 +3,7 @@
 ## Agenda
 
 * [ ] Bill - my open PRs
+* [ ] Bill - closing wontfix issues?
 
 # June 14, 2018
 
