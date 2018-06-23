@@ -73,6 +73,11 @@ commits::
 
   git config --global user.email you@yourdomain.com
 
+The email you use here should be an email address associated with your GitHub account (see
+`GitHub's help on setting your email address
+<https://help.github.com/articles/setting-your-commit-email-address-on-github/>`__ for
+more details).
+
 Convenient (but not required) settings
 ======================================
 
