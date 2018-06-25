@@ -4,6 +4,10 @@
 
   * `Planning Documents and Reports <https://github.com/ESCOMP/ctsm/wiki/Planning-documents-and-reports>`_
 
+* Tutorials
+
+  * `git and Development Workflow <https://github.com/ESCOMP/ctsm/wiki/Tutorials>`_
+
 * Development guides
 
   * `Getting started with CTSM in git
