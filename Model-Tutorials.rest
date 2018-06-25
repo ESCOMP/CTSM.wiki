@@ -1,12 +1,15 @@
 .. contents::
 
 ==============================================
- May 30, 2018: Using git and GitHub with CTSM
+ FATES Tutorial: February 8, 2018
 ==============================================
 
 This two-hour tutorial built on the previous tutorial, with a specific emphasis on the git
 / GitHub workflow for CTSM, as well as some specific use cases that are commonly
 encountered by scientists working with CTSM.
 
-* `CTSM git tutorial notes
-  <https://drive.google.com/open?id=1twEqAW8WEne6Y5YNS5JDkk7KIRqkTx3ToXEkKQYGqOc>`__
+* `FATES Tutorial, February 8, 2018
+  <https://docs.google.com/presentation/d/1x5BDSgFfETdoQd_lxF49tQsDJZzDTaqxgrlYQfCy73Y/edit?usp=sharing>`__
+
+* `CLM5 Tutorial, September, 2016
+  <http://www.cesm.ucar.edu/events/tutorials/2016-clm/>`__
