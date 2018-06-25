@@ -2,11 +2,29 @@
 
 ## Agenda
 
-* [ ] Bill - my open PRs
-* [ ] Bill - closing wontfix issues?
-* [ ] Bill - should we do a scientific test of the ctsm dev001 tag to
+* [x] Bill - my open PRs
+* [x] Bill - closing wontfix issues?
+* [x] Bill - should we do a scientific test of the ctsm dev001 tag to
   ensure same climate, or wait until other changes are included here,
   too?
+* [x] User's guide
+* [x] Tasks for 2.1
+
+## Closing wontfix issues
+
+Is there a reason to keep wontfix issues open? No, Erik is closing them.
+
+## Scientific test of ctsm dev001 tag?
+
+Dave suggests having Keith run the automatic validation test
+
+## User's guide
+
+"Special cases": Rename to something like "Notes on specific cases" or
+"use cases". This can include crops, glaciers, isotopes.
+
+Suggestion of having some links to the auto-generated namelist
+definition / defaults / etc. in a very obvious place.
 
 # June 14, 2018
 
