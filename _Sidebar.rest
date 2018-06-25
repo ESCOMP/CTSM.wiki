@@ -16,8 +16,6 @@
   * `Recommended git setup
     <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_
 
-  * `Materials from past tutorials <https://github.com/ESCOMP/ctsm/wiki/Tutorials>`_
-
   * `Coding guidelines
     <https://github.com/ESCOMP/ctsm/wiki/CTSM-coding-guidelines>`_
 
