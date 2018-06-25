@@ -6,7 +6,9 @@
 
 * Tutorials
 
-  * `git and Development Workflow <https://github.com/ESCOMP/ctsm/wiki/Tutorials>`_
+  * `Git and CTSM Development Workflow <https://github.com/ESCOMP/ctsm/wiki/Tutorials>`_
+  
+  * `CTSM, CLM, FATES <https://github.com/ESCOMP/ctsm/wiki/Model-Tutorials>`_
 
 * Development guides
 
