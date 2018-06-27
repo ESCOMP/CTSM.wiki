@@ -1,3 +1,27 @@
+# June 27, 2018
+
+## General updates
+
+- First CTSM tag made: ctsm1.0.dev001: merges Bill Sacks's flux
+  separation work with latest CLM master. Moving forward, we'll be using
+  ctsm tags.
+  
+- LILAC:
+
+  - Joe Hamman will be pushing forward with the development of the LILAC
+    coupler, to couple CTSM to WRF, etc.
+    
+  - Sam Levis (long-time CLM scientist/developer, now consultant) will
+    be working on some aspects to improve usability
+    
+- Isotopes, and water tracers in general: Mat Rothstein and Bill Sacks
+  have begun working on the data type rework needed for this.
+
+## Data assimilation presentations
+
+(There were three presentations on data assimilation, which I did not
+take notes on.)
+
 # April 25, 2018
 
 ## Overviews of different modeling systems / applications
