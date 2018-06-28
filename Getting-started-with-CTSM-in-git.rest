@@ -263,3 +263,16 @@ need to submit a GitHub Pull Request. To do this:
    the title of the pull request). As you hover over changed code,
    you'll see a blue button with a "+" appear; if you click this, you
    can enter a comment for that specific change.
+
+Incorporating changes in your Pull Request
+==========================================
+
+After you submit a pull request, your changes will likely be reviewed by one or more
+people. If they ask for changes, please go ahead and make whatever changes you are able to
+yourself. You can then commit your changes (either as a single commit or multiple commits)
+and push them back to your fork. As soon as you push the changes back to your fork, GitHub
+will notice this; it will automatically update the Pull Request and notify reviewers and
+anyone else who is watching the Pull Request.
+
+At that point, reviewers will typically look at your latest changes and then either
+approve the Pull Request or ask for further changes.
