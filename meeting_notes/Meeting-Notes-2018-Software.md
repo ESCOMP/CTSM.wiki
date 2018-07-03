@@ -1,3 +1,13 @@
+# July 23, 2018
+
+## Agenda
+
+* [ ] Bill - In the upcoming tags project, can we just archive cards
+  that are done rather than keeping them forever in a "Done" column?
+
+* [ ] Bill - Allowing namelist defaults for new dev code that differ
+  from CLM5 (clm5.5???)
+
 # June 25, 2018
 
 ## Agenda
