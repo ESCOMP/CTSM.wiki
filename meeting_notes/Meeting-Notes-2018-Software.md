@@ -1,3 +1,15 @@
+# July 26, 2018
+
+## Agenda
+
+* [ ] Bill - Confirming that we want to store users guide and tech note
+  source in the source tree: I think this will make it easier to keep
+  these in sync with code changes, but for the tech note in particular,
+  we'll need to be vigilant about preventing large images from entering
+  the repository. So I'm wondering if we should at least store the tech
+  note source in a different repository so we don't need to worry about
+  file size....
+
 # July 23, 2018
 
 ## Agenda
