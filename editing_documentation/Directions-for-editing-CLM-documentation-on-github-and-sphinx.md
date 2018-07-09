@@ -60,11 +60,9 @@ See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for d
 
 * When you're finished with your changes, from the top level directory do the following to reset the generated html to whatever it was on the remote:
 
-  >  make clean
-
-  >  cd ..     (to go back to the top level directory assuming you are in the doc subdirectory) 
+  >  make clean 
   
-  >  git checkout -- doc/build
+  >  git checkout -- build
 
 * Make sure that you are still up to date with repo:
 
@@ -90,9 +88,9 @@ See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for d
 
   > git push origin gh-pages
 
-* Notify Keith Oleson (oleson@ucar.edu) and he will generate and commit the html files
+* Notify Keith Oleson or Erik Kluzek (oleson@ucar.edu or erik@ucar.edu) and one of them will generate and commit the html files
 
-Once he's done, the resulting URL with the html generated pages is:
+Once that's done, the resulting URL with the html generated pages is:
 
 [http://escomp.github.io/ctsm-docs/doc/build/html/index.html](http://escomp.github.io/ctsm-docs/doc/build/html/index.html)
 
