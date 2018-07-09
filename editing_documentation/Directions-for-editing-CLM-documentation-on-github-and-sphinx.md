@@ -107,15 +107,11 @@ Once that's done, the resulting URL with the html generated pages is:
 
   > make -f Makefile.tech_note latexpdf
 
-  > make -f Makefile.tech_note latexpdf
-
   The pdf will be here doc/build/tech_note/latex/clmdoc.pdf
 
 * To generate a pdf of the user's guide
 
   > cd doc
-
-  > make -f Makefile.users_guide latexpdf
 
   > make -f Makefile.users_guide latexpdf
 
