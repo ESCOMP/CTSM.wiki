@@ -35,11 +35,18 @@ See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for d
   Note that a "git pull " command does both the fetch and the merge in one step as
   opposed to a "git fetch origin gh-pages" followed by a "git merge gh-pages".
 
+* NOTE: The User's Guide also uses files from the CTSM checkout so currently requires you to checkout the CLM5.0 release under your directory as well:
+
+  > cd doc/source
+  > git checkout -b release-clm5.0 https://github.com/ESCOMP/ctsm.git clm5.0
+  > cd clm5.0
+  > ./manage_externals/checkout_externals
+
 * Edit the *.rst pages of interest in the `~/CLM_Doc/doc/source/tech_note` directories using a text editor as needed
 
 * You may generate the html pages locally using sphinx by running
 
-   > make html
+   > make html .  # Will make the html pages for BOTH the tech note as well as the User's Guide
 
   in the ~/CLM_Doc/doc directory as often as you want to view your changes, but do not commit the regenerated html.
   This will avoid conflicts in the generated html (see below for commit steps).  
