@@ -22,7 +22,7 @@ https://github.com/ESMCI/cime/wiki/Working-with-Sphinx-and-reStructuredText
 See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
 
 * To load python/sphinx on CGD machines:
-  > module load lang/python/2.7.11
+  > module load lang/python/2.7.14
 
 * Get the current source from github by cloning the gh-pages branch to your local machine, this will create the directory `CLM_Doc` (note that the User's Guide as well as the Tech Note are in this repository). Note that you should only have to do this once.  `CLM_Doc` will act as your sandbox.
 
