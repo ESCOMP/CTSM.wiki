@@ -12,6 +12,8 @@
 * [ ] Erik -- Go through upcoming tags. Plans for when release tags happen.
   Think about Fates updates.
 * [ ] Erik -- What's the latest on getting CMIP6 presaero files in cime/datm?
+* [ ] Erik -- PGI bug #442 what should we do?
+* [ ] Erik -- Set options bug #431?
 
 # July 23, 2018
 
