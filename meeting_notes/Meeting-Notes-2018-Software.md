@@ -9,6 +9,9 @@
   the repository. So I'm wondering if we should at least store the tech
   note source in a different repository so we don't need to worry about
   file size....
+* [ ] Erik -- Go through upcoming tags. Plans for when release tags happen.
+  Think about Fates updates.
+* [ ] Erik -- What's the latest on getting CMIP6 presaero files in cime/datm?
 
 # July 23, 2018
 
