@@ -41,6 +41,8 @@
   issue: (1) Is it okay to do this in a way that changes answers even
   for the clm5 configuration?; (2) Need to wait until CAM is ready to
   update refcases for cesm2.2
+* [ ] Erik -- Is Sam waiting on me, or does he have work to do? There are some svn branches
+  I was going to do the svn part, and he would do the git part.
 
 # June 25, 2018
 
