@@ -9,6 +9,11 @@
   the repository. So I'm wondering if we should at least store the tech
   note source in a different repository so we don't need to worry about
   file size....
+
+# July 23, 2018
+
+## Agenda
+
 * [ ] Erik -- Need PFT rawdata from Peter for CESM2.1. Also there is PFT
   data for TRENDY that I need from Peter. And would like high res PFT data.
 * [ ] Erik -- What's the latest on getting CMIP6 presaero files in cime/datm?
