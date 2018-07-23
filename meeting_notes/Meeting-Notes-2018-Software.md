@@ -1,3 +1,10 @@
+# (Next CLM software meeting)
+
+## Agenda
+
+* [ ] Erik -- PGI bug #442 what should we do?
+* [ ] Erik -- Set options bug #431?
+
 # July 26, 2018
 
 ## Agenda
@@ -9,41 +16,79 @@
   the repository. So I'm wondering if we should at least store the tech
   note source in a different repository so we don't need to worry about
   file size....
+* [ ] Bill - how do we want to manage defaults for different versions
+  moving forward?
 
 # July 23, 2018
 
 ## Agenda
 
-* [ ] Bill - In the upcoming tags project, can we just archive cards
+* [x] Bill - In the upcoming tags project, can we just archive cards
   that are done rather than keeping them forever in a "Done" column?
-* [ ] Bill - Allowing namelist defaults for new dev code that differ
+* [x] Bill - Allowing namelist defaults for new dev code that differ
   from CLM5 (clm5.5???)
-* [ ] Erik -- Need PFT rawdata from Peter for CESM2.1. Also there is PFT
+* [x] Erik -- Need PFT rawdata from Peter for CESM2.1. Also there is PFT
   data for TRENDY that I need from Peter. And would like high res PFT data.
-* [ ] Erik -- What's the latest on getting CMIP6 presaero files in cime/datm?
-* [ ] Erik -- Science workflow, cime bug so `MODEL_VERSION` isn't being updated 
+* [x] Erik -- What's the latest on getting CMIP6 presaero files in cime/datm?
+* [x] Erik -- Science workflow, cime bug so `MODEL_VERSION` isn't being updated 
   in build. Need to educate people about it. One workflow would be to add an
   optional setting that requires a specific `MODEL_VERSION` for cases to run 
   (i.e. `REQUIRED_MODEL_VERSION`=ctsm1.0.dev004-4-blah, it would die on the build
    if `MODEL_VERSION` is something else)
-* [ ] Erik -- FYI on Glade changes. Enabled softlink that points to `p_old`, will update
+* [x] Erik -- FYI on Glade changes. Enabled softlink that points to `p_old`, will update
   to current standard location under /glade/cgd/tss/ just before `p_old` data
   goes away. By the way, I couldn't get old cases working this might bite us for people
   that have existing simulations that they want to extend. The best way is probably to
   do a branch from the existing one, you could set the flag to use the existing name.
-* [ ] Erik -- Go through upcoming tags. Plans for when release tags happen.
+* [x] Erik -- Go through upcoming tags. Plans for when release tags happen.
   Think about Fates updates. What are the priorities?
-* [ ] Erik -- PGI bug #442 what should we do?
-* [ ] Erik -- Set options bug #431?
-* [ ] Erik -- There is a separate discussion on the SMB work, but I need to be putting
-  significant time into it. If I make it optional, I could also bring that work to the trunk.
-  Perhaps Bill and I should meet regarding it as well.
-* [ ] Bill - Things to sort out for tag that fixes neg ice runoff SH
+* [x] Bill - Things to sort out for tag that fixes neg ice runoff SH
   issue: (1) Is it okay to do this in a way that changes answers even
   for the clm5 configuration?; (2) Need to wait until CAM is ready to
   update refcases for cesm2.2
-* [ ] Erik -- Is Sam waiting on me, or does he have work to do? There are some svn branches
+* [x] Erik -- There is a separate discussion on the SMB work, but I need to be putting
+  significant time into it. If I make it optional, I could also bring that work to the trunk.
+  Perhaps Bill and I should meet regarding it as well.
+* [x] Erik -- Is Sam waiting on me, or does he have work to do? There are some svn branches
   I was going to do the svn part, and he would do the git part.
+
+## Archiving cards in upcoming tags project?
+
+Erik and Dave find some value in having the "completed tags" column, so
+we'll keep it.
+
+## Allowing namelist defaults for new dev code that differ from CLM5
+
+We'll talk about this at broader CTSM software and CLM science meetings.
+
+We may want to think about syntax for having a namelist default that has
+one value prior to version X, and a different default with version X and
+later. e.g., having a ">" or "gt" in the quotes for the phys attribute
+in the xml file.
+
+## Science workflow
+
+Will W has a branch with 3 commits and wanted to be able to run cases
+out of the same sandbox with these different commits - and possibly even
+a single case that he rebuilds / reruns as he makes more commits.
+
+There seems to be a bug with saving updated provenance information when
+you rebuild... Erik will look into this.
+
+Erik's point is that we should document / let people know about this
+reasonable workflow.
+
+Erik points out that a gotcha with this workflow is that you might
+accidentally have the wrong version checked out. To catch this, he
+suggests an optional `REQUIRED_MODEL_VERSION` that is checked, probably
+at build and run time.
+
+## cheyenne glade directory renames
+
+Erik: It works to run a new case from an old ctsm code base, but it
+doesn't work to extend an existing case.
+
+Dave feels we don't need to worry about this too much.
 
 # June 25, 2018
 
