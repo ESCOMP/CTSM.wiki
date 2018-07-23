@@ -36,7 +36,8 @@
 * [ ] Erik -- PGI bug #442 what should we do?
 * [ ] Erik -- Set options bug #431?
 * [ ] Erik -- There is a separate discussion on the SMB work, but I need to be putting
-  significant time into it.
+  significant time into it. If I make it optional, I could also bring that work to the trunk.
+  Perhaps Bill and I should meet regarding it as well.
 * [ ] Bill - Things to sort out for tag that fixes neg ice runoff SH
   issue: (1) Is it okay to do this in a way that changes answers even
   for the clm5 configuration?; (2) Need to wait until CAM is ready to
