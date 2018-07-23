@@ -14,16 +14,20 @@
 
 ## Agenda
 
+* [ ] Bill - In the upcoming tags project, can we just archive cards
+  that are done rather than keeping them forever in a "Done" column?
+* [ ] Bill - Allowing namelist defaults for new dev code that differ
+  from CLM5 (clm5.5???)
 * [ ] Erik -- Need PFT rawdata from Peter for CESM2.1. Also there is PFT
   data for TRENDY that I need from Peter. And would like high res PFT data.
 * [ ] Erik -- What's the latest on getting CMIP6 presaero files in cime/datm?
-* [ ] Erik -- Science workflow, cime bug so MODEL_VERSION isn't being updated 
+* [ ] Erik -- Science workflow, cime bug so `MODEL_VERSION` isn't being updated 
   in build. Need to educate people about it. One workflow would be to add an
-  optional setting that requires a specific MODEL_VERSION for cases to run 
-  (i.e. REQUIRED_MODEL_VERSION=ctsm1.0.dev004-4-blah, it would die on the build
-   if MODEL_VERSION is something else)
-* [ ] Erik -- FYI on Glade changes. Enabled softlink that points to p_old, will update
-  to current standard location under /glade/cgd/tss/ just before p_old data
+  optional setting that requires a specific `MODEL_VERSION` for cases to run 
+  (i.e. `REQUIRED_MODEL_VERSION`=ctsm1.0.dev004-4-blah, it would die on the build
+   if `MODEL_VERSION` is something else)
+* [ ] Erik -- FYI on Glade changes. Enabled softlink that points to `p_old`, will update
+  to current standard location under /glade/cgd/tss/ just before `p_old` data
   goes away. By the way, I couldn't get old cases working this might bite us for people
   that have existing simulations that they want to extend. The best way is probably to
   do a branch from the existing one, you could set the flag to use the existing name.
@@ -33,16 +37,10 @@
 * [ ] Erik -- Set options bug #431?
 * [ ] Erik -- There is a separate discussion on the SMB work, but I need to be putting
   significant time into it.
-
-# July 23, 2018
-
-## Agenda
-
-* [ ] Bill - In the upcoming tags project, can we just archive cards
-  that are done rather than keeping them forever in a "Done" column?
-
-* [ ] Bill - Allowing namelist defaults for new dev code that differ
-  from CLM5 (clm5.5???)
+* [ ] Bill - Things to sort out for tag that fixes neg ice runoff SH
+  issue: (1) Is it okay to do this in a way that changes answers even
+  for the clm5 configuration?; (2) Need to wait until CAM is ready to
+  update refcases for cesm2.2
 
 # June 25, 2018
 
