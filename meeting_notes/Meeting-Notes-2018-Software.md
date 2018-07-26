@@ -18,6 +18,11 @@
   file size....
 * [ ] Bill - how do we want to manage defaults for different versions
   moving forward?
+* [ ] Mike/Erik -- Creating regional grids for NWP for CTSM. Currently
+  have a tool chain for this. Requires SCRIP grid file. Removing ocean
+  points requires some extra work (you can leave them in and run as wetland).
+  Standard resolution PFT rawdata is quarter degree, Peter is creating a
+  0.05 version for just present day. Other raw datasets are various resolutions.
 
 # July 23, 2018
 
