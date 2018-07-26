@@ -23,6 +23,8 @@
   points requires some extra work (you can leave them in and run as wetland).
   Standard resolution PFT rawdata is quarter degree, Peter is creating a
   0.05 version for just present day. Other raw datasets are various resolutions.
+* [ ] Erik -- What compilers do we need to support? Currently having trouble
+  with PGI.
 
 # July 23, 2018
 
