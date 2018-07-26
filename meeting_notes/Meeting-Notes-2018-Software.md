@@ -9,22 +9,116 @@
 
 ## Agenda
 
-* [ ] Bill - Confirming that we want to store users guide and tech note
+* [x] Bill - Confirming that we want to store users guide and tech note
   source in the source tree: I think this will make it easier to keep
   these in sync with code changes, but for the tech note in particular,
   we'll need to be vigilant about preventing large images from entering
   the repository. So I'm wondering if we should at least store the tech
   note source in a different repository so we don't need to worry about
   file size....
-* [ ] Bill - how do we want to manage defaults for different versions
+* [x] Bill - how do we want to manage defaults for different versions
   moving forward?
-* [ ] Mike/Erik -- Creating regional grids for NWP for CTSM. Currently
+* [x] Mike/Erik -- Creating regional grids for NWP for CTSM. Currently
   have a tool chain for this. Requires SCRIP grid file. Removing ocean
   points requires some extra work (you can leave them in and run as wetland).
   Standard resolution PFT rawdata is quarter degree, Peter is creating a
   0.05 version for just present day. Other raw datasets are various resolutions.
-* [ ] Erik -- What compilers do we need to support? Currently having trouble
+* [x] Erik -- What compilers do we need to support? Currently having trouble
   with PGI.
+* [x] Report
+* [x] Upcoming plans
+  
+## Do we want the users guide and tech note in the source tree?
+
+Erik: Maybe more reason to have the user's guide in the source tree?
+
+Mike: It could be helpful to have the tech note in the source tree if we
+want people to update it frequently. Would it make sense to have images
+in a separate repository? Erik: We could do this with manage_externals.
+
+Bill: like that idea. Will check with Keith, then tentatively plan to do
+this, as long as it isn't too hard in terms of the build.
+
+## Are we planning to maintain a bunch of options for each parameterization long-term?
+
+Partly related to the tech note, Sean raises the question of whether we
+envision maintaining a bunch of options for each parameterization
+long-term (and thus needs to be documented in the tech note), or do we
+more envision that we'd pull out less-well-performing parameterizations
+after initial development?
+
+Martyn: There's some value in keeping in a parameterization just because
+it was used in some important paper.
+
+Mike: Also, with regional modeling, there are cases where different
+parameterizations work better for different regions.
+
+Dave: Some balance here: We don't want every possible parameterization
+in the model, but want to keep fundamentally different ones, when
+they're useful. Need to think about how to organize the tech note; might
+just document the default configurations, possibly including
+alternatives in an appendix.
+
+## How to manage defaults for different versions moving forward?
+
+For example, we currently have `clm4_5` and `clm5_0`. Do we want to just
+keep incrementing that number (going to `clm5_5` or `clm5_1`), or move
+to something completely different for the climate configuration?
+
+One convenient note is that `clm` could be thought of as short for
+`climate`. Then we could keep going with our `clm` numbering, thinking
+of it as the numbering of the climate version within ctsm. We would also
+have physics suites like `nwp` and `hyd` (or `wat`). Though Mike points
+out that the `nwp` configuration will need different names for the
+different systems in which it's used.
+
+Dave wants to bring this to SSG for approval. Then it can be the
+responsibility of the different groups (climate, nwp, etc.) for how they
+do their sub-naming convention.
+
+Mike points out that we want some nwp configuration that basically
+mimics the latest version of Noah-MP.
+
+## Creating regional datasets for NWP for CTSM
+
+Mike: Coming up with the first cut at the NWP configuration is fairly
+easy in terms of the code. (Side-note: It would be great long-term to
+have a more flexible way to specify soil layers by specifying a vector
+of nodes, but for now he has hard-coded a layout for 4 layers.) But the
+bigger issue is how to create the surface datasets.
+
+Mike points out that, for NWP, each user basically has their own grid,
+so surface dataset creation needs to be easy and relatively fast. This
+makes it more realistic to have options in mksurfdata_map rather than at
+runtime.
+
+Some specific issues are:
+
+1. A lot of time is spent creating fields that may not be needed
+   (hydro1k, glacier)
+   
+2. How to specify use of only (say) the dominant PFT
+
+We feel that (1) may be fairly easy - we could skip setting some fields
+(or put some hard-coded constant fields) for some options.
+
+For (2), we could do this at runtime - having a namelist option to only
+take the dominant N PFTs. This could fit into the work Sam is doing to
+collapse crops down to non-crop runs. Alternatively, this could be done
+at mksurfdata_map time... though the benefits of that would be greatest
+if we changed the format of the file to only list the present pfts, and
+we're not sure if we want to go there.
+
+## Default NWP configuration
+
+We want to set up a default NWP configuration soon. Erik thinks that
+doing this correctly in build-namelist could take a fair amount of work,
+but we might be able to come up with something quick and dirty
+initially, with a plan to make it more robust when we convert to python.
+
+## PGI
+
+Is PGI important for NWP work? Mike will ask WRF and MPAS folks?
 
 # July 23, 2018
 
