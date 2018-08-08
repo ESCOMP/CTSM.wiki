@@ -129,7 +129,7 @@ local copy of master::
 
   git config --global pull.ff only
 
-.. warning::
+.. attention::
 
    The above settings assume that you use ``git merge`` when merging two different
    branches together, and ``git pull`` when merging a branch's upstream (remote) copy into
