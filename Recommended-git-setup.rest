@@ -129,6 +129,14 @@ local copy of master::
 
   git config --global pull.ff only
 
+.. warning::
+
+   The above settings assume that you use ``git merge`` when merging two different
+   branches together, and ``git pull`` when merging a branch's upstream (remote) copy into
+   the local copy. So, with these settings, you should **NOT** do something like ``git
+   merge escomp/master`` to merge the upstream master branch into your local copy:
+   instead, you should always use ``git pull`` for that scenario.
+
 =============
  Git in Bash
 =============
