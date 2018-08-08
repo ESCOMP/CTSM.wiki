@@ -4,6 +4,7 @@
 
 * [ ] Erik -- PGI bug #442 what should we do?
 * [ ] Erik -- Set options bug #431?
+* [ ] Dave -- Status of CLM5/WACCM-X bugs, removal of CLM4
 
 # August 8, 2018
 
