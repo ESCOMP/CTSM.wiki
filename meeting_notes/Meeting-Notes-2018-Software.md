@@ -5,6 +5,12 @@
 * [ ] Erik -- PGI bug #442 what should we do?
 * [ ] Erik -- Set options bug #431?
 
+# August 8, 2018
+
+## Agenda
+
+[ ] Erik -- Bring ndep update to master?
+
 # July 26, 2018
 
 ## Agenda
