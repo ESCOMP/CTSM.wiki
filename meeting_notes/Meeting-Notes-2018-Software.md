@@ -4,15 +4,108 @@
 
 * [ ] Erik -- PGI bug #442 what should we do?
 * [ ] Erik -- Set options bug #431?
-* [ ] Dave -- Status of CLM5/WACCM-X bugs, removal of CLM4
 
-# August 8, 2018
+# August 9, 2018
 
 ## Agenda
 
-[ ] Erik -- Bring ndep update to master?
-[ ] Erik -- Tool chain for NWP (option to skip 1km_hydro maps and use constant topo_std=371?)
-            (The memory use requirements for mkmapdata.sh is enourmous, this would bypass that)
+* [x] Dave -- Status of CLM5/WACCM-X bugs, removal of CLM4
+* [x] Erik -- Bring ndep update to master?
+* [x] Erik -- Tool chain for NWP (option to skip `1km_hydro` maps and use
+            constant topo_std=371?)  (The memory use requirements for
+            mkmapdata.sh is enormous, this would bypass that)
+* [x] Bill -- Default options for NWP
+  (https://github.com/ESCOMP/ctsm/issues/456)
+* [x] Bill -- Water isotope update
+
+## Some notes about running in WRF
+
+### Lakes and urban
+
+When WRF runs with Noah-MP, lakes and urban run outside of Noah-MP, as
+separate land surface models called by WRF.
+
+What do we want to do with CTSM?
+- For lakes, it probably makes sense to have CTSM handle these.
+- For urban: For single-layer, it could make sense to have CTSM handle
+  it. Multi-layer urban (sticking into the atmosphere) is trickier....
+  
+### Getting CTSM to work with the WRF workflow
+
+Getting CTSM to work with the WRF workflow will take some work.
+
+Mike has created scripts that take the WRF geogrid file and create a
+CTSM domain. But we might need to do stuff later like remove lakes from
+the geogrid file (or have a WRF namelist flag to tell it not to do lakes
+itself).
+  
+Initialization procedure: typically, initial conditions in Noah-MP come
+from some other model and/or HRLDAS.
+- We may need the capability to blend a CTSM restart file with initial
+  conditions from some other source.
+- Mike notes that, in some cases, they take something like skin
+  temperature, and initialize a bunch of other temperatures from that
+- Mike notes that there is currently no way to initialize the crop model
+  in the middle of a season
+  
+## How to deal with very high-resolution (1km or higher) raw input datasets
+
+For the Noah-MP raw input data, they store individual tiles. We might
+want to think about doing that, or doing an initial step of subsetting
+the high-res raw data.
+
+Mike notes the big difference that, for regional applications, everyone
+has their own domain/grid, so the need to create something like mapping
+files from raw data to the surface datasets becomes something that all
+users need to do.
+
+The highest priority thing right now is to bypass the current 1-km input
+file. We either want to have a lower-resolution version of this file, or
+have the option to bypass this, using a different subgrid snow cover
+fraction parameterization.
+
+## We want out-of-the-box NLDAS grid
+
+We'd like the capability to have NLDAS out-of-the-box. This is a 12-km
+grid. This is a better one to use than the 30-km grid.
+
+We'd like to have NLDAS datm forcing in addition to the NLDAS CTSM grid.
+
+Erik thinks it makes sense to start with having this done with CLM
+USRDAT. A following step would involve having it as a supported grid in
+cime. But actually, after some more discussion, we decided to just go
+straight into cime. Among other things that would let us choose a PE
+layout for that grid. (We do have precedent for having single-point and
+regional grids in CIME; there's something that detects regional grids
+and turns off ROF; look at how that's done.)
+
+## Status of CLM5/WACCM-X bugs, removal of CLM4
+
+Erik has made some progress on the ESMF library bug, but hasn't figured
+it out. But this just affects crop, which probably isn't a standard
+configuration for WACCM-X.
+
+For the balance check issue: For now we're going to change the
+hard-coded 2 time steps to 1 hour. (Later we could make this
+namelist-settable if needed.)
+
+Dave will send an email to get final confirmation, but at this point we
+can probably go ahead with CLM4 removal.
+
+## CTSM vs. Noah-MP comparison
+
+If possible, we'd like to compare:
+- Noah-MP
+- CTSM in NWP configuration
+- CTSM in its standard configuration, with the same forcing data as the
+  other runs
+
+We could also show at the meeting what it takes to get the NWP
+configuration working within CTSM now (hopefully it will be pretty
+out-of-the-box by then).
+
+For initial conditions: `use_init_interp` from our existing 2000 initial
+conditions file.
 
 # July 26, 2018
 
