@@ -4,6 +4,8 @@
 
 * [ ] Erik -- PGI bug #442 what should we do?
 * [ ] Erik -- Set options bug #431?
+* [ ] Erik -- r8th grid for mosart?
+* [ ] Erik -- Data from Peter L.?
 
 # August 9, 2018
 
