@@ -11,6 +11,8 @@
 ## Agenda
 
 [ ] Erik -- Bring ndep update to master?
+[ ] Erik -- Tool chain for NWP (option to skip 1km_hydro maps and use constant topo_std=371?)
+            (The memory use requirements for mkmapdata.sh is enourmous, this would bypass that)
 
 # July 26, 2018
 
