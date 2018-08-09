@@ -5,14 +5,16 @@
 * [ ] Erik -- PGI bug #442 what should we do?
 * [ ] Erik -- Set options bug #431?
 * [ ] Dave -- Status of CLM5/WACCM-X bugs, removal of CLM4
+* [ ] Erik -- r8th grid for mosart?
 
 # August 8, 2018
 
 ## Agenda
 
-[ ] Erik -- Bring ndep update to master?
-[ ] Erik -- Tool chain for NWP (option to skip 1km_hydro maps and use constant topo_std=371?)
-            (The memory use requirements for mkmapdata.sh is enourmous, this would bypass that)
+* [ ] Erik -- Bring ndep update to master? Other answer changes (wood-CN change?)
+* [ ] Erik -- Tool chain for NWP (option to skip 1km_hydro maps and use constant topo_std=371?)
+            (The memory use requirements for mkmapdata.sh is enormous, this would bypass that. Mike
+             did get mapping to go on one node though)
 
 # July 26, 2018
 
