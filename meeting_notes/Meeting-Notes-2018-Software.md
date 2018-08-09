@@ -6,6 +6,7 @@
 * [ ] Erik -- Set options bug #431?
 * [ ] Dave -- Status of CLM5/WACCM-X bugs, removal of CLM4
 * [ ] Erik -- r8th grid for mosart?
+* [ ] Erik -- Data from Peter L.?
 
 # August 8, 2018
 
