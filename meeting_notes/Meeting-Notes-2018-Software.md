@@ -6,6 +6,7 @@
 * [ ] Erik -- Set options bug #431?
 * [ ] Erik -- r8th grid for mosart?
 * [ ] Erik -- Data from Peter L.?
+* [ ] Erik -- Discuss location of FATES/ctsm monthly meetings
 
 # August 9, 2018
 
