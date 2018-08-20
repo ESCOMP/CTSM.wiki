@@ -10,6 +10,7 @@
 * [ ] Erik -- Discuss location of FATES/ctsm monthly meetings
 * [ ] Erik -- CESM2.1 updates that are needed: CO2 (waiting on Doug K.), ndep/presearo for transient, FATES, transient speedup?, WACCM-X nstep startup issue and testing, improve user friendliness of build-namelist, snowmip, littfall
 * [ ] Erik -- Ethical use for publication addition to Code of Conduct.
+* [ ] Erik -- Branch needed for Steve G. that changes pause-resume behavior.
 
 # August 9, 2018
 
