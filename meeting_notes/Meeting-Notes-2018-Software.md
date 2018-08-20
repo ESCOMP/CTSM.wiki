@@ -2,15 +2,77 @@
 
 ## Agenda
 
-* [ ] Erik -- PGI bug #442 what should we do? Worked with Jim last week to have PGI compiler guys work on it. Had to prove an issue. I finally showed that it worked for PGI16.5, but failed for all other compiler versions we have available.
-* [ ] Erik -- Set options bug #431? Dataset issue Keith found #478?
-* [ ] Erik -- FYI: added "-fast" option to mkmapdata.sh and it was able to run on normal 1-proc queues
-* [ ] Erik -- r8th grid for mosart?
-* [ ] Erik -- Data from Peter L.?
-* [ ] Erik -- Discuss location of FATES/ctsm monthly meetings
-* [ ] Erik -- CESM2.1 updates that are needed: CO2 (waiting on Doug K.), ndep/presearo for transient, FATES, transient speedup?, WACCM-X nstep startup issue and testing, improve user friendliness of build-namelist, snowmip, littfall
-* [ ] Erik -- Ethical use for publication addition to Code of Conduct.
-* [ ] Erik -- Branch needed for Steve G. that changes pause-resume behavior.
+* [x] Erik -- PGI bug #442 what should we do? Worked with Jim last week
+  to have PGI compiler guys work on it. Had to prove an issue. I finally
+  showed that it worked for PGI16.5, but failed for all other compiler
+  versions we have available.
+* [x] Erik -- Set options bug #431? Dataset issue Keith found #478?
+* [x] Erik -- FYI: added "-fast" option to mkmapdata.sh and it was able
+  to run on normal 1-proc queues
+* [x] Erik -- r8th grid for mosart?
+* [x] Erik -- Data from Peter L.?
+* [x] Erik -- Discuss location of FATES/ctsm monthly meetings
+* [x] Erik -- CESM2.1 updates that are needed: CO2 (waiting on Doug K.),
+  ndep/presearo for transient, FATES, transient speedup?, WACCM-X nstep
+  startup issue and testing, improve user friendliness of
+  build-namelist, snowmip, littfall
+* [x] Erik -- Ethical use for publication addition to Code of Conduct.
+* [x] Erik -- Branch needed for Steve G. that changes pause-resume behavior.
+
+## PGI bug #442
+
+As far as Erik knows, the PGI guys are working on it now. So we'll wait
+for them.
+
+## Priority of #431 (History fields incorrect when set_xxx=0 but the xxx landunit is also set in initCold)
+
+Feeling is: let's fix the known issues, but not high priority to look
+through carefully for other issues.
+
+## mkmapdata with -fast option
+
+With the new -fast option, it can run on a single processor, though it
+still takes a few hours.
+
+## r8th grid for mosart
+
+Sean did some work on this and got it to work.
+
+Should this become an option in cime? Dave feels probably yes, with the
+main hesitation being that we'll eventually have a new network-based
+routing scheme, which could replace mosart for high-resolution. But in
+the near-term, 1/8 degree mosart could be nice. Maybe aim for this for
+CESM2.2.
+
+## CO2 for CMIP6
+
+After a lot of back and forth, decision has been to just use
+globally-averaged rather than latitudinally varying, for coupled
+runs.
+
+The dataset is pretty much ready, but they need to resolve Gregorian
+vs. noleap.
+
+For datm, Dave feels it would be good to have the option to go back and
+forth: in a lot of cases, we'd like latitudinally varying, but for
+comparison with cmip6, might want to use globally-averaged. Erik might
+do that by having a separate field in the dataset that is spatially and
+temporally averaged, so you could point to that other field.
+
+Dave: if possible, we should try to use the same file that CAM is using,
+rather than creating our own file. This may not be possible, though,
+because we need a streams-format file, whereas we think CAM is reading a
+slightly different format.
+
+## Priorities for CESM2.1
+
+Priorities in order:
+
+1. Needed: co2, ndep/presaero for transient
+
+2. The transient speedup would be really good to have
+
+3. The nstep fix would be also really good to have
 
 # August 9, 2018
 
