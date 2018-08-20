@@ -7,6 +7,7 @@
 * [ ] Erik -- r8th grid for mosart?
 * [ ] Erik -- Data from Peter L.?
 * [ ] Erik -- Discuss location of FATES/ctsm monthly meetings
+* [ ] Erik -- CESM2.1 updates that are needed: CO2, ndep/presearo for transient, FATES, two bug fixes, snowmip, littfall
 
 # August 9, 2018
 
