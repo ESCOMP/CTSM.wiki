@@ -8,7 +8,7 @@
 * [ ] Erik -- r8th grid for mosart?
 * [ ] Erik -- Data from Peter L.?
 * [ ] Erik -- Discuss location of FATES/ctsm monthly meetings
-* [ ] Erik -- CESM2.1 updates that are needed: CO2, ndep/presearo for transient, FATES, two bug fixes, WACCM-X nstep startup issue and testing, snowmip, littfall
+* [ ] Erik -- CESM2.1 updates that are needed: CO2 (waiting on Doug K.), ndep/presearo for transient, FATES, transient speedup?, WACCM-X nstep startup issue and testing, improve user friendliness of build-namelist, snowmip, littfall
 
 # August 9, 2018
 
