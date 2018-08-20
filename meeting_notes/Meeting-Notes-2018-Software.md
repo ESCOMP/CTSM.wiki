@@ -4,7 +4,7 @@
 
 * [ ] Erik -- PGI bug #442 what should we do? Worked with Jim last week to have PGI compiler guys work on it. Had to prove an issue. I finally showed that it worked for PGI16.5, but failed for all other compiler versions we have available.
 * [ ] Erik -- Set options bug #431?
-* [ ] Erik -- added "-fast" option to mkmapdata.sh and it was able to run on normal 1-proc queues
+* [ ] Erik -- FYI: added "-fast" option to mkmapdata.sh and it was able to run on normal 1-proc queues
 * [ ] Erik -- r8th grid for mosart?
 * [ ] Erik -- Data from Peter L.?
 * [ ] Erik -- Discuss location of FATES/ctsm monthly meetings
