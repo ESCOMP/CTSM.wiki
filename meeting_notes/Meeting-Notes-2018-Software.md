@@ -3,12 +3,13 @@
 ## Agenda
 
 * [ ] Erik -- PGI bug #442 what should we do? Worked with Jim last week to have PGI compiler guys work on it. Had to prove an issue. I finally showed that it worked for PGI16.5, but failed for all other compiler versions we have available.
-* [ ] Erik -- Set options bug #431?
+* [ ] Erik -- Set options bug #431? Dataset issue Keith found #478?
 * [ ] Erik -- FYI: added "-fast" option to mkmapdata.sh and it was able to run on normal 1-proc queues
 * [ ] Erik -- r8th grid for mosart?
 * [ ] Erik -- Data from Peter L.?
 * [ ] Erik -- Discuss location of FATES/ctsm monthly meetings
 * [ ] Erik -- CESM2.1 updates that are needed: CO2 (waiting on Doug K.), ndep/presearo for transient, FATES, transient speedup?, WACCM-X nstep startup issue and testing, improve user friendliness of build-namelist, snowmip, littfall
+* [ ] Erik -- Ethical use for publication addition to Code of Conduct.
 
 # August 9, 2018
 
