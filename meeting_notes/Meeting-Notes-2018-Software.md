@@ -1,9 +1,3 @@
-# August 23, 2018
-
-## Agenda
-
-
-
 # August 20, 2018
 
 ## Agenda
