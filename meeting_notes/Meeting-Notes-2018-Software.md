@@ -1,10 +1,10 @@
-@ Aug 23rd, 2018, CTSM software
+# August 23, 2018
 
 ## Agenda
 
 
 
-# Aug 20th, 2018, CLM software
+# August 20, 2018
 
 ## Agenda
 
