@@ -1,3 +1,94 @@
+# August 29, 2018
+
+## Progress update
+
+### Model performance
+
+As reported last time:
+- 2pft, 4 soil layer CTSM configuration runs about 3-6x slower than
+  Noah-MP. We're exploring ways to reduce the cost, by focusing on
+  low-hanging fruit. We are hopeful that we'll be able to make some
+  progress on this.
+- Potential cost reductions in canopy fluxes (Sam Levis)
+- 20% or more cost reductions in transient simulations and 10% (?)
+  savings from reduced heat stress calcs are in queue for integration
+  into CTSM
+
+Some discussion on cost reductions in canopy fluxes:
+- This is related to the large number of iterations in the solution
+- Gordon has some ideas here, like sub-cycling (which actually lets
+  you avoid the need for iterations at all).
+- Mike points out that this is also related to how you use the model: If
+  you're running with a 1 min time step in a NWP model, then you don't
+  need as many iterations; so part of this may be making this
+  configurable.
+
+We should determine what the goal is here. We probably won't be able to
+get completely to Noah-MP performance, but how close do we want to get?
+
+### NWP compset and grid
+
+Compset in cime parlance defines model configuration (i.e., namelist
+settings). We are moving towards having this defined - maybe in the next
+month or so.
+- The NWP configuration does some things to reduce model cost. (Sense is
+  that performance will be the biggest barrier to adoption by the NWP
+  community; scientific performance is probably commensurate.) This is
+  done by making things closer to Noah-MP in WRF, like:
+  - reduced number of soil layers
+  - reduced number of PFTs
+  - turning off the expensive plant hydraulic stress calculation
+
+For technical reasons, creating an NWP compset requires removing the
+CLM4 option. (For historical reasons, we maintain CLM4 in a different
+way than newer versions of CLM.) Working with WACCM-X group to get
+permission. (An example of types of things we'll run into in the
+future.)
+
+Mike has generated a CONUS grid that we're using for testing.
+
+Sam Levis is working to increase flexibility of PFTs (e.g., introducing
+methods to collapse at runtime into specified number of PFTs - e.g., the
+dominant 3 PFTs in each grid cell).
+
+Working towards a big effort on generalization of flexible surface
+dataset (geogrid file in Noah-MP parlance) generation for NWP. This
+might be one of the trickier aspects of CTSM; we'll plan to have a
+broader meeting about this in the near future.
+
+### LILAC
+
+LILAC development is on github: https://github.com/jhamman/lilac
+
+This is an ESMF-based coupling.
+
+Target is to have an initial WRF-CTSM coupling with LILAC this Fall
+
+### Modularization
+
+Earlier modularization work now on CTSM's master branch
+(ctsm1.0.dev001). Note that we'll need to maintain CLM5 for CESM2 for
+quite a few years, on a release branch.
+
+Reviewed and revised water state and flux variable data
+structure. Variables have been divided into true states, diagnostic
+variables, and variables just used for checking water balance. First
+step towards allowing water tracers (including water isotopes) in CTSM,
+which is a big CESM priority.
+
+### CTSM tutorial
+
+February 5-9, 2019
+
+## Comparison of CTSM vs. Noah-MP (Mike Barlage)
+
+Mike compared out-of-the-box CLM5, an initial cut at an NWP
+configuration (preliminary: there will probably still be some changes to
+come up with an ideal NWP configuration) and Noah-MP, using a 1/8 deg
+grid over CONUS. Comparisons done using ILAMB.
+
+One thing that stands out is that ET is generally better in CTSM.
+
 # June 27, 2018
 
 ## General updates
