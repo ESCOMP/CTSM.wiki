@@ -1,5 +1,12 @@
 # August 20, 2018
 
+## Next CTSM software meeting:
+
+## Agenda
+
+* [ ] Erik/Sean -- Are grids on -180-180 important? If so how much? Right now we plan
+to add a check and die. In the long term we probably should handle it though.
+
 ## Agenda
 
 * [x] Erik -- PGI bug #442 what should we do? Worked with Jim last week
