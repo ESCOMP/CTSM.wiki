@@ -4,8 +4,10 @@
 
 ## Agenda
 
-* [ ] Erik/Sean -- Are grids on -180-180 important? If so how much? Right now we plan
-to add a check and die. In the long term we probably should handle it though.
+* [ ] Erik/Sean -- How important are grids on -180-180? I've added an immediate fix for local noon.
+  But, if they are important we should add tests and show that we get the same answers with negative
+  longitude. Other cesm grids are sometimes on this (notably cism), and it does help if you want to do
+  regions along 0 degrees. As far as I can tell cime works with these grids.
 
 ## Agenda
 
