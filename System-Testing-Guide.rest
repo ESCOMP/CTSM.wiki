@@ -2,6 +2,23 @@
 
 .. contents::
 
+================
+ Where to begin
+================
+
+If you are new to system testing with ``create_test``, we recommend you read this whole
+guide linearly. You may find that you never run ``create_test`` directly, instead relying
+on CTSM's ``run_sys_tests`` wrapper script. However, it is still helpful to know about
+``create_test``, since ``run_sys_tests`` is just a wrapper to that underlying script.
+
+If you want to jump right in with running a test suite, and/or if you already understand
+the CESM/CIME test system well, you can jump down to `Running test suites with the
+run_sys_tests wrapper`_.
+
+If you know all about how to use these testing tools, but have just been asked to act as
+an integrator – doing final testing before bringing a branch to master – you can jump down
+to `Notes for integrators`_.
+
 ============================
  Overview of system testing
 ============================
@@ -460,10 +477,28 @@ If you run this ``cs.status`` command, you will see output like the following::
 
 This aggregates the results of all of the tests in the test suite, and
 also gives an Overall PASS or FAIL result for each test. Reviewing this
-output manually can be tedious, so you can do something like this::
+output manually can be tedious, so some options can help you filter the results:
 
-  ./cs.status.20170926_093725_gq431o > cs.out
-  grep -v PASS cs.out
+* The ``-f`` / ``--fails-only`` option to ``cs.status`` allows you to see only test
+  failures
+
+* The ``--count-performance-fails`` option suppresses line-by-line output for performance
+  comparisons that often fail due to machine variability; instead, this just gives a count
+  of the number of non-PASS results (FAIL or PEND) at the bottom.
+
+* The ``-c PHASE`` / ``-count-fails PHASE`` option can be used to suppress line-by-line
+  output for the given phase (e.g., NLCOMP or BASELINE), instead just giving a count of
+  the number of non-PASSes (FAILs or PENDs) for that phase. This is useful when you expect
+  failures for some phases – often, phases related to baseline comparisons. This option
+  can be specified multiple times.
+
+So a typical use of ``cs.status.TESTID`` will look like this::
+
+  ./cs.status.20170926_093725_gq431o -f --count-performance-fails
+
+or, if you expect NLCOMP and BASELINE failures::
+
+  ./cs.status.20170926_093725_gq431o -f --count-performance-fails -c NLCOMP -c BASELINE
 
 Running a pre-defined test suite
 ================================
@@ -505,22 +540,26 @@ The ``-r`` option described in `Options to create_test`_ is particularly
 useful here for putting all of the tests in the test suite together in
 their own directory.
 
-Some helpful tips on running large test suites:
+``create_test`` uses multiple threads aggressively to speed up the process of setting up
+and building all of the cases in your test suite. On a shared system,this can turn you
+into a bad neighbor and get you in trouble with your system administrator. **If possible,
+you should submit the create_test job to a compute node rather than running it on the
+login node. CTSM's** ``run_sys_tests`` **command does this automatically for you on our
+main test machines; see** `Running test suites with the run_sys_tests wrapper`_ **for
+details.**
+
+If you can't build the test suite on compute nodes, here are some helpful tips on running
+large test suites on the login node:
 
 * It's a good idea to run ``create_test`` with the unix ``nohup``
   command in case you lose your connection.
 
-* ``create_test`` uses multiple threads aggressively to speed up the
-  process of setting up and building all of the cases in your test
-  suite. On a shared system, this can turn you into a bad neighbor and
-  get you in trouble with your system administrator. Ways to be a better
-  neighbor are:
+* Run ``create_test`` with the unix ``nice`` command to give it a lower scheduling
+  priority
 
-  * Running ``create_test`` with the unix ``nice`` command
-
-  * Specifying a smaller number of parallel jobs via the
-    ``--parallel-jobs`` option to ``create_test`` (the default is the
-    number of cores available on a single node of the machine)
+* Specify a smaller number of parallel jobs via the ``--parallel-jobs`` option to
+  ``create_test`` (the default is the number of cores available on a single node of the
+  machine)
 
 Putting this all together, a typical ``create_test`` command for running
 a pre-defined test suite might look like this::
@@ -709,3 +748,160 @@ where:
   each of your tests (a date and time stamp followed by a string of
   random characters)
 
+====================================================
+ Running test suites with the run_sys_tests wrapper
+====================================================
+
+Introduction to run_sys_tests
+=============================
+
+To make it easier and less error-prone to run a suite of system tests, we have put
+together the ``run_sys_tests`` script, which can be found at the top level of a CTSM
+checkout. This is a wrapper to one or more invocations of ``create_test``, so all of the
+above information still applies.
+
+Major benefits of using this wrapper script are:
+
+* You don't need to know the set of compilers a test suite is defined for on our main test
+  machines: just run this wrapper script and it will run ``create_test`` on all defined
+  compilers for the given test suite and machine.
+
+* On our main test machines, multiple ``create_test`` invocations are submitted as
+  separate jobs to the compute nodes.
+
+* Sensible defaults are chosen for the testroot directory and test ID of a test suite. In
+  addition, a symbolic link is made from the current directory to the testroot directory,
+  making it easier to find the testroot directory later.
+
+* Custom cs.status scripts are created that add arguments to aggregate across all tests in
+  a full test suite and filter out pass results.
+
+* Extra error-checking is done, such as making you explicitly state whether you want to
+  compare against and/or generate baselines.
+
+The primary purpose of this script is to assist with running full test suites, such as the
+``aux_clm`` and ``clm_short`` test suites (via the ``-s`` / ``--suite-name``
+argument). However, it can also be used to run individual tests (via the ``-t`` /
+``testname`` argument) or all tests listed in a plain text file (via the ``-f`` /
+``--testfile`` argument).
+
+Running a test suite via run_sys_tests
+======================================
+
+Typical usage of this script is simply::
+
+  ./run_sys_tests -s SUITE_NAME -c COMPARE_NAME -g GENERATE_NAME
+
+For example, to run the ``aux_clm`` test suite, replace ``SUITE_NAME`` with ``aux_clm``
+(similarly for ``clm_short``, ``fates``, etc.). This automatically detects the machine and
+launches the appropriate components of the given test suite on that machine. A symbolic
+link will be created in the current directory pointing to the testroot directory that
+contains all of the test directories in the test suite.
+
+Note that the ``-c`` / ``--compare`` and ``-g / ``--generate`` arguments are required,
+unless you specify ``--skip-compare`` and/or ``--skip-generate``.
+
+This can also be used to run tests listed in a text file (via the ``-f`` / ``--testfile``
+argument), or tests listed individually on the command line (via the ``-t`` /
+``--testname`` argument).
+
+Run ``./run_sys_tests -h`` for more details.
+
+Parsing test suite results
+==========================
+
+As noted in `Checking the results of a test suite`_, you can run a ``cs.status.TESTID``
+command to see the results of all tests in a test suite. ``run_sys_tests`` also creates
+two additional ``cs.status`` files to make it quicker and easier to parse the results from
+a test suite:
+
+* ``cs.status`` (just created with the ``-s`` / ``--suite-name`` argument): aggregates
+  across all test IDs in this test suite (one for each compiler)
+
+* ``cs.status.fails`` (created with all modes of operation): adds options to show only
+  test failures (``-f``) and to suppress line-by-line output of performance failures,
+  instead just giving a summary of these failures at the bottom
+  (``--count-performance-fails``). With the ``-s`` / ``--suite-name`` argument,
+  ``cs.status.fails`` also aggregates across all test IDs, as for ``cs.status``.
+
+These versions of ``cs.status`` also accept the ``-c`` / ``--count-fails`` argument
+described in `Checking the results of a test suite`_.
+
+==============
+ General tips
+==============
+
+Here are some general tips for running test suites:
+
+* On cheyenne, set the ``PROJECT`` environment variable in your shell startup file, or use
+  some other mechanism to specify a default project / account code to cime. This way, you
+  won't need to add the ``--project`` argument every time you run ``create_test``,
+  ``run_sys_tests``, or ``create_newcase``.
+
+=======================
+ Notes for integrators
+=======================
+
+Who should read this section?
+=============================
+
+This section is for those who are (un)fortunate enough to have been asked to do final
+system testing on a branch before merging it into the CTSM master branch (or another
+tightly-controlled branch like one of the release branches).
+
+Pre-merge system testing
+========================
+
+The following tests should be run:
+
+* ``run_sys_tests -s aux_clm -c PREVIOUS_TAG -g NEW_TAG`` on cheyenne
+
+* ``run_sys_tests -s aux_clm -c PREVIOUS_TAG -g NEW_TAG`` on hobart
+
+These take a few hours to run. You may have to wait 6 hours or so for cheyenne's intel
+test suite to complete.
+
+If you don't have permissions to create a new directory in the baseline directory space on
+a machine (``$CESMDATAROOT/cesm_baselines`` on cheyenne and ``/fs/cgd/csm/ccsm_baselines``
+on hobart), you can:
+
+1. Make your own ``cesm_baselines`` directory in a space you control (I recommend using
+   your scratch directory)
+
+2. Make a symbolic link to the previous tag's baselines in the above directory (e.g.,
+   ``ln -s $CESMDATAROOT/cesm_baselines/ctsm1.0.dev010
+   /glade/scratch/$USER/cesm_baselines/ctsm1.0.dev010``)
+
+3. When running ``run_sys_tests``, point to your ``cesm_baselines`` directory via the
+   ``--baseline-root`` argument.
+
+4. When system testing is done, ask someone with permission to copy the generated
+   baselines to the official baseline location.
+
+Expected test failures
+======================
+
+Although we do our best to keep all of the system tests passing, there are typically a few
+that are expected to fail at any given time. So, before you spend time looking into a
+failure from a test suite, you should check to see if it is in the list of expected
+failures. This list is maintained under the CTSM checkout, at
+``cime_config/testdefs/ExpectedTestFails.xml``. Search for the failing test and see if it
+appears there; if so, confirm that it is failing in the same phase as before. For example,
+if you see::
+
+  FAIL SMS_D.f10_f10_musgs.I2000Clm50BgcCrop.hobart_pgi.clm-crop RUN
+
+then a ``FAIL`` in the ``RUN`` phase for this test is acceptable, but a failure in an
+earlier phase (such as during the build) would indicate a new problem.
+
+Note that, if a test is expected to ``FAIL`` in the ``RUN`` phase, you might also see a
+``PEND`` result for another phase, like ``COMPARE_base_rest``; this is not a problem.
+
+It's also possible that a previously-failing test is now passing. If so, this test should
+probably be removed from the expected fails list (unless the issue is that this test fails
+only sporadically). One way to notice tests that are newly passing is: If you see a BFAIL
+for the BASELINE comparison phase for a test, and find that there are no hist files in the
+baseline: see if this was in the expected fails list, since a newly-passing test is a
+common cause of this test result. If a test is newly-passing, you should consider removing
+the test from the ``ExpectedTestFails.xml`` list and marking the relevant issue as
+resolved. Check with other integrators / reviewers if you are unsure whether to do this.
