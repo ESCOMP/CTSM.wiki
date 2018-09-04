@@ -798,7 +798,7 @@ launches the appropriate components of the given test suite on that machine. A s
 link will be created in the current directory pointing to the testroot directory that
 contains all of the test directories in the test suite.
 
-Note that the ``-c`` / ``--compare`` and ``-g / ``--generate`` arguments are required,
+Note that the ``-c`` / ``--compare`` and ``-g`` / ``--generate`` arguments are required,
 unless you specify ``--skip-compare`` and/or ``--skip-generate``.
 
 This can also be used to run tests listed in a text file (via the ``-f`` / ``--testfile``
@@ -815,8 +815,9 @@ command to see the results of all tests in a test suite. ``run_sys_tests`` also 
 two additional ``cs.status`` files to make it quicker and easier to parse the results from
 a test suite:
 
-* ``cs.status`` (just created with the ``-s`` / ``--suite-name`` argument): aggregates
-  across all test IDs in this test suite (one for each compiler)
+* ``cs.status`` (only created with the ``-s`` / ``--suite-name`` argument): aggregates
+  across all test IDs in this test suite, rather than requiring you to run a separate
+  ``cs.status.TESTID`` command for each compiler.
 
 * ``cs.status.fails`` (created with all modes of operation): adds options to show only
   test failures (``-f``) and to suppress line-by-line output of performance failures,
@@ -845,9 +846,9 @@ Here are some general tips for running test suites:
 Who should read this section?
 =============================
 
-This section is for those who are (un)fortunate enough to have been asked to do final
-system testing on a branch before merging it into the CTSM master branch (or another
-tightly-controlled branch like one of the release branches).
+This section is for those who have been asked to do final system testing on a branch
+before merging it into the CTSM master branch (or another tightly-controlled branch like
+one of the release branches).
 
 Pre-merge system testing
 ========================
@@ -899,9 +900,10 @@ Note that, if a test is expected to ``FAIL`` in the ``RUN`` phase, you might als
 
 It's also possible that a previously-failing test is now passing. If so, this test should
 probably be removed from the expected fails list (unless the issue is that this test fails
-only sporadically). One way to notice tests that are newly passing is: If you see a BFAIL
-for the BASELINE comparison phase for a test, and find that there are no hist files in the
-baseline: see if this was in the expected fails list, since a newly-passing test is a
-common cause of this test result. If a test is newly-passing, you should consider removing
-the test from the ``ExpectedTestFails.xml`` list and marking the relevant issue as
-resolved. Check with other integrators / reviewers if you are unsure whether to do this.
+only sporadically). One way to notice tests that are newly passing is: If you see a
+``BFAIL`` for the ``BASELINE`` comparison phase for a test, and find that there are no
+hist files in the baseline: see if this was in the expected fails list, since a
+newly-passing test is a common cause of this test result. If a test is newly-passing, you
+should consider removing the test from the ``ExpectedTestFails.xml`` list and marking the
+relevant issue as resolved. Check with other integrators / reviewers if you are unsure
+whether to do this.
