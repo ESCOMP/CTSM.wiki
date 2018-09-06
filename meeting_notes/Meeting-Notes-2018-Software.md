@@ -1,13 +1,79 @@
-# August 20, 2018
-
-## Next CTSM software meeting:
+# Sept 6, 2018
 
 ## Agenda
 
-* [ ] Erik/Sean -- How important are grids on -180-180? I've added an immediate fix for local noon.
-  But, if they are important we should add tests and show that we get the same answers with negative
-  longitude. Other cesm grids are sometimes on this (notably cism), and it does help if you want to do
-  regions along 0 degrees. As far as I can tell cime works with these grids.
+* [x] Erik/Sean -- How important are grids on -180-180? I've added an
+  immediate fix for local noon.  But, if they are important we should
+  add tests and show that we get the same answers with negative
+  longitude. Other cesm grids are sometimes on this (notably cism), and
+  it does help if you want to do regions along 0 degrees. As far as I
+  can tell cime works with these grids.
+* [x] Isotope project
+* [x] Isotope work update
+* [x] Bill's upcoming priorities
+
+## Grids on -180 to 180
+
+Mike: WRF and the National Water Model work with -180 to 180 by default,
+but this can be changed in preprocessing. If it's going to take a lot of
+time to fix this, then it may not be worth doing.
+
+Erik has fixed some things, but there are apparently still some other
+problems. e.g., Sean has found some problems with reflected solar.
+
+## Canopy Hydrology cleanup
+
+Probably separate this into at least three routines:
+- Snow cover fraction
+- Snow initialization
+- Canopy Hydrology (though it does more than that)
+
+For now, we'll keep state updates where they are. Later, we might merge
+some state updates (which would change answers).
+
+### Refactoring snow cover fraction calculations in CanopyHydrology
+
+We'll keep in place the original fsca formulation (n&y 07) - probably
+giving it a better name than just origfflag. Note that that is the form
+used in Noah-MP.
+
+Note that, the way things are currently structured, it does the new
+frac_sno calculation, then possibly overwrites it with the old.
+
+And note that there are order differences for the new vs. old: New needs
+to compute `frac_sno`, then update `snow_depth` based on that; old needs
+to first update `snow_depth`, then compute `frac_sno` based on that. So
+we should have a routine that updates both `frac_sno` and `snow_depth`,
+and let individual parameterizations do that in whatever order they
+want.
+
+Then this will be lumped with the FSCA block above it:
+
+             ! for subgrid fluxes
+             if (subgridflag ==1 .and. .not. lun%urbpoi(l)) then
+                if (frac_sno(c) > 0._r8)then
+                   snow_depth(c)=snow_depth(c) + newsnow(c)/(bifall(c) * frac_sno(c))
+                else
+                   snow_depth(c)=0._r8
+                end if
+
+whereas this will be lumped with the "original fsca formulation" below
+it:
+
+             else
+                ! for uniform snow cover
+                snow_depth(c)=snow_depth(c)+newsnow(c)/bifall(c)
+             endif
+
+i.e., it is currently assumed that subgridflag==1 is combined with
+oldfflag==0, and vice versa.
+
+## Frequency of these meetings
+
+We'll aim for biweekly meetings. But we'll keep it on the calendar for
+every Thursday and decide week-by-week if we want to keep it.
+
+# August 20, 2018
 
 ## Agenda
 
