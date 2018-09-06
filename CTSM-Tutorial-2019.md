@@ -2,10 +2,10 @@ The National Center for Atmospheric Research (NCAR) is offering a week-long tuto
 
  Learning objectives include:
 
-Understanding ecological, biogeochemical,  biogeophysical, and hydrologic theory underpinning the CTSM
-Running and modifying components of the CTSM
-Features, benefits and costs of CTSM configurations
-Analyzing CTSM output
+* Understanding ecological, biogeochemical,  biogeophysical, and hydrologic theory underpinning the CTSM
+* Running and modifying components of the CTSM
+* Features, benefits and costs of CTSM configurations
+* Analyzing CTSM output
 
 The tutorial will be taught primarily by the staff of the Terrestrial Sciences Section and the Research and Applications Laboratory at NCAR and is intended for graduate students and postdocs in ecology, hydrology, environmental sciences, weather prediction, climate or related fields. Early career research scientists and faculty are also encouraged to apply, though if space is limited, preference will be given to graduate students and postdocs.
 
