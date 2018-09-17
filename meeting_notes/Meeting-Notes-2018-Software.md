@@ -1,3 +1,20 @@
+# Sept 24, 2018
+
+## Agenda
+
+* [ ] Bill - Issue #509: irrigate is true for non-crop 1850 runs
+  - Confirm how we want to fix this
+  - Should this be fixed for CESM2.1?
+  - Who should fix this? (Erik understands the subtleties of this better
+    than I do, but if his plate is overloaded, I can take a stab at it)
+
+# Sept 20, 2018
+
+## Agenda
+
+* [ ] Bill - Discuss issue #511: How should we ensure that the source
+  state for each water tracer is set correctly?
+
 # Sept 6, 2018
 
 ## Agenda
