@@ -7,6 +7,11 @@
   - Should this be fixed for CESM2.1?
   - Who should fix this? (Erik understands the subtleties of this better
     than I do, but if his plate is overloaded, I can take a stab at it)
+* [ ] Dave - From Thomas Toniazzo: Consistent treatment of all material and energy fluxes between different components in the coupled systems so that both matter and energy are conserved. (As you know at present matter is not considered to be
+carrying any energy in CESM).  In order to achieve this, one bit of progress that I would think important would be to centralise the computations which are carried out in different components for the properties of the atmospheric flux layer. For example, in components/clm/src/FrictionVelocityMod.F90 there is one such calculation, using in particular specific stability functions that are defined locally. So I wonder whether it would be possible to move some of these
+calculations to cime code repository, e.g. to cime/src/share/utils/, where also the ocean- atmosphere flux calculations are done. In am thinking specifically of the scientific models that pertain to the atmospheric surface layer and not
+to other specific models, so in particular the stability functions, and also some of the
+in-lined computations following e.g. in lines 472 in FrictionVelocityMod.F90  I see some comments in that routine (line 503) that point in this direction, so perhaps it may be possible to coordinate this with my planned work on harmonising the model's energy formulation.
 
 # Sept 20, 2018
 
