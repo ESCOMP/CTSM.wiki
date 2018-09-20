@@ -12,8 +12,75 @@
 
 ## Agenda
 
-* [ ] Bill - Discuss issue #511: How should we ensure that the source
+* [x] Bill - Discuss issue #511: How should we ensure that the source
   state for each water tracer is set correctly?
+  
+## Issue #511: How should we ensure that the source state for each water tracer is set correctly?
+
+### Discussion of options
+
+Bill laid out four options:
+
+1. Do nothing about this
+
+2. Put in place a system test that catches problems, if we can think of
+   one that can do this
+   
+3. Organize the code so that the tracer updates happen alongside their
+   respective state updates
+   
+4. Set pointers that point from a flux variable to its source state,
+   which can be used both in the state update code and in this tracer
+   code.
+
+People agreed that this could truly be an issue.
+
+Dave thinks that the best option could be coming up with a system test
+for this, if we can think of one.
+
+Dave also thought that organizing the code so that tracer updates happen
+alongside their respective state updates might be a good option, though
+also agrees that it could muddy the code for someone trying to
+understand just the state updates and not caring about tracer stuff.
+
+We thought of a 5th option:
+
+5. Renaming fluxes to be explicit about their source (and maybe
+   destination), as is done for the biogeochem code.
+   
+This wouldn't guarantee that things are done right, but it should make
+it more obvious when things are done wrong, and it should prevent
+someone from changing the state/flux structure, but reusing a flux
+variable to have a different source state. People felt that this might
+actually be the best solution. Nobody could think of a case where it
+fundamentally would NOT work to have a single source for a given flux -
+though there may be cases like two-way fluxes (e.g., for Richards
+equation) where we need to split what's currently one two-way flux into
+two one-way fluxes (see below).
+
+Martyn: Long-term, we might want something like a data structure like:
+
+eqn%var(ixLookState1)%state
+eqn%var(ixLookState1)%flux(:)
+
+Then you can loop over this to do the state updates.
+
+Bill: will consider moving incrementally toward this; for now this would
+involve something like option (4) above - having some extra
+pointers. The upside is that it would force code to remain
+self-consistent; the downside is that it could make the code harder to
+understand.
+
+### Bidirectional fluxes
+
+What to do about a flux that could be either direction, e.g., for
+Richards equation? We're not sure how this would work with the vision
+for tracer updates. We could split a two-way flux (positive or negative)
+into two, positive one-way fluxes (one of which will always be
+0). Martyn points out that this could be problematic for computing
+derivatives, but it's possible that this could be done after the fact
+(after solving for all of the fluxes). We'll check if David Noone has
+ideas for how this could work.
 
 # Sept 6, 2018
 
