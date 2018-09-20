@@ -56,7 +56,8 @@ actually be the best solution. Nobody could think of a case where it
 fundamentally would NOT work to have a single source for a given flux -
 though there may be cases like two-way fluxes (e.g., for Richards
 equation) where we need to split what's currently one two-way flux into
-two one-way fluxes (see below).
+two one-way fluxes (see below). And Dave thought this could help clarify
+the code, and so might be good for other reasons anyway.
 
 Martyn: Long-term, we might want something like a data structure like:
 
