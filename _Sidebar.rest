@@ -26,6 +26,8 @@
 
   * `Issue labels <https://github.com/ESCOMP/ctsm/wiki/Issue-Labels>`_
 
+  * `PR labels <https://github.com/ESCOMP/ctsm/wiki/PR-Labels>`_
+
   * `System testing guide
     <https://github.com/ESCOMP/ctsm/wiki/System-Testing-Guide>`_
 
