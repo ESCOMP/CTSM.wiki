@@ -86,22 +86,22 @@ severity.
 * `severity: critical`: This issue causes significant problems in
   important model configurations.
   
-### status
+### closed
 
 These labels can be applied to issues that are closed without being
 fixed.
 
-* `status: duplicate`: This issue is a duplicate of another issue. The
+* `closed: duplicate`: This issue is a duplicate of another issue. The
   duplicate issue number should be noted in an issue comment.
   
-* `status: invalid`: This is not really an issue. For example, someone
+* `closed: invalid`: This is not really an issue. For example, someone
   may have thought there was a bug, but in fact the code is operating as
   intended or there was user error.
   
-* `status: moved`: This is an issue with some other component, so the
+* `closed: moved`: This is an issue with some other component, so the
   issue has been moved to a different repository.
 
-* `status: wontfix`: We have decided not to fix this bug, not to
+* `closed: wontfix`: We have decided not to fix this bug, not to
   implement this enhancement, etc.
   
 ### tag
