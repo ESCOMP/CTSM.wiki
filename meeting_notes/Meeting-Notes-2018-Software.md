@@ -1,26 +1,108 @@
+# Oct 1, 2018 CLM Software
+
+## Agenda
+
+* [ ] Follow up on discussion about friction velocity, with Mariana
+
 # Sept 24, 2018 CLM Software
 
 ## Agenda
 
-* [ ] Bill - Issue #509: irrigate is true for non-crop 1850 runs
+* [x] Bill - Issue #509: irrigate is true for non-crop 1850 runs
   - Confirm how we want to fix this
   - Should this be fixed for CESM2.1?
   - Who should fix this? (Erik understands the subtleties of this better
     than I do, but if his plate is overloaded, I can take a stab at it)
-  - Erik: Note, I'm pretty sure this will require code changes see issue (the branch Sam is working on fixes it)
-* [ ] Dave - From Thomas Toniazzo: Consistent treatment of all material and energy fluxes between different components in the coupled systems so that both matter and energy are conserved. (As you know at present matter is not considered to be
-carrying any energy in CESM).  In order to achieve this, one bit of progress that I would think important would be to centralise the computations which are carried out in different components for the properties of the atmospheric flux layer. For example, in components/clm/src/FrictionVelocityMod.F90 there is one such calculation, using in particular specific stability functions that are defined locally. So I wonder whether it would be possible to move some of these
-calculations to cime code repository, e.g. to cime/src/share/utils/, where also the ocean- atmosphere flux calculations are done. In am thinking specifically of the scientific models that pertain to the atmospheric surface layer and not
-to other specific models, so in particular the stability functions, and also some of the
-in-lined computations following e.g. in lines 472 in FrictionVelocityMod.F90  I see some comments in that routine (line 503) that point in this direction, so perhaps it may be possible to coordinate this with my planned work on harmonising the model's energy formulation.
- * [ ] Erik - CESM2.1 coordination. Talked about this at CSEG meeting. CAM needs 3 more tags. POP needs 1. We need a cime update and cesm2.1 release tag. There will be a separate branch for cime for cesm2.1 than cesm2.0. For CLM we need a tag that updates cime and ndep. The CLM tag needed for cesm2.1 will go on the clm5.0 branch. We normally put the changes on master first, but could put them on the branch first and then migrate to master.
- * [ ] Erik - See cesm2.1 testdb: https://csegweb.cgd.ucar.edu/testdb/cgi-bin/viewPlannedTag.cgi?tag_id=466
- * [ ] Erik - Should we separate the cime update for presearo from the ndep update?
- * [ ] Erik - Should prescribed aerosols and ndep be same as CMIP5 1850? Currently not, so 1850 will be different than historical
- * [ ] Erik - Talked to Peter about creating rawpft datafiles that are identical to old, but have GULAC fields on. One way to do it is with nco. I told him to keep that in mind while he is working on his code, if doing it with nco would be easier, we should do it that way. We agreed on shooting for Thursday to get this done by.
- * [ ] Erik - FYI. Peter was frustrated with git. Wanted to know how to see that his push to his fork worked.
- * [ ] Erik - Sheri brought up reducing output. Want to reduce default output for cesm2.1 to only that needed for diagnostic package as a proposal. She will talk about this at co-chairs tomorrow.
- * [ ] Erik - My tag. Made changes over weekend, need to rerun testing and tag tomorrow.
+  - Erik: Note, I'm pretty sure this will require code changes see issue
+    (the branch Sam is working on fixes it)
+* [x] Erik - CESM2.1 coordination. Talked about this at CSEG
+  meeting. CAM needs 3 more tags. POP needs 1. We need a cime update
+  and cesm2.1 release tag. There will be a separate branch for cime for
+  cesm2.1 than cesm2.0. For CLM we need a tag that updates cime and
+  ndep. The CLM tag needed for cesm2.1 will go on the clm5.0 branch. We
+  normally put the changes on master first, but could put them on the
+  branch first and then migrate to master.
+* [x] Erik - See cesm2.1 testdb:
+  https://csegweb.cgd.ucar.edu/testdb/cgi-bin/viewPlannedTag.cgi?tag_id=466
+* [x] Erik - Should we separate the cime update for presearo from the ndep update?
+* [x] Erik - Should prescribed aerosols and ndep be same as CMIP5 1850?
+  Currently not, so 1850 will be different than historical
+* [x] Erik - Talked to Peter about creating rawpft datafiles that are
+  identical to old, but have GULAC fields on. One way to do it is with
+  nco. I told him to keep that in mind while he is working on his code,
+  if doing it with nco would be easier, we should do it that way. We
+  agreed on shooting for Thursday to get this done by.
+* [x] Erik - FYI. Peter was frustrated with git. Wanted to know how to
+  see that his push to his fork worked.
+* [x] Erik - Sheri brought up reducing output. Want to reduce default
+  output for cesm2.1 to only that needed for diagnostic package as a
+  proposal. She will talk about this at co-chairs tomorrow.
+* [x] Erik - My tag. Made changes over weekend, need to rerun testing and tag tomorrow.
+* [x] Bill - timing of performance changes
+* [x] Dave - From Thomas Toniazzo: Consistent treatment of all material
+  and energy fluxes between different components in the coupled systems
+  so that both matter and energy are conserved. (As you know at present
+  matter is not considered to be carrying any energy in CESM).  In order
+  to achieve this, one bit of progress that I would think important
+  would be to centralise the computations which are carried out in
+  different components for the properties of the atmospheric flux
+  layer. For example, in components/clm/src/FrictionVelocityMod.F90
+  there is one such calculation, using in particular specific stability
+  functions that are defined locally. So I wonder whether it would be
+  possible to move some of these calculations to cime code repository,
+  e.g. to cime/src/share/utils/, where also the ocean- atmosphere flux
+  calculations are done. In am thinking specifically of the scientific
+  models that pertain to the atmospheric surface layer and not to other
+  specific models, so in particular the stability functions, and also
+  some of the in-lined computations following e.g. in lines 472 in
+  FrictionVelocityMod.F90 I see some comments in that routine (line 503)
+  that point in this direction, so perhaps it may be possible to
+  coordinate this with my planned work on harmonising the model's energy
+  formulation.
+
+## Issue #509 (irrigation discrepancy between runs with vs. without use_crop)
+
+We updated this issue.
+
+We'll come back to this after the cesm2.1 crunch and after the changes
+Sam Levis is working on.
+
+## Diagnostic output volume
+
+Dave and Keith have looked through this a few times, and don't feel that
+they can get the output volume much lower.
+
+A bigger concern for Dave is: A lot of the savings come from excludes in
+the cmip6 output user mods. We might want to make those inactive by
+default.
+
+How can we make it clear to users that they should include these user
+mods?
+
+Bill: A kind of crazy idea is: We could make the default `user_nl_clm`
+that's copied to your case dir actually have some of this output
+stuff. But then we'd need to remove some error-checking code at runtime,
+so that it lets you add fields that aren't actually present in this run.
+
+For now, some things we want to do are:
+- Split the user mods directory into one that just has monthly fields,
+  and one that builds on that, adding the high-frequency output
+- Mention this user mods dir in the user's guide
+
+## Shared code for friction velocity?
+
+We could consider moving this to a function in cime. The simplest thing
+would be to put a single-point routine in cime, but that might have
+performance issues. A better solution could be to have a cime routine
+that operates on arrays as input and output. We'd then have some pre
+code that packs data into arrays (using only points within the filter),
+and then some post code that unpacks the outputs. (This packing and
+unpacking would be a handy little general-purpose subroutine to have.)
+
+A first step in the right direction is would be to remove some
+apparently duplicated code that depends on whether `landunit_index` is
+present. The approach could be the same as above: having pre code that
+packs data into arrays and post code that unpacks the data.
 
 # Sept 20, 2018
 
