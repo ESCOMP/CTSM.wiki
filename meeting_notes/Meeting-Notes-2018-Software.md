@@ -14,6 +14,7 @@ calculations to cime code repository, e.g. to cime/src/share/utils/, where also 
 to other specific models, so in particular the stability functions, and also some of the
 in-lined computations following e.g. in lines 472 in FrictionVelocityMod.F90  I see some comments in that routine (line 503) that point in this direction, so perhaps it may be possible to coordinate this with my planned work on harmonising the model's energy formulation.
  * [ ] Erik - CESM2.1 coordination. Talked about this at CSEG meeting. CAM needs 3 more tags. POP needs 1. We need a cime update and cesm2.1 release tag. There will be a separate branch for cime for cesm2.1 than cesm2.0. For CLM we need a tag that updates cime and ndep. The CLM tag needed for cesm2.1 will go on the clm5.0 branch. We normally put the changes on master first, but could put them on the branch first and then migrate to master.
+ * [ ] Erik - See cesm2.1 testdb: https://csegweb.cgd.ucar.edu/testdb/cgi-bin/viewPlannedTag.cgi?tag_id=466
  * [ ] Erik - Should we separate the cime update for presearo from the ndep update?
  * [ ] Erik - Should prescribed aerosols be same as CMIP5 1850?
  * [ ] Erik - Talked to Peter about creating rawpft datafiles that are identical to old, but have GULAC fields on. One way to do it is with nco. I told him to keep that in mind while he is working on his code, if doing it with nco would be easier, we should do it that way. We agreed on shooting for Thursday to get this done by.
