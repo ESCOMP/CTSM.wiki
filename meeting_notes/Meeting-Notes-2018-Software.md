@@ -1,4 +1,4 @@
-# Sept 24, 2018
+# Sept 24, 2018 CLM Software
 
 ## Agenda
 
@@ -7,11 +7,15 @@
   - Should this be fixed for CESM2.1?
   - Who should fix this? (Erik understands the subtleties of this better
     than I do, but if his plate is overloaded, I can take a stab at it)
+  - Erik: Note, I'm pretty sure this will require code changes see issue (the branch Sam is working on fixes it)
 * [ ] Dave - From Thomas Toniazzo: Consistent treatment of all material and energy fluxes between different components in the coupled systems so that both matter and energy are conserved. (As you know at present matter is not considered to be
 carrying any energy in CESM).  In order to achieve this, one bit of progress that I would think important would be to centralise the computations which are carried out in different components for the properties of the atmospheric flux layer. For example, in components/clm/src/FrictionVelocityMod.F90 there is one such calculation, using in particular specific stability functions that are defined locally. So I wonder whether it would be possible to move some of these
 calculations to cime code repository, e.g. to cime/src/share/utils/, where also the ocean- atmosphere flux calculations are done. In am thinking specifically of the scientific models that pertain to the atmospheric surface layer and not
 to other specific models, so in particular the stability functions, and also some of the
 in-lined computations following e.g. in lines 472 in FrictionVelocityMod.F90  I see some comments in that routine (line 503) that point in this direction, so perhaps it may be possible to coordinate this with my planned work on harmonising the model's energy formulation.
+ * [ ] Erik - CESM2.1 coordination. Talked about this at CSEG meeting. CAM needs 3 more tags. POP needs 1. We need a cime update and cesm2.1 release tag. For CLM we need a tag that updates cime and ndep.
+ * [ ] Erik - Talked to Peter about creating rawpft datafiles that are identical to old, but have GULAC fields on. One way to do it is with nco. I told him to keep that in mind while he is working on his code, if doing it with nco would be easier, we should do it that way. We agreed on shooting for Thursday to get this done by.
+ * [ ] Erik - FYI. Peter was frustrated with git. Wanted to know how to see that his push to his fork worked.
 
 # Sept 20, 2018
 
