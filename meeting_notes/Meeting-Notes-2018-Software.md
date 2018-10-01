@@ -3,6 +3,9 @@
 ## Agenda
 
 * [ ] Follow up on discussion about friction velocity, with Mariana
+* [ ] Bill - For Dave: Confirming it's okay that the CESM2.1 code base
+  will need `use_init_interp` to continue from existing historical
+  simulations
 
 # Sept 24, 2018 CLM Software
 
