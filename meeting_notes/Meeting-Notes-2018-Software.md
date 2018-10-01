@@ -6,6 +6,8 @@
 * [ ] Bill - For Dave: Confirming it's okay that the CESM2.1 code base
   will need `use_init_interp` to continue from existing historical
   simulations
+* [ ] Bill - Dave: Want any help putting together slides for tomorrow's
+  co-chairs meeting re: things still wanted for cesm2.1?
 
 # Sept 24, 2018 CLM Software
 
