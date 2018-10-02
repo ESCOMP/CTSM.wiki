@@ -2,12 +2,65 @@
 
 ## Agenda
 
-* [ ] Follow up on discussion about friction velocity, with Mariana
-* [ ] Bill - For Dave: Confirming it's okay that the CESM2.1 code base
+* [x] Follow up on discussion about friction velocity, with Mariana
+* [x] Bill - For Dave: Confirming it's okay that the CESM2.1 code base
   will need `use_init_interp` to continue from existing historical
   simulations
-* [ ] Bill - Dave: Want any help putting together slides for tomorrow's
+* [x] Bill - Dave: Want any help putting together slides for tomorrow's
   co-chairs meeting re: things still wanted for cesm2.1?
+  
+## CESM2.1 release planning
+
+We have 2 weeks. That should be plenty of time for the needed three
+tags.
+
+If we did anything else, it could be a data reduction tag - turning a
+bunch of things to inactive by default. One thing to look at is how
+carbon isotope fields are treated by default.
+
+## Usermods to get correct output settings
+
+Mariana: We're not going to have cylc for the community, so we should
+use usermods to get the correct output.
+
+We'll add hist_fexcl1 for isotope in the carbon isotope user mods. (Note
+that, currently the excluded monthly vars are also included as annual
+vars. That may not be needed for all the C isotopes.)
+
+We should split the cmip6_output directory into two: one that just has
+the low-frequency output, and one that adds high-frequency. Then we can
+have a top-level cmip6 as well as `cmip6_high_frequency`. And do the
+same thing at the CESM level. The main one will exclude the daily and
+3-hourly output.
+
+Actually: We should have different output directories:
+- `output_sp`
+- `output_bgc` (includes `output_sp`)
+- `output_crop` (includes `output_bgc`)
+- `output_sp_highfreq` (builds on `output_sp`)
+- `output_bgc_highfreq`
+- `output_crop_highfreq`
+
+We'll also have `cmip6` (which includes `output_crop`) and
+`cmip6_highfreq` (which includes `output_crop_highfreq`, which should be
+identical to what is now `cmip6_output`).
+
+## More discussion about FrictionVelocity
+
+Mariana isn't sure if there is actually duplication between what's in
+FrictionVelocity and what's done in other components. Would need to talk
+to Bill Large, Dave Bailey and Marika Holland about this.
+
+Dave L: we could ask Thomas to spear-head this and look into the
+similarities / differences between different components.
+
+## Confirming it's okay that CESM2.1 code base will need `use_init_interp`
+
+Confirming it's okay that the CESM2.1 code base will need
+`use_init_interp` to continue from existing historical simulations: Dave
+is okay with this.
+
+Ideally we'd set `use_init_interp` by default when it's needed... but that's hard to determine.
 
 # Sept 24, 2018 CLM Software
 
