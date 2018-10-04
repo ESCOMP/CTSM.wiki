@@ -1,3 +1,108 @@
+# Oct 18, 2018
+
+## Agenda
+
+- [ ] Martyn: Discuss workflow for MizuRoute grid aggregation. (Bill
+  wants to think about how this would fit into the CESM/CIME workflow,
+  with respect to when you define grids and set up mapping files: How
+  much of this aggregation is done ahead of time (allowing you to
+  prestage the necessary mapping files) vs. at runtime?)
+
+# Oct 4, 2018
+
+## MizuRoute
+
+One motivation for this network-based routing scheme: allows inclusion
+of reservoirs.
+
+Mariana suggests, as a first step, putting in place an mct-based cap.
+
+Stepping back: we are proposing bringing in a 3rd river model in CESM
+alongside RTM / MOSART.
+
+Big pieces here:
+
+1. Infrastructure code that can / should be shared with MOSART / RTM /
+   MizuRoute
+   
+2. MCT cap
+
+3. Remapping (using ESMF)
+
+Note that MizuRoute is currently not parallelized, but they're working
+on that.
+
+### Remapping
+
+Currently, MizuRoute is doing its own remapping (in serial). But we want
+the coupler to do this.
+
+As a side-note: We would typically run CTSM at comparable resolution to
+the river - quite possibly even on a grid defined by basins /
+catchments.
+
+### MCT cap
+
+Translates data structures between MisuRoute data structures and MCT
+data structures.
+
+At initialization, cap tells coupler what grid cells are, what areas
+are, and domain decomposition.
+
+Note that you don't send the corners in MCT, so it's fine to have
+complex polygons. (You still need to define the corners offline for the
+purpose of ESMF map generation.)
+
+### Time stepping
+
+Want to maintain the same flexibility as we currently have, that allows
+coupling to happen less frequently than the CTSM time step.
+
+### Decomposition
+
+It's important to get parallelization in place: for the high-res CONUS
+grid, it takes 3 hours per model year.
+
+Martyn asks if we can have nested decomposition. In his figure: grey
+needs to be done before the orange, which needs to be done before the
+red, which needs to be done before the blue.
+
+MCT doesn't care about the details of how the decomposition is done: it
+just cares about how grid cells / elements are distributed amongst
+processors.
+
+Coming up with a general decomposition strategy within MisuRoute could
+be challenging....
+
+Joe points out: We could consider using MPI just at a very coarse level
+(just for main rivers), and using OpenMP threading for everything
+else. People like this idea.
+- In CESM, if you run a component on the same processors as a different
+  component (sequentially), then all of those components need to use the
+  same number of threads. However, it seems like we may want to run the
+  river model concurrently, on its own set of processors, in which case
+  it has full control over the number of threads per processor.
+  
+We might be able to share the decomposition code that's used for RTM /
+MOSART.
+
+Note that the coupling will happen with polygons that fill the
+domain. These polygons are defined as the catchments of the
+smallest-level streams.
+
+### Next steps
+
+Mariana suggests trying to bring in MizuRoute first as a
+single-processor model, to get all of the coupling infrastructure sorted
+out. Or, as Martyn suggests, could put in place OpenMP parallelization
+at first.
+
+Bill asks: to what extent do we want to have this tied in with cime
+initially, for the build and setting up namelists? Mariana thinks we
+should at least hook in the build, but initially we could have a
+dead-simple build-namelist script that just puts in place a pre-staged
+namelist file.
+
 # Oct 1, 2018 CLM Software
 
 ## Agenda
