@@ -8,6 +8,20 @@
   much of this aggregation is done ahead of time (allowing you to
   prestage the necessary mapping files) vs. at runtime?)
 
+# Oct 22, 2018
+
+## Agenda
+
+- [ ] Bill: Fixing non-prognostic-crop transient bug in release
+
+- [ ] Bill: How can we prevent bugs like #538 in the future?
+  - This doesn't seem like something that could have easily been
+    prevented through more care in coding (either in the initial code
+    related to this or in the changes that were made)
+  - One idea is: For risky answer-changing tags, doing some group
+    brainstorming on things that should be manually checked? (e.g., in
+    this case, manually checking crop areas in a transient run)
+
 # Oct 4, 2018
 
 ## MizuRoute
