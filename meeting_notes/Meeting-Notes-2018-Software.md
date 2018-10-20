@@ -27,6 +27,8 @@
     SE, I would present what I have manually checked, and at least one
     other person would review that and say if they felt it's
     sufficient).
+  - Smaller tags would help here (helping to focus a reviewer on one
+    thing), especially when there are answer changes
 
 # Oct 4, 2018
 
