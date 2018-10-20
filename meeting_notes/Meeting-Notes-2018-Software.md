@@ -14,13 +14,19 @@
 
 - [ ] Bill: Fixing non-prognostic-crop transient bug in release
 - [ ] Bill: How to notify people of this bug?
-- [ ] Bill: How can we prevent bugs like #538 in the future?
+- [ ] Bill: How can we prevent bugs like
+  https://github.com/escomp/ctsm/issues/538 in the future?
   - This doesn't seem like something that could have easily been
     prevented through more care in coding (either in the initial code
     related to this or in the changes that were made)
   - One idea is: For risky answer-changing tags, doing some group
     brainstorming on things that should be manually checked? (e.g., in
-    this case, manually checking crop areas in a transient run)
+    this case, manually checking crop areas in a transient run). This
+    could be done ahead of time (coming up with a checklist) or as a
+    review of what the primary SE checked (e.g., if I was the primary
+    SE, I would present what I have manually checked, and at least one
+    other person would review that and say if they felt it's
+    sufficient).
 
 # Oct 4, 2018
 
