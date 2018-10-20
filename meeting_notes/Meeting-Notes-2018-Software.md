@@ -29,6 +29,7 @@
     sufficient).
   - Smaller tags would help here (helping to focus a reviewer on one
     thing), especially when there are answer changes
+  - More tests like https://github.com/ESCOMP/ctsm/issues/542
 
 # Oct 4, 2018
 
