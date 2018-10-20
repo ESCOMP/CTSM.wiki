@@ -13,7 +13,7 @@
 ## Agenda
 
 - [ ] Bill: Fixing non-prognostic-crop transient bug in release
-
+- [ ] Bill: How to notify people of this bug?
 - [ ] Bill: How can we prevent bugs like #538 in the future?
   - This doesn't seem like something that could have easily been
     prevented through more care in coding (either in the initial code
