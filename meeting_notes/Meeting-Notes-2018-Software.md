@@ -15,6 +15,8 @@
 - [ ] Bill: Fixing non-prognostic-crop transient bug in release
   - Erik: are you able to do a careful review of the latest change and
     shepherd this tag through?
+  - Is this needed on the cesm2.0 release branch, or just the clm5
+    release branch?
 - [ ] Bill: How to notify people of this bug?
 - [ ] Bill: How can we prevent bugs like
   https://github.com/escomp/ctsm/issues/538 in the future?
