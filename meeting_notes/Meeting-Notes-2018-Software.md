@@ -13,6 +13,8 @@
 ## Agenda
 
 - [ ] Bill: Fixing non-prognostic-crop transient bug in release
+  - Erik: are you able to do a careful review of the latest change and
+    shepherd this tag through?
 - [ ] Bill: How to notify people of this bug?
 - [ ] Bill: How can we prevent bugs like
   https://github.com/escomp/ctsm/issues/538 in the future?
