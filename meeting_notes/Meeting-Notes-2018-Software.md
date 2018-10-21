@@ -12,6 +12,7 @@
 
 ## Agenda
 
+- [ ] Bill: Organization of usermods: note how I'm doing nhtfrq, etc.
 - [ ] Bill: Fixing non-prognostic-crop transient bug in release
   - Erik: are you able to do a careful review of the latest change and
     shepherd this tag through?
