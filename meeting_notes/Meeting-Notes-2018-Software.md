@@ -47,6 +47,7 @@
     answers for five tests. So I'm going to put those updates in the
     answer changing tag. How much time should I spend on figuring out
     why answers change?
+ - [ ] Erik - ne30/conus grid F case issues? What should we do?
 
 # Oct 4, 2018
 
