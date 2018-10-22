@@ -34,9 +34,18 @@
     SE, I would present what I have manually checked, and at least one
     other person would review that and say if they felt it's
     sufficient).
+  - (erik) along with above to figure out the ramifications of a change
+    and what options it will effect. Right now it's obvious to me why
+    this doesn't work like we expected. But, we didn't think of it at the
+    time. But, had we thought through the process more we should've realized
+    it at the time.
   - Smaller tags would help here (helping to focus a reviewer on one
     thing), especially when there are answer changes
   - More tests like https://github.com/ESCOMP/ctsm/issues/542
+ - [ ] Erik - Jim's changes to rtm and mosart, surprisingly change
+    answers for five tests. So I'm going to put those updates in the
+    answer changing tag. How much time should I spend on figuring out
+    why answers change?
 
 # Oct 4, 2018
 
