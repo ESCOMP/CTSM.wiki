@@ -12,16 +12,16 @@
 
 ## Agenda
 
-- [ ] Bill: Organization of usermods: note how I'm doing nhtfrq, etc.
+- [x] Bill: Organization of usermods: note how I'm doing nhtfrq, etc.
   - Show `user_nl_clm` for a case with `output_sp_highfreq`
   - Show generated `lnd_in`
-- [ ] Bill: Fixing non-prognostic-crop transient bug in release
+- [x] Bill: Fixing non-prognostic-crop transient bug in release
   - Erik: are you able to do a careful review of the latest change and
     shepherd this tag through?
   - Is this needed on the cesm2.0 release branch, or just the clm5
     release branch?
-- [ ] Bill: How to notify people of this bug?
-- [ ] Bill: How can we prevent bugs like
+- [x] Bill: How to notify people of this bug?
+- [x] Bill: How can we prevent bugs like
   https://github.com/escomp/ctsm/issues/538 in the future?
   - This doesn't seem like something that could have easily been
     prevented through more care in coding (either in the initial code
@@ -42,12 +42,66 @@
   - Smaller tags would help here (helping to focus a reviewer on one
     thing), especially when there are answer changes
   - More tests like https://github.com/ESCOMP/ctsm/issues/542
-  - (erik) do we know if the right behavior happens when create_crop_landunit=F?
- - [ ] Erik - Jim's changes to rtm and mosart, surprisingly change
+  - (erik) do we know if the right behavior happens when `create_crop_landunit`=F?
+ - [x] Erik - Jim's changes to rtm and mosart, surprisingly change
     answers for five tests. So I'm going to put those updates in the
     answer changing tag. How much time should I spend on figuring out
     why answers change?
- - [ ] Erik - ne30/conus grid F case issues? What should we do?
+ - [x] Erik - ne30/conus grid F case issues? What should we do?
+
+## Format of nhtfrq, etc. in usermods
+
+Dave & Erik are happy with the format that lists individual items separately.
+
+## Issue 538 (non-prognostic-crop transient bug)
+
+We want to fix this on master and for the CESM2.1 release (so on the
+clm5 release branch). We'll think later about whether to fix this for a
+CESM2.0.2.
+
+Notifying people: Dave's inclination is to notify LMWG people along with
+the 2.1 release.
+
+## How to help prevent bugs like this moving forward?
+
+Bill: Not a silver bullet, but: For risky answer-changing tags, doing
+some group brainstorming on things that should be manually checked?
+(e.g., in this case, manually checking crop areas in a transient
+run). This could be done ahead of time (coming up with a checklist) or
+as a review of what the primary SE checked (e.g., if I was the primary
+SE, I would present what I have manually checked, and at least one other
+person would review that and say if they felt it's sufficient).
+
+Others agree.
+
+Also, longer-term: Bill has some ideas for system tests we can do to
+catch this exact problem.
+- Erik points out that we probably need a corresponding cime change
+
+## Answer changes for rtm and mosart
+
+Mariana feels it's important to get these changes in, and to understand
+the reason for the answer changes.
+
+## ne30 grid F case issues
+
+NaNs getting sent from land to cpl after some number of years, starting
+in a single point. It's happening in cold regions.
+
+Dave's suspicion is: there is some unusual situation coming from CAM,
+which causes CLM to get unhappy. e.g., it may be due to super-cold
+temperatures.
+
+## Mariana: things coming down the pike for NUOPC
+
+In the NUOPC coupler framework, it assumes that all components send
+meshes (which include connectivity), to allow online regridding. So for
+CLM and other components, will have another input file that describes
+the mesh; for simple grids, there's a tool that creates this.
+
+So we'll have 3 files that need to be consistent: surface dataset,
+domain file and mesh file. May want to think about how we want to
+combine these - or at least ensure they stay consistent.
 
 # Oct 4, 2018
 
