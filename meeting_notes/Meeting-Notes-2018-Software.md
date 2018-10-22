@@ -42,6 +42,7 @@
   - Smaller tags would help here (helping to focus a reviewer on one
     thing), especially when there are answer changes
   - More tests like https://github.com/ESCOMP/ctsm/issues/542
+  - (erik) do we know if the right behavior happens when create_crop_landunit=F?
  - [ ] Erik - Jim's changes to rtm and mosart, surprisingly change
     answers for five tests. So I'm going to put those updates in the
     answer changing tag. How much time should I spend on figuring out
