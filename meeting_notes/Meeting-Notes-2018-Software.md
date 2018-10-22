@@ -13,6 +13,8 @@
 ## Agenda
 
 - [ ] Bill: Organization of usermods: note how I'm doing nhtfrq, etc.
+  - Show `user_nl_clm` for a case with `output_sp_highfreq`
+  - Show generated `lnd_in`
 - [ ] Bill: Fixing non-prognostic-crop transient bug in release
   - Erik: are you able to do a careful review of the latest change and
     shepherd this tag through?
