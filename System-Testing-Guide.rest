@@ -790,7 +790,7 @@ Running a test suite via run_sys_tests
 
 Typical usage of this script is simply::
 
-  ./run_sys_tests -s SUITE_NAME -c COMPARE_NAME -g GENERATE_NAME
+  ./run_sys_tests -s SUITE_NAME -c COMPARE_NAME -g GENERATE_NAME [--baseline-root /PATH/TO/BASELINE/ROOT]
 
 For example, to run the ``aux_clm`` test suite, replace ``SUITE_NAME`` with ``aux_clm``
 (similarly for ``clm_short``, ``fates``, etc.). This automatically detects the machine and
@@ -800,6 +800,9 @@ contains all of the test directories in the test suite.
 
 Note that the ``-c`` / ``--compare`` and ``-g`` / ``--generate`` arguments are required,
 unless you specify ``--skip-compare`` and/or ``--skip-generate``.
+
+The ``--baseline-root`` argument is optional, but is needed if you are generating
+baselines and don't have write access to the default baseline location on this machine.
 
 This can also be used to run tests listed in a text file (via the ``-f`` / ``--testfile``
 argument), or tests listed individually on the command line (via the ``-t`` /
