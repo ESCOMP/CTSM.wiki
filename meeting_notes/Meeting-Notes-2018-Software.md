@@ -1,18 +1,51 @@
-# Nov 18, 2018
-
-## Agenda
-
-- [ ] Martyn: Discuss workflow for MizuRoute grid aggregation. (Bill
-  wants to think about how this would fit into the CESM/CIME workflow,
-  with respect to when you define grids and set up mapping files: How
-  much of this aggregation is done ahead of time (allowing you to
-  prestage the necessary mapping files) vs. at runtime?)
-
 # Nov 5, 2018
 
 - [ ] Erik: Current milestones are: clm5, cmip6, cesm2.1.0, and future. clm5 is already done. future, probably isn't useful. What is useful is to put in the requirement wishlist for future releases. Those we need to manage. So I'm making cesm2.1.0 the ones we HAVE to get in. But, some things should be done fairly quickly, but after the cesm2.1.0 timeframe. so I need a label for those. cmip6 is now too broad of a milestone, because some things are needed at some point along the cmip6 process, but not for cesm2.1.0.
 - [ ] Erik: Future scenarios. I got it setup for mksurfdata for SSP5-8.5, but could extend it for the others. What is the priority on this?
 - [ ] Erik: Somethings that should get done, conus_30_x8 grid, mosart 8th degree, high-res PFT. Priority for these?
+
+# Nov 1, 2018
+
+## Agenda
+
+- [x] Martyn: Discuss workflow for MizuRoute grid aggregation. (Bill
+  wants to think about how this would fit into the CESM/CIME workflow,
+  with respect to when you define grids and set up mapping files: How
+  much of this aggregation is done ahead of time (allowing you to
+  prestage the necessary mapping files) vs. at runtime?)
+  
+## MizuRoute update
+
+Naoki has basically finished within-basin parallelization. Still some
+work to be done to load balance main-stem parallelization.
+
+We had some discussion about the relative benefits of decomposing within
+vs. between basins, and related: mpi vs openmp parallelization.
+- Based on Naoki's numbers for Colorado basin: It looks like we can get
+  something like a 3x - 4x speedup for OpenMP with 36 threads.
+- Thinking about the CONUS: about 1/3 of the reaches are within the
+  Mississippi basin. So if you had only between-basin parallelization,
+  the best you can do is improve timing by a factor of 3.
+- Mariana suggests: could you move one step back, and parallelize
+  everything but the mainstems, allowing more decomposition. We had some
+  discussion of this, and generally feel this might not be too hard if
+  we allow the mainstem to be done on a single processor (so gather
+  inputs to that single processor) - which may be okay if the mainstem
+  is a relatively small amount of the total time.
+  
+## MizuRoute: workflow for grid aggregation
+
+The basic question is related to: You can subdivide your domain (e.g.,
+CONUS) into higher or lower-resolution reaches / grid cells. This can be
+done dynamically for MizuRoute.
+
+With the current coupling, you need to have separate mapping files
+defined ahead of time. But with NUOPC's online regridding, which
+(according to Mariana) may be ready by next summer, this could become
+much easier.
+
+Should we skip trying to do a MCT-based cap for MizuRoute and go
+straight to a NUOPC cap? Maybe.
 
 # Oct 22, 2018
 
