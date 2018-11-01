@@ -1,8 +1,22 @@
 # Nov 5, 2018
 
-- [ ] Erik: Current milestones are: clm5, cmip6, cesm2.1.0, and future. clm5 is already done. future, probably isn't useful. What is useful is to put in the requirement wishlist for future releases. Those we need to manage. So I'm making cesm2.1.0 the ones we HAVE to get in. But, some things should be done fairly quickly, but after the cesm2.1.0 timeframe. so I need a label for those. cmip6 is now too broad of a milestone, because some things are needed at some point along the cmip6 process, but not for cesm2.1.0.
-- [ ] Erik: Future scenarios. I got it setup for mksurfdata for SSP5-8.5, but could extend it for the others. What is the priority on this?
-- [ ] Erik: Somethings that should get done, conus_30_x8 grid, mosart 8th degree, high-res PFT. Priority for these?
+- [ ] Erik: Current milestones are: clm5, cmip6, cesm2.1.0, and
+  future. clm5 is already done. future, probably isn't useful. What is
+  useful is to put in the requirement wishlist for future
+  releases. Those we need to manage. So I'm making cesm2.1.0 the ones we
+  HAVE to get in. But, some things should be done fairly quickly, but
+  after the cesm2.1.0 timeframe. so I need a label for those. cmip6 is
+  now too broad of a milestone, because some things are needed at some
+  point along the cmip6 process, but not for cesm2.1.0.
+- [ ] Erik: Future scenarios. I got it setup for mksurfdata for
+  SSP5-8.5, but could extend it for the others. What is the priority on
+  this?
+- [ ] Erik: Somethings that should get done, `conus_30_x8` grid, mosart
+  8th degree, high-res PFT. Priority for these?
+- [ ] Bill: Where should we record checklists for things like:
+  - When making new surface datasets: should do a careful comparison of
+    at least one global dataset against the previous version, comparing
+    all fields. For fields that differ, visually check
 
 # Nov 1, 2018
 
