@@ -1,6 +1,19 @@
+# Next CLM-CMT meeting
+
+## Agenda
+
+- [ ] Erik: Future scenarios. I got it setup for mksurfdata for
+  SSP5-8.5, but could extend it for the others. What is the priority on
+  this?
+- [ ] Erik: Somethings that should get done, `conus_30_x8` grid, mosart
+  8th degree, high-res PFT. Priority for these?
+
+
 # Nov 5, 2018
 
-- [ ] Erik: Current milestones are: clm5, cmip6, cesm2.1.0, and
+## Agenda
+
+- [x] Erik: Current milestones are: clm5, cmip6, cesm2.1.0, and
   future. clm5 is already done. future, probably isn't useful. What is
   useful is to put in the requirement wishlist for future
   releases. Those we need to manage. So I'm making cesm2.1.0 the ones we
@@ -8,17 +21,42 @@
   after the cesm2.1.0 timeframe. so I need a label for those. cmip6 is
   now too broad of a milestone, because some things are needed at some
   point along the cmip6 process, but not for cesm2.1.0.
-- [ ] Erik: Future scenarios. I got it setup for mksurfdata for
-  SSP5-8.5, but could extend it for the others. What is the priority on
-  this?
-- [ ] Erik: Somethings that should get done, `conus_30_x8` grid, mosart
-  8th degree, high-res PFT. Priority for these?
-- [ ] Bill: Where should we record checklists for things like:
+- [x] Bill: Where should we record checklists for things like:
   - When making new surface datasets: should do a careful comparison of
     at least one global dataset against the previous version, comparing
     all fields. For fields that differ, visually check
-- [ ] Erik: Think the answer changes in rtm/mosart is due to output
+- [x] Erik: Think the answer changes in rtm/mosart is due to output
       being a hybrid of single and double precision. Still working on...
+
+## Checklist for making new surface datasets
+
+Bill will start a checklist in README.developers. For now just have the
+above item.
+
+## Software practices in CTSM development
+
+Erik and Bill talked about a few things:
+- Doing at least a little more design, and design reviews
+- Pairing; some possible times:
+  - For programming
+  - For the process of making a tag
+  - For debugging
+- Requirements
+  - Examples:
+    - Chemistry group requires f05
+    - WACCM-X requirements
+  - One answer here is having at least some more things written down
+    - In documents in the doc directory of CTSM
+    - And/or in well-placed comments in the code
+  - For WACCM-X, Erik added a system test to test their three
+    requirements
+  - Erik: Some things (like f05) should be written such that the group
+    responsible for it can change it
+    - For resolution in particular, maybe we can have this on the CESM
+      wiki?
+- Keeping up with some reading
+  - Journals
+  - Considering a lunch-time "study group"
 
 # Nov 1, 2018
 
