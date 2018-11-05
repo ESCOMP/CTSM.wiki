@@ -17,6 +17,8 @@
   - When making new surface datasets: should do a careful comparison of
     at least one global dataset against the previous version, comparing
     all fields. For fields that differ, visually check
+- [ ] Erik: Think the answer changes in rtm/mosart is due to output
+      being a hybrid of single and double precision. Still working on...
 
 # Nov 1, 2018
 
