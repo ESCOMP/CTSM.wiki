@@ -12,60 +12,66 @@ most appropriate label, but can't guarantee that (for example) all known
 bugs that affect the science of a particular configuration of interest
 are labeled with `type: bug - impacts science`.
 
-* `type: bug - impacts science`: Something is working incorrectly. This
-  causes significantly incorrect results in the model's science, at
-  least in some configurations.
+* Issues requiring code (or documentation) changes
 
-* `type: bug - other`: Something is working incorrectly. This does not
-  cause incorrect results in the model's science, but has some other
-  impact, such as the model crashing. (Or this may produce slightly
-  incorrect results in some diagnostic fields, but doesn't have a
-  significant scientific impact.)
+  * `type: bug - impacts science`: Something is working
+    incorrectly. This causes significantly incorrect results in the
+    model's science, at least in some configurations.
 
-* `type: code cleanup/docs`: Code changes whose primary purpose is to
-  improve the internal code structure (i.e., refactoring). These may
-  result in behavior changes (e.g., answer changes due to reordering
-  calculations), but these behavior changes are incidental rather than
-  the main purpose of the code changes. This also includes additions or
-  edits needed in in-code documentation (comments in Fortran code,
-  python code, xml files, etc.: any file whose changes require testing,
-  in contrast to `type: docs - non-code`).
+  * `type: bug - other`: Something is working incorrectly. This does not
+    cause incorrect results in the model's science, but has some other
+    impact, such as the model crashing. (Or this may produce slightly
+    incorrect results in some diagnostic fields, but doesn't have a
+    significant scientific impact.)
 
-* `type: discussion`: This issue's resolution involves discussion within
-  the github issue page.
+  * `type: code cleanup/docs`: Code changes whose primary purpose is to
+    improve the internal code structure (i.e., refactoring). These may
+    result in behavior changes (e.g., answer changes due to reordering
+    calculations), but these behavior changes are incidental rather than
+    the main purpose of the code changes. This also includes additions
+    or edits needed in in-code documentation (comments in Fortran code,
+    python code, xml files, etc.: any file whose changes require
+    testing, in contrast to `type: docs - non-code`).
 
-* `type: docs - non-code`: Additions or edits needed in non-code
-  documentation. This includes the user's guide, tech note and
-  wiki. Issues given this label should have no impact on the running of
-  the code, and should not require testing. This label can be used for
-  other things that are not strictly documentation-related but have no
-  impact on the running of the code, such as changing `.gitignore`
-  files.
+  * `type: docs - non-code`: Additions or edits needed in non-code
+    documentation. This includes the user's guide, tech note and
+    wiki. Issues given this label should have no impact on the running
+    of the code, and should not require testing. This label can be used
+    for other things that are not strictly documentation-related but
+    have no impact on the running of the code, such as changing
+    `.gitignore` files.
 
-* `type: enhance - science`: New science capabilities or
-  additions/modifications to existing science capabilities. In contrast
-  to `type: enhance - software`, an issue with this label will require
-  some science development.
+  * `type: enhance - science`: New science capabilities or
+    additions/modifications to existing science capabilities. In
+    contrast to `type: enhance - software`, an issue with this label
+    will require some science development.
 
-* `type: enhance - software`: Code additions/modifications that involve
-  some change in behavior, but do not require science development. The
-  behavior changes are the primary purpose here, in contrast to `type:
-  code cleanup/docs`, where any behavior changes are incidental rather
-  than the main purpose.
+  * `type: enhance - software`: Code additions/modifications that
+    involve some change in behavior, but do not require science
+    development. The behavior changes are the primary purpose here, in
+    contrast to `type: code cleanup/docs`, where any behavior changes
+    are incidental rather than the main purpose.
 
-* `type: needs investigation`: A task that involves some
-  investigation. For example, this could involve performance
-  evaluations. As opposed to `type: discussion`, there will often be
-  significant work needed to close this issue. Once this is resolved,
-  other issues (enhancements or bugs) may be opened based on the
-  findings.
+  * `type: tests`: Additions or changes to tests (either unit tests or
+    system tests).
 
-* `type: support needed`: A user or developer has run into trouble or
-  needs support with getting something to work.
+* Issues *not* requiring code (or documentation) changes (at least, not
+  initially: e.g., a "discussion" or "needs investigation" issue could
+  lead to the need for changes later)
+
+  * `type: discussion`: This issue's resolution involves discussion
+    within the github issue page.
+
+  * `type: needs investigation`: A task that involves some
+    investigation. For example, this could involve performance
+    evaluations. As opposed to `type: discussion`, there will often be
+    significant work needed to close this issue. Once this is resolved,
+    other issues (enhancements or bugs) may be opened based on the
+    findings.
+
+  * `type: support needed`: A user or developer has run into trouble or
+    needs support with getting something to work.
   
-* `type: tests`: Additions or changes to tests (either unit tests or
-  system tests).
-
 ### priority
 
 This label describes where this issue should fall on the priority list -
