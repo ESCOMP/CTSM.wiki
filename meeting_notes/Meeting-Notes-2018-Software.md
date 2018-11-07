@@ -7,7 +7,8 @@
   this?
 - [ ] Erik: Somethings that should get done, `conus_30_x8` grid, mosart
   8th degree, high-res PFT. Priority for these?
-
+- [ ] Bill: Why do we have 6 "critical" issues that haven't been updated
+  in months or years?
 
 # Nov 5, 2018
 
