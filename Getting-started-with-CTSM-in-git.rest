@@ -54,6 +54,11 @@ your CTSM directory.
  Getting started with developing CTSM in git
 =============================================
 
+The following instructions describe the basic development workflow in generic terms. If
+you prefer to see a tutorial-style specific example, see the `May 30, 2018 tutorial,
+"Using git and GitHub with CTSM"
+<https://github.com/ESCOMP/ctsm/wiki/Tutorials#may-30-2018-using-git-and-github-with-ctsm>`_.
+
 .. _learning-git:
 
 Learning git
