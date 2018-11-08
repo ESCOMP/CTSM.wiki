@@ -9,6 +9,37 @@
   8th degree, high-res PFT. Priority for these?
 - [ ] Bill: Why do we have 6 "critical" issues that haven't been updated
   in months or years?
+  
+# Nov 8, 2018
+
+## MizuRoute parallelization update
+
+Naoki presented some numbers getting at the relative cost of different
+levels, for the Mississippi basin.
+
+Only about 1/50 of the work is done on the main stem, suggesting that it
+could be okay to do the main stem on a single processor.
+
+However, the most expensive 2nd level stream is responsible for about
+20% of the total cost of the Mississippi basin, so we still may not want
+to put an entire 2nd level on a single processor.
+
+So we may want to consider something like: do a decomposition at a
+higher level, and compute that all in parallel. Then redistribute the
+inputs to a different decomposition at a lower level. This adds some
+complexity in the mpi algorithm, but something like this should be
+doable.
+
+(There was quite a bit of discussion that Bill didn't completely
+follow.)
+
+Bill: Rather than having completely independent decompositions:
+intuition is that it may be better to think about having a given set of
+processors fully responsible for a given sub-basin.
+
+Question: do we focus first on getting MizuRoute into CESM or
+parallelizing MizuRoute? We'll do the latter (especially as long as the
+NUOPC coupling is still being developed).
 
 # Nov 5, 2018
 
