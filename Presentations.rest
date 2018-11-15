@@ -3,9 +3,15 @@
 Parameter estimation (November 14, 2018)
 
 * `Parameter estimation intro - Martyn Clark
-  <https://drive.google.com/open?id=1BiedAouI1zA4owDZkUWgBl5NweMQUo36>`__
+  <https://drive.google.com/open?id=1596LZbUPoPW3nGIk4-xPDo_Mqs3QhYmG>`__
 
-CTSM Meeting (May, 2018)
+* `Parameter Uncertainty in CLM5  - Katie Dagon
+  <https://drive.google.com/open?id=157kvsNY-6XsUbVsHueDeQVu41CwkqN7O>`__
+
+* `Parameter uncertainty/estimation in hydrology - Andy Wood
+  <https://drive.google.com/open?id=14w7KZcdrP_I52DCJMA4CkdXBGrB0t2KW>`__
+
+CTSM Meeting (May 2018)
 
 * `CTSM Introduction Presentation 
   <https://drive.google.com/open?id=1BiedAouI1zA4owDZkUWgBl5NweMQUo36>`_
@@ -14,6 +20,7 @@ CTSM Meeting (May, 2018)
   <https://drive.google.com/open?id=0B7ui-uM7IGRXc2VYQ01xNS1sNm8>`_
 
 Target systems and computational performance (April 25, 2018)
+
 * `Slides 
   <https://drive.google.com/open?id=1-GlK05OUoQy4nr_o2Q3lcnqm82Iq7rdF>`_
 
