@@ -13,7 +13,7 @@ CTSM Meeting (May, 2018)
 * `CTSM 1-Slide 
   <https://drive.google.com/open?id=0B7ui-uM7IGRXc2VYQ01xNS1sNm8>`_
 
-* `CTSM Meeting (April 25 2018) 
+Target systems and computational performance (April 25, 2018)
+* `Slides 
   <https://drive.google.com/open?id=1-GlK05OUoQy4nr_o2Q3lcnqm82Iq7rdF>`_
-   * Target systems and computational performance
 
