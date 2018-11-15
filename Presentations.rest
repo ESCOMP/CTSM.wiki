@@ -1,9 +1,12 @@
 .. Selected Presentations::
+
 Parameter estimation (November 14, 2018)
+
 * `Parameter estimation intro - Martyn Clark
-  <https://drive.google.com/open?id=1BiedAouI1zA4owDZkUWgBl5NweMQUo36>`_
+  <https://drive.google.com/open?id=1BiedAouI1zA4owDZkUWgBl5NweMQUo36>`__
 
 CTSM Meeting (May, 2018)
+
 * `CTSM Introduction Presentation 
   <https://drive.google.com/open?id=1BiedAouI1zA4owDZkUWgBl5NweMQUo36>`_
 
