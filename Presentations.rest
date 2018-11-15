@@ -1,6 +1,8 @@
 .. Selected Presentations::
-
-* `CTSM Introduction Presentation (May 2018)
+Parameter estimation (November 14, 2018)
+*
+CTSM Meeting (May, 2018)
+* `CTSM Introduction Presentation 
   <https://drive.google.com/open?id=1BiedAouI1zA4owDZkUWgBl5NweMQUo36>`_
 
 * `CTSM 1-Slide 
