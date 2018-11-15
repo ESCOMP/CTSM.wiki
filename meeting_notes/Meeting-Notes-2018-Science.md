@@ -1,3 +1,47 @@
+# November 14, 2018
+
+Note that these notes only capture a very small subset of the
+discussion, and make no attempt to summarize the presentations
+themselves.
+
+## Introductory updates
+
+Some work ongoing with getting irrigation in and parallelization of
+MizuRoute.
+
+At a meeting last week, a group was concerned about the slow-ness of
+CanopyFluxes, and were interested in possibly helping, partly for the
+sake of FATES. (Anthony Walker, Nathan Collier and others.)
+
+Let Dave know if you have things you want to discuss at these
+meetings. He'd like to get to the point of having these less formal, and
+more focused on discussing issues - at least sometimes.
+
+Feb tutorial applications closed; CLM group will discuss format tomorrow
+and may solicit presentations. There are at least some applicants who
+are interested in NWP applications.
+
+## Martyn Clark: parameter sensitivity analysis and parameter estimation
+
+Dave L raises the question: In an age of limited resources, do we want
+to be at the forefront of developing methods for parameter estimation,
+or do we want to take tried-and-true tools and apply them in CTSM?
+- Martyn: Most of the things he has talked about today are things that
+  are tried-and-true. Feels that the things he has talked about are even
+  more important in an age of limited resources: you may spend more time
+  applying ad-hoc approaches than you would by applying more structural
+  approaches... though that's still an open question.
+- Andy Fox: Even the most tried-and-true method applied to CTSM is novel.
+
+## Katie Dagon: Parameter estimation in CLM5
+
+Dave's introduction: Historically, in CLM, we haven't used sophisticated
+parameter estimation approaches. We attempted this for CLM5 and failed
+miserably. But now we're starting fresh, with a simpler problem (without
+being concerned as much about biogeochemistry).
+
+## Andy Wood: Parameter estimation / calibration
+
 # August 29, 2018
 
 ## Progress update
