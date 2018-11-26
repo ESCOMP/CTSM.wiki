@@ -1,18 +1,47 @@
-# Next CLM-CMT meeting
+# Nov 26, 2018 CLM-CMT meeting
 
 ## Agenda
 
-- [ ] Erik: Future scenarios. I got it setup for mksurfdata for
+- [x] Erik: Future scenarios. I got it setup for mksurfdata for
   SSP5-8.5, but could extend it for the others. What is the priority on
   this?
-- [ ] Erik: Some things that should get done, `conus_30_x8` grid, mosart
+- [x] Erik: Some things that should get done, `conus_30_x8` grid, mosart
   8th degree, high-res PFT. Priority for these?
-- [ ] Bill: Why do we have 6 "critical" issues that haven't been updated
+- [x] Bill: Why do we have 6 "critical" issues that haven't been updated
   in months or years?
-- [ ] Bill: Timing of Sam's tag vs. my upcoming tags (initial tracer
+- [x] Erik: I'd like to lobby for getting fates update in ASAP
+- [x] Erik: FYI: Added a couple tasks to the upcoming tags page (SDYN
+  tag?, LGM surfdata, ciso future data)
+- [x] Bill: Timing of Sam's tag vs. my upcoming tags (initial tracer
   update things, Sean's irrigation [possibly 2 tags])
-- [ ] Erik: I'd like to lobby for getting fates update in ASAP
-- [ ] Erik: FYI: Added a couple tasks to the upcoming tags page (SDYN tag?, LGM surfdata, ciso future data)
+  
+## SSP scenarios
+
+Need to bring in Fang's population data
+
+## Misc things that are out there
+
+Erik asks about: `conus_30_x8` grid, mosart 8th degree, high-res PFT
+
+The CONUS grid is the refined grid that Colin wants. The files exist,
+but not yet available by default.
+
+Dave feels these things aren't super high priority.
+
+More generally: how are we going to deal with all the grids that people
+want to run moving forward?
+
+For this particular case (conus refined grid), it depends on whether
+this is a priority for the AMWG, and whether they're going to make this
+possible out-of-the-box.
+
+Beyond that, more generally, we need to discuss this issue of possible
+explosion of grids... tied in with ease-of-use of creating datasets for
+new grids.
+
+Good to get high-res pft and then 8th degree mosart in before too long.
+
+
   
 # Nov 8, 2018
 
