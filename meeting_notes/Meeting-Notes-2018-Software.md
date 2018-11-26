@@ -5,12 +5,14 @@
 - [ ] Erik: Future scenarios. I got it setup for mksurfdata for
   SSP5-8.5, but could extend it for the others. What is the priority on
   this?
-- [ ] Erik: Somethings that should get done, `conus_30_x8` grid, mosart
+- [ ] Erik: Some things that should get done, `conus_30_x8` grid, mosart
   8th degree, high-res PFT. Priority for these?
 - [ ] Bill: Why do we have 6 "critical" issues that haven't been updated
   in months or years?
 - [ ] Bill: Timing of Sam's tag vs. my upcoming tags (initial tracer
   update things, Sean's irrigation [possibly 2 tags])
+- [ ] Erik: I'd like to lobby for getting fates update in ASAP
+- [ ] Erik: FYI: Added a couple tasks to the upcoming tags page (SDYN tag?, LGM surfdata, ciso future data)
   
 # Nov 8, 2018
 
