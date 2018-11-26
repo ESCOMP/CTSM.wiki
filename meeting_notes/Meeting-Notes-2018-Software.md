@@ -9,6 +9,8 @@
   8th degree, high-res PFT. Priority for these?
 - [ ] Bill: Why do we have 6 "critical" issues that haven't been updated
   in months or years?
+- [ ] Bill: Timing of Sam's tag vs. my upcoming tags (initial tracer
+  update things, Sean's irrigation [possibly 2 tags])
   
 # Nov 8, 2018
 
