@@ -517,7 +517,7 @@ Test suites are retrieved in ``create_test`` via three selection
 attributes:
 
 * The test category, specified with ``--xml-category`` (e.g.,
-  ``--xml-category aux_clm``)
+  ``--xml-category aux_clm``; see `Test categories`_ for other options)
 
 * The machine, specified with ``--xml-machine`` (e.g., ``--xml-machine
   cheyenne``)
@@ -793,10 +793,11 @@ Typical usage of this script is simply::
   ./run_sys_tests -s SUITE_NAME -c COMPARE_NAME -g GENERATE_NAME [--baseline-root /PATH/TO/BASELINE/ROOT]
 
 For example, to run the ``aux_clm`` test suite, replace ``SUITE_NAME`` with ``aux_clm``
-(similarly for ``clm_short``, ``fates``, etc.). This automatically detects the machine and
-launches the appropriate components of the given test suite on that machine. A symbolic
-link will be created in the current directory pointing to the testroot directory that
-contains all of the test directories in the test suite.
+(similarly for ``clm_short``, ``fates``, etc.; see `Test categories`_ for other
+options). This automatically detects the machine and launches the appropriate components
+of the given test suite on that machine. A symbolic link will be created in the current
+directory pointing to the testroot directory that contains all of the test directories in
+the test suite.
 
 Note that the ``-c`` / ``--compare`` and ``-g`` / ``--generate`` arguments are required,
 unless you specify ``--skip-compare`` and/or ``--skip-generate``.
@@ -910,3 +911,58 @@ newly-passing test is a common cause of this test result. If a test is newly-pas
 should consider removing the test from the ``ExpectedTestFails.xml`` list and marking the
 relevant issue as resolved. Check with other integrators / reviewers if you are unsure
 whether to do this.
+
+=================
+ Test categories
+=================
+
+Some of the test categories used in CTSM are:
+
+* CTSM-specific test lists
+
+  * ``aux_clm``: These tests should be run before merging a branch to master or a release
+    branch.
+
+  * ``clm_short``: This is a small subset of ``aux_clm`` that can be run frequently in the
+    course of working on changes.
+
+    * **All tests in this list should also appear in the** ``aux_clm`` **list** to ensure
+      that baselines exist for all tags.
+
+  * ``fates``: Additional tests run by FATES developers
+
+* CESM test lists
+
+  * ``prealpha``: These tests are run before making a CESM alpha or beta tag.
+
+    * **All tests in this list should also appear in the** ``aux_clm`` **list (or at least
+      have a very similar test in** ``aux_clm``) to prevent surprises in CESM alpha
+      testing.
+
+  * ``prebeta``: These tests are run before making a CESM beta tag.
+
+    * **All tests in this list should also appear in the** ``aux_clm`` **list (or at least
+      have a very similar test in** ``aux_clm``) to prevent surprises in CESM beta
+      testing.
+
+    * ``prealpha`` tests do NOT need to be repeated here, since any CESM beta tag also has
+      the ``prealpha`` test suite run on it.
+
+  * ``aux_cime_baselines``: These tests are run frequently (e.g., nightly) to ensure that
+    changes to cime do not change answers unexpectedly.
+
+    * This should be a small list of tests (3-4 tests defined by each component). (We want
+      this to stay small since this list is run frequently. So it should cover the most
+      important configurations, but won't cover everything.) Because the main purpose is
+      baseline comparisons, all tests can be basic smoke (SMS) tests. All tests should be
+      on the same machine/compiler (currently ``cheyenne_intel``). Because the purpose is
+      testing cime, tests in this test list should be chosen to exercise different cime
+      options, such as different time periods and/or datm modes.
+
+    * It is common for people to run the ``prealpha`` test list on their cime branch to
+      make sure they haven't broken anything before merging a big set of changes to
+      master. Thus, to ensure that that manual testing includes any important baseline
+      comparisons, **all tests in** ``aux_cime_baselines`` **should have close
+      counterparts in** ``prealpha``. (In many cases, the ``prealpha`` test will be an
+      expanded form of the ``aux_cime_baselines`` test - e.g., an ``ERP_Ld10`` test rather
+      than a ``SMS_Ld3`` test.)
