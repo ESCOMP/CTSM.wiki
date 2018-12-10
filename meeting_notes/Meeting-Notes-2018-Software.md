@@ -1,3 +1,11 @@
+# Dec 17, 2018, CLM-CMT meeting
+
+- [ ] Erik: Upcoming tags. Need to update surface datasets on release branch. As well as update datasets on master (new urban dataset, new PFT datasets with PFT changes and new GULUC fields from Peter). Just want to check on how to go about doing this.
+- [ ] Erik: What about PR #250 snow parameter update?
+- [ ] Erik: cime update for f19 files?
+- [ ] Erik: Note, putting release version of RTM and MOSART on master. At some point we should move the changes on the release branch to master. But, since this doesn't matter much, having the release version as the one we use seems to be fine.
+- [ ] Erik: Carbon isotope time-series bug. Fixing this means changing to streams. This would also allow present day controls to work 2000_control and 2010_control.
+
 # Nov 26, 2018 CLM-CMT meeting
 
 ## Agenda
