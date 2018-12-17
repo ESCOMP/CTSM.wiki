@@ -4,7 +4,7 @@
 - [ ] Erik: What about PR #250 snow parameter update?
 - [ ] Erik: cime update for f19 files?
 - [ ] Erik: Note, putting release version of RTM and MOSART on master. At some point we should move the changes on the release branch to master. But, since this doesn't matter much, having the release version as the one we use seems to be fine.
-- [ ] Erik: Carbon isotope time-series bug. Fixing this means changing to streams. This would also allow present day controls to work 2000_control and 2010_control.
+- [ ] Erik: Carbon isotope time-series bug. Fixing this means changing to streams. This would also allow present day controls to work 2000_control and 2010_control.There are other issues with the hard-code implementation that are problematic, see the last comment in #182.
 - [ ] Erik: Note some forcing datasets will be removed at end of year: princeton, NLDAS, Qian, WATCHFDEI, ERAI.
 - [ ] Erik: Variable name on Sam's branch: n_dom_soil_patches or n_dom_veg_patches or something else? It does include bare soil.
 
