@@ -1,14 +1,88 @@
 # Dec 17, 2018, CLM-CMT meeting
 
-- [ ] Erik: Upcoming tags. Need to update surface datasets on release branch. As well as update datasets on master (new urban dataset, new PFT datasets with PFT changes and new GULUC fields from Peter). Just want to check on how to go about doing this. Peter has to update the two afforestation future scenarios (SSP1 and one of the SSP4 scenarios).
-- [ ] Erik: And with new datasets, the process for dataset creation needs to be examined. Because of the wetlands issue Bill Lipscomb proposed we examine our process. The proposal we have is one where we compare one of the previous files to the new, and make sure it's as expected. This will possibly catch inadvertent changes, but wouldn't catch long standing problems.
-- [ ] Erik: What about PR #250 snow parameter update?
-- [ ] Erik: cime update for f19 files?
-- [ ] Erik: Note, putting release version of RTM and MOSART on master. At some point we should move the changes on the release branch to master. But, since this doesn't matter much, having the release version as the one we use seems to be fine.
-- [ ] Erik: Carbon isotope time-series bug. Fixing this means changing to streams. This would also allow present day controls to work 2000_control and 2010_control.There are other issues with the hard-code implementation that are problematic, see the last comment in #182. This is also a good example of why we shouldn't use custom code to bring in datasets, but the streams mechanism in general is better, more robust and more flexible.
-- [ ] Erik: Note some forcing datasets will be removed at end of year: princeton, NLDAS, Qian, WATCHFDEI, ERAI.
-- [ ] Erik: Variable name on Sam's branch: n_dom_soil_patches or n_dom_veg_patches or something else? It does include bare soil.
-- [ ] Erik: Just to make Dave aware of the Software Contributor Code of Conduct. https://www2.fin.ucar.edu/ethics/contributor-code-conduct
+- [x] Erik: Upcoming tags. Need to update surface datasets on release
+  branch. As well as update datasets on master (new urban dataset, new
+  PFT datasets with PFT changes and new GULUC fields from Peter). Just
+  want to check on how to go about doing this. Peter has to update the
+  two afforestation future scenarios (SSP1 and one of the SSP4
+  scenarios).
+- [x] Erik: And with new datasets, the process for dataset creation
+  needs to be examined. Because of the wetlands issue Bill Lipscomb
+  proposed we examine our process. The proposal we have is one where we
+  compare one of the previous files to the new, and make sure it's as
+  expected. This will possibly catch inadvertent changes, but wouldn't
+  catch long standing problems.
+- [x] Erik: What about PR ESCOMP/ctsm#250 snow parameter update?
+- [x] Erik: cime update for f19 files?
+- [x] Erik: Note, putting release version of RTM and MOSART on
+  master. At some point we should move the changes on the release branch
+  to master. But, since this doesn't matter much, having the release
+  version as the one we use seems to be fine.
+- [x] Erik: Carbon isotope time-series bug. Fixing this means changing
+  to streams. This would also allow present day controls to work
+  `2000_control` and `2010_control`. There are other issues with the
+  hard-code implementation that are problematic, see the last comment in
+  ESCOMP/ctsm#182. This is also a good example of why we shouldn't use
+  custom code to bring in datasets, but the streams mechanism in general
+  is better, more robust and more flexible.
+- [x] Erik: Note some forcing datasets will be removed at end of year:
+  princeton, NLDAS, Qian, WATCHFDEI, ERAI.
+- [x] Erik: Variable name on Sam's branch: `n_dom_soil_patches` or
+  `n_dom_veg_patches` or something else? It does include bare soil.
+- [x] Erik: Just to make Dave aware of the Software Contributor Code of
+  Conduct. https://www2.fin.ucar.edu/ethics/contributor-code-conduct
+
+## Upcoming tags
+
+Need to update surface datasets on the release branch, in order to get
+glacier-wetland fix and a new field.
+
+On master, also need to update surface dataset because Keith has a new
+raw dataset, and Peter has GULUC fields, and has new raw data sets with
+small PFT changes.
+
+Is it okay to change master to use these new datasets? We're trying not
+to do big answer changes relative to the cmip6 control runs, e.g., so
+isotope runs using cesm2.2 can be compared against cmip6. Peter's
+changes are definitely bigger than roundoff, but Dave expects they're
+close enough that it's okay. Erik points out that the isotope runs could
+point to old surface datasets as long as we make sure code remains
+compatible with these old files (which we should therefore strive to
+do).
+
+## Process for dataset creation
+
+Current plan: compare standard resolution (1 deg) to previous, and make
+sure changes look as expected.
+
+We can't think of anything more to do at this point.
+
+## Carbon isotope time-series bug
+
+For spinup runs, we should NOT have
+
+`use_c13_timeseries` = .true.
+`use_c14_bombspike` = .true.
+
+in `user_nl_clm`
+
+## Atmosphere forcing data going away
+
+Dave: Side-note: We should stop using Qian forcing... update our testing
+to use one of the newer datasets.
+
+## Sam's collapsing of PFTs
+
+Dave: Feels this should only apply to natural PFTs: we should always run
+with all of the prognostic crops. (One example of a reason for this: we
+don't want to cut out the irrigated crop.)
+- What about if we're just doing generic crop? Ideally, this would be
+  treated along with PFTs. But if he hasn't already implemented this,
+  then this part isn't critical.
+  
+So then the name can be `n_dom_pfts`.
+
+## 
 
 # Nov 26, 2018 CLM-CMT meeting
 
