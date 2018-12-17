@@ -7,6 +7,7 @@
 - [ ] Erik: Carbon isotope time-series bug. Fixing this means changing to streams. This would also allow present day controls to work 2000_control and 2010_control.There are other issues with the hard-code implementation that are problematic, see the last comment in #182. This is also a good example of why we shouldn't use custom code to bring in datasets, but the streams mechanism in general is better, more robust and more flexible.
 - [ ] Erik: Note some forcing datasets will be removed at end of year: princeton, NLDAS, Qian, WATCHFDEI, ERAI.
 - [ ] Erik: Variable name on Sam's branch: n_dom_soil_patches or n_dom_veg_patches or something else? It does include bare soil.
+- [ ] Erik: Just to make Dave aware of the Software Contributor Code of Conduct. https://www2.fin.ucar.edu/ethics/contributor-code-conduct
 
 # Nov 26, 2018 CLM-CMT meeting
 
