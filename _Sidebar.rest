@@ -45,6 +45,9 @@
 
 * Meetings
 
+  * `2019 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/ctsm/wiki/Meeting-Notes-2019-Software>`_
+
   * `2018 CTSM science meeting notes
     <https://github.com/ESCOMP/ctsm/wiki/Meeting-Notes-2018-Science>`_
 
