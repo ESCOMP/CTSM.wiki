@@ -21,3 +21,44 @@
   surface dataset for the targe resolution)?
 - [ ] Bill: Similarly, what should happen if you try to run the NLDAS
   grid with a CLM configuration?
+
+## Bill's pre-meeting thoughts on Dave's additional landunit question
+
+In the past, I've been hesitant about adding a new landunit unless it's
+really needed (because the landunit is being treated in fundamentally
+different ways from other landunits - in ways that cannot easily be
+captured via different parameter values). That said, it may be the case
+that pastureland truly does operate in a fundamentally different way
+(e.g., some old notes suggested that pastureland would not invoke
+hillslope hydrology's multiple columns). Furthermore, the addition of
+hillslope hydrology could argue for using landunits rather than columns
+for things like this.
+
+However, I'd really like to have a meeting (or series of meetings) to
+all get on the same page about where we're going with the subgrid
+hierarchy over the next 5-10 years. In addition to TSS/LMWG folks, this
+should also include one or more LIWG scientists. I'd like any major
+changes in the subgrid hierarchy to be made with consideration of how
+that change might interact with other upcoming changes, and with an eye
+towards consistency. (I'm not suggesting that hasn't been the case to
+date - mainly that I don't feel like I have a clear enough vision of
+this myself.)
+
+Assume we move ahead with the idea of adding one or two new landunits:
+Before any new landunits are added, I'd want to see a cleanup of the
+existing code: There are many places that check if the landunit type is
+soil or crop. This is bad enough as is, but gets nightmarish if we
+introduce a 3rd or 4th vegetated landunit. See
+https://github.com/ESCOMP/ctsm/issues/5
+
+Once that refactoring is done, I suspect it will not be *too* hard to
+add a new landunit to the code itself. Some care will be needed in
+`mksurfdata_map` and `init_interp`, including ensuring backwards
+compatibility with old initial conditions files (if that is needed). One
+challenge is: For the sake of understandability and (possibly)
+performance, it could be good to group similar landunits together in
+order. We currently have an empty slot at landunit #3, but could only
+accommodate one new landunit with that, not two. So adding two new
+landunits would require shifting the indices of special landunits down
+by one. I'm not sure what implications that may have for (a)
+`init_interp`, and (b) people's post-processing scripts.
