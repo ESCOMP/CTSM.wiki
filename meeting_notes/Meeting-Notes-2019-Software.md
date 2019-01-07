@@ -63,3 +63,10 @@ could only accommodate one new landunit with that, not two. So adding
 two new landunits would require shifting the indices of special
 landunits down by one. I'm not sure what implications that may have for
 (a) `init_interp`, and (b) people's post-processing scripts.
+
+# January 9, 2019
+
+## Agenda
+
+- [ ] Bill: Getting rid of use cases?
+  (https://github.com/ESCOMP/ctsm/issues/605)
