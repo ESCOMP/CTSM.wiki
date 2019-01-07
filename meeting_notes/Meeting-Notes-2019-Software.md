@@ -1,4 +1,4 @@
-# January 3, 2019
+# January 10, 2019
 
 ## Agenda
 
@@ -9,3 +9,15 @@
 - [ ] Dave:  As part of FATES land use change development, I was tasked with 
   inquiring about how difficult it would be to add additional landunits
   (e.g., secondary land and pastureland). 
+- [ ] Bill: Make sure we're all in agreement about what the NWP
+  compset's defaults will be
+  - https://github.com/ESCOMP/ctsm/issues/456
+  - surface dataset and other grid files
+  - Any other changes Mike needed to make in CTSM or CIME to support
+  the CONUS NWP configuration out of the box
+- [ ] Bill: What should happen if you try to run NWP at some other
+  resolution? Should it abort? Should it let you do it, noting that the
+  configuration won't be set up quite right (since we're using a custom
+  surface dataset for the targe resolution)?
+- [ ] Bill: Similarly, what should happen if you try to run the NLDAS
+  grid with a CLM configuration?
