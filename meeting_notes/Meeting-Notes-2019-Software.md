@@ -52,13 +52,14 @@ introduce a 3rd or 4th vegetated landunit. See
 https://github.com/ESCOMP/ctsm/issues/5
 
 Once that refactoring is done, I suspect it will not be *too* hard to
-add a new landunit to the code. Some care will be needed in
-`mksurfdata_map` and `init_interp`, including ensuring backwards
-compatibility with old initial conditions files (if that is needed). One
-challenge is: For the sake of understandability and (possibly)
-performance, it could be good to group similar landunits together in
-order. We currently have an empty slot at landunit #3, but could only
-accommodate one new landunit with that, not two. So adding two new
-landunits would require shifting the indices of special landunits down
-by one. I'm not sure what implications that may have for (a)
-`init_interp`, and (b) people's post-processing scripts.
+add a new landunit to the code - but never having done it myself, the
+hard bits are likely to be the ones I'm not thinking of :-). Some care
+will be needed in `mksurfdata_map` and `init_interp`, including ensuring
+backwards compatibility with old initial conditions files (if that is
+needed). One challenge is: For the sake of understandability and
+(possibly) performance, it could be good to group similar landunits
+together in order. We currently have an empty slot at landunit #3, but
+could only accommodate one new landunit with that, not two. So adding
+two new landunits would require shifting the indices of special
+landunits down by one. I'm not sure what implications that may have for
+(a) `init_interp`, and (b) people's post-processing scripts.
