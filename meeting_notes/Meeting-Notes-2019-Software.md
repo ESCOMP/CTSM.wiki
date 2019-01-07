@@ -52,7 +52,7 @@ introduce a 3rd or 4th vegetated landunit. See
 https://github.com/ESCOMP/ctsm/issues/5
 
 Once that refactoring is done, I suspect it will not be *too* hard to
-add a new landunit to the code itself. Some care will be needed in
+add a new landunit to the code. Some care will be needed in
 `mksurfdata_map` and `init_interp`, including ensuring backwards
 compatibility with old initial conditions files (if that is needed). One
 challenge is: For the sake of understandability and (possibly)
