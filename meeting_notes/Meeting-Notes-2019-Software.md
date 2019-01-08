@@ -5,7 +5,8 @@
 - [ ] Bill: Do we want/need to maintain `create_crop_landunit=.false.`
   as an option? (I think the plan was to remove this eventually, partly
   because this will simplify the code. But do we want to maintain it for
-  performance reasons?)
+  performance reasons?) (Erik -- note, this is currently required for fates,
+  removing it will require changes to fates)
 - [ ] Dave:  As part of FATES land use change development, I was tasked with 
   inquiring about how difficult it would be to add additional landunits
   (e.g., secondary land and pastureland). 
@@ -71,3 +72,7 @@ landunits down by one. I'm not sure what implications that may have for
 
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
+- [ ] Erik: Need to import atmospheric CH4 from CAM to CIME/CPL to CTSM?
+  And send rates back from CTSM? Is this a future requirement? Or a dead one that we aren't going to support?
+- [ ] Erik: New bug about blocky patterns (#608)?
+- [ ] Erik: Go over upcoming tags for master and release-clm5.0
