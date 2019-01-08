@@ -75,4 +75,5 @@ landunits down by one. I'm not sure what implications that may have for
 - [ ] Erik: Need to import atmospheric CH4 from CAM to CIME/CPL to CTSM?
   And send rates back from CTSM? Is this a future requirement? Or a dead one that we aren't going to support?
 - [ ] Erik: New bug about blocky patterns (#608)?
+- [ ] Erik: Process to do single point simulations, for CTSM tutorial? Need to decide on and get a group together to discuss it (Sean, Will, Keith, Erik, and Danica I think are the key people)
 - [ ] Erik: Go over upcoming tags for master and release-clm5.0
