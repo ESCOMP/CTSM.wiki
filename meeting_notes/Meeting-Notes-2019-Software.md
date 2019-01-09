@@ -19,10 +19,9 @@
 - [ ] Bill: What should happen if you try to run NWP at some other
   resolution? Should it abort? Should it let you do it, noting that the
   configuration won't be set up quite right (since we're using a custom
-  surface dataset for the targe resolution)?
+  surface dataset for the target resolution)?
 - [ ] Bill: Similarly, what should happen if you try to run the NLDAS
   grid with a CLM configuration?
-- [ ] Dave: Issue https://github.com/ESCOMP/ctsm/issues/608
 
 ## Bill's pre-meeting thoughts on Dave's additional landunit question
 
