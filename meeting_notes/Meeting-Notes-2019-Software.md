@@ -33,6 +33,7 @@
   surface dataset for the target resolution)?
 - [ ] Bill: Similarly, what should happen if you try to run the NLDAS
   grid with a CLM configuration?
+- [ ] Bill: Go through open PRs
 
 ## Bill's pre-meeting thoughts on Dave's additional landunit question
 
