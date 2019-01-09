@@ -33,6 +33,11 @@
   surface dataset for the target resolution)?
 - [ ] Bill: Similarly, what should happen if you try to run the NLDAS
   grid with a CLM configuration?
+- [ ] Erik: How can we make sure PR reviews are timely? Should we reserve time
+  to do PR reviews? Put suggested deadlines in the request?
+- [ ] Erik: What res's should we create landuse.timeseries for (and for which SSP-RCP combo's)?
+- [ ] Erik: Note: GRAZING is zero now, UNREPRESENTED_* will be zero until Peter creates a new
+  set of data that includes shifting cultivation, that comes to master.
 - [ ] Bill: Go through open PRs
 
 ## Bill's pre-meeting thoughts on Dave's additional landunit question
