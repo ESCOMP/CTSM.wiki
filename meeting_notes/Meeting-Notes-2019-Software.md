@@ -38,6 +38,10 @@
 - [ ] Erik: What res's should we create landuse.timeseries for (and for which SSP-RCP combo's)?
 - [ ] Erik: Note: GRAZING is zero now, UNREPRESENTED_* will be zero until Peter creates a new
   set of data that includes shifting cultivation, that comes to master.
+- [ ] Erik: Note: Peter and I talked about the fact that mksurfdata_map does an interpolation including
+   zero's is not ideal for fertilizer. It should really mask and only use grid cells that contain data for
+   that CFT. He's going to change the rawdata so that zero's will be filled in with nearest data in order to
+   compensate for this.
 - [ ] Bill: Go through open PRs
 
 ## Bill's pre-meeting thoughts on Dave's additional landunit question
