@@ -1,4 +1,4 @@
-# January 10, 2019
+# Next CTSM software meeting
 
 ## Agenda
 
@@ -7,6 +7,17 @@
   because this will simplify the code. But do we want to maintain it for
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
+# January 9, 2019
+
+## Agenda
+
+- [ ] Bill: Getting rid of use cases?
+  (https://github.com/ESCOMP/ctsm/issues/605)
+- [ ] Erik: Need to import atmospheric CH4 from CAM to CIME/CPL to CTSM?
+  And send rates back from CTSM? Is this a future requirement? Or a dead one that we aren't going to support?
+- [ ] Erik: New bug about blocky patterns (#608)?
+- [ ] Erik: Process to do single point simulations, for CTSM tutorial? Need to decide on and get a group together to discuss it (Sean, Will, Keith, Erik, and Danica I think are the key people)
+- [ ] Erik: Go over upcoming tags for master and release-clm5.0
 - [ ] Dave:  As part of FATES land use change development, I was tasked with 
   inquiring about how difficult it would be to add additional landunits
   (e.g., secondary land and pastureland). 
@@ -65,14 +76,3 @@ two new landunits would require shifting the indices of special
 landunits down by one. I'm not sure what implications that may have for
 (a) `init_interp`, and (b) people's post-processing scripts.
 
-# January 9, 2019
-
-## Agenda
-
-- [ ] Bill: Getting rid of use cases?
-  (https://github.com/ESCOMP/ctsm/issues/605)
-- [ ] Erik: Need to import atmospheric CH4 from CAM to CIME/CPL to CTSM?
-  And send rates back from CTSM? Is this a future requirement? Or a dead one that we aren't going to support?
-- [ ] Erik: New bug about blocky patterns (#608)?
-- [ ] Erik: Process to do single point simulations, for CTSM tutorial? Need to decide on and get a group together to discuss it (Sean, Will, Keith, Erik, and Danica I think are the key people)
-- [ ] Erik: Go over upcoming tags for master and release-clm5.0
