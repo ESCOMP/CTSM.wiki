@@ -1,4 +1,11 @@
-# Next CTSM software meeting
+# Next CLM-CMT meeting (Jan 28?)
+
+## Agenda
+
+- [ ] Bill: Getting rid of use cases?
+  (https://github.com/ESCOMP/ctsm/issues/605)
+
+# Next CTSM software meeting (Jan 24?)
 
 ## Agenda
 
@@ -7,44 +14,62 @@
   because this will simplify the code. But do we want to maintain it for
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
+
 # January 9, 2019
 
 ## Agenda
 
-- [ ] Bill: Getting rid of use cases?
-  (https://github.com/ESCOMP/ctsm/issues/605)
-- [ ] Erik: Need to import atmospheric CH4 from CAM to CIME/CPL to CTSM?
+- [x] Erik: Need to import atmospheric CH4 from CAM to CIME/CPL to CTSM?
   And send rates back from CTSM? Is this a future requirement? Or a dead one that we aren't going to support?
-- [ ] Erik: New bug about blocky patterns (#608)?
-- [ ] Erik: Process to do single point simulations, for CTSM tutorial? Need to decide on and get a group together to discuss it (Sean, Will, Keith, Erik, and Danica I think are the key people)
-- [ ] Erik: Go over upcoming tags for master and release-clm5.0
-- [ ] Dave:  As part of FATES land use change development, I was tasked with 
+- [x] Erik: New bug about blocky patterns (#608)?
+- [x] Erik: Process to do single point simulations, for CTSM tutorial?
+  Need to decide on and get a group together to discuss it (Sean, Will,
+  Keith, Erik, and Danica I think are the key people)
+- [x] Erik: Go over upcoming tags for master and release-clm5.0
+- [x] Dave:  As part of FATES land use change development, I was tasked with 
   inquiring about how difficult it would be to add additional landunits
   (e.g., secondary land and pastureland). 
-- [ ] Bill: Make sure we're all in agreement about what the NWP
+- [x] Bill: Make sure we're all in agreement about what the NWP
   compset's defaults will be
   - https://github.com/ESCOMP/ctsm/issues/456
   - surface dataset and other grid files
   - Any other changes Mike needed to make in CTSM or CIME to support
   the CONUS NWP configuration out of the box
-- [ ] Bill: What should happen if you try to run NWP at some other
+- [x] Bill: What should happen if you try to run NWP at some other
   resolution? Should it abort? Should it let you do it, noting that the
   configuration won't be set up quite right (since we're using a custom
   surface dataset for the target resolution)?
-- [ ] Bill: Similarly, what should happen if you try to run the NLDAS
+- [x] Bill: Similarly, what should happen if you try to run the NLDAS
   grid with a CLM configuration?
-- [ ] Erik: How can we make sure PR reviews are timely? Should we reserve time
+- [x] Erik: How can we make sure PR reviews are timely? Should we reserve time
   to do PR reviews? Put suggested deadlines in the request?
-- [ ] Erik: What res's should we create landuse.timeseries for (and for which SSP-RCP combo's)?
-- [ ] Erik: Note: GRAZING is zero now, UNREPRESENTED_* will be zero until Peter creates a new
+- [x] Erik: What res's should we create landuse.timeseries for (and for which SSP-RCP combo's)?
+- [x] Erik: Note: GRAZING is zero now, UNREPRESENTED_* will be zero until Peter creates a new
   set of data that includes shifting cultivation, that comes to master.
-- [ ] Erik: Note: Peter and I talked about the fact that mksurfdata_map does an interpolation including
+- [x] Erik: Note: Peter and I talked about the fact that mksurfdata_map does an interpolation including
    zero's is not ideal for fertilizer. It should really mask and only use grid cells that contain data for
    that CFT. He's going to change the rawdata so that zero's will be filled in with nearest data in order to
    compensate for this.
-- [ ] Bill: Go through open PRs
+- [x] Bill: Go through open PRs
 
-## Bill's pre-meeting thoughts on Dave's additional landunit question
+## Atmospheric CH4
+
+Dave: There has been discussion in the past about wanting to couple
+methane, but there hasn't been any movement on this recently. So we
+shouldn't remove this capability.
+
+We should (eventually) change things to listen to what CAM is doing and
+be consistent with that. But this is fairly far down the priority
+list. Initially, maybe have Keith do a test with different methane
+values.
+
+Short-term fix is that you can modify the param file to use what CAM is
+using (if they're using a constant value, which is probably the case for
+paleo).
+
+## FATES (etc.) - question of additional landunits
+
+### Bill's pre-meeting thoughts on Dave's additional landunit question
 
 In the past, I've been hesitant about adding a new landunit unless it's
 really needed (because the landunit is being treated in fundamentally
@@ -85,4 +110,46 @@ could only accommodate one new landunit with that, not two. So adding
 two new landunits would require shifting the indices of special
 landunits down by one. I'm not sure what implications that may have for
 (a) `init_interp`, and (b) people's post-processing scripts.
+
+### Discussion at today's meeting
+
+Dave: Scientifically, it makes sense to have different landunits for
+different land use, including secondary forest. This makes it easier to
+track, etc. In addition, you'd have different code for pasture (grazing,
+etc.)
+
+Bill and Erik see these points, and agree that it could make sense to
+introduce additional landunits for this. Some care will be needed in
+`init_interp`, and some thought will be needed as to how (if at all)
+we'll support collapsing things down (e.g., for NWP, where performance
+may matter more).
+
+Summary: this is worth doing, but getting all of the pieces in place
+could be a fair amount of work.
+
+## NWP: mixing and matching NWP compset/grid
+
+Feelings from Erik: If you use a standard grid with NWP compset,
+abort. And vice versa.
+
+Dave: Let Mike decide what he wants.
+
+## Upcoming priorities
+
+For Bill: After NWP configuration, getting water isotopes in place
+remains a high priority.
+
+For Erik: After no-anthro, matrix solution. After that, maybe
+pythonization of build-namelist.
+
+## PR review process
+
+We want to shoot to have reviews done within a week of their being
+opened. Sometimes we'd want faster turnaround than that, so should try
+to prioritize reviewing things.
+
+Erik and I will generally add each other as reviewers, but can say,
+"this probably doesn't need review". If, say, Erik is added as a
+reviewer and doesn't feel a need to review something, he can remove
+himself.
 
