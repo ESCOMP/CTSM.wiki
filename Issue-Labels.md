@@ -33,6 +33,13 @@ are labeled with `type: bug - impacts science`.
     python code, xml files, etc.: any file whose changes require
     testing, in contrast to `type: docs - non-code`).
 
+  * `type: support tools`: Code changes that only affect auxiliary support
+    tools, without affecting the main CTSM code nor the standard input file
+    support chain. This would include tools in the "contrib" directory as well
+    as other auxiliary tools that don't have standard tests nor used as part of
+    normal operation of either CTSM or the creation of surface datasets. So for
+    example refactor tools, or tools to create lists of input files for XML etc.
+
   * `type: docs - non-code`: Additions or edits needed in non-code
     documentation. This includes the user's guide, tech note and
     wiki. Issues given this label should have no impact on the running
