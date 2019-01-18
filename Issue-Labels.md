@@ -2,6 +2,19 @@ Issues can be given a number of different labels, in the following
 categories. All issues should be given a `type` label. Other labels are
 optional.
 
+### PR (Pull Request)
+
+* `PR: no testing required`: This PR only affects documentation or
+   "contrib" auxiliary scripts or something that doesn't require testing
+   or extensive review.
+
+* `PR: FATES change`: A change required for FATES that doesn't require
+  a change to the API between CTSM and FATES.
+
+* `PR: FATES next API`: A change required for FATES that does require
+   a change to the API between CTSM and FATES. Normally, this just goes
+   to the fates_next_api branch.
+
 ### type
 
 This label defines what type of issue it is; all issues should be given
@@ -33,21 +46,6 @@ are labeled with `type: bug - impacts science`.
     python code, xml files, etc.: any file whose changes require
     testing, in contrast to `type: docs - non-code`).
 
-  * `type: support tools`: Code changes that only affect auxiliary support
-    tools, without affecting the main CTSM code nor the standard input file
-    support chain. This would include tools in the "contrib" directory as well
-    as other auxiliary tools that don't have standard tests nor used as part of
-    normal operation of either CTSM or the creation of surface datasets. So for
-    example refactor tools, or tools to create lists of input files for XML etc.
-
-  * `type: docs - non-code`: Additions or edits needed in non-code
-    documentation. This includes the user's guide, tech note and
-    wiki. Issues given this label should have no impact on the running
-    of the code, and should not require testing. This label can be used
-    for other things that are not strictly documentation-related but
-    have no impact on the running of the code, such as changing
-    `.gitignore` files.
-
   * `type: enhance - science`: New science capabilities or
     additions/modifications to existing science capabilities. In
     contrast to `type: enhance - software`, an issue with this label
@@ -65,6 +63,21 @@ are labeled with `type: bug - impacts science`.
 * Issues *not* requiring code (or documentation) changes (at least, not
   initially: e.g., a "discussion" or "needs investigation" issue could
   lead to the need for changes later)
+
+  * `type: support tools`: Code changes that only affect auxiliary support
+    tools, without affecting the main CTSM code nor the standard input file
+    support chain. This would include tools in the "contrib" directory as well
+    as other auxiliary tools that don't have standard tests nor used as part of
+    normal operation of either CTSM or the creation of surface datasets. So for
+    example refactor tools, or tools to create lists of input files for XML etc.
+
+  * `type: docs - non-code`: Additions or edits needed in non-code
+    documentation. This includes the user's guide, tech note and
+    wiki. Issues given this label should have no impact on the running
+    of the code, and should not require testing. This label can be used
+    for other things that are not strictly documentation-related but
+    have no impact on the running of the code, such as changing
+    `.gitignore` files.
 
   * `type: discussion`: This issue's resolution involves discussion
     within the github issue page.
