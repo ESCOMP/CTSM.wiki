@@ -3,6 +3,20 @@ should be given a `status` label. Other labels are optional. Some [issue
 labels](https://github.com/ESCOMP/ctsm/wiki/Issue-Labels) can also apply
 to PRs.
 
+
+### PR (Pull Request)
+
+* `PR: no testing required`: This PR only affects documentation or
+   "contrib" auxiliary scripts or something that doesn't require testing
+   or extensive review.
+
+* `PR: FATES change`: A change required for FATES that doesn't require
+  a change to the API between CTSM and FATES.
+
+* `PR: FATES next API`: A change required for FATES that does require
+   a change to the API between CTSM and FATES. Normally, this just goes
+   to the fates_next_api branch.
+
 ### status
 
 This label defines whether the PR is ready for final review, testing and
