@@ -4,6 +4,9 @@ Agriculture (January 23, 2019)
 * `CLM5 Crop Modeling - Danica Lombardozzi
   <https://drive.google.com/a/ucar.edu/file/d/1-0rFTouGMVdusbGYw-uWYzenA5LWxaf7/view?usp=sharing>`__
 
+* `NoahMP Crop Modeling Projects - Fei Chen and Mike Barlage
+  <https://drive.google.com/open?id=1--rEbtlZejOIKV3NgwUAwGN7WdjZ_5le>`__
+
 Parameter estimation (November 14, 2018)
 
 * `Parameter estimation intro - Martyn Clark
