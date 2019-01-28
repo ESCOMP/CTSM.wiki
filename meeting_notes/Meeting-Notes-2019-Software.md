@@ -11,8 +11,10 @@
     have been updated in the last 3 months:
     - https://github.com/ESCOMP/ctsm/issues/55
     - https://github.com/ESCOMP/ctsm/issues/575
+- [ ] Erik: update large datasets conus_30_x8?
+- [ ] Erik: contrib tools, look at PR..
 
-# Next CTSM software meeting (Jan 24?)
+# Next CTSM software meeting (Jan 31)
 
 ## Agenda
 
