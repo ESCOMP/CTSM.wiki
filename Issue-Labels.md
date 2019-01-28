@@ -128,7 +128,10 @@ people find certain classes of issues later.
   
 * `tag: help wanted`: The CTSM core team would love help from the
   community on this issue.
-  
+
+* `tag: lilac`: This issue is for the sake of the LILAC project
+  (https://github.com/NCAR/lilac)
+
 * `tag: simple bfb`: This issue should be relatively easy to fix and
   should not change answers for any configuration (i.e., it is
   bit-for-bit). Therefore, it is a good candidate for being combined
