@@ -4,6 +4,13 @@
 
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
+- [ ] Bill: good issues for Negin?
+  - Pull out a few parameters? (But note that the method for doing this
+    will change eventually.)
+  - Here are some I identified, based on looking through issues that
+    have been updated in the last 3 months:
+    - https://github.com/ESCOMP/ctsm/issues/55
+    - https://github.com/ESCOMP/ctsm/issues/575
 
 # Next CTSM software meeting (Jan 24?)
 
