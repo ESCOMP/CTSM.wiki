@@ -1,18 +1,7 @@
-# Next CLM-CMT meeting (Jan 28?)
-
-## Agenda
+# Next CLM-CMT meeting
 
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
-- [ ] Bill: good issues for Negin?
-  - Pull out a few parameters? (But note that the method for doing this
-    will change eventually.)
-  - Here are some I identified, based on looking through issues that
-    have been updated in the last 3 months:
-    - https://github.com/ESCOMP/ctsm/issues/55
-    - https://github.com/ESCOMP/ctsm/issues/575
-- [ ] Erik: update large datasets conus_30_x8?
-- [ ] Erik: contrib tools, look at PR..
 
 # Next CTSM software meeting (Jan 31)
 
@@ -23,6 +12,27 @@
   because this will simplify the code. But do we want to maintain it for
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
+
+# CLM-CMT January 28, 2019
+
+## Agenda
+
+- [x] Bill: good issues for Negin?
+  - Pull out a few parameters? (But note that the method for doing this
+    will change eventually.)
+  - Here are some I identified, based on looking through issues that
+    have been updated in the last 3 months:
+    - https://github.com/ESCOMP/ctsm/issues/55
+    - https://github.com/ESCOMP/ctsm/issues/575
+- [x] Erik: update large datasets `conus_30_x8`?
+- [x] Erik: contrib tools, look at PR..
+- [x] Tag planning
+
+## Negin's first task
+
+Pull out more parameters. We'll put them on the netcdf params file.
+
+Katie Dagon has a list.
 
 # January 9, 2019
 
