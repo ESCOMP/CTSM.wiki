@@ -7,6 +7,11 @@
 
 ## Agenda
 
+- [ ] Bill: discuss tools needs
+
+- [ ] Bill: schedule meeting Wed, Feb 13 with Sam for further discussion
+  of tools needs, etc. (Who should be there?)
+
 - [ ] Bill: Do we want/need to maintain `create_crop_landunit=.false.`
   as an option? (I think the plan was to remove this eventually, partly
   because this will simplify the code. But do we want to maintain it for
