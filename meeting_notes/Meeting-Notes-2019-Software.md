@@ -17,6 +17,129 @@
   because this will simplify the code. But do we want to maintain it for
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
+  
+## MizuRoute update
+
+### Priorities
+
+Dave's suggested priority list
+
+1. Parallelization (in progress)
+
+2. Coupling without lakes
+
+3. Coupling with lakes
+
+4. Other things, like water tracers
+
+### Coupling MizuRoute to other systems, and LILAC
+
+Mike asks: How could we couple MizuRoute to systems other than
+CESM/cime, e.g., in WRF-Hydro? Could we use LILAC to couple MizuRoute to
+WRF-Hydro without CTSM?
+
+Bill: The current plan for LILAC is that it will require
+CTSM. Initially, LILAC will just couple to CTSM, not a river model. In
+the next phase, LILAC would couple CTSM and a river model (though that's
+not necessarily easy). We haven't talked about the possibility of LILAC
+coupling to a river model without CTSM.
+
+In principle, if Noah-MP had a cap that looked just like CTSM's LILAC
+cap (ESMF), we guess LILAC could be used to couple Noah-MP with
+MizuRoute into WRF-Hydro.
+
+But as we start to talk about more general coupling, we might want to
+think more about NUOPC rather than LILAC.
+
+### Coupling MizuRoute to cime
+
+Sean points out that a good thing to have in place for this would be
+having data land able to send a runoff stream.
+
+In late Feb, let's try to engage Mariana to work on a NUOPC cap for
+MizuRoute, maybe together with Negin.
+
+We'll talk to Mariana about these priorities:
+- NUOPC cap for Mosart
+- data land in runoff mode
+- then move on to NUOPC cap for MizuRoute
+
+## Data set generation - ease of use and flexibility
+
+### General thoughts
+
+Mike: Big issue is that every WRF user has a different domain.
+
+### Could we use something other than area-conservative remapping?
+
+Sean: Do we really need to do a rigorous area-conservative remapping
+from raw datasets to surface datasets?
+
+Bill & Mike: WRF gives ability to use different regridding methods
+depending on the relative ratios of raw to final grids. The issue is:
+area-conservative is a nice, general method that gives reasonable
+results regardless of the relative ratios. Other methods could give you
+problems (at least for some surface dataset fields) for certain
+raw:final ratios. It seems possible to do this for CTSM, but it would
+take some thought and work.
+
+### Other ideas for dealing with high-resolution raw data
+
+We could do something smarter in terms of just reading in subsets of the
+raw data at a time. (Bill thinks that someone from the esmf group, who
+we were talking with a year or so ago, developed a wrapper to the esmf
+tool that does something like this for parallelization.)
+
+We could also provide multiple resolutions of raw data files.
+
+### Could we avoid some fields for the NWP configuration?
+
+Mike asks if we could avoid some surface dataset fields for the NWP
+configuration.
+
+Dave doesn't think there would be many.
+
+### Usability
+
+There are currently a number of steps you need to take to go from grid
+to surface dataset. Ideally, this would be a one step process.
+
+For WRF: the initial thing you have is a WRF GeoGrid. It sounds like
+that's similar to our domain file.
+
+It seems like it might not be *too* hard to work on this usability
+piece.
+
+### Datasets: WRF's vs. CTSM's
+
+Dave: Would we want the capability to use more of WRF's information,
+like WRF's vegetation types? Mike started with that idea, but he's okay
+with abandoning that. Eventually, we could support this through CTSM's
+mechanisms (different raw data sets).
+
+### Initial steps
+
+We feel that a good initial step is to work on the usability piece:
+having a one-step process to go from WRF GeoGrid to everything that CTSM
+needs. We'll also want the capability to start with something else like
+a SCRIP grid file or domain file... but first thing we'll tackle will be
+starting with WRF GeoGrid (probably the first step of the process will
+be going from GeoGrid to SCRIP... so we could just bypass that step if
+you have a SCRIP grid file to begin with).
+
+Initially, this could be a super-script on top of the existing
+tools. Eventually, some of this could be more integrated rather than
+just having the super-script call a bunch of other external things.
+
+Speed will come later.
+
+### Initial generation of the WRF grid
+
+There's also the problem of creating a regional WRF grid initially. But
+we feel that's not our problem.
+
+However, there's also the issue of people running regional CTSM without
+WRF. We'll want to think about making that easier eventually, too.
 
 # CLM-CMT January 28, 2019
 
