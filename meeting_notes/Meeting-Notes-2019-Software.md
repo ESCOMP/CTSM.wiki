@@ -1,16 +1,6 @@
-# Next CLM-CMT meeting
-
-- [ ] Bill: Getting rid of use cases?
-  (https://github.com/ESCOMP/ctsm/issues/605)
-
-# Next CTSM software meeting (Jan 31)
+# Next CTSM software meeting
 
 ## Agenda
-
-- [ ] Bill: discuss tools needs
-
-- [ ] Bill: schedule meeting Wed, Feb 13 with Sam for further discussion
-  of tools needs, etc. (Who should be there?)
 
 - [ ] Bill: Do we want/need to maintain `create_crop_landunit=.false.`
   as an option? (I think the plan was to remove this eventually, partly
@@ -18,6 +8,20 @@
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
   
+# Next CLM-CMT meeting
+
+- [ ] Bill: Getting rid of use cases?
+  (https://github.com/ESCOMP/ctsm/issues/605)
+
+# January 31, 2019
+
+## Agenda
+
+- [x] Bill: discuss tools needs
+
+- [x] Bill: schedule meeting Wed, Feb 13 with Sam for further discussion
+  of tools needs, etc. (Who should be there?)
+
 ## MizuRoute update
 
 ### Priorities
