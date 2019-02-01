@@ -12,6 +12,8 @@
 
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
+- [ ] Bill (from Negin): Spending more time in these meetings reviewing
+  PRs together?
 
 # January 31, 2019
 
