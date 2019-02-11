@@ -14,6 +14,18 @@
   (https://github.com/ESCOMP/ctsm/issues/605)
 - [ ] Bill (from Negin): Spending more time in these meetings reviewing
   PRs together?
+- [ ] Bill: Should we talk about process / timeline for bringing in big
+  bug fixes - particularly the FUN bug? Some options I see are:
+  - Bring it to master, let Bette and others (who want to use a more
+    recent version and compare with cesm2.1 runs) live with it or deal
+    with it on their own
+  - Wait to bring this in until after isotopes are ready
+  - Bring in the bug fix, but start a branch that doesn't have this fix
+    (and future major bug fixes) but is otherwise the same as master
+    (which we could update periodically)
+  - Bring in the bug fix and keep a running list of things that would
+    need to be backed out by Bette and others
+  - Other options?
 
 # January 31, 2019
 
