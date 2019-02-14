@@ -26,6 +26,98 @@
   - Bring in the bug fix and keep a running list of things that would
     need to be backed out by Bette and others
   - Other options?
+  
+# February 13, 2019
+
+## Landunit collapsing
+
+Idea is to collapse landunits at runtime
+
+Dave: for each landunit, give it a minimum weight with its own namelist
+option: `lake_min_pct`, `wetland_min_pct`, etc.
+
+What about for urban? For now, we'll have separate thresholds for each
+urban landunit.
+
+We also want an option for `n_dominant_landunits`. So we'll have that
+and the min threshold.
+
+Special case: can set the threshold to 100% to turn off a landunit
+completely.
+
+We'll need to think through a bunch of edge cases.
+
+We may want to remove the setting to 0 of small landunits in
+`mksurfdata_map`, just letting the removal of small landunits happen at
+runtime (so the default would be 1% for lakes, etc.).
+
+## Streamlining the process for creating surface datasets
+
+Mariana suggests using ESMF mesh files rather than SCRIP grid files.
+
+Mariana points out: if we make `mksurfdata_map` an ESMF application, we
+could do the mapping piece during `mksurfdata_map` rather than as a
+separate, earlier step. Do we want to think about this?
+- Update: Online regridding does NOT offer the chunking approach. So you
+  could blow memory if you tried to do online regridding on a small
+  (e.g., serial) machine with the 1km source grid.
+
+Need to think about the build and submission of batch jobs, given that
+we don't want to depend on cime for this, ideally (since NWP
+applications won't necessarily have a cime port to their machine).
+- For the build: we may be able to make things more robust with a
+  cmake-based build (e.g., with FindESMF).
+- For the batch submission, maybe just let the user do their own qsub
+  (qsubbing the whole thing, perhaps), rather than trying to abstract
+  the batch job submission as happens for cime.
+
+Idea of using tiling (just reading in a subset of the raw dataset -
+particularly for the 1 km raw dataset)....
+- Rocky: ESMF doesn't have the capability to easily subset a grid: user
+  would need to do that
+- Ben's chunking approach: Rocky thinks that that could even allow you
+  to run on a single processor (though it will be slow). Ben's approach
+  hasn't been used in production yet, but it has been tested.
+  
+Our initial inclination is to try to go with Ben's chunking approach.
+
+What about the user interface for this single-script approach? This
+could take some thought - particularly if the user wants to use their
+own raw datasets (do we want a config file? and/or something like
+`user_nl` that lets you override some things, leaving others at their
+default).
+
+What about the build? We'd probably have a separate build step (as
+opposed to folding the build into the one-step script.) The two things
+that need to be built now are `mksurfdata_map` and `gen_domain`. For WRF
+applications, we probably don't need `gen_domain` since the WRF grid
+will specify the mask.
+
+### What are the pieces here?
+
+- Translating WRF GeoGrid into ESMF mesh
+  - Part of this will be replacing the `gen_domain` step with something
+    else (extracting the mask and creating the domain file in some other
+    way)
+  - Negin and Mike will lead this, putting together a python module to
+    do this translation
+
+- Integrating with Ben's chunking ESMF wrapper
+
+- Make `mksurfdata_map` build more robust and general across machines
+  (cmake build?)
+  - Lower priority: For now we can just make our make-based build a
+    little more robust/general, forcing user to point to their netcdf
+    library explicitly
+
+- Pulling everything together into a single python script
+
+- Good user interface for the script (including pointing to different
+  raw data files)
+  - Maybe we can leverage the cime functionality to generate a namelist
+    with a `user_nl`-like mechanism. (We probably want to rewrite
+    mksurfdat.pl in python.)
+
 
 # January 31, 2019
 
