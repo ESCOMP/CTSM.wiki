@@ -26,6 +26,7 @@
   - Bring in the bug fix and keep a running list of things that would
     need to be backed out by Bette and others
   - Other options?
+- [ ] Dave: Discuss plans for matrix code
   
 # February 13, 2019
 
