@@ -8,12 +8,20 @@
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
   
-# Next CLM-CMT meeting
+# February 15, 2019: CLM-CMT meeting
 
-- [ ] Bill: Getting rid of use cases?
-  (https://github.com/ESCOMP/ctsm/issues/605)
 - [ ] Bill (from Negin): Spending more time in these meetings reviewing
   PRs together?
+- [ ] Dave: Discuss plans for matrix code
+- [ ] Bill: How should collaborators manage projects with git issues?
+  The two best options I see are (1) give them write permission so they
+  can manage projects on ESCOMP/ctsm (then they can also: push to
+  unprotected branches, close issues, change
+  labels/milestones/projects/assignees for issues/PRs, edit and delete
+  comments on issues and PRs, edit releases); (2) give them read
+  permission, keeping issues on ESCOMP/ctsm, but having them create a
+  project in their own fork (I don't think they can directly add issues
+  to the project, but they can add cards that reference the issue)
 - [ ] Bill: Should we talk about process / timeline for bringing in big
   bug fixes - particularly the FUN bug? Some options I see are:
   - Bring it to master, let Bette and others (who want to use a more
@@ -26,7 +34,8 @@
   - Bring in the bug fix and keep a running list of things that would
     need to be backed out by Bette and others
   - Other options?
-- [ ] Dave: Discuss plans for matrix code
+- [ ] Bill: Getting rid of use cases?
+  (https://github.com/ESCOMP/ctsm/issues/605)
   
 # February 13, 2019
 
