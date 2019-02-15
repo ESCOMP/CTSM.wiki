@@ -36,6 +36,12 @@
   - Other options?
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
+- [ ] Erik: Deleting old data? Old data is smaller than new data. Looking at deleting: c130529, c130927, c141219, c141229. Better management (more directories)?
+- [ ] Erik: FAN added juliusvira to collaborator list as "read"
+- [ ] Erik: Urban lookup table idea to save space (#633)
+- [ ] Erik: By the way, Louisa asking for f02 resolution...
+- [ ] Erik: Development of contrib scripts to make easier: merge PTCLM user-mods-directory setup? Add testing?
+- [ ] Erik: Notes from tutorial, noted that people here are using older methodologies, teach newer ones?
   
 # February 13, 2019
 
