@@ -42,6 +42,7 @@
 - [ ] Erik: By the way, Louisa asking for f02 resolution...
 - [ ] Erik: Development of contrib scripts to make easier: merge PTCLM user-mods-directory setup? Add testing?
 - [ ] Erik: Notes from tutorial, noted that people here are using older methodologies, teach newer ones?
+- [ ] Erik: Thinking about making changes more modular (i.e. FAN) rather than guts into existing datastructures, often makes sense to keep in own types
   
 # February 13, 2019
 
