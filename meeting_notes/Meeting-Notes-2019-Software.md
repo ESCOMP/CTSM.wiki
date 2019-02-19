@@ -1,27 +1,7 @@
-# Next CTSM software meeting
+# Next CLM-CMT meeting
 
 ## Agenda
 
-- [ ] Bill: Do we want/need to maintain `create_crop_landunit=.false.`
-  as an option? (I think the plan was to remove this eventually, partly
-  because this will simplify the code. But do we want to maintain it for
-  performance reasons?) (Erik -- note, this is currently required for fates,
-  removing it will require changes to fates)
-  
-# February 15, 2019: CLM-CMT meeting
-
-- [ ] Bill (from Negin): Spending more time in these meetings reviewing
-  PRs together?
-- [ ] Dave: Discuss plans for matrix code
-- [ ] Bill: How should collaborators manage projects with git issues?
-  The two best options I see are (1) give them write permission so they
-  can manage projects on ESCOMP/ctsm (then they can also: push to
-  unprotected branches, close issues, change
-  labels/milestones/projects/assignees for issues/PRs, edit and delete
-  comments on issues and PRs, edit releases); (2) give them read
-  permission, keeping issues on ESCOMP/ctsm, but having them create a
-  project in their own fork (I don't think they can directly add issues
-  to the project, but they can add cards that reference the issue)
 - [ ] Bill: Should we talk about process / timeline for bringing in big
   bug fixes - particularly the FUN bug? Some options I see are:
   - Bring it to master, let Bette and others (who want to use a more
@@ -36,14 +16,88 @@
   - Other options?
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
-- [ ] Erik: Deleting old data? Old data is smaller than new data. Looking at deleting: c130529, c130927, c141219, c141229. Better management (more directories)?
-- [ ] Erik: FAN added juliusvira to collaborator list as "read"
-- [ ] Erik: Urban lookup table idea to save space (#633)
-- [ ] Erik: By the way, Louisa asking for f02 resolution...
-- [ ] Erik: Development of contrib scripts to make easier: merge PTCLM user-mods-directory setup? Add testing?
-- [ ] Erik: Notes from tutorial, noted that people here are using older methodologies, teach newer ones?
-- [ ] Erik: Thinking about making changes more modular (i.e. FAN) rather than guts into existing datastructures, often makes sense to keep in own types. Yesterday talked about FAN doing it's own BalanceCheck, which could be called from main balance check, or just when FAN is run
+
+# Next CTSM software meeting
+
+## Agenda
+
+- [ ] Bill: Do we want/need to maintain `create_crop_landunit=.false.`
+  as an option? (I think the plan was to remove this eventually, partly
+  because this will simplify the code. But do we want to maintain it for
+  performance reasons?) (Erik -- note, this is currently required for fates,
+  removing it will require changes to fates)
   
+# February 15, 2019: CLM-CMT meeting
+
+- [x] Bill (from Negin): Spending more time in these meetings reviewing
+  PRs together?
+- [x] Dave: Discuss plans for matrix code
+- [x] Bill: How should collaborators manage projects with git issues?
+  The two best options I see are (1) give them write permission so they
+  can manage projects on ESCOMP/ctsm (then they can also: push to
+  unprotected branches, close issues, change
+  labels/milestones/projects/assignees for issues/PRs, edit and delete
+  comments on issues and PRs, edit releases); (2) give them read
+  permission, keeping issues on ESCOMP/ctsm, but having them create a
+  project in their own fork (I don't think they can directly add issues
+  to the project, but they can add cards that reference the issue)
+- [x] Bill: Who should lead the collaboration with Ben?
+- [x] Upcoming tags
+- [x] Dave: proposal call
+- [x] Erik: Deleting old data? Old data is smaller than new
+  data. Looking at deleting: c130529, c130927, c141219, c141229. Better
+  management (more directories)?
+- [x] Erik: FAN added juliusvira to collaborator list as "read"
+- [x] Erik: Urban lookup table idea to save space (#633)
+- [x] Erik: By the way, Louisa asking for f02 resolution...
+- [x] Erik: Development of contrib scripts to make easier: merge PTCLM
+  user-mods-directory setup? Add testing?
+- [x] Erik: Notes from tutorial, noted that people here are using older
+  methodologies, teach newer ones?
+- [x] Erik: Thinking about making changes more modular (i.e. FAN) rather
+  than guts into existing datastructures, often makes sense to keep in
+  own types. Yesterday talked about FAN doing it's own BalanceCheck,
+  which could be called from main balance check, or just when FAN is run
+  
+## Matrix code
+
+It sounds like this is getting close. Erik has gone through this with
+them.
+
+We should have them submit a PR. Maybe we can walk through some of it
+all together.
+
+## Collaborator repo access
+
+We're inclined to leave most external collaborators at read access for
+now; will look into project management solutions for them.
+
+## Deleting old surface data
+
+We're okay with deleting old surface datasets
+
+Create sub-directory each time we make surface datasets? This might
+help. Maybe do it using which ctsm tag it was created by.
+
+## Urban lookup table idea
+
+We're happy with the idea of moving spatial urban parameters off of the
+surface dataset, instead applying the lookup table based on urban ID at
+runtime instead of `mksurfdata_map` time.
+
+We'll talk with Keith or Sam about this.
+
+## FAN
+
+FAN having its own balance check? Makes sense to us in principle, at
+least. Note that there will still be an overall, summary nitrogen flux
+that appears in the main CN Balance Check.
+
+Making changes more modular: Makes sense to us, but question is whether
+it's reasonable to ask the developer to spend time on that. Maybe we'll
+ask him to do it, but if it would be an undue time burden, let us
+know. Examples for this are ch4Mod.F90 and VOCEmissionMod.F90.
+
 # February 13, 2019
 
 ## Landunit collapsing
