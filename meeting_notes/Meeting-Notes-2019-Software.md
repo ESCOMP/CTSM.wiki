@@ -2,6 +2,8 @@
 
 ## Agenda
 
+- [ ] Bill: CN Matrix code: Should this have a close review from a
+  scientist as well as SE, if it hasn't already?
 - [ ] Bill: Should we talk about process / timeline for bringing in big
   bug fixes - particularly the FUN bug? Some options I see are:
   - Bring it to master, let Bette and others (who want to use a more
