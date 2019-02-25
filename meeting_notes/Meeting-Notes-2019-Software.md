@@ -2,6 +2,9 @@
 
 ## Agenda
 
+- [ ] Bill: From CSEG meeting: For running software tests: CSEG members
+  can use SEWG account on cheyenne, but non-CSEG members should use the
+  relevant component's dev account
 - [ ] Bill: CN Matrix code: Should this have a close review from a
   scientist as well as SE, if it hasn't already?
 - [ ] Bill: Should we talk about process / timeline for bringing in big
