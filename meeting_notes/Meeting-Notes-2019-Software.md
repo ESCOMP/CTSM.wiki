@@ -27,6 +27,10 @@
   constants need to be initialized better.
 - [ ] Bill: plan for dynamic glacier conservation. Note lack of energy
   conservation.
+- [ ] Erik: CN matrix solution, namelist variable names: isspinup seems confusing to me, out_matrix is maybe OK. Maybe these should all have a common prefix? By the way, I think there might be XML/bld file changes that are missing -- but need to check.
+- [ ] Erik: Talk to Keith about making urban parameter tables as input to CLM directly. Agree's the change would save space, and also make it easier for him. Not, sure if he has time to do it himself.
+- [ ] Erik: I've been directing most of my time to the LGM surface dataset creation. We have a file we are evaluating now. So I might be nearly done with that.
+
 
 
 # Next CTSM software meeting
