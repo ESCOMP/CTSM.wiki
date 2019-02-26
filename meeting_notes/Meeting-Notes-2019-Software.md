@@ -1,37 +1,12 @@
 # Next CLM-CMT meeting
 
 ## Agenda
-
-- [ ] Bill: From CSEG meeting: For running software tests: CSEG members
-  can use SEWG account on cheyenne, but non-CSEG members should use the
-  relevant component's dev account
-- [ ] Bill: CN Matrix code: Should this have a close review from a
-  scientist as well as SE, if it hasn't already?
-- [ ] Bill: Should we talk about process / timeline for bringing in big
-  bug fixes - particularly the FUN bug? Some options I see are:
-  - Bring it to master, let Bette and others (who want to use a more
-    recent version and compare with cesm2.1 runs) live with it or deal
-    with it on their own
-  - Wait to bring this in until after isotopes are ready
-  - Bring in the bug fix, but start a branch that doesn't have this fix
-    (and future major bug fixes) but is otherwise the same as master
-    (which we could update periodically)
-  - Bring in the bug fix and keep a running list of things that would
-    need to be backed out by Bette and others
-  - Other options?
+- [ ] Bill: Confirming who is leading the toolchain work (Sam, Negin, or
+  co-leading?); also, which of Erik or I should be the main person
+  helping them get spun-up / reviewing this work? (For efficiency, I'd
+  suggest that only one of Erik or I be mainly involved in this.)
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
-- [ ] Erik: FAN changes include using all own hardcoded constants and
-  introduces a CPP token so that it can be run from Python. I support
-  this functionality, question the CPP token though. And I think the
-  constants need to be initialized better.
-- [ ] Bill: plan for dynamic glacier conservation. Note lack of energy
-  conservation.
-- [ ] Erik: CN matrix solution, namelist variable names: isspinup seems confusing to me, out_matrix is maybe OK. Maybe these should all have a common prefix? By the way, I think there might be XML/bld file changes that are missing -- but need to check.
-- [ ] Erik: Talk to Keith about making urban parameter tables as input to CLM directly. Agree's the change would save space, and also make it easier for him. Not, sure if he has time to do it himself.
-- [ ] Erik: I've been directing most of my time to the LGM surface dataset creation. We have a file we are evaluating now. So I might be nearly done with that.
-
-
 
 # Next CTSM software meeting
 
@@ -43,6 +18,77 @@
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
   
+# Next CLM-CMT meeting
+
+## Agenda
+
+- [x] Bill: From CSEG meeting: For running software tests: CSEG members
+  can use SEWG account on cheyenne, but non-CSEG members should use the
+  relevant component's dev account
+- [x] Bill: CN Matrix code: Should this have a close review from a
+  scientist as well as SE, if it hasn't already?
+- [x] Bill: Should we talk about process / timeline for bringing in big
+  bug fixes - particularly the FUN bug? Some options I see are:
+  - Bring it to master, let Bette and others (who want to use a more
+    recent version and compare with cesm2.1 runs) live with it or deal
+    with it on their own
+  - Wait to bring this in until after isotopes are ready
+  - Bring in the bug fix, but start a branch that doesn't have this fix
+    (and future major bug fixes) but is otherwise the same as master
+    (which we could update periodically)
+  - Bring in the bug fix and keep a running list of things that would
+    need to be backed out by Bette and others
+  - Other options?
+- [x] Erik: FAN changes include using all own hardcoded constants and
+  introduces a CPP token so that it can be run from Python. I support
+  this functionality, question the CPP token though. And I think the
+  constants need to be initialized better.
+- [x] Bill: plan for dynamic glacier conservation. Note lack of energy
+  conservation.
+- [x] Erik: CN matrix solution, namelist variable names: isspinup seems
+  confusing to me, out_matrix is maybe OK. Maybe these should all have a
+  common prefix? By the way, I think there might be XML/bld file changes
+  that are missing -- but need to check.
+- [x] Erik: Talk to Keith about making urban parameter tables as input
+  to CLM directly. Agree's the change would save space, and also make it
+  easier for him. Not, sure if he has time to do it himself.
+- [x] Erik: I've been directing most of my time to the LGM surface
+  dataset creation. We have a file we are evaluating now. So I might be
+  nearly done with that.
+
+## CN Matrix review
+
+Should this have a science review?
+
+Dave: they've confirmed that this hasn't changed answers (beyond
+roundoff-ish), so doesn't feel it needs a close science review.
+
+For now this is coming in as an option. We'll live with the additional
+maintenance burden of this for now, and in the long-term might choose
+one of the old or new.
+
+The main downside of this is that it increases the cost - about 20% cost
+increase for the whole model. We'll want to look at that if we find this
+is something we want to keep long-term.
+
+Some benefits of this are:
+- Easier to add new pools, etc.
+- Gives some extra diagnostics
+
+## Dealing with FUN bug fix and other future bug fixes
+
+Plan: allow bringing these to master, but keep track of these so we can
+back them out later (with git).
+
+We could add a keyword in the ChangeSum, or just search for '[X] clm5_0'
+in the ChangeLog. Let's just do the latter.
+
+So we need to be careful to make sure this section is filled out.
+
+Idea of holding this bug fix on a separate branch until close to the
+next release? The problem with that is that there are a lot of people
+who *do* want the bug fix.
+
 # February 15, 2019: CLM-CMT meeting
 
 - [x] Bill (from Negin): Spending more time in these meetings reviewing
