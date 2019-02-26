@@ -5,6 +5,17 @@
   co-leading?); also, which of Erik or I should be the main person
   helping them get spun-up / reviewing this work? (For efficiency, I'd
   suggest that only one of Erik or I be mainly involved in this.)
+- [ ] Bill: More generally: Get on the same page about each person's
+  priorities. Relatively large projects underway or coming soon are at
+  least:
+  - LILAC coupler
+  - toolchain rework
+  - NWP configuration
+  - water isotopes
+  - cn-matrix
+  - FAN
+  - pythonizing build-namelist
+  - anything else?
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
 
