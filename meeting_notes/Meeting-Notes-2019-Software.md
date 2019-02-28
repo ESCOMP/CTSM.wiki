@@ -23,12 +23,66 @@
 
 ## Agenda
 
-- [ ] Bill: Do we want/need to maintain `create_crop_landunit=.false.`
+- [x] Bill: Do we want/need to maintain `create_crop_landunit=.false.`
   as an option? (I think the plan was to remove this eventually, partly
   because this will simplify the code. But do we want to maintain it for
   performance reasons?) (Erik -- note, this is currently required for fates,
   removing it will require changes to fates)
   
+## Need for maintaining `create_crop_landunit=.false.`?
+
+Conclusions: inconclusive. For now, we won't take pains to support
+`create_crop_landunit=.false.` with new options, but we won't rush to
+rip it out.
+
+## More general discussion about crop and BGC
+
+Do we need a capability for crop without BGC - e.g., basically an SP
+mode for crop? (Noah-MP's default is to use SP for crop.)
+- We can do SP crop via generic crop right now. Is it important to allow
+  SP with specific crops?
+
+Dave thinks it makes more sense to use BGC mode, and just give more
+thought to initialization.
+
+Noah-MP allows you to separately set whether you want SP (prescribed
+LAI) for natural veg. vs. crops.
+
+Noah-MP also has a quasi-BGC mode: a super-simple BGC model. We could
+think about doing that. Though Dave thinks it may be similar to our
+model with N turned off, and it may be better not to maintain multiple
+BGC models. You can also turn off soil layers for BGC (but if we're just
+using 4 soil layers for weather, that might be sufficient, in terms of
+reducing the cost).
+
+If we want / need to have BGC enabled, we might want to consider ways to
+reduce its cost, such as via:
+- using simpler BGC
+  - we might want to change the code to avoid even allocating N
+    variables when using supplemental nitrogen
+  - however, we might find that a C-only model is so scientifically
+    questionable that we don't want to spend the effort to try to
+    support that
+- going to a longer time step for BGC (or just soil BGC)
+
+## Nested WRF domains
+
+How could we handle having nested domains in CTSM?
+
+The problem is that we have a lot of module-level data. So if multiple
+nests share processors (which they do, in practice), we'd run into
+trouble.
+
+Noah-MP handles this by rereading its parameter structure each time it
+starts up a given nest.
+
+We may want to consider packaging all of our module-level variables so
+that we can have separate packages for each part of the nest.
+
+(Note that we can't simply create a single unstructured grid that
+smushes together all of the nest grids, because they could have
+different time steps, and maybe other parameters.)
+
 # Next CLM-CMT meeting
 
 ## Agenda
