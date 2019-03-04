@@ -1,34 +1,131 @@
-# Next CLM-CMT meeting
+# March 4, 2019: CLM-CMT meeting
 
 ## Agenda
-- [ ] Bill: Confirming who is leading the toolchain work (Sam, Negin, or
+- [x] Bill: Confirming who is leading the toolchain work (Sam, Negin, or
   co-leading?); also, which of Erik or I should be the main person
   helping them get spun-up / reviewing this work? (For efficiency, I'd
   suggest that only one of Erik or I be mainly involved in this.)
-- [ ] Bill: More generally: Get on the same page about each person's
+- [x] Bill: More generally: Get on the same page about each person's
   priorities. Relatively large projects underway or coming soon are at
   least:
   - LILAC coupler
   - toolchain rework
-  - NWP configuration
+  - NWP configuration & resolution
   - water isotopes
+  - representative hillslopes
   - cn-matrix
   - FAN
   - pythonizing build-namelist
-  - anything else?
-- [ ] Bill: okay to have a namelist setting that affects the
+  - mizuRoute coupling
+- [x] Bill: okay to have a namelist setting that affects the
   initialization of a run, but has no effect if set mid-way through a
   continue run? Do we have other settings like that? (I guess there are
   history settings....)
-- [ ] Erik: How much support for running CLM modules from Python should
+- [x] Erik: How much support for running CLM modules from Python should
   we give? Negin and I talked with Julius. Especially thinking of the
   CPP token he was using. He does have a pretty easy flow using F2Py
   that just requires building a shared library file, and then can import
   into Python.
-- [ ] Bill: Getting rid of use cases?
+- [x] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
+  
+## Who's working on what, and priorities
 
-# Next CTSM software meeting
+### Who's working on what
+
+LILAC coupler
+- Lead: Negin (Joe for now, transitioning to Negin)
+- Consulting / reviewing: Joe, Mariana, Bill, Rocky
+
+Toolchain rework & ease of use
+- Lead: Negin
+- Supporting: Sam
+- Consulting / reviewing: Erik, Ben
+
+NWP configuration & resolution
+- Lead: Bill
+- Consulting / reviewing: Mike Barlage
+
+Water isotopes: biogeophysics changes
+- Lead: Bill
+- Consulting / reviewing: David Noone, Dave Lawrence, Mike Barlage,
+  Martyn Clark, Sean Swenson
+  
+Representative hillslope integration
+- Leads: Sean & Bill
+
+CN Matrix integration
+- Lead: Erik
+- Consulting / reviewing: Negin
+
+FAN integration
+- Lead: Erik
+- Consulting / reviewing: Negin
+
+mizuRoute coupling & parallelization
+- Lead: TBD
+- Consulting / reviewing: Erik, Mariana
+
+Pythonizing build-namelist
+- Lead: Erik
+- Supporting: Negin, Sam
+- Consulting / reviewing: Bill
+
+### Priorities
+
+Negin:
+- Over the next month, top development priority is toolchain / ease of
+  use
+- Second priority is LILAC coupler (for now, just keep up with what Joe
+  is doing; then taking over from him)
+
+Erik:
+- CN Matrix high priority
+- Misc. CESM support
+- build-namelist pythonization
+
+Bill:
+- NWP configuration
+- Water isotopes
+- Hillslope hydrology when it comes time to integrate it (in the timing
+  of water isotope rework)
+  
+Sam:
+- Toolchain
+- Canopy iteration speedup
+
+## FAN and f2py
+
+We feel we should try to keep support for running FAN via f2py. We're
+okay with a single CPP token, especially if it's something that will be
+in common for all f2py things in the future. Ideally, the CPP token
+would only surround the bare minimum - e.g., things can be public with a
+comment that they're only public for the sake of f2py-based
+testing.
+
+Erik noted that f2py doesn't seem to support real(r8)... we wonder what
+other limitations f2py might have. Negin wonders if Cython would be a
+reasonable alternative?
+
+Ideally, we'd have an eye towards generality: what would we like things
+to look like in general to support other f2py-based functional testing?
+Long-term, we'd ideally like to come up with a general scheme for doing
+this, rather than having each module use something different. Bill notes
+that a number of people seem to want functionality like this. But for
+now, we can bring FAN in similar to how it is, with plans to add more
+consistency later.
+
+## Use cases
+
+https://github.com/ESCOMP/ctsm/issues/605
+
+Bill feels it's confusing to have use cases in addition to namelist
+defaults. Negin agrees.
+
+Erik feels it would be reasonable to get rid of use cases. This might be
+something we want to do before the pythonization of build-namelist.
+
+# February 28, 2019
 
 ## Agenda
 
@@ -92,7 +189,7 @@ that we can have separate packages for each part of the nest.
 smushes together all of the nest grids, because they could have
 different time steps, and maybe other parameters.)
 
-# Next CLM-CMT meeting
+# February 25, 2019: CLM-CMT meeting
 
 ## Agenda
 
