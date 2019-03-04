@@ -16,6 +16,10 @@
   - FAN
   - pythonizing build-namelist
   - anything else?
+- [ ] Bill: okay to have a namelist setting that affects the
+  initialization of a run, but has no effect if set mid-way through a
+  continue run? Do we have other settings like that? (I guess there are
+  history settings....)
 - [ ] Bill: Getting rid of use cases?
   (https://github.com/ESCOMP/ctsm/issues/605)
 - [ ] Erik: How much support for running CLM modules from Python should we give? Negin and I talked with Julius. Especially thinking of the CPP token he was using. He does have a pretty easy flow using F2Py that just requires building a shared library file, and then can import into Python.
