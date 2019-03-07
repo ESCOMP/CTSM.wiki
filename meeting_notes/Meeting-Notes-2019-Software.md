@@ -1,3 +1,21 @@
+# March 7, 2019: Discussion about branch tag naming
+
+Erik and Bill S discussed the possibility of putting branch tags in the
+ESCOMP/ctsm repository. We felt it was okay to do this in limited
+circumstances - e.g., when a given code version is needed for a major
+set of production runs.
+
+Erik suggested a naming convention of:
+
+`BASE-TAG-NAME_PURPOSE-OF-BRANCH_n01`
+
+e.g.,
+
+`release-clm5.0.15_ismip6_n01`
+
+(An alternative would have been to start the tag name with something
+different, perhaps even having a special `branch_tags/` namespace.)
+
 # March 4, 2019: CLM-CMT meeting
 
 ## Agenda
