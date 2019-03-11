@@ -2,12 +2,23 @@
 
 ## Agenda:
 
-- [ ] Erik: FATES update issues and discussion. fates_next_api testing is failing for default configurations. Have some changes on NCAR/fates-release that need to go into NGEET/fates, plan to move off of NCAR/fates-release after this update. Did stepping for each FATES version, running a single test on hobart to keep it working and got all the way to end. I'm going to check this against doing a single merge on release and master and compare results.
-- [ ] Erik: CIME check_input_data does create_test need a skip_chk_inp options?
-- [ ] Erik: Status of cheyenne: mkmapdata was fixed by CISL, new tags on master and release branch, Erik still to send email, Jim sent to CESM-Forums, erik will do the fates update for fates_next_api and bring latest fates into ctsm: release and master.
-- [ ] Erik: FYI: Had trouble copying from campaign storage to glade, but Cecile got it to work going to scratch space.
-- [ ] Erik: We almost have everything needed for the CESM2.1.1 release candidate tag needed for SSP585 B compset. 
-
+- [x] Erik: FATES update issues and discussion. `fates_next_api` testing
+  is failing for default configurations. Have some changes on
+  NCAR/fates-release that need to go into NGEET/fates, plan to move off
+  of NCAR/fates-release after this update. Did stepping for each FATES
+  version, running a single test on hobart to keep it working and got
+  all the way to end. I'm going to check this against doing a single
+  merge on release and master and compare results.
+- [x] Erik: CIME `check_input_data` does `create_test` need a
+  `skip_chk_inp` options?
+- [x] Erik: Status of cheyenne: mkmapdata was fixed by CISL, new tags on
+  master and release branch, Erik still to send email, Jim sent to
+  CESM-Forums, erik will do the fates update for `fates_next_api` and
+  bring latest fates into ctsm: release and master.
+- [x] Erik: FYI: Had trouble copying from campaign storage to glade, but
+  Cecile got it to work going to scratch space.
+- [x] Erik: We almost have everything needed for the CESM2.1.1 release
+  candidate tag needed for SSP585 B compset.
 
 
 # March 7, 2019: Discussion about branch tag naming
