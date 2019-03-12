@@ -33,6 +33,9 @@ options:
   changes in one grid cell can affect river volumes, which in turn
   affect other grid cells in the river basin:
   
+  - Methane when `finundation_method` is `TWS_inversion`, though this
+    may be a bug (https://github.com/ESCOMP/ctsm/issues/658)
+
   - Irrigation with runoff-based limitation - i.e.,
     `limit_irrigation_if_rof_enabled` set to `.true.`. This is currently
     `.false.` by default.
@@ -51,6 +54,9 @@ between columns discussed below.
 For the most part, the columns in a grid cell operate independently of
 each other. However, the following parameterizations can lead to
 interactions between columns within a grid cell:
+
+- Methane depends on grid cell total water storage (TWS), though this
+  may be a bug (https://github.com/ESCOMP/ctsm/issues/658)
 
 - Downscaling of incoming longwave radiation in glacier-covered regions,
   if `glcmec_downscale_longwave` is `.true.` (which is the default):
