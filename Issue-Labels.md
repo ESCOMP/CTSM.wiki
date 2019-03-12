@@ -100,6 +100,18 @@ severity.
 * `severity: critical`: This issue causes significant problems in
   important model configurations.
   
+### blocked
+
+This label describes various reasons why an issue can't be dealt with
+immediately. We can periodically review issues with these labels to see
+if the condition blocking a given issue no longer applies.
+
+* `blocked: answer changing`: This issue would be relatively easy to
+  resolve, but we are waiting to resolve it until we can accept answer
+  changes on master. (Note: many answer-changing issues will NOT have
+  this label; this is mainly used for issues for which the only thing
+  stopping us from fixing it right away is that it changes answers.)
+
 ### closed
 
 These labels can be applied to issues that are closed without being
