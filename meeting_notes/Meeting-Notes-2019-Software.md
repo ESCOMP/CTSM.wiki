@@ -29,6 +29,8 @@
 
 # March 7, 2019: Discussion about branch tag naming
 
+## Original discussion March 7, 2019
+
 Erik and Bill S discussed the possibility of putting branch tags in the
 ESCOMP/ctsm repository. We felt it was okay to do this in limited
 circumstances - e.g., when a given code version is needed for a major
@@ -44,6 +46,69 @@ e.g.,
 
 (An alternative would have been to start the tag name with something
 different, perhaps even having a special `branch_tags/` namespace.)
+
+## Follow-ups March 15, 2019
+
+### Bill S's initial thoughts:
+
+I see two problems with this naming convention, based on an alphabetical tag listing:
+
+(1) This will be listed alongside the other release tags, making it
+harder to distinguish between tags on the release branch vs. tags on
+branches off of the release branch.
+
+(2) If we ever wanted to update this branch to a more recent version of
+release-clm5.0, the tags wouldn't be listed together. (e.g.,
+`release-clm5.0.15_ismip6_n01` wouldn't appear next to
+`release-clm5.0.20_ismip6_n01`.)
+
+So I'd like to propose changing the order to something like:
+
+`ismip6_release-clm5.0.15_n01`
+
+which is more similar to what we used in svn.
+
+Or maybe even prefixing this with branch_tags, so we'd have:
+
+`branch_tags/ismip6_release-clm5.0.15_n01`
+
+### Bill S's updates:
+
+Actually, I guess what would be analogous with what we used in svn would be
+
+`ismip6_n01_release-clm5.0.15`
+
+and I might be inclined to go with that (or
+`branch_tags/ismip6_n01_release-clm5.0.15`) if it's equal to you.
+
+### Erik's reply:
+
+I think I'm good with any of these. I do want to point out that in svn
+we used underscores to replace dash, dot, or slash, but we don't have
+that restriction here. In git we've also had less of a reason to do
+branch tags, so I don't think we need a directory for them. We just want
+the name to be obvious that it's a branch tag.
+
+So with that I guess I suggest...
+
+`ismip6.n01-release-clm5.0.15`
+
+The dashes then sort of say it's a branch. I'm not sure the "n" in "n01"
+is needed either. It could also be a "b" to designate branch....
+
+But, again, I'm good with going with the convention that you start....
+
+### Bill's reply:
+
+If it's okay with you, I think I'll go with a compromise:
+
+`ismip6.n01_release-clm5.0.15`
+
+This is close to your suggestion, but keeps an underscore between the
+branch name/version and the release tag it's based off of. My rationale
+is that this makes it easier to distinguish at a glance what the release
+tag is that it's based off of: everything after the underscore.
+
 
 # March 4, 2019: CLM-CMT meeting
 

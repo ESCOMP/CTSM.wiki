@@ -31,6 +31,9 @@
   * `System testing guide
     <https://github.com/ESCOMP/ctsm/wiki/System-Testing-Guide>`_
 
+  * `Tag naming conventions
+    <https://github.com/ESCOMP/ctsm/wiki/Tag-naming-conventions>`_
+
   * `Development workflow (work in progress)
     <https://github.com/ESCOMP/ctsm/wiki/CTSM-development-workflow>`_
 
