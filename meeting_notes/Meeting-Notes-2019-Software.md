@@ -1,10 +1,12 @@
-# Next CLM-CMT meeting
+# March 18, 2019: CLM-CMT meeting
 
 ## Agenda
 
 - [ ] Bill: separate columns in our planning for master vs. release?
+- [ ] Bill: who should support Inne in her addition of transient lakes
+  in mksurfdata_map?
 
-# March, 11, 2019: CLM Software meeting
+# March, 11, 2019: CLM-CMT meeting
 
 ## Agenda:
 
