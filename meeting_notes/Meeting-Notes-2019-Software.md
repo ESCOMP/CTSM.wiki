@@ -5,6 +5,8 @@
 - [ ] Bill: separate columns in our planning for master vs. release?
 - [ ] Bill: who should support Inne in her addition of transient lakes
   in mksurfdata_map?
+- [ ] Bill: cime updates needed (release & master; latter needs
+  coordination across a number of components)
 
 # March, 11, 2019: CLM-CMT meeting
 
