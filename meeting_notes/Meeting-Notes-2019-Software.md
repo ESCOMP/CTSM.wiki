@@ -7,6 +7,10 @@
   in mksurfdata_map?
 - [ ] Bill: cime updates needed (release & master; latter needs
   coordination across a number of components)
+- [ ] Erik: SE grid PR out there...
+- [ ] Erik: FYI. Working on REFCASEs for CESM and CAM. Bill was my email to Keith L. correct?
+- [ ] Erik: Sam's toosmall landunits namelist -- currently limits 0 to 10% integers. Discussion about how to handle urban. He's also limited it with n_dom_*, but doesn't seem to need to be.
+- [ ] Erik: Suggestion for adding fields to surface datasets. Should only add ones used all the time, at high resolution, non-transient. Optional, low resolution, transient (outside of yearly) should be added as streams.
 
 # March, 11, 2019: CLM-CMT meeting
 
