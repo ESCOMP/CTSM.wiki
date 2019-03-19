@@ -2,16 +2,58 @@
 
 ## Agenda
 
-- [ ] Bill: separate columns in our planning for master vs. release?
-- [ ] Bill: who should support Inne in her addition of transient lakes
+- [x] Negin: balance check issue
+- [x] Bill: who should support Inne in her addition of transient lakes
   in mksurfdata_map?
-- [ ] Bill: cime updates needed (release & master; latter needs
+- [x] Bill: cime updates needed (release & master; latter needs
   coordination across a number of components)
-- [ ] Erik: SE grid PR out there...
-- [ ] Erik: FYI. Working on REFCASEs for CESM and CAM. Bill was my email to Keith L. correct?
-- [ ] Erik: Sam's toosmall landunits namelist -- currently limits 0 to 10% integers. Discussion about how to handle urban. He's also limited it with n_dom_*, but doesn't seem to need to be.
-- [ ] Erik: Suggestion for adding fields to surface datasets. Should only add ones used all the time, at high resolution, non-transient. Optional, low resolution, transient (outside of yearly) should be added as streams. So suggest soil Ph should be own streams for example.
-- [ ] Erik: How to help Sam with the dataset project?
+- [x] Erik: SE grid PR out there...
+- [x] Erik: FYI. Working on REFCASEs for CESM and CAM. Bill was my email
+  to Keith L. correct?
+- [x] Erik: Sam's toosmall landunits namelist -- currently limits 0 to
+  10% integers. Discussion about how to handle urban. He's also limited
+  it with `n_dom_*`, but doesn't seem to need to be.
+- [x] Erik: Suggestion for adding fields to surface datasets. Should
+  only add ones used all the time, at high resolution,
+  non-transient. Optional, low resolution, transient (outside of yearly)
+  should be added as streams. So suggest soil Ph should be own streams
+  for example.
+- [x] Erik: How to help Sam with the dataset project?
+- [x] Bill: separate columns in our planning for master vs. release?
+
+## cime updates
+
+Erik points out that we've been pointing to release branches for mosart
+and rtm. We'd have to stop doing that. Would like to bring this up at a
+cseg meeting.
+
+## toosmall landunits namelist
+
+We don't see any reason to have the limits of being integer and <=
+10%. In fact, letting it be 101% is a nice way to turn off a landunit.
+
+Also, it seems like it would be good to allow both `n_dom_*` and
+toosmall.
+
+## Erik's suggestions for surface datasets vs. streams
+
+Erik: Suggestion for adding fields to surface datasets. Should only add
+ones used all the time, at high resolution, non-transient. Optional, low
+resolution, transient (outside of yearly) should be added as streams. So
+suggest soil Ph should be own streams for example.
+
+When it's a mix of these characteristics, we need to make a case-by-case
+call. But Erik feels that, in general, optional fields should be on a
+stream.
+
+Dave points out that sometimes a field is tied to another field on the
+surface dataset (e.g., soil texture).
+
+Bill: can we come up with some default options and wrapper code so that
+it's easy to add a time-constant stream like pH, with a few lines of
+code rather than a page of new code? Erik thinks that could be
+possible. (For transient things, there truly are more settings that you
+need to consciously set.)
 
 # March, 11, 2019: CLM-CMT meeting
 
