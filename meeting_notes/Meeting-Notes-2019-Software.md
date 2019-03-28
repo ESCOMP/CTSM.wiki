@@ -1,3 +1,12 @@
+# April 1, 2019: CLM-CMT meeting
+
+## Agenda
+
+- [ ] Bill: Should we have issue labels for issues that only apply to
+  `fates_next_api`? Maybe also labels for issues that only apply to the
+  release branch(es), if any. My thinking is: most issues apply to
+  master; it could be helpful to be able to filter on those that do not.
+
 # March 18, 2019: CLM-CMT meeting
 
 ## Agenda
