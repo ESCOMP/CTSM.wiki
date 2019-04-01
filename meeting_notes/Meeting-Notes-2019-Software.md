@@ -6,6 +6,14 @@
   `fates_next_api`? Maybe also labels for issues that only apply to the
   release branch(es), if any. My thinking is: most issues apply to
   master; it could be helpful to be able to filter on those that do not.
+- [ ] Erik: We need to make CTSM/RTM/MOSART tags on master for the cime incompatible change.
+ The RTM/MOSART tags we are using on master have been the release branch tags. This should
+ be moved to master for each of those, and for master we should use tags on master for these.
+ How should we coordinate this? I think I should make the RTM/MOSART tags for sure, so might
+ as well do the CTSM one along with it. But, will need to be done after the CESM2.1 tag
+- [ ] Erik: REFCASES for SSP B compsets. I was surprised that answers are different for with
+  and without cmip6, and that each SSP needs to be interpolated from the BHIST case. Note, that
+  the BWSSP* compsets all work as expected (although they don't seem to want the non-cmip6 option).
 
 # March 18, 2019: CLM-CMT meeting
 
