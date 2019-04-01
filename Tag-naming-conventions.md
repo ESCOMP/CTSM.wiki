@@ -53,7 +53,9 @@ Branch tags will be named like `NAME.nXX_BASELINETAG`
 
 where:
 - `NAME` is the name of the branch, or some designator of the purpose of
-  this tag
+  this tag. This should **NOT** begin with any of these prefixes:
+  - `ctsm`
+  - `release`
 - `XX` is the tag version number along this branch; this should just be
   incremented when a new tag is truly necessary (e.g., **not** for every
   commit along this branch)
