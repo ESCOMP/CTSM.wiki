@@ -14,6 +14,10 @@
 - [ ] Erik: REFCASES for SSP B compsets. I was surprised that answers are different for with
   and without cmip6, and that each SSP needs to be interpolated from the BHIST case. Note, that
   the BWSSP* compsets all work as expected (although they don't seem to want the non-cmip6 option).
+- [ ] Erik: Dave do you have an opinion on the question I asked Gokhan about what REFCASE B1850 should
+  point to? If I point to the original case that B1850 started from C-isotopes won't be spun up, and I'll
+  have to do something to get a REFCASE to do that. If I point to the CESM2.1 B1850 case, carbon isotopes
+  will be spun up, and everything can work.
 
 # March 18, 2019: CLM-CMT meeting
 
