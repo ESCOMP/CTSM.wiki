@@ -2,22 +2,65 @@
 
 ## Agenda
 
-- [ ] Bill: Should we have issue labels for issues that only apply to
+- [x] Bill: Should we have issue labels for issues that only apply to
   `fates_next_api`? Maybe also labels for issues that only apply to the
   release branch(es), if any. My thinking is: most issues apply to
   master; it could be helpful to be able to filter on those that do not.
-- [ ] Erik: We need to make CTSM/RTM/MOSART tags on master for the cime incompatible change.
- The RTM/MOSART tags we are using on master have been the release branch tags. This should
- be moved to master for each of those, and for master we should use tags on master for these.
- How should we coordinate this? I think I should make the RTM/MOSART tags for sure, so might
- as well do the CTSM one along with it. But, will need to be done after the CESM2.1 tag
-- [ ] Erik: REFCASES for SSP B compsets. I was surprised that answers are different for with
-  and without cmip6, and that each SSP needs to be interpolated from the BHIST case. Note, that
-  the BWSSP* compsets all work as expected (although they don't seem to want the non-cmip6 option).
-- [ ] Erik: Dave do you have an opinion on the question I asked Gokhan about what REFCASE B1850 should
-  point to? If I point to the original case that B1850 started from C-isotopes won't be spun up, and I'll
-  have to do something to get a REFCASE to do that. If I point to the CESM2.1 B1850 case, carbon isotopes
-  will be spun up, and everything can work.
+- [x] Erik: We need to make CTSM/RTM/MOSART tags on master for the cime
+ incompatible change.  The RTM/MOSART tags we are using on master have
+ been the release branch tags. This should be moved to master for each
+ of those, and for master we should use tags on master for these.  How
+ should we coordinate this? I think I should make the RTM/MOSART tags
+ for sure, so might as well do the CTSM one along with it. But, will
+ need to be done after the CESM2.1 tag
+- [x] Erik: REFCASES for SSP B compsets. I was surprised that answers
+  are different for with and without cmip6, and that each SSP needs to
+  be interpolated from the BHIST case. Note, that the BWSSP* compsets
+  all work as expected (although they don't seem to want the non-cmip6
+  option).
+- [x] Erik: Dave do you have an opinion on the question I asked Gokhan
+  about what REFCASE B1850 should point to? If I point to the original
+  case that B1850 started from C-isotopes won't be spun up, and I'll
+  have to do something to get a REFCASE to do that. If I point to the
+  CESM2.1 B1850 case, carbon isotopes will be spun up, and everything
+  can work.
+  
+## Issue labels
+
+Erik will talk to Ryan about FATES issue / PR issue labels.
+
+Maybe something like:
+
+`branch: release-clm5.0` - denotes changes needed on the release branch
+(and possibly also master)
+
+`branch: FATES next api`
+
+## Changes needed for cime incompatible changes
+
+Erik will work on this.
+
+## Refcases
+
+It turns out that C isotopes *are* on the current cesm2.1 refcases
+
+## I compsets for SSPs
+
+Erik is working on this. Needs to make a cime change.
+
+Dave / Sean will work on creating anomaly forcings for future
+scenarios. Not sure if this will be out-of-the-box, or require
+`user_datm_streams`.
+
+## Externals compatibility
+
+Negin wonders if we could track and error-check compatibility between
+cime and various component versions.
+
+Bill suggests: the bigger problem may be just checking for whether you
+forgot to run `checkout_externals`. Maybe it's worth trapping for that,
+by giving a warning or error if your externals are out-of-sync with the
+externals file.
 
 # March 18, 2019: CLM-CMT meeting
 
