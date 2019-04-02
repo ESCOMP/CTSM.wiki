@@ -1,3 +1,12 @@
+# April 4, 2019
+
+## Agenda
+
+- [ ] Bill: Questions on NLDAS datm forcing (from email)
+
+- [ ] Martyn: MizuRoute (Dave says he has some questions on
+  parallelization and coupling)
+
 # April 1, 2019: CLM-CMT meeting
 
 ## Agenda
