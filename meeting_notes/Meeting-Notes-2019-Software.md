@@ -7,6 +7,9 @@
 - [ ] Bill: Some notes on NLDAS grid
   - Blocky patterns, presumably from coarse-resolution raw data
   - Lakes are masked out
+  
+- [ ] Bill: Naming nldas grid (see
+  https://github.com/ESMCI/cime/pull/3063)
 
 - [ ] Bill: Questions on NLDAS datm forcing (from email)
   - [ ] Do we want to make these an out-of-the-box option?
