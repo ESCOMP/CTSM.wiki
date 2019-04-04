@@ -2,12 +2,18 @@
 
 ## Agenda
 
+- [ ] Bill: Some notes on NLDAS grid
+  - Blocky patterns, presumably from coarse-resolution raw data
+  - Lakes are masked out
+
 - [ ] Bill: Questions on NLDAS datm forcing (from email)
 
 - [ ] Bill: Do we need nlevgrnd >= nlevurb? If so, Mike, do you have
   suggestions for how to do this? Note that Keith says we'll soon have
   nlevurb = 10. Should we try to remove the limitation of nlevgrnd >=
   nlevurb if that limitation currently exists?
+  
+- [ ] Bill: NWP Compset names: long name and alias
 
 - [ ] Martyn: MizuRoute (Dave says he has some questions on
   parallelization and coupling)
