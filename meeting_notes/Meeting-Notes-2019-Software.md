@@ -2,11 +2,31 @@
 
 ## Agenda
 
+- [ ] Bill: my charging
+
 - [ ] Bill: Some notes on NLDAS grid
   - Blocky patterns, presumably from coarse-resolution raw data
   - Lakes are masked out
 
 - [ ] Bill: Questions on NLDAS datm forcing (from email)
+  - [ ] Do we want to make these an out-of-the-box option?
+  - [ ] Is this the correct location:
+    /glade/p/cesm/lmwg/atm_forcing.datm7.NLDAS.0.125d.c150217
+    - [ ] Do we want everything from there?
+  - [ ] Do we want this in the inputdata repo? (~ 400 GB)
+  - [ ] Do we want to use these forcing by default with the NWP compset?
+    - [ ] This will tie this compset to this grid (or some subset of
+      this grid). Is that acceptable? This would make me feel more of a
+      desire to put in place some error-checking.
+  - [ ] Thoughts on error-checking to ensure that you don't try to use these
+    forcing with a grid that extends beyond the forcing. How much time
+    should I spend on that, vs. leave it up to the user?
+    - [ ] One kludgey option would be to only allow these forcing with
+      the nldas grid. But that wouldn't allow for runs over single
+      points or sub-regions. So on the whole, would that be a plus or a
+      minus?
+  - [ ] Also: Do we want to use mapalgo=copy when running with the nldas
+    grid? (What does that accomplish?)
 
 - [ ] Bill: Do we need nlevgrnd >= nlevurb? If so, Mike, do you have
   suggestions for how to do this? Note that Keith says we'll soon have
