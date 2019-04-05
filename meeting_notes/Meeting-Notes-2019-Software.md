@@ -1,3 +1,9 @@
+# April 8th, 2019
+
+## Agenda
+
+- [ ] Erik: Talk about only having the reviewer mark a PR conversation as resolved. Authors should add a "Done", when they think they've completed it. We need to make Sam and others know about this convention as well.
+
 # April 4, 2019
 
 ## Agenda
