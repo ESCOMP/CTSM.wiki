@@ -4,48 +4,161 @@
 
 - [ ] Erik: Talk about only having the reviewer mark a PR conversation as resolved. Authors should add a "Done", when they think they've completed it. We need to make Sam and others know about this convention as well.
 
+# April 4, 2019 - CLM science meeting
+
+## Management of the namelist file
+
+There was some discussion in today's CLM science meeting about our
+management of the namelist file.
+
+People are happy with the idea of moving towards specifying all namelist
+options explicitly on the file (as opposed to having some things left
+off of the default `lnd_in` file, with values set by hard-coded
+defaults).
+
+Regarding our long-term plan of moving parameters to a netCDF file
+rather than a Fortran namelist file: People seemed to generally feel
+that real-valued parameters should go on the netCDF file, but strings,
+booleans, or integer-based options should stay on the text-formatted
+namelist file for ease of checking the options used in your case.
+
 # April 4, 2019
 
 ## Agenda
 
-- [ ] Bill: my charging
+- [x] Bill: my charging
 
-- [ ] Bill: Some notes on NLDAS grid
+- [x] Bill: Some notes on NLDAS grid
   - Blocky patterns, presumably from coarse-resolution raw data
   - Lakes are masked out
   
-- [ ] Bill: Naming nldas grid (see
+- [x] Bill: Naming nldas grid (see
   https://github.com/ESMCI/cime/pull/3063)
 
-- [ ] Bill: Questions on NLDAS datm forcing (from email)
-  - [ ] Do we want to make these an out-of-the-box option?
-  - [ ] Is this the correct location:
+- [x] Bill: Questions on NLDAS datm forcing (from email)
+  - [x] Do we want to make these an out-of-the-box option?
+  - [x] Is this the correct location:
     /glade/p/cesm/lmwg/atm_forcing.datm7.NLDAS.0.125d.c150217
-    - [ ] Do we want everything from there?
-  - [ ] Do we want this in the inputdata repo? (~ 400 GB)
-  - [ ] Do we want to use these forcing by default with the NWP compset?
-    - [ ] This will tie this compset to this grid (or some subset of
+    - [x] Do we want everything from there?
+  - [x] Do we want this in the inputdata repo? (~ 400 GB)
+  - [x] Do we want to use these forcing by default with the NWP compset?
+    - [x] This will tie this compset to this grid (or some subset of
       this grid). Is that acceptable? This would make me feel more of a
       desire to put in place some error-checking.
-  - [ ] Thoughts on error-checking to ensure that you don't try to use these
+  - [x] Thoughts on error-checking to ensure that you don't try to use these
     forcing with a grid that extends beyond the forcing. How much time
     should I spend on that, vs. leave it up to the user?
-    - [ ] One kludgey option would be to only allow these forcing with
+    - [x] One kludgey option would be to only allow these forcing with
       the nldas grid. But that wouldn't allow for runs over single
       points or sub-regions. So on the whole, would that be a plus or a
       minus?
-  - [ ] Also: Do we want to use mapalgo=copy when running with the nldas
-    grid? (What does that accomplish?)
+  - [x] Also: Do we want to use mapalgo=copy when running with the nldas
+    grid? (What does that accomplish?) [We didn't end up discussing this.]
 
-- [ ] Bill: Do we need nlevgrnd >= nlevurb? If so, Mike, do you have
+- [x] Bill: Do we need nlevgrnd >= nlevurb? If so, Mike, do you have
   suggestions for how to do this? Note that Keith says we'll soon have
   nlevurb = 10. Should we try to remove the limitation of nlevgrnd >=
   nlevurb if that limitation currently exists?
   
-- [ ] Bill: NWP Compset names: long name and alias
+- [x] Bill: NWP Compset names: long name and alias
 
-- [ ] Martyn: MizuRoute (Dave says he has some questions on
+- [x] Martyn: MizuRoute (Dave says he has some questions on
   parallelization and coupling)
+  
+## Notes on running with NLDAS grid
+
+Feeling is that we should use a mask that *does* include lakes. We can
+use the mask from the atmosphere forcing data.
+
+We'll still use "nldas" as the name of the mask (then use
+`nldas_nolakes` if we want a mask without lakes).
+
+Grid alias: `nldas2_mnldas2` (later we could also have
+`nldas2_mnldas2Nolake`)
+
+Grid long name: `0.125nldas2` (get rid of `224x464`).
+
+We actually want to turn on the runoff model, with mapping files. Sean
+will create a regional 1/8 deg runoff grid and the mapping files between
+them.
+
+## NLDAS atmosphere forcing
+
+Sean: We DO want to be able to do regional runs that are a subset of the
+NLDAS domain.
+
+Dave is okay with NOT doing error-checking for now to ensure that the
+land domain is a subset of the datm forcing.
+
+Sean will probably update the datm forcing dataset.
+
+Dave is initially inclined to provide the entire dataset via inputdata.
+
+## NWP compset
+
+Default forcing: NLDAS
+
+We want two separate compsets: one with runoff on and one with runoff
+off.
+
+For now, we'll live with having CLM in the compset long name. We'll
+iterate on an alias. (Eventually want to change this to CTSM, but that
+might be a lot of work.)
+
+## More thoughts on NWP options
+
+Separate two axes: structure vs. physics (in addition to our current
+separation of bgc, crop, etc.)
+
+Structure would be dominant landunit / pft / soil layers
+- We could call this "fast01" and "standard01", for example (for
+  numbering, we'll just incrementally count up).
+
+Physics would be physics options like PHS.
+
+A compset would define the physics and structure. Our current compsets
+would use the default "standard" structure.
+
+So we'd change I2000Clm50Sp to I2000Clm50S01Sp
+
+And the new compsets would be I2000Nwp10F01SpNldasGs /
+I2000Nwp10F01SpNldasRsGs [stub rof] / I2000Nwp10F01SpGswpGs
+
+Update: Let's keep the structure out of the compset name, and instead
+have an xml variable.
+
+So the old compsets will stay as is, and the xml variable default will
+be "standard01". The new compsets will be I2000Nwp10SpNldasGs /
+I2000Nwp10SpNldasRsGs [stub rof] / I2000Nwp10SpGswpGs
+
+These will set the physics option and the structure option (the latter
+will be "fast01").
+
+Turn off PHS by default.
+
+And we'll probably eventually have a Hyd physics suite as well.
+
+We went back and forth in this discussion on whether we want a scheme
+that lends itself more easily to keeping the NWP vs. CLM/climate
+configurations in sync, or a scheme that lends itself more easily to
+letting them evolve independently.
+- The latter (letting them evolve independently) could be done by having
+  separate versioning for clm vs. nwp physics versions. The major
+  downside of this is that it would be hard to maintain this long-term
+  in situations where we do want them to evolve together: if you change
+  the default for something for new clm versions, you need to remember
+  to change the default for new nwp versions, too, and vice versa; it
+  would be very easy for the two to accidentally get out of sync.
+- The former (keeping them more in sync) could be done by having a
+  single ctsm physics version number, then having a "configuration"
+  attribute that provides for differences in the (hopefully uncommon)
+  cases where clm and nwp configurations are meant to differ.
+- Which of these makes the most sense depends largely on whether we
+  expect the two to stay more in sync or diverge. Dave argued that part
+  of the purpose of having this single, unified modeling system was to
+  allow each configuration to take advantage of advances in the other,
+  which argues for the system that makes it easier to keep the two in
+  sync. We'll plan to go with that for now.
 
 # April 1, 2019: CLM-CMT meeting
 
