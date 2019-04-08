@@ -8,6 +8,7 @@
   convention as well.
 - [ ] Bill: Supporting NWP compset modifier: combinatoric explosion
   vs. less error checking at create_newcase time
+- [ ] Bill: General feedback on addition of NWP option
 
 # April 4, 2019 - CLM science meeting
 
