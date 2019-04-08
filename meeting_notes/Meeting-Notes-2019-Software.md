@@ -2,7 +2,12 @@
 
 ## Agenda
 
-- [ ] Erik: Talk about only having the reviewer mark a PR conversation as resolved. Authors should add a "Done", when they think they've completed it. We need to make Sam and others know about this convention as well.
+- [ ] Erik: Talk about only having the reviewer mark a PR conversation
+  as resolved. Authors should add a "Done", when they think they've
+  completed it. We need to make Sam and others know about this
+  convention as well.
+- [ ] Bill: Supporting NWP compset modifier: combinatoric explosion
+  vs. less error checking at create_newcase time
 
 # April 4, 2019 - CLM science meeting
 
