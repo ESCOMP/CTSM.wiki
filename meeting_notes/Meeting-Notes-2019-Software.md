@@ -1,4 +1,20 @@
-# April 8th, 2019
+# April 18, 2019
+
+## Agenda
+
+- [ ] Bill S: Should we change our CTSM dev tag version numbering to
+  start at 5? This would align the CTSM dev tags with our
+  physics/configuration version numbers. Originally we thought we'd have
+  separate numbering for CLM vs. NWP, but if we're planning to have the
+  same numbering for both, then it seems to make sense to align our tag
+  numbers with these version numbers.
+  - On the one hand, I'd like to make this change sooner rather than
+    later, to avoid too much confusion.
+  - On the other hand, once we make this change, I don't think we should
+    change back to 1 again, so we should be pretty sure we want to make
+    this change before making it.
+
+# April 15, 2019 - CLM-CMT
 
 ## Agenda
 
@@ -6,9 +22,6 @@
   as resolved. Authors should add a "Done", when they think they've
   completed it. We need to make Sam and others know about this
   convention as well.
-- [ ] Bill: Supporting NWP compset modifier: combinatoric explosion
-  vs. less error checking at create_newcase time
-- [ ] Bill: General feedback on addition of NWP option
 
 # April 4, 2019 - CLM science meeting
 
