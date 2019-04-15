@@ -22,6 +22,9 @@
   as resolved. Authors should add a "Done", when they think they've
   completed it. We need to make Sam and others know about this
   convention as well.
+- [ ] Erik: Working with ISG to get the auto-emailing happening again for tags. This seems to be a system issue. It looks like disks aren't mounted, and one machine is down that might explain the problem.
+- [ ] Sam: Talk about tools project.
+- [ ] Erik/Negin: Containers and machine learning in Python were big topics at the SEA conference.
 
 # April 4, 2019 - CLM science meeting
 
