@@ -1,3 +1,11 @@
+# April 21, 2019 - CLM-CMT
+
+## Agenda
+
+- [ ] Erik/Negin: Containers and machine learning in Python were big
+  topics at the SEA conference.
+- [ ] Erik: Issue with Carbon isotopes changing answers for some cases.
+
 # April 18, 2019
 
 ## Agenda
@@ -18,16 +26,34 @@
 
 ## Agenda
 
-- [ ] Erik: Talk about only having the reviewer mark a PR conversation
+- [x] Erik: Talk about only having the reviewer mark a PR conversation
   as resolved. Authors should add a "Done", when they think they've
   completed it. We need to make Sam and others know about this
   convention as well.
-- [ ] Erik: Working with ISG to get the auto-emailing happening again for tags. This seems to be a system issue. It looks like disks aren't mounted, and one machine is down that might explain the problem.
-- [ ] Erik/Bill/Sam: Talk about tools project.
-- [ ] Erik/Sam: moving parameters project to NetCDF files
-- [ ] Erik/Negin: Containers and machine learning in Python were big topics at the SEA conference.
-- [ ] Erik: Issue with Carbon isotopes changing answers for some cases.
-- [ ] Erik: General query: Are there some things we can think about to speed up our work? Are we getting stuck on certain things? Is there anything we are doing that takes time that we don't need to do? I do feel like I spend a lot of time communicating with people (email and in person), that part can take a big part of the day. This is something I'm personally frustrated with, would like to hear from others.
+- [x] Erik: Working with ISG to get the auto-emailing happening again
+  for tags. This seems to be a system issue. It looks like disks aren't
+  mounted, and one machine is down that might explain the problem.
+- [x] Erik/Bill/Sam: Talk about tools project.
+- [x] Erik/Sam: moving parameters project to NetCDF files
+- [x] Erik: General query: Are there some things we can think about to
+  speed up our work? Are we getting stuck on certain things? Is there
+  anything we are doing that takes time that we don't need to do? I do
+  feel like I spend a lot of time communicating with people (email and
+  in person), that part can take a big part of the day. This is
+  something I'm personally frustrated with, would like to hear from
+  others.
+  
+## Marking PR comments as resolved
+
+We'll leave it to the person open a comment thread (typically reviewer)
+to hit the "resolved" button (as opposed to having the author hit
+"resolved").
+
+## Productivity / email distractions
+
+We generally agree that emails should have a response timeframe of about
+a day: we won't expect sooner replies than that. If you need more
+immediate assistance, come in person or call.
 
 # April 4, 2019 - CLM science meeting
 
