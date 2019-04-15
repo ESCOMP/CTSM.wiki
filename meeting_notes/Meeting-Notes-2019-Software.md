@@ -23,8 +23,11 @@
   completed it. We need to make Sam and others know about this
   convention as well.
 - [ ] Erik: Working with ISG to get the auto-emailing happening again for tags. This seems to be a system issue. It looks like disks aren't mounted, and one machine is down that might explain the problem.
-- [ ] Sam: Talk about tools project.
+- [ ] Erik/Bill/Sam: Talk about tools project.
+- [ ] Erik/Sam: moving parameters project to NetCDF files
 - [ ] Erik/Negin: Containers and machine learning in Python were big topics at the SEA conference.
+- [ ] Erik: Issue with Carbon isotopes changing answers for some cases.
+- [ ] Erik: General query: Are there some things we can think about to speed up our work? Are we getting stuck on certain things? Is there anything we are doing that takes time that we don't need to do? I do feel like I spend a lot of time communicating with people (email and in person), that part can take a big part of the day. This is something I'm personally frustrated with, would like to hear from others.
 
 # April 4, 2019 - CLM science meeting
 
