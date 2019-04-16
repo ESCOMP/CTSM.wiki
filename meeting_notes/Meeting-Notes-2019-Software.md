@@ -5,6 +5,11 @@
 - [ ] Erik/Negin: Containers and machine learning in Python were big
   topics at the SEA conference.
 - [ ] Erik: Issue with Carbon isotopes changing answers for some cases.
+- [ ] Bill S: Branch tag naming convention: I'm starting to feel like we
+  should use a prefix of 'branch_tags/', so that you can `grep -v
+  branch_tags` to see just tags of master and release branches (and a
+  handful of tags that were made before adopting this convention... but
+  better late than never?).
 
 # April 18, 2019
 
@@ -21,7 +26,10 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
-- [ ] Erik/Naoki: Recommending that mizuRoute give bit-for-bit identical results with different MPI task and Open-MP thread counts. Doing this helps you to feel confident that the code is working correctly. There are legit bugs when this doesn't happen.
+- [ ] Erik/Naoki: Recommending that mizuRoute give bit-for-bit identical
+  results with different MPI task and Open-MP thread counts. Doing this
+  helps you to feel confident that the code is working correctly. There
+  are legit bugs when this doesn't happen.
 
 # April 15, 2019 - CLM-CMT
 
