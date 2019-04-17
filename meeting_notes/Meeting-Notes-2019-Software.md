@@ -15,6 +15,12 @@
 
 ## Agenda
 
+- [ ] Erik/Naoki: Recommending that mizuRoute give bit-for-bit identical
+  results with different MPI task and Open-MP thread counts. Doing this
+  helps you to feel confident that the code is working correctly. There
+  are legit bugs when this doesn't happen.
+- [ ] Bill S: Resolving outstanding NWP questions:
+  https://github.com/ESCOMP/ctsm/pull/685#issuecomment-483863100
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
   start at 5? This would align the CTSM dev tags with our
   physics/configuration version numbers. Originally we thought we'd have
@@ -26,12 +32,6 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
-- [ ] Erik/Naoki: Recommending that mizuRoute give bit-for-bit identical
-  results with different MPI task and Open-MP thread counts. Doing this
-  helps you to feel confident that the code is working correctly. There
-  are legit bugs when this doesn't happen.
-- [ ] Bill S: Resolving outstanding NWP questions:
-  https://github.com/ESCOMP/ctsm/pull/685#issuecomment-483863100
 
 # April 15, 2019 - CLM-CMT
 
