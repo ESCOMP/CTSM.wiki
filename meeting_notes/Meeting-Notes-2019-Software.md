@@ -30,6 +30,8 @@
   results with different MPI task and Open-MP thread counts. Doing this
   helps you to feel confident that the code is working correctly. There
   are legit bugs when this doesn't happen.
+- [ ] Bill S: Resolving outstanding NWP questions:
+  https://github.com/ESCOMP/ctsm/pull/685#issuecomment-483863100
 
 # April 15, 2019 - CLM-CMT
 
