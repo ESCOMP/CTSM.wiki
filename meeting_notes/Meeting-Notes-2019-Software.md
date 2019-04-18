@@ -1,3 +1,18 @@
+# April 25, 2019
+
+## Agenda
+- [ ] Bill S: Should we change our CTSM dev tag version numbering to
+  start at 5? This would align the CTSM dev tags with our
+  physics/configuration version numbers. Originally we thought we'd have
+  separate numbering for CLM vs. NWP, but if we're planning to have the
+  same numbering for both, then it seems to make sense to align our tag
+  numbers with these version numbers.
+  - On the one hand, I'd like to make this change sooner rather than
+    later, to avoid too much confusion.
+  - On the other hand, once we make this change, I don't think we should
+    change back to 1 again, so we should be pretty sure we want to make
+    this change before making it.
+
 # April 21, 2019 - CLM-CMT
 
 ## Agenda
@@ -15,24 +30,47 @@
 
 ## Agenda
 
-- [ ] Erik/Naoki: Recommending that mizuRoute give bit-for-bit identical
+- [x] Erik/Naoki: Recommending that mizuRoute give bit-for-bit identical
   results with different MPI task and Open-MP thread counts. Doing this
   helps you to feel confident that the code is working correctly. There
   are legit bugs when this doesn't happen.
-- [ ] Bill S: Resolving outstanding NWP questions:
+- [x] Bill S: Resolving outstanding NWP questions:
   - https://github.com/ESCOMP/ctsm/pull/685#issuecomment-483863100
   - nlevsno: 5?
-- [ ] Bill S: Should we change our CTSM dev tag version numbering to
-  start at 5? This would align the CTSM dev tags with our
-  physics/configuration version numbers. Originally we thought we'd have
-  separate numbering for CLM vs. NWP, but if we're planning to have the
-  same numbering for both, then it seems to make sense to align our tag
-  numbers with these version numbers.
-  - On the one hand, I'd like to make this change sooner rather than
-    later, to avoid too much confusion.
-  - On the other hand, once we make this change, I don't think we should
-    change back to 1 again, so we should be pretty sure we want to make
-    this change before making it.
+    
+## NWP configuration
+
+Use 3 snow layers. Look at reasonable h2osnomax.
+
+Human stress indices: look at whether it has significant cost. It would
+be 'configuration'.
+
+BVOCs off. Can look at what's done for FATES. But maybe do this via
+configuration. Look at namelist defaults for megan: can add another
+attribute to that one namelist flag.
+
+## mizuRoute: different answers for mpi task counts
+
+Erik: Recommending that mizuRoute give bit-for-bit identical results
+with different MPI task and Open-MP thread counts. Doing this helps you
+to feel confident that the code is working correctly. There are legit
+bugs when this doesn't happen.
+
+Erik thinks there is a legitimate problem currently, causing
+roundoff-level differences based on task count. Differences are expected
+due to mpi reduce calls. There are no reduce calls here, but maybe there
+are sums done in a different order depending on task count?
+
+## NLDAS datm forcing
+
+We DO want to make these data available via our inputdata servers.
+
+We'd ideally like to keep these updated.
+
+Eventually we probably want to add the capability for datm to have just
+a subset of months for a particular year. (Right now, Erik and Bill
+think that datm can only handle full years, out of the box, though you
+can hack it otherwise.)
 
 # April 15, 2019 - CLM-CMT
 
