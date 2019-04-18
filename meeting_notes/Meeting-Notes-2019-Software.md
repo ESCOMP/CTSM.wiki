@@ -20,7 +20,8 @@
   helps you to feel confident that the code is working correctly. There
   are legit bugs when this doesn't happen.
 - [ ] Bill S: Resolving outstanding NWP questions:
-  https://github.com/ESCOMP/ctsm/pull/685#issuecomment-483863100
+  - https://github.com/ESCOMP/ctsm/pull/685#issuecomment-483863100
+  - nlevsno: 5?
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
   start at 5? This would align the CTSM dev tags with our
   physics/configuration version numbers. Originally we thought we'd have
