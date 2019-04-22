@@ -25,7 +25,7 @@
   branch_tags` to see just tags of master and release branches (and a
   handful of tags that were made before adopting this convention... but
   better late than never?).
-- [ ] Bill S: Priority of gridcell-level balance checks?
+- [ ] Bill S: Priority of gridcell-level balance checks? Also #231?
 - [ ] Dave L: Archiving information from ELM group on numerical
   stability
 - [ ] Bill S: Confirming okay with h2ocan change
