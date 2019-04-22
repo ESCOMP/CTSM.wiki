@@ -37,6 +37,7 @@
 - [] Negin: ocgis mpt related issue on casper and cheyenne is resolved now.
 - [ ] Erik: We need to get back to CN Matrix people. Negin did you want to join in on that?
 - [ ] Erik: Future scenarios we have ndep for: SSP5-85, SSP1-2.6, SSP2-4.5, SSP3-7.0, aerosols for: SSP5-8.5, SSP2-4.5, SSP3-7.0. What do we need for the CESM2.1.1 release? There are 8 total. For CO2 do we use global and latitude band versions?
+- [ ] Erik: By the way, there are two more REFCASES I'm setting up for B compsets. I setup them for BHIST number 010, they also need 004, and 011.
 
 # April 18, 2019
 
