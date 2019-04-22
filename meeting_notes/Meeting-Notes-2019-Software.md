@@ -26,6 +26,7 @@
   handful of tags that were made before adopting this convention... but
   better late than never?).
 - [ ] Bill S: Priority of gridcell-level balance checks?
+- [ ] Dave L: Archiving information from ELM group on numerical stability
 
 # April 18, 2019
 
