@@ -49,7 +49,7 @@ Branch tags can be pushed to the ESCOMP/ctsm repo in limited
 circumstances - e.g., when a given code version is needed for a major
 set of production runs.
 
-Branch tags will be named like `NAME.nXX_BASELINETAG`
+Branch tags will be named like `branch_tags/NAME.nXX_BASELINETAG`
 
 where:
 - `NAME` is the name of the branch, or some designator of the purpose of
@@ -68,4 +68,4 @@ where:
   this tag is up-to-date with. For example, this could be
   `release-clm5.0.15` or `ctsm1.0.dev020`.
 
-Example: `ismip6.n01_release-clm5.0.15`
+Example: `branch_tags/ismip6.n02_release-clm5.0.15`
