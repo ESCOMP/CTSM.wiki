@@ -27,19 +27,30 @@
 - [ ] Bill S: How can I help with the ciso bug fallout?
 - [ ] Bill S: Priority of gridcell-level balance checks (#314, #315,
   #201)? Also #231?
-- [ ] Erik: hirespft issue, LANDMASK different than before, but also we probably need to use the LANDMASK that has Caspian Sea as LAND.
-- [ ] Erik: mizuRoute probably should add manage_externals to it, and bring in externals (needs PIO).
+- [ ] Erik: hirespft issue, LANDMASK different than before, but also we
+  probably need to use the LANDMASK that has Caspian Sea as LAND.
+- [ ] Erik: mizuRoute probably should add manage_externals to it, and
+  bring in externals (needs PIO).
 - [ ] Bill S: Branch tag naming convention: I'm starting to feel like we
   should use a prefix of 'branch_tags/', so that you can `grep -v
   branch_tags` to see just tags of master and release branches (and a
   handful of tags that were made before adopting this convention... but
   better late than never?).
 - [] Negin: ocgis mpt related issue on casper and cheyenne is resolved now.
-- [ ] Erik: We need to get back to CN Matrix people. Negin did you want to join in on that?
-- [ ] Erik: Future scenarios we have ndep for: SSP5-85, SSP1-2.6, SSP2-4.5, SSP3-7.0, aerosols for: SSP5-8.5, SSP2-4.5, SSP3-7.0. What do we need for the CESM2.1.1 release? There are 8 total. For CO2 do we use global and latitude band versions?
-- [ ] Erik: By the way, there are two more REFCASES I'm setting up for B compsets. I setup them for BHIST number 010, they also need 004, and 011.
-- [ ] Erik: nlevgrnd>nlevurb issue (#674) and the conus mksurfdata issue (#673).
-- [ ] Erik: download of CLM datm forcing data doesn't work out of the box when DIN_LOC_ROOT != DIN_LOC_ROOT_CLMFORC (see https://bb.cgd.ucar.edu/clm5-atmospheric-forcings-data)
+- [ ] Erik: We need to get back to CN Matrix people. Negin did you want
+  to join in on that?
+- [ ] Erik: Future scenarios we have ndep for: SSP5-85, SSP1-2.6,
+  SSP2-4.5, SSP3-7.0, aerosols for: SSP5-8.5, SSP2-4.5, SSP3-7.0. What
+  do we need for the CESM2.1.1 release? There are 8 total. For CO2 do we
+  use global and latitude band versions?
+- [ ] Erik: By the way, there are two more REFCASES I'm setting up for B
+  compsets. I setup them for BHIST number 010, they also need 004, and
+  011.
+- [ ] Erik: nlevgrnd>nlevurb issue (#674) and the conus mksurfdata issue
+  (#673).
+- [ ] Erik: download of CLM datm forcing data doesn't work out of the
+  box when `DIN_LOC_ROOT` != `DIN_LOC_ROOT_CLMFORC` (see
+  https://bb.cgd.ucar.edu/clm5-atmospheric-forcings-data)
 
 # April 18, 2019
 
