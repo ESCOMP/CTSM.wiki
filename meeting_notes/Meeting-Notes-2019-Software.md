@@ -21,18 +21,19 @@
 - [ ] Erik/Negin: Containers and machine learning in Python were big
   topics at the SEA conference.
 - [ ] Erik: Issue with Carbon isotopes changing answers for some cases.
+- [ ] Dave L: Archiving information from ELM group on numerical
+  stability
+- [ ] Bill S: Confirming okay with h2ocan change
+- [ ] Bill S: How can I help with the ciso bug fallout?
+- [ ] Bill S: Priority of gridcell-level balance checks (#314, #315,
+  #201)? Also #231?
+- [ ] Erik: hirespft issue, LANDMASK different than before, but also we probably need to use the LANDMASK that has Caspian Sea as LAND.
+- [ ] Erik: mizuRoute probably should add manage_externals to it, and bring in externals (needs PIO).
 - [ ] Bill S: Branch tag naming convention: I'm starting to feel like we
   should use a prefix of 'branch_tags/', so that you can `grep -v
   branch_tags` to see just tags of master and release branches (and a
   handful of tags that were made before adopting this convention... but
   better late than never?).
-- [ ] Bill S: Priority of gridcell-level balance checks? Also #231?
-- [ ] Dave L: Archiving information from ELM group on numerical
-  stability
-- [ ] Bill S: Confirming okay with h2ocan change
-- [ ] Bill S: How can I help with the ciso bug fallout?
-- [ ] Erik: hirespft issue, LANDMASK different than before, but also we probably need to use the LANDMASK that has Caspian Sea as LAND.
-- [ ] Erik: mizuRoute probably should add manage_externals to it, and bring in externals (needs PIO).
 
 # April 18, 2019
 
