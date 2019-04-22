@@ -26,7 +26,10 @@
   handful of tags that were made before adopting this convention... but
   better late than never?).
 - [ ] Bill S: Priority of gridcell-level balance checks?
-- [ ] Dave L: Archiving information from ELM group on numerical stability
+- [ ] Dave L: Archiving information from ELM group on numerical
+  stability
+- [ ] Bill S: Confirming okay with h2ocan change
+- [ ] Bill S: How can I help with the ciso bug fallout?
 
 # April 18, 2019
 
