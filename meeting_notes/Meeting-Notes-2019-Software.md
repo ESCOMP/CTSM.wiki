@@ -25,6 +25,7 @@
   branch_tags` to see just tags of master and release branches (and a
   handful of tags that were made before adopting this convention... but
   better late than never?).
+- [ ] Bill S: Priority of gridcell-level balance checks?
 
 # April 18, 2019
 
