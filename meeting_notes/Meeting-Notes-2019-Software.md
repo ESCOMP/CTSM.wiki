@@ -14,6 +14,10 @@
     this change before making it.
 - [ ] Erik/Naoki -- mizuRoute needs PIO, how should we handle that?
 
+- [ ] Erik: mizuRoute probably should add manage_externals to it, and bring in externals (needs PIO).
+- [ ] Erik: We need to get back to CN Matrix people. Negin did you want to join in on that?
+- [ ] Erik: Future scenarios we have ndep for: SSP5-85, SSP1-2.6, SSP2-4.5, SSP3-7.0, aerosols for: SSP5-8.5, SSP2-4.5, SSP3-7.0. What do we need for the CESM2.1.1 release? There are 8 total.
+
 # April 21, 2019 - CLM-CMT
 
 ## Agenda
