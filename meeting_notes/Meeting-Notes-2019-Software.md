@@ -12,6 +12,7 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
+- [ ] Erik/Naoki -- mizuRoute needs PIO, how should we handle that?
 
 # April 21, 2019 - CLM-CMT
 
@@ -30,6 +31,8 @@
   stability
 - [ ] Bill S: Confirming okay with h2ocan change
 - [ ] Bill S: How can I help with the ciso bug fallout?
+- [ ] Erik: hirespft issue, LANDMASK different than before, but also we probably need to use the LANDMASK that has Caspian Sea as LAND.
+- [ ] Erik: mizuRoute probably should add manage_externals to it, and bring in externals (needs PIO).
 
 # April 18, 2019
 
