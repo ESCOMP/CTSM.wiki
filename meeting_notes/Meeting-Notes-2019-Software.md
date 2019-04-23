@@ -18,39 +18,76 @@
 
 ## Agenda
 
-- [ ] Erik/Negin: Containers and machine learning in Python were big
+- [x] Erik/Negin: Containers and machine learning in Python were big
   topics at the SEA conference.
-- [ ] Erik: Issue with Carbon isotopes changing answers for some cases.
-- [ ] Dave L: Archiving information from ELM group on numerical
+- [x] Erik: Issue with Carbon isotopes changing answers for some cases.
+- [x] Dave L: Archiving information from ELM group on numerical
   stability
-- [ ] Bill S: Confirming okay with h2ocan change
-- [ ] Bill S: How can I help with the ciso bug fallout?
-- [ ] Bill S: Priority of gridcell-level balance checks (#314, #315,
-  #201)? Also #231?
-- [ ] Erik: hirespft issue, LANDMASK different than before, but also we
+- [x] Bill S: Confirming okay with h2ocan change
+- [x] Bill S: How can I help with the ciso bug fallout?
+- [x] Bill S: Priority of gridcell-level balance checks (#314, #315,
+  #201)? Also #231? How much of this should I do (vs. others)?
+- [x] Erik: hirespft issue, LANDMASK different than before, but also we
   probably need to use the LANDMASK that has Caspian Sea as LAND.
-- [ ] Erik: mizuRoute probably should add manage_externals to it, and
+- [x] Erik: mizuRoute probably should add manage_externals to it, and
   bring in externals (needs PIO).
-- [ ] Bill S: Branch tag naming convention: I'm starting to feel like we
+- [x] Bill S: Branch tag naming convention: I'm starting to feel like we
   should use a prefix of 'branch_tags/', so that you can `grep -v
   branch_tags` to see just tags of master and release branches (and a
   handful of tags that were made before adopting this convention... but
   better late than never?).
-- [] Negin: ocgis mpt related issue on casper and cheyenne is resolved now.
-- [ ] Erik: We need to get back to CN Matrix people. Negin did you want
+- [x] Negin: ocgis mpt related issue on casper and cheyenne is resolved now.
+- [x] Erik: We need to get back to CN Matrix people. Negin did you want
   to join in on that?
-- [ ] Erik: Future scenarios we have ndep for: SSP5-85, SSP1-2.6,
+- [x] Erik: Future scenarios we have ndep for: SSP5-85, SSP1-2.6,
   SSP2-4.5, SSP3-7.0, aerosols for: SSP5-8.5, SSP2-4.5, SSP3-7.0. What
   do we need for the CESM2.1.1 release? There are 8 total. For CO2 do we
   use global and latitude band versions?
-- [ ] Erik: By the way, there are two more REFCASES I'm setting up for B
+- [x] Erik: By the way, there are two more REFCASES I'm setting up for B
   compsets. I setup them for BHIST number 010, they also need 004, and
   011.
-- [ ] Erik: nlevgrnd>nlevurb issue (#674) and the conus mksurfdata issue
+- [x] Erik: nlevgrnd>nlevurb issue (#674) and the conus mksurfdata issue
   (#673).
-- [ ] Erik: download of CLM datm forcing data doesn't work out of the
+- [x] Erik: download of CLM datm forcing data doesn't work out of the
   box when `DIN_LOC_ROOT` != `DIN_LOC_ROOT_CLMFORC` (see
   https://bb.cgd.ucar.edu/clm5-atmospheric-forcings-data)
+  
+## ocgis
+
+There is a problem with mpt. For now can use mvapich. Negin will give
+instructions to Sam.
+
+## Archiving information on numerical stability
+
+Maybe try doc directory. (File format not important - can use rst, md,
+txt, etc.)
+
+## h2ocan change
+
+We'll run a simulation with diagnostics at some point to confirm that
+this, together with other upcoming changes, are not climate
+changing. (No need to do a separate simulation for just this change.)
+Bill will work with Keith to periodically run checks on batches of
+changes to ensure they aren't climate changing.
+
+## Priority of gridcell-level balance checks
+
+Dave feels water isotopes are a higher priority for now, though adding
+these checks remains fairly high priority. We could give this to Sam
+if/when he has time.
+
+## hirespft issue
+
+Bill doesn't think the pft landmask needs to include the Caspian Sea.
+
+## Branch tag naming convention
+
+People are fine with the idea of prefixing branch tags with 'branch_tags/'
+
+## CONUS mksurfdata issue (#673)
+
+We won't treat this as high priority (since the code does seem to catch
+the problem) unless someone else runs into this.
 
 # April 18, 2019
 
