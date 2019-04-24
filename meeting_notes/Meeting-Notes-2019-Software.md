@@ -13,7 +13,10 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 - [ ] Erik/Naoki -- mizuRoute needs PIO, how should we handle that?
+- [ ] Bill S (mainly for Mike): number of snow layers and h2osno_max
 - [ ] Bill S: Where should we store the 1 TB of NLDAS atm forcing data?
+- [ ] Bill S (mainly for Erik, I guess): use mapalgo=copy when running
+  nldas forcing with nldas grid?
 
 # April 21, 2019 - CLM-CMT
 
