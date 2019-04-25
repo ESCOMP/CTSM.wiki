@@ -1,4 +1,4 @@
-# April 25, 2019
+# May 2, 2019
 
 ## Agenda
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
@@ -12,11 +12,72 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
-- [ ] Erik/Naoki -- mizuRoute needs PIO, how should we handle that?
-- [ ] Bill S (mainly for Mike): number of snow layers and h2osno_max
-- [ ] Bill S: Where should we store the 1 TB of NLDAS atm forcing data?
-- [ ] Bill S (mainly for Erik, I guess): use mapalgo=copy when running
+
+# April 25, 2019
+
+## Agenda
+- [x] Erik/Naoki -- mizuRoute needs PIO, how should we handle that?
+- [x] Bill S (mainly for Mike): number of snow layers and h2osno_max
+- [x] Bill S: Where should we store the 1 TB of NLDAS atm forcing data?
+- [x] Bill S: With nldas datm: Years to use for `yr_start`, `yr_end`,
+  `yr_align`?
+- [x] Bill S (mainly for Erik, I guess): use mapalgo=copy when running
   nldas forcing with nldas grid?
+- [x] Bill S: Okay with my plan for the first part of CanopyHydrology?
+
+## mizuRoute and PIO
+
+Erik is bringing manage_externals into mizuRoute, in order to pull in
+pio (and might as well bring in cime).
+
+## h2osno_max
+
+Noah-MP uses 3 layers, but thicker top two layers.
+
+Mike points out that memory may be as much or more of a consideration
+than performance.
+
+Dave suggests: If there isn't much performance hit of using 5 layers, go
+with that for consistency. Otherwise, we can add flexibility of defining
+the layer structure.
+
+Another thing to consider longer-term is whether we use snicar: Noah-MP
+doesn't. This probably has a bigger impact on the science.
+
+So for short-term, I'll use 5 layers and h2osnomax = 5 m.
+
+## Where to put nldas forcing data
+
+Dave is fine with putting this in the lmwg space on glade for now. Mike
+is also fine with this.
+
+But longer-term we may want to discuss some coordinated space on glade.
+
+## coszen interpolation
+
+Are there any problems with using coszen interpolation?
+
+## nldas yr start, end, align
+
+First off: Run start date should be year 2000. And let's just change all
+of our year-2000 compsets to that.
+
+Let's have the datm start year be 1980, and end year 2018. datm year
+align will be 1980.
+
+And let's change all of our datm forcings to have year align = year
+start for year-2000.
+
+2003 and 2010? Follow what's done for gswp.
+
+## mapalgo = copy when using nldas grid
+
+Erik: yes, do this in order to bypass interpolation.
+
+## CanopyHydrology rework
+
+Sean prefers not having so many small subroutines. Bill will talk more
+with Sean about different design possibilities (also invite Mike).
 
 # April 21, 2019 - CLM-CMT
 
