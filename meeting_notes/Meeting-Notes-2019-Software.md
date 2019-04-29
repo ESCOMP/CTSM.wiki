@@ -15,27 +15,39 @@
 
 # April 29, 2019
 
-# Agenda
+## Agenda
 
-- [ ] Erik: Change our testing to izumi?
-- [ ] Erik: We do need to get the buildlib changes to master. Although I
+- [x] Erik: Change our testing to izumi?
+- [x] Erik: We do need to get the buildlib changes to master. Although I
   wonder if this can be after the cesm2.1.1 work? This is only needed
   for CESM2.2...
-- [ ] Erik: FYI. Phase out of DIN_LOC_ROOT_CLMFORC for use of soft-links
-  on cheyenne.
-- [ ] Erik: Tacking on historical data in front of SSP datasets. We've
+- [x] Erik: FYI. Phase out of `DIN_LOC_ROOT_CLMFORC` for use of
+  soft-links on cheyenne.
+- [x] Erik: Tacking on historical data in front of SSP datasets. We've
   done this in the past and for many of the SSP datasets. Should we
   continue to do that?  One reason is to easily use SSP data for
-  hisorical periods including periods we don't currently have new
+  historical periods including periods we don't currently have new
   updated historical data for.
-- [ ] Erik: FYI. I'm going to plan on updating the masks/mapping files
+- [x] Erik: FYI. I'm going to plan on updating the masks/mapping files
   for the new hirespft data. Will probably happen over a few release
   tags (See #697)
-- [ ] Erik: Issue #700, do I make these changes? Also note that making
+- [x] Erik: Issue #700, do I make these changes? Also note that making
   ndep extend means that there will be no seasonal variability after you
   get beyond the end of the dataset (held constant at value of last
   month). 
-- [ ] Bill: Moving baselines; to where?
+- [x] Bill: Moving baselines; to where?
+
+## Tacking on historical data in front of SSP datasets
+
+Dave is fine with sticking with doing this. The main use case is when
+you're running out to 2018: this is fairly common.
+
+## ndep
+
+Now that we have monthly, the idea of extending the data past the end of
+the specified period doesn't make sense. So we should change the streams
+settings so that it aborts the run if you try to run past the end of the
+dataset.
 
 # April 25, 2019
 
