@@ -13,6 +13,12 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 
+# April 29, 2019
+
+# Agenda
+
+- [ ] Erik: Change our testing to izumi?
+
 # April 25, 2019
 
 ## Agenda
