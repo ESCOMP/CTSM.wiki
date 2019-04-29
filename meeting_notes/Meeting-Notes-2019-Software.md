@@ -22,6 +22,7 @@
 - [ ] Erik: FYI. Phase out of DIN_LOC_ROOT_CLMFORC for use of soft-links on cheyenne.
 - [ ] Erik: Tacking on historical data in front of SSP datasets. We've done this in the past and for many of the SSP datasets. Should we continue to do that?  One reason is to easily use SSP data for hisorical periods including periods we don't currently have new updated historical data for.
 - [ ] Erik: FYI. I'm going to plan on updating the masks/mapping files for the new hirespft data. Will probably happen over a few release tags (See #697)
+- [ ] Erik: Issue #700, do I make these changes? Also note that making ndep extend means that there will be no seasonal variability after you get beyond the end of the dataset (held constant at value of last month). 
 
 # April 25, 2019
 
