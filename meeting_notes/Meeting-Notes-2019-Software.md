@@ -18,6 +18,8 @@
 # Agenda
 
 - [ ] Erik: Change our testing to izumi?
+- [ ] Erik: We do need to get the buildlib changes to master. Although I wonder if this can be after the cesm2.1.1 work?
+- [ ] Erik: FYI. Phase out of DIN_LOC_ROOT_CLMFORC for use of soft-links on cheyenne.
 
 # April 25, 2019
 
