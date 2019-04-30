@@ -1,4 +1,4 @@
-# May 2, 2019
+# May 9, 2019
 
 ## Agenda
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
@@ -12,6 +12,10 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
+
+# May 2, 2019
+
+# Agenda -- CanopyHydrology tracerization options code review
 
 # April 29, 2019
 
