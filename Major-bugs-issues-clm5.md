@@ -24,10 +24,3 @@ The following summarizes major bugs and issues found since the release of CLM5
    netAtmosLandC14Flux
    rac14
    rhc14
-
-Based on a search of what is currently published on ESGF, these experiment IDs are affected (all ensemble members):
-
-amip
-deforest-globe
-historical
-land-hist
