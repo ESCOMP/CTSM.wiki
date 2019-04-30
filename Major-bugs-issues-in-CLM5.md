@@ -1,0 +1,1 @@
+The following summarizes major bugs/issues found since the release of CLM5.
