@@ -26,3 +26,11 @@ The following summarizes major bugs and issues found since the release of CLM5
   A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/ctsm/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the issue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
 
   This bug has been fixed on the release branch (release-clm5.0.20)
+
+* [Issue#592](https://github.com/ESCOMP/ctsm/issues/592) - Use of C13/C14 timeseries for non-transient control cases gives incorrect input when run long enough
+
+  1850 or 2000 compsets non-transient simulations with CLM4.5/CLM5.0 and isotopes on will be using constant 1850 conditions until you run for more than 1850 years, when it will start running through the time-series.
+
+  No current spinups are affected.
+
+  This bug has not yet been fixed.
