@@ -39,4 +39,10 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This can impact science in scenario runs where the snowpack melts.
 
-  This bug has been fixed on the release branch (release-clm5.0.16)
+  This bug has been fixed on the release branch (release-clm5.0.16).
+
+* [Issue#573](https://github.com/ESCOMP/ctsm/issues/573) - Snow depth increase due to inconsistent snow cover fraction calculation
+
+  In the presence of surface water, the old and new snow cover fractions are inconsistently calculated in subroutine "SnowCompaction". This can result in significant negative compaction (snow depth increase) during snow melt.
+
+  This bug has not yet been fixed.
