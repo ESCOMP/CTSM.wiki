@@ -16,3 +16,7 @@ The following summarizes major bugs and issues found since the release of CLM5
    This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
 
 * [Issue#624](https://github.com/ESCOMP/ctsm/issues/624) - QNOEVAP history output is incorrect.
+
+  QNOEVAP output published on ESG has been removed.
+
+  This bug has been fixed on the release branch (release-clm5.0.20)
