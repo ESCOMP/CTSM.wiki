@@ -17,6 +17,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 * [Issue#624](https://github.com/ESCOMP/ctsm/issues/624) - QNOEVAP history output is incorrect.
 
-  QNOEVAP output published on ESG has been removed.
+  QNOEVAP output from publicly available simulations has been removed.
 
   This bug has been fixed on the release branch (release-clm5.0.20)
