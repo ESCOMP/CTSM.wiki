@@ -34,3 +34,9 @@ The following summarizes major bugs and issues found since the release of CLM5
   No current spinups are affected.
 
   This bug has not yet been fixed.
+
+* [Issue#545](https://github.com/ESCOMP/ctsm/issues/545) - Antarctica ice shelves are being treated as wetlands rather than glaciers
+
+  This can impact science in scenario runs where the snowpack melts.
+
+  This bug has been fixed on the release branch (release-clm5.0.16)
