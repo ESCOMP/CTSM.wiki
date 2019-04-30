@@ -6,7 +6,7 @@
 
 * Bugs/Issues
 
-  * `Major bugs/issues in CLM5 <https://github.com/ESCOMP/ctsm/wiki/Major-bugs-issues-clm5>`_
+  * `Major bugs/issues in CLM5 <https://github.com/ESCOMP/ctsm/wiki/Major-bugs-and-issues-clm5>`_
 
 * Tutorials
 
