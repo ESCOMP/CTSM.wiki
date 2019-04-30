@@ -46,3 +46,9 @@ The following summarizes major bugs and issues found since the release of CLM5
   In the presence of surface water, the old and new snow cover fractions are inconsistently calculated in subroutine "SnowCompaction". This can result in significant negative compaction (snow depth increase) during snow melt.
 
   This bug has not yet been fixed.
+
+* [Issue#538](https://github.com/ESCOMP/ctsm/issues/538) - In transient pft simulations with use_crop=.false., %crop does not advance from 1850 values
+
+  In traditional transient pft simulations with use_crop = .false., %crop does not advance from 1850 values.
+
+  This bug has been fixed on master (ctsm1.0.dev013) and on the release branch (release-clm5.0.11).
