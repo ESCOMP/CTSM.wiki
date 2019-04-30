@@ -29,7 +29,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 * [Issue#592](https://github.com/ESCOMP/ctsm/issues/592) - Use of C13/C14 timeseries for non-transient control cases gives incorrect input when run long enough
 
-  1850 or 2000 compsets non-transient simulations with CLM4.5/CLM5.0 and isotopes on will be using constant 1850 conditions until you run for more than 1850 years, when it will start running through the time-series.
+  1850 or 2000 compsets non-transient simulations with CLM4.5/CLM5.0 and isotopes on will be using constant 1850 conditions until you run for more than 1850 years, when it will start running through the transient atm C13/C14 time-series instead of using constant 1850 conditions.
 
   No current spinups are affected.
 
