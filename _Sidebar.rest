@@ -4,6 +4,10 @@
 
   * `Planning Documents and Reports <https://github.com/ESCOMP/ctsm/wiki/Planning-documents-and-reports>`_
 
+* Bugs/Issues
+
+  * `Major bugs/issues in CLM5 <https://github.com/ESCOMP/ctsm/wiki/Major-bugs-issues-clm5>`_
+
 * Tutorials
 
   * `Git and CTSM Development Workflow <https://github.com/ESCOMP/ctsm/wiki/Tutorials>`_
