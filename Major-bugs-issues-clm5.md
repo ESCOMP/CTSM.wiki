@@ -23,7 +23,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 * [PR#611](https://github.com/ESCOMP/ctsm/pull/611) - Reseed generic crops and increase totvegc threshold from 0 to 1
 
-  A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/ctsm/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the issue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
+  A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/ctsm/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the isssue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
 
   This bug has been fixed on the release branch (release-clm5.0.20)
 
@@ -34,6 +34,12 @@ The following summarizes major bugs and issues found since the release of CLM5
   No current spinups are affected.
 
   This bug has not yet been fixed.
+
+* [Issue#590](https://github.com/ESCOMP/ctsm/issues/590) - Sporadic large CO2 uptake causing coupled CLM_CO2_TYPE=prognostic run to abort
+
+  This is due to the fact that a large negative flux is coming from xsmrpool_to_atm_patch, which occurs at harvest in a single time step.  This was fixed by dribbling the flux at crop harvest to the atmosphere over about a half year.
+
+  This bug has been fixed on the release branch (release-clm5.0.16).
 
 * [Issue#545](https://github.com/ESCOMP/ctsm/issues/545) - Antarctica ice shelves are being treated as wetlands rather than glaciers
 
