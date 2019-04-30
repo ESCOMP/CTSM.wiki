@@ -20,3 +20,7 @@ The following summarizes major bugs and issues found since the release of CLM5
   QNOEVAP output from publicly available simulations has been removed.
 
   This bug has been fixed on the release branch (release-clm5.0.20)
+
+* [PR#611](https://github.com/ESCOMP/ctsm/pull/611) - Reseed generic crops and increase totvegc threshold from 0 to 1
+
+  A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/ctsm/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the issue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
