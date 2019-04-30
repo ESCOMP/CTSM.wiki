@@ -13,7 +13,6 @@ The following summarizes major bugs and issues found since the release of CLM5
    historical, land-hist):
 
    c13Land
-
    c13Litter
    c13Soil
    netAtmosLandC13Flux
@@ -25,3 +24,5 @@ The following summarizes major bugs and issues found since the release of CLM5
    netAtmosLandC14Flux
    rac14
    rhc14
+
+   This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
