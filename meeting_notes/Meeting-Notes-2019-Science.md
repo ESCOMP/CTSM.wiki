@@ -1,3 +1,44 @@
+# May 1, 2019
+
+The below notes capture some of the discussion, but do not attempt to
+provide a summary of the presentations.
+
+## NWP configuration & NLDAS grid in CTSM (Bill Sacks)
+
+Negin points out: we should have a WRF configuration that uses SNICAR
+and VOCs.
+
+Are there any significant concerns with the idea of evolving CLM and NWP
+configurations in tandem? Nothing raised.
+
+Andy: Is there a second phase that is about evaluation / refinement of
+this configuration? For example, Christa's group runs a number of tests
+of a proposed configuration to ensure consistency with a NLDAS
+configuration.
+- Mike & Dave: Yes, we'll be doing more along these lines.
+
+## Land & water management in earth system models: opportunities and challenges (Dave Lawrence)
+
+Fei: what about plant breeding and its importance for crop yields?
+Suggestion that plant breeding is responsible for about 50% of
+historical yield increases (e.g., allowing increased planting
+density). Dave L: agrees that that is something we're missing.
+
+Fei: What about increasing urban areas? Answer: this is included in the
+same global data set, but CTSM doesn't yet allow transient urban areas.
+
+Ned: How many other modeling groups are pursuing this? Dave L: Most/all
+major ESMs are going down this path. CLM may have more emphasis than
+many others, but there are differences in terms of who is focusing on
+what: e.g., CLM doesn't have much in the way of pasture, but has more in
+the way of crops than many others.
+
+## GEWEX - water for food baskets (Roy Rasmussen)
+
+Roy views this and the CLM efforts as very complementary: global
+vs. high-resolution regional. It will be good to work together moving
+forward.
+
 # January 23, 2019
 
 ## Representing crop management in CLM5 (Danica Lombardozzi)
