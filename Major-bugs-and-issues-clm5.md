@@ -1,5 +1,13 @@
 The following summarizes major bugs and issues found since the release of CLM5
 
+* [Issue#704](https://github.com/ESCOMP/ctsm/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
+
+  Carbon allocation to uptake responds to CN(uptake-cost) and CN(actual). The intended implementation is: For C:N less than the target C:N, C allocation is reduced with cost. For C:N greater than the target C:N, C allocation is increased with high C:N. However, the actual implementation is reversed.
+
+  Our assessment is that the impact is relatively small, but would affect climate; however it doesn’t appear to strongly affect transient C response.
+
+  This bug has not been fixed on master or the release branch.
+
 * [Issue#675](https://github.com/ESCOMP/ctsm/issues/675): Enabling carbon isotopes changes answers for transient cases
    
    13C and 14C soil C, litter C, root C, and soil respiration are incorrect in simulations with land cover change.
@@ -15,19 +23,19 @@ The following summarizes major bugs and issues found since the release of CLM5
 
    This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
 
-* [Issue#624](https://github.com/ESCOMP/ctsm/issues/624) - QNOEVAP history output is incorrect.
+* [Issue#624](https://github.com/ESCOMP/ctsm/issues/624): QNOEVAP history output is incorrect.
 
   QNOEVAP output from publicly available simulations has been removed.
 
   This bug has been fixed on the release branch (release-clm5.0.20)
 
-* [PR#611](https://github.com/ESCOMP/ctsm/pull/611) - Reseed generic crops and increase totvegc threshold from 0 to 1
+* [PR#611](https://github.com/ESCOMP/ctsm/pull/611): Reseed generic crops and increase totvegc threshold from 0 to 1
 
   A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/ctsm/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the isssue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
 
   This bug has been fixed on the release branch (release-clm5.0.20)
 
-* [Issue#592](https://github.com/ESCOMP/ctsm/issues/592) - Use of C13/C14 timeseries for non-transient control cases gives incorrect input when run long enough
+* [Issue#592](https://github.com/ESCOMP/ctsm/issues/592): Use of C13/C14 timeseries for non-transient control cases gives incorrect input when run long enough
 
   1850 or 2000 compsets non-transient simulations with CLM4.5/CLM5.0 and isotopes on will be using constant 1850 conditions until you run for more than 1850 years, when it will start running through the transient atm C13/C14 time-series instead of using constant 1850 conditions.
 
@@ -35,25 +43,25 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has not yet been fixed.
 
-* [Issue#590](https://github.com/ESCOMP/ctsm/issues/590) - Sporadic large CO2 uptake causing coupled CLM_CO2_TYPE=prognostic run to abort
+* [Issue#590](https://github.com/ESCOMP/ctsm/issues/590): Sporadic large CO2 uptake causing coupled CLM_CO2_TYPE=prognostic run to abort
 
   This is due to the fact that a large negative flux is coming from xsmrpool_to_atm_patch, which occurs at harvest in a single time step.  This was fixed by dribbling the flux at crop harvest to the atmosphere over about a half year.
 
   This bug has been fixed on the release branch (release-clm5.0.16).
 
-* [Issue#573](https://github.com/ESCOMP/ctsm/issues/573) - Snow depth increase due to inconsistent snow cover fraction calculation
+* [Issue#573](https://github.com/ESCOMP/ctsm/issues/573): Snow depth increase due to inconsistent snow cover fraction calculation
 
   In the presence of surface water, the old and new snow cover fractions are inconsistently calculated in subroutine "SnowCompaction". This can result in significant negative compaction (snow depth increase) during snow melt.
 
   This bug has not yet been fixed.
 
-* [Issue#545](https://github.com/ESCOMP/ctsm/issues/545) - Antarctica ice shelves are being treated as wetlands rather than glaciers
+* [Issue#545](https://github.com/ESCOMP/ctsm/issues/545): Antarctica ice shelves are being treated as wetlands rather than glaciers
 
   This can impact science in scenario runs where the snowpack melts.
 
   This bug has been fixed on the release branch (release-clm5.0.16).
 
-* [Issue#538](https://github.com/ESCOMP/ctsm/issues/538) - In transient pft simulations with use_crop=.false., %crop does not advance from 1850 values
+* [Issue#538](https://github.com/ESCOMP/ctsm/issues/538): In transient pft simulations with use_crop=.false., %crop does not advance from 1850 values
 
   In traditional transient pft simulations with use_crop = .false., %crop does not advance from 1850 values.
 
