@@ -12,6 +12,7 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
+- [ ] Erik: Should Sam be added to ctsm-software group?
 
 # May 2, 2019
 
