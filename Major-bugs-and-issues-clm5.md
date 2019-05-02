@@ -1,6 +1,6 @@
 The following summarizes major bugs and issues found since the release of CLM5
 
-# BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MASTER NOR ON THE RELEASE BRANCH
+## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MASTER NOR ON THE RELEASE BRANCH
 
 * [Issue#704](https://github.com/ESCOMP/ctsm/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
 
@@ -39,7 +39,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has not yet been fixed.
 
-# BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MASTER
+## BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MASTER
 
 * [Issue#624](https://github.com/ESCOMP/ctsm/issues/624): QNOEVAP history output is incorrect.
 
@@ -65,7 +65,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on the release branch (release-clm5.0.16).
 
-# BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER AND THE RELEASE BRANCH
+## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER AND THE RELEASE BRANCH
 
 * [Issue#538](https://github.com/ESCOMP/ctsm/issues/538): In transient pft simulations with use_crop=.false., %crop does not advance from 1850 values
 
