@@ -16,7 +16,34 @@
 
 # May 2, 2019
 
-# Agenda -- CanopyHydrology tracerization options code review
+## Agenda
+
+- [x] Bill S: CanopyHydrology tracerization options code review
+
+## CanopyHydrology tracerization options code review
+
+Notes from this discussion can be found in the README file of this
+repository (note: most notes in that file were from Bill from before the
+discussion; notes from the discussion are labeled as such in that file):
+
+https://github.com/billsacks/prototypes-ctsm-canopyhydrology_tracers
+
+Here is a more general / long-term discussion item:
+
+### Short-circuiting some state updates?
+
+Sean: Can we short-circuit some state updates? In particular: For canopy
+excess, can we avoid doing the update of liqcan, instead calculating the
+excess and putting it in a runoff flux without ever updating liqcan to
+be greater than the holding capacity?
+
+Mike points out that this would have different implications for the
+tracer concentration: the current scheme mixes together the inputs with
+the existing state, whereas Sean's suggestion doesn't do this mixing
+before the runoff.
+
+We like Sean's idea for bulk, but aren't sure if that's the right thing
+to do with respect to tracers. Let's come back to this....
 
 # April 29, 2019
 
