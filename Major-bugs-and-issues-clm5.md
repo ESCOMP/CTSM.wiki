@@ -1,5 +1,7 @@
 The following summarizes major bugs and issues found since the release of CLM5
 
+** BUGS THAT HAVE NOT BEEN FIXED ON BOTH MASTER AND THE RELEASE BRANCH
+
 * [Issue#704](https://github.com/ESCOMP/ctsm/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
 
   Carbon allocation to uptake responds to CN(uptake-cost) and CN(actual). The intended implementation is: For C:N less than the target C:N, C allocation is reduced with cost. For C:N greater than the target C:N, C allocation is increased with high C:N. However, the actual implementation is reversed.
