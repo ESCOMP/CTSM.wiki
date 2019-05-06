@@ -12,16 +12,21 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
-- [ ] Erik: Should Sam be added to ctsm-software group?
+- [x] Erik: Should Sam be added to ctsm-software group?
 
 # May 6, 2019
 
 ## Agenda
 
-- [ ] Erik: NOTE, the git auto-emailer tagger isn't getting the list of files in the release tags correctly, hence I've got it hardcoded for the file it needs. But, it is now at least working.
-- [ ] Erik: I did the needed testing for my release tag on cheyenne, before it went down, so I'll be making the tag before it comes back up.
-- [ ] Negin (and Sam): Issues and obstacles using `ocgis` package. 
-- [ ] Erik: I've created the CO2 SSP files. I need to get these and presaero into a cime tag for release.
+- [x] Erik: NOTE, the git auto-emailer tagger isn't getting the list of
+  files in the release tags correctly, hence I've got it hardcoded for
+  the file it needs. But, it is now at least working.
+- [x] Erik: I did the needed testing for my release tag on cheyenne,
+  before it went down, so I'll be making the tag before it comes back
+  up.
+- [x] Negin (and Sam): Issues and obstacles using `ocgis` package. 
+- [x] Erik: I've created the CO2 SSP files. I need to get these and
+  presaero into a cime tag for release.
 
 # May 2, 2019
 
