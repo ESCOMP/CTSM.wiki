@@ -14,6 +14,13 @@
     this change before making it.
 - [ ] Erik: Should Sam be added to ctsm-software group?
 
+# May 6, 2019
+
+## Agenda
+
+- [ ] Erik: NOTE, the git auto-emailer tagger isn't getting the list of files in the release tags correctly, hence I've got it hardcoded for the file it needs. But, it is now at least working.
+- [ ] Erik: I did the needed testing for my release tag on cheyenne, before it went down, so I'll be making the tag before it comes back up.
+
 # May 2, 2019
 
 ## Agenda
