@@ -21,6 +21,7 @@
 - [ ] Erik: NOTE, the git auto-emailer tagger isn't getting the list of files in the release tags correctly, hence I've got it hardcoded for the file it needs. But, it is now at least working.
 - [ ] Erik: I did the needed testing for my release tag on cheyenne, before it went down, so I'll be making the tag before it comes back up.
 - [ ] Negin (and Sam): Issues and obstacles using `ocgis` package. 
+- [ ] Erik: I've created the CO2 SSP files. I need to get these and presaero into a cime tag for release.
 
 # May 2, 2019
 
