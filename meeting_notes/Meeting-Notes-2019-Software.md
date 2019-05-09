@@ -13,6 +13,7 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 - [x] Erik: Should Sam be added to ctsm-software group?
+- [ ] Bill S: Danica's idea of model orientation
 
 # May 6, 2019
 
