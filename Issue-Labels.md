@@ -34,6 +34,14 @@ are labeled with `type: bug - impacts science`.
     python code, xml files, etc.: any file whose changes require
     testing, in contrast to `type: docs - non-code`).
 
+  * `type: docs - non-code`: Additions or edits needed in non-code
+    documentation. This includes the user's guide, tech note and
+    wiki. Issues given this label should have no impact on the running
+    of the code, and should not require testing. This label can be used
+    for other things that are not strictly documentation-related but
+    have no impact on the running of the code, such as changing
+    `.gitignore` files.
+
   * `type: enhance - science`: New science capabilities or
     additions/modifications to existing science capabilities. In
     contrast to `type: enhance - software`, an issue with this label
@@ -45,13 +53,6 @@ are labeled with `type: bug - impacts science`.
     contrast to `type: code cleanup/docs`, where any behavior changes
     are incidental rather than the main purpose.
 
-  * `type: tests`: Additions or changes to tests (either unit tests or
-    system tests).
-
-* Issues *not* requiring code (or documentation) changes (at least, not
-  initially: e.g., a "discussion" or "needs investigation" issue could
-  lead to the need for changes later)
-
   * `type: support tools`: Code changes that only affect auxiliary support
     tools, without affecting the main CTSM code nor the standard input file
     support chain. This would include tools in the "contrib" directory as well
@@ -59,13 +60,12 @@ are labeled with `type: bug - impacts science`.
     normal operation of either CTSM or the creation of surface datasets. So for
     example refactor tools, or tools to create lists of input files for XML etc.
 
-  * `type: docs - non-code`: Additions or edits needed in non-code
-    documentation. This includes the user's guide, tech note and
-    wiki. Issues given this label should have no impact on the running
-    of the code, and should not require testing. This label can be used
-    for other things that are not strictly documentation-related but
-    have no impact on the running of the code, such as changing
-    `.gitignore` files.
+  * `type: tests`: Additions or changes to tests (either unit tests or
+    system tests).
+
+* Issues *not* requiring code (or documentation) changes (at least, not
+  initially: e.g., a "discussion" or "needs investigation" issue could
+  lead to the need for changes later)
 
   * `type: discussion`: This issue's resolution involves discussion
     within the github issue page.
