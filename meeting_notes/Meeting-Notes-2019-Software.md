@@ -14,12 +14,6 @@
     this change before making it.
 - [ ] Bill S: Danica's idea of model orientation
 
-# May 13, 2019
-
-## Agenda
-- [ ] Bill S: How are things looking for the code freeze?
-- [ ] Bill S: Replying to Miren: Erik: what's your time availability?
-
 # May 6, 2019
 
 ## Agenda
