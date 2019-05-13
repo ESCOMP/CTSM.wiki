@@ -1,4 +1,4 @@
-# May 9, 2019
+# May 16, 2019
 
 ## Agenda
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
@@ -12,8 +12,13 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
-- [x] Erik: Should Sam be added to ctsm-software group?
 - [ ] Bill S: Danica's idea of model orientation
+
+# May 13, 2019
+
+## Agenda
+- [ ] Bill S: How are things looking for the code freeze?
+- [ ] Bill S: Replying to Miren: Erik: what's your time availability?
 
 # May 6, 2019
 
@@ -28,6 +33,7 @@
 - [x] Negin (and Sam): Issues and obstacles using `ocgis` package. 
 - [x] Erik: I've created the CO2 SSP files. I need to get these and
   presaero into a cime tag for release.
+- [x] Erik: Should Sam be added to ctsm-software group?
 
 # May 2, 2019
 
