@@ -13,6 +13,30 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 - [ ] Bill S: Danica's idea of model orientation
+- [ ] Bill S: How important is it to move to netcdf for input
+  parameters?
+  
+## Moving to netcdf for input parameters
+
+### Bill's notes before the meeting
+
+I'm pretty sure we want to do this, but I want to make sure people are
+aware that this will come with a cost to all users: we'll now have
+dependencies outside of the python standard library, which will require
+people to load an appropriate python environment before running any
+cime-related scripts.
+
+On cheyenne, I think this would mean making sure you have run ncar_pylib
+before running any scripts.
+
+On other machines, this could be harder, and would add another step to
+porting CTSM / CESM to a new machine.
+
+This may be inevitable at some point for cime/cesm, but right now it
+looks like the use of netcdf for input parameters is the hardest
+dependency that is driving this. So I want to be sure that everyone is
+in agreement that it's worth adding this complexity for users before we
+continue down this path.
 
 # May 6, 2019
 
