@@ -15,6 +15,7 @@
 - [ ] Bill S: Danica's idea of model orientation
 - [ ] Bill S: How important is it to move to netcdf for input
   parameters?
+- [ ] Bill S: confirm outline for my talk Wed
   
 ## Moving to netcdf for input parameters
 
