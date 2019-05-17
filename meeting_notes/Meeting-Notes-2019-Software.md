@@ -1,4 +1,4 @@
-# May 16, 2019
+# May 24, 2019
 
 ## Agenda
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
@@ -13,9 +13,17 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 - [ ] Bill S: Danica's idea of model orientation
-- [ ] Bill S: How important is it to move to netcdf for input
+
+# May 17, 2019
+
+## Agenda
+- [x] Bill S: confirm outline for my talk Wed
+  - LILAC slides?
+- [x] Bill S: How important is it to move to netcdf for input
   parameters?
-- [ ] Bill S: confirm outline for my talk Wed
+- [x] Bill S: Erik: auto-emailer broken again? If you think it's likely
+  to take more than 10 min to fix, I'd say let's drop it and just add
+  this to the trunk checklist.
   
 ## Moving to netcdf for input parameters
 
@@ -38,6 +46,34 @@ looks like the use of netcdf for input parameters is the hardest
 dependency that is driving this. So I want to be sure that everyone is
 in agreement that it's worth adding this complexity for users before we
 continue down this path.
+
+(See also <https://github.com/ESMCI/cime/issues/2935>.)
+
+### Notes from meeting
+
+This doesn't feel *too* burdensome for users. In practice, you'd
+probably load the appropriate environment in your dot file. Unless we
+can come up with something that feels about equally good, let's stick
+with our plan.
+
+Bill raised a compromise solution: Rather than having the python
+build-namelist generate a netCDF file directly (via a python netCDF
+library), it would write text output in cdl format, then call
+ncgen. That requires having ncgen in your path, but that can be managed
+by cime using the same module mechanism that we use elsewhere (I think
+that, if you have loaded a netcdf module, you should have ncgen in your
+path). To Bill, this feels somewhat less robust than writing a netCDF
+file directly, but not necessarily that much less robust than our
+current scheme of writing a Fortran namelist-formatted text file. Bill
+feels like this could be a reasonable solution in order to avoid the
+python dependency issues. Erik and Negin don't really like this
+solution, though, and feel like having an appropriate python environment
+loaded really isn't too much to ask.
+
+Our tentative plan is still to stick with our long-standing plan of
+having the python write a netCDF file directly, but the above seems like
+a reasonable fall-back, particularly if strong objections are raised to
+introducing python dependencies.
 
 # May 6, 2019
 
