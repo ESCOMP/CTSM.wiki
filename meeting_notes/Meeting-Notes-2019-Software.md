@@ -14,6 +14,13 @@
     this change before making it.
 - [ ] Bill S: Danica's idea of model orientation
 
+# May 20, 2019
+
+## Agenda
+- [ ] Erik/Bill: One type label for issues/PRs?
+- [ ] Erik: Which master tag is most important?
+- [ ] Erik: Problem with mksurfdata_ for wetlands bug fix is showing up for more resolutions besides conus_20_x8.
+
 # May 24, 2019 - CLM-CMT
 
 ## Agenda
