@@ -25,6 +25,7 @@
 - [ ] Bill S: https://github.com/ESCOMP/ctsm/issues/715
 - [ ] Bill S: Keith Lindsay's issue with out-of-range ciso values
 - [ ] Erik: Making pre-millenium datasets (0850-1850). Plan to NOT add to XML database nor add compsets for it. Just make datasets and users will have to point to them, and modify namelists.
+- [ ] Erik: FYI another release tag is being made.
 
 # May 17, 2019
 
