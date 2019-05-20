@@ -17,15 +17,19 @@
 # May 20, 2019 CLM-CMT
 
 ## Agenda
-- [ ] Erik/Bill: One type label for issues/PRs?
-- [ ] Erik: Which master tag is most important?
-- [ ] Erik: Problem with mksurfdata_ for wetlands bug fix is showing up for more resolutions besides conus_20_x8: https://github.com/ESCOMP/ctsm/issues/673
-- [ ] Bill S: My funding for fy2020?
-- [ ] Bill S: https://github.com/ESCOMP/ctsm/issues/573
-- [ ] Bill S: https://github.com/ESCOMP/ctsm/issues/715
-- [ ] Bill S: Keith Lindsay's issue with out-of-range ciso values
-- [ ] Erik: Making pre-millenium datasets (0850-1850). Plan to NOT add to XML database nor add compsets for it. Just make datasets and users will have to point to them, and modify namelists.
-- [ ] Erik: FYI another release tag is being made.
+- [x] Erik/Bill: One type label for issues/PRs?
+- [x] Erik: Which master tag is most important?
+- [x] Erik: Problem with mksurfdata_ for wetlands bug fix is showing up
+  for more resolutions besides `conus_20_x8`:
+  https://github.com/ESCOMP/ctsm/issues/673
+- [x] Bill S: My funding for fy2020?
+- [x] Bill S: https://github.com/ESCOMP/ctsm/issues/573
+- [x] Bill S: https://github.com/ESCOMP/ctsm/issues/715
+- [x] Bill S: Keith Lindsay's issue with out-of-range ciso values
+- [x] Erik: Making pre-millenium datasets (0850-1850). Plan to NOT add
+  to XML database nor add compsets for it. Just make datasets and users
+  will have to point to them, and modify namelists.
+- [x] Erik: FYI another release tag is being made.
 
 # May 17, 2019
 
