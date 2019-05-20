@@ -19,12 +19,12 @@
 ## Agenda
 - [ ] Erik/Bill: One type label for issues/PRs?
 - [ ] Erik: Which master tag is most important?
-- [ ] Erik: Problem with mksurfdata_ for wetlands bug fix is showing up for more resolutions besides conus_20_x8.
+- [ ] Erik: Problem with mksurfdata_ for wetlands bug fix is showing up for more resolutions besides conus_20_x8: https://github.com/ESCOMP/ctsm/issues/673
 - [ ] Bill S: My funding for fy2020?
-- [ ] Bill S: surface dataset bug: https://github.com/ESCOMP/ctsm/issues/673
 - [ ] Bill S: https://github.com/ESCOMP/ctsm/issues/573
 - [ ] Bill S: https://github.com/ESCOMP/ctsm/issues/715
 - [ ] Bill S: Keith Lindsay's issue with out-of-range ciso values
+- [ ] Erik: Making pre-millenium datasets (0850-1850). Plan to NOT add to XML database nor add compsets for it. Just make datasets and users will have to point to them, and modify namelists.
 
 # May 17, 2019
 
