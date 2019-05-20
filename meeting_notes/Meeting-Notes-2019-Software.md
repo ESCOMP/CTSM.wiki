@@ -19,8 +19,9 @@
 ## Agenda
 
 - [ ] Bill S: My funding for fy2020?
-
-- [ ] Bill S: surface dataset bug
+- [ ] Bill S: surface dataset bug: https://github.com/ESCOMP/ctsm/issues/673
+- [ ] Bill S: https://github.com/ESCOMP/ctsm/issues/573
+- [ ] Bill S: https://github.com/ESCOMP/ctsm/issues/715
 
 # May 17, 2019
 
