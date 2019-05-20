@@ -14,6 +14,14 @@
     this change before making it.
 - [ ] Bill S: Danica's idea of model orientation
 
+# May 24, 2019 - CLM-CMT
+
+## Agenda
+
+- [ ] Bill S: My funding for fy2020?
+
+- [ ] Bill S: surface dataset bug
+
 # May 17, 2019
 
 ## Agenda
