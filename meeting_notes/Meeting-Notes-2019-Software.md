@@ -1,4 +1,4 @@
-# May 24, 2019
+# May 23, 2019
 
 ## Agenda
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
@@ -13,6 +13,9 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 - [ ] Bill S: Danica's idea of model orientation
+- [ ] Bill S: Priority of flexible soil & snow layer structures. If
+  relatively high priority, who should do this? (Sam might be a good
+  person to do it.)
 
 # May 20, 2019 CLM-CMT
 
