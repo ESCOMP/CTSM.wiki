@@ -1,7 +1,22 @@
+# Next Thursday meeting
+
+## Agenda
+- [ ] Bill S: Should we change our CTSM dev tag version numbering to
+  start at 5? This would align the CTSM dev tags with our
+  physics/configuration version numbers. Originally we thought we'd have
+  separate numbering for CLM vs. NWP, but if we're planning to have the
+  same numbering for both, then it seems to make sense to align our tag
+  numbers with these version numbers.
+  - On the one hand, I'd like to make this change sooner rather than
+    later, to avoid too much confusion.
+  - On the other hand, once we make this change, I don't think we should
+    change back to 1 again, so we should be pretty sure we want to make
+    this change before making it.
+
 # May 23, 2019
 
 ## Agenda
-- [ ] Bill S: Error checks on h2osno (and for similar error checks in
+- [x] Bill S: Error checks on h2osno (and for similar error checks in
   the future): Should these be done always, despite a performance
   penalty? Or should they just be done if running in debug mode?
   - Just checking these in debug mode is probably sufficient for
@@ -14,21 +29,26 @@
     error message) if we enclosed the check in `#ifndef NDEBUG`
     (note that we already have conditional compilation on the
     DEBUG/NDEBUG cpp defs implicitly via using `SHR_ASSERT`).
-- [ ] Bill S: Priority of flexible soil & snow layer structures. If
+- [x] Bill S: Priority of flexible soil & snow layer structures. If
   relatively high priority, who should do this? (Sam might be a good
   person to do it.)
-- [ ] Bill S: Should we change our CTSM dev tag version numbering to
-  start at 5? This would align the CTSM dev tags with our
-  physics/configuration version numbers. Originally we thought we'd have
-  separate numbering for CLM vs. NWP, but if we're planning to have the
-  same numbering for both, then it seems to make sense to align our tag
-  numbers with these version numbers.
-  - On the one hand, I'd like to make this change sooner rather than
-    later, to avoid too much confusion.
-  - On the other hand, once we make this change, I don't think we should
-    change back to 1 again, so we should be pretty sure we want to make
-    this change before making it.
-- [ ] Bill S: Danica's idea of model orientation
+- [x] Bill S: Danica's idea of model orientation
+
+## Flexible soil & snow layer structures
+
+Importance of this? Mike thinks this is tied in with nudging using
+observations.
+
+## Error checks on h2osno
+
+Erik feels: just do this for debug.
+
+Follow the #ifdef style used for SHR_ASSERT - fine to use #ifdef
+explicitly in the code.
+
+## Model orientation
+
+Maybe on a CTSM web page, which we need....
 
 # May 20, 2019 CLM-CMT
 
