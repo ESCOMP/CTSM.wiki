@@ -46,6 +46,20 @@ Erik feels: just do this for debug.
 Follow the #ifdef style used for SHR_ASSERT - fine to use #ifdef
 explicitly in the code.
 
+### Bill's updates after meeting
+
+I think I'll use #ifndef NDEBUG for the following reasons:
+
+- NDEBUG is what shr_assert.h checks, I think for consistency with C
+
+- We've had problems in the past where DEBUG wasn't being defined, yet
+  NDEBUG was
+  
+- If the build process breaks such that the given token isn't defined,
+  I'd rather have logic that causes the error checks to happen in
+  production mode rather than logic that causes the error checks to NOT
+  happen in debug mode.
+
 ## Model orientation
 
 Maybe on a CTSM web page, which we need....
