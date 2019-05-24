@@ -8,7 +8,10 @@ are optional.
 
 This label defines what type of issue it is; all issues should be given
 one of these type labels. We give an issue just a single type label,
-based on the best fit for that issue.
+based on the best fit for that issue. (One reason for just assigning a
+single type label is that it facilitates periodically reviewing issues
+one type at a time: if an issue had multiple types, we would waste time
+reviewing it multiple times.)
 
 * Issues requiring code (or documentation) changes
 
