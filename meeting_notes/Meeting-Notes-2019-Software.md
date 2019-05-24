@@ -13,6 +13,13 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 
+# Next CLM-CMT meeting
+
+## Agenda
+- [ ] Bill S: Suggestion for issue triage: periodically pick one "type"
+  category and go through issues in that category that (a) aren't in a
+  project and (b) aren't labeled "low priority".
+
 # May 23, 2019
 
 ## Agenda

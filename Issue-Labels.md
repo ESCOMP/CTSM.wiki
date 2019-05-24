@@ -1,84 +1,69 @@
-Issues can be given a number of different labels, in the following
-categories. All issues should be given a `type` label. Other labels are
-optional.
+## Issue labels
 
+Issues can be given a number of different labels, in the following
+categories. All issues should be given one `type` label. Other labels
+are optional.
 
 ### type
 
 This label defines what type of issue it is; all issues should be given
-one of these type labels. Note that the assignment of these labels can
-be somewhat subjective - e.g., the difference between `type: bug -
-impacts science` and `type: bug - other`. We do our best to assign the
-most appropriate label, but can't guarantee that (for example) all known
-bugs that affect the science of a particular configuration of interest
-are labeled with `type: bug - impacts science`.
+one of these type labels. We give an issue just a single type label,
+based on the best fit for that issue.
 
 * Issues requiring code (or documentation) changes
 
-  * `type: bug - impacts science`: Something is working
-    incorrectly. This causes significantly incorrect results in the
-    model's science, at least in some configurations.
+  * `type: bug`: Something is working incorrectly. This may cause
+    incorrect science results - in which case it should also be given the
+    `tag: bug - impacts science` label - or may have some other impact,
+    such as the model crashing. If this causes significant problems in
+    important model configurations, the issue should also be given the
+    `tag: bug - critical` label.
 
-  * `type: bug - other`: Something is working incorrectly. This does not
-    cause incorrect results in the model's science, but has some other
-    impact, such as the model crashing. (Or this may produce slightly
-    incorrect results in some diagnostic fields, but doesn't have a
-    significant scientific impact.)
-
-  * `type: code cleanup/docs`: Code changes whose primary purpose is to
+  * `type: code cleanup`: Code changes whose primary purpose is to
     improve the internal code structure (i.e., refactoring). These may
     result in behavior changes (e.g., answer changes due to reordering
     calculations), but these behavior changes are incidental rather than
-    the main purpose of the code changes. This also includes additions
-    or edits needed in in-code documentation (comments in Fortran code,
-    python code, xml files, etc.: any file whose changes require
-    testing, in contrast to `type: docs - non-code`).
+    the main purpose of the code changes. This can also include
+    additions or edits needed in code comments.
 
-  * `type: docs - non-code`: Additions or edits needed in non-code
-    documentation. This includes the user's guide, tech note and
-    wiki. Issues given this label should have no impact on the running
-    of the code, and should not require testing. This label can be used
-    for other things that are not strictly documentation-related but
-    have no impact on the running of the code, such as changing
-    `.gitignore` files.
-
-  * `type: enhance - science`: New science capabilities or
-    additions/modifications to existing science capabilities. In
-    contrast to `type: enhance - software`, an issue with this label
-    will require some science development.
-
-  * `type: enhance - software`: Code additions/modifications that
-    involve some change in behavior, but do not require science
-    development. The behavior changes are the primary purpose here, in
-    contrast to `type: code cleanup/docs`, where any behavior changes
-    are incidental rather than the main purpose.
-
-  * `type: support tools`: Code changes that only affect auxiliary support
-    tools, without affecting the main CTSM code nor the standard input file
-    support chain. This would include tools in the "contrib" directory as well
-    as other auxiliary tools that don't have standard tests nor used as part of
-    normal operation of either CTSM or the creation of surface datasets. So for
-    example refactor tools, or tools to create lists of input files for XML etc.
+  * `type: documentation`: Additions or edits needed in user-facing
+    documentation. This includes the user's guide, tech note, wiki,
+    README files, and xml files. In most cases, issues with this label
+    have no impact on the running of the code and should not require
+    testing. However, this is not always the case: for example, changes
+    in xml files require at least some testing.
+    
+  * `type: enhancement`: Code additions/modifications that bring in new
+    capabilities or improve the behavior of existing capabilities. The
+    changes can be of a scientific or purely software (e.g., user
+    interface) nature; if this involves major new science, the issue
+    should also be given the `tag: en - major new science` label. Note
+    that, if the issue mainly involves changing internal code structure
+    rather than external behavior, it should be given the `type: code
+    cleanup` label rather than this one.
 
   * `type: tests`: Additions or changes to tests (either unit tests or
-    system tests).
+    system tests). (Other issue types, such as enhancements, often
+    involve adding tests as well. Issues with the `type: tests` label
+    are *just* about adding/changing tests.)
 
 * Issues *not* requiring code (or documentation) changes (at least, not
   initially: e.g., a "discussion" or "needs investigation" issue could
-  lead to the need for changes later)
+  lead to the need for changes later) (note: these labels have a prefix
+  of `-` simply to force them to all appear together in GitHub's
+  alphabetic sorting)
 
-  * `type: discussion`: This issue's resolution involves discussion
+  * `type: -discussion`: This issue's resolution involves discussion
     within the github issue page.
 
-  * `type: needs investigation`: A task that involves some
-    investigation. For example, this could involve performance
-    evaluations. As opposed to `type: discussion`, there will often be
-    significant work needed to close this issue. Once this is resolved,
-    other issues (enhancements or bugs) may be opened based on the
-    findings.
+  * `type: -investigation`: A task that involves some investigation. For
+    example, this could involve performance evaluations. As opposed to
+    `type: discussion`, there will often be significant work needed to
+    close this issue. Once this is resolved, other issues (enhancements
+    or bugs) may be opened based on the findings.
 
-  * `type: support needed`: A user or developer has run into trouble or
-    needs support with getting something to work.
+  * `type: -support`: A user or developer has run into trouble or needs
+    support with getting something to work.
   
 ### priority
 
@@ -91,15 +76,6 @@ priority.
 
 * `priority: low`: This issue can be deferred for a while
 
-### severity
-
-This label describes the impact of the issue. This is typically applied
-to bugs. Issues without a `severity` label have a normal or low
-severity.
-
-* `severity: critical`: This issue causes significant problems in
-  important model configurations.
-  
 ### blocked
 
 This label describes various reasons why an issue can't be dealt with
@@ -135,12 +111,24 @@ fixed.
 These are miscellaneous labels that can be applied to any issue to help
 people find certain classes of issues later.
 
+* `tag: bug - critical`: This tag can be applied to bugs, and means that
+  this bug causes significant problems in important model
+  configurations.
+  
+* `tag: bug - impacts science`: This tag can be applied to bugs, and
+  means that this bug causes significantly incorrect results in the
+  model's science, at least in some configurations. Bugs that cause the
+  model to crash are *not* given this label: this is reserved for
+  problems where the model runs but gives incorrect results (which is
+  often worse than crashing).
+  
+* `tag: en - major new science`: This tag can be applied to
+  enhancements, and means that this enhancement brings in major new
+  science capabilities.
+
 * `tag: good first issue`: This would be a good issue for someone who is
   just starting to contribute to CTSM.
   
-* `tag: help wanted`: The CTSM core team would love help from the
-  community on this issue.
-
 * `tag: lilac`: This issue is for the sake of the LILAC project
   (https://github.com/NCAR/lilac)
 
@@ -148,3 +136,28 @@ people find certain classes of issues later.
   should not change answers for any configuration (i.e., it is
   bit-for-bit). Therefore, it is a good candidate for being combined
   with other bit-for-bit issues in running the test suite.
+
+* `tag: support tools only`: Code changes that only affect auxiliary
+  support tools, without affecting the main CTSM code or the standard
+  input file support chain. This would include tools in the "contrib"
+  directory as well as other auxiliary tools that don't have standard
+  tests and are not used as part of normal operation of either CTSM or
+  the creation of surface datasets. For example, this includes refactor
+  tools, tools to create lists of input files for XML, etc.
+
+## Some good starting points for issue searches
+
+### Not in a project and not low priority
+
+This is a good starting point for issues that should be reviewed
+regularly. Issues in projects are excluded under the assumption that
+projects have their own prioritization / triaging process.
+
+[is:issue is:open -label:"priority: low" no:project](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22priority%3A+low%22+no%3Aproject+)
+
+### No `type` label
+
+All issues should have a type label. Those that don't may be missed in
+issue reviews.
+
+[is:issue is:open -label:"type: -discussion" -label:"type: -investigation" -label:"type: -support" -label:"type: bug" -label:"type: code cleanup" -label:"type: documentation" -label:"type: enhancement" -label:"type: tests"](https://github.com/escomp/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22type%3A+-discussion%22+-label%3A%22type%3A+-investigation%22+-label%3A%22type%3A+-support%22+-label%3A%22type%3A+bug%22+-label%3A%22type%3A+code+cleanup%22+-label%3A%22type%3A+documentation%22+-label%3A%22type%3A+enhancement%22+-label%3A%22type%3A+tests%22+)
