@@ -16,12 +16,47 @@
 # June 3, 2019: CLM-CMT meeting
 
 ## Agenda
-- [ ] Bill S: Suggestion for issue triage: periodically pick one "type"
+- [x] Bill S: Suggestion for issue triage: periodically pick one "type"
   category and go through issues in that category that (a) aren't in a
   project and (b) aren't labeled "low priority".
-- [ ] Bill S: Tag planning
+- [x] Bill S: Tag planning
   - Do others feel it's worth the time (computer & human) for me to
     separate my different small changes?
+    
+## Issue review
+
+We'll try to go through issues more frequently, grouped by type
+(excluding issues in a project and those already labeled "low priority";
+we'd stay on top of projects separately, and occasionally review "low
+priority" issues to see if they should be moved up in priority or
+closed). Maybe try to cycle through issues about once a year?
+
+Erik asked why we stopped going through issues in the past. Bill thinks
+it's because we didn't get a lot of value out of it last time. This may
+have been because we were too ambitious in what issues we selected as
+ones to tackle for CLM5. Moving forward, Bill suggests that we try to be
+less ambitious in what we select as "high priority", and more
+aggressively close issues as wontfixes.
+
+Today we went through the three types: discussion, support and
+investigation.
+
+We also talked a bit about milestones. Erik's feeling (which Bill agrees
+with) is that we can get rid of the "Future" milestone, using "Low
+priority" instead. We should just have milestones for particular
+upcoming tags we're targeting, like CESM2.1.1.
+
+## Tag planning
+
+Erik's general feeling is that it can be okay to combine multiple small
+bug fixes into a single tag, as long as the separation between the two
+is obvious enough that you could back one out without the other later if
+need be.
+
+However, for Bill's specific upcoming tags, it probably makes sense to
+keep them separate, since Bette or others may want to back out the snow
+depth bug fix, but trying to back out the
+h2osno-update-before-snowCapping would generate conflicts.
 
 # May 23, 2019
 
