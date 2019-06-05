@@ -2,14 +2,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MASTER NOR ON THE RELEASE BRANCH
 
-* [Issue#704](https://github.com/ESCOMP/ctsm/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
-
-  Carbon allocation to uptake responds to CN(uptake-cost) and CN(actual). The intended implementation is: For C:N less than the target C:N, C allocation is reduced with cost. For C:N greater than the target C:N, C allocation is increased with high C:N. However, the actual implementation is reversed.
-
-  Our assessment is that the impact is relatively small, but would affect climate; however it doesn’t appear to strongly affect transient C response.
-
-  This bug has not been fixed on master or the release branch.
-
 * [Issue#675](https://github.com/ESCOMP/ctsm/issues/675): Enabling carbon isotopes changes answers for transient cases
    
    13C and 14C soil C, litter C, root C, and soil respiration are incorrect in simulations with land cover change.
@@ -64,6 +56,16 @@ The following summarizes major bugs and issues found since the release of CLM5
   This can impact science in scenario runs where the snowpack melts.
 
   This bug has been fixed on the release branch (release-clm5.0.16).
+
+## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER BUT NOT ON THE RELEASE BRANCH
+
+* [Issue#704](https://github.com/ESCOMP/ctsm/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
+
+  Carbon allocation to uptake responds to CN(uptake-cost) and CN(actual). The intended implementation is: For C:N less than the target C:N, C allocation is reduced with cost. For C:N greater than the target C:N, C allocation is increased with high C:N. However, the actual implementation is reversed.
+
+  Our assessment is that the impact is relatively small, but would affect climate; however it doesn’t appear to strongly affect transient C response.
+
+  This bug has been fixed on master (ctsm1.0.dev043) but not on the release branch.
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER AND THE RELEASE BRANCH
 
