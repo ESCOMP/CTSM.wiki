@@ -16,10 +16,41 @@
 # June 12, 2019: CLM-CMT meeting
 
 ## Agenda
-- [ ] Erik: should we remove or fix things that are broken like CNDV or SUPL_NITRO? Or mark them as deeply broken?
-- [ ] Erik: Note, that we've inadvertently brought in a bug in mosart, by using the version on master rather than on the release branch (ESCOMP/mosart/#18).
-- [ ] Erik: pre-millennial datasets. I had the question on what level of support we should do for this? Anywhere from just creating the datasets, to having compsets to support it. What level and what priority is this?
-- [ ] Erik: what priority for anomaly forcing, data creation script, and example?
+- [x] Erik: should we remove or fix things that are broken like CNDV or
+  SUPL_NITRO? Or mark them as deeply broken?
+- [x] Erik: Note, that we've inadvertently brought in a bug in mosart,
+  by using the version on master rather than on the release branch
+  (ESCOMP/mosart/#18).
+- [x] Erik: pre-millennial datasets. I had the question on what level of
+  support we should do for this? Anywhere from just creating the
+  datasets, to having compsets to support it. What level and what
+  priority is this?
+- [x] Erik: what priority for anomaly forcing, data creation script, and
+  example?
+  
+## Things that are deeply broken
+
+CNDV: Dave isn't prepared to remove this yet. One idea is to stop people
+from running it unless the user specifies a flag to allow running it.
+
+`SUPL_NITRO`: There isn't yet a bug about this, but there should be. If
+you turn on `SUPL_NITRO` in clm5, it does something weird, because it's
+set up to work with the clm45 way of doing things rather than
+clm5. Again, we'll probably test for incompatibility and die (it's
+probably one or a set of clm5 parameterizations). Dave feels it could be
+good to keep this around as an option, but (at least eventually) just
+have it do the right thing with clm5. (A possible "simple" solution
+would be to just crank up N deposition.)
+
+## Anomaly forcing
+
+Dave: ideally, would be in next release.
+
+Script needs some work: it has some assumptions for cmip5.
+
+## Issue review
+
+We're reviewing type: bug, sorted by oldest first. Next up is #20.
 
 # June 3, 2019: CLM-CMT meeting
 
