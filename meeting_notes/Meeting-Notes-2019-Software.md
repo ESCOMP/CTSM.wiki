@@ -17,7 +17,7 @@
 
 ## Agenda
 - [ ] Erik: should we remove or fix things that are broken like CNDV or SUPL_NITRO? Or mark them as deeply broken?
-- [ ] Erik: Note, that we've inadvertently brought in a bug in mosart, by using the version on master rather than on the release branch (#ESCOMP/mosart/18).
+- [ ] Erik: Note, that we've inadvertently brought in a bug in mosart, by using the version on master rather than on the release branch (ESCOMP/mosart/#18).
 
 # June 3, 2019: CLM-CMT meeting
 
