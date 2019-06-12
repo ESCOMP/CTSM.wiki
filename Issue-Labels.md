@@ -91,6 +91,10 @@ if the condition blocking a given issue no longer applies.
   this label; this is mainly used for issues for which the only thing
   stopping us from fixing it right away is that it changes answers.)
 
+* `blocked: dependency`: This issue depends on some other issue, so we
+  won't start working on it until that issue is resolved. Both issues
+  should reference the other issue somewhere in their comments.
+
 ### closed
 
 These labels can be applied to issues that are closed without being
