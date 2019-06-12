@@ -13,6 +13,12 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 
+# June 12, 2019: CLM-CMT meeting
+
+## Agenda
+- [ ] Erik: should we remove or fix things that are broken like CNDV or SUPL_NITRO? Or mark them as deeply broken?
+- [ ] Erik: Note, that we've inadvertently brought in a bug in mosart, by using the version on master rather than on the release branch (#ESCOMP/mosart/18).
+
 # June 3, 2019: CLM-CMT meeting
 
 ## Agenda
