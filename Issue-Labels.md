@@ -93,7 +93,11 @@ if the condition blocking a given issue no longer applies.
 
 * `blocked: dependency`: This issue depends on some other issue, so we
   won't start working on it until that issue is resolved. Both issues
-  should reference the other issue somewhere in their comments.
+  should reference the other issue somewhere in their comments:
+  
+  * The blocked issue should use the phrase `Blocked by #XXX`
+  
+  * The blocking issue should use the phrase `Blocks #XXX`
 
 ### closed
 
