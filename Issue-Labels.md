@@ -158,13 +158,73 @@ people find certain classes of issues later.
 
 ## Some good starting points for issue searches
 
-### Not in a project and not low priority
+### Issues that should be reviewed regularly
 
-This is a good starting point for issues that should be reviewed
-regularly. Issues in projects are excluded under the assumption that
-projects have their own prioritization / triaging process.
+#### Starting point for search
 
-[is:issue is:open -label:"priority: low" no:project](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22priority%3A+low%22+no%3Aproject+)
+[is:issue is:open -label:"priority: low" -label:"blocked: dependency" no:project](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22priority%3A+low%22+-label%3A%22blocked%3A+dependency%22+no%3Aproject)
+
+#### Notes on what this excludes
+
+This excludes:
+
+* Low priority issues: these should be periodically reviewed, too, but
+  at a lower frequency
+
+* Issues that are blocked by other issues: these should periodically be
+  reviewed to check whether the blocking issue has been resolved, but
+  they don't need to be included in our standard issue triage
+
+* Issues in projects: these are excluded under the assumption that
+  projects have their own prioritization / triaging process
+  
+  (#adding-issues-to-projects)
+  * **Note about adding issues to projects:** Adding an issue to a
+    project removes it from our normal triage process. So, if there is
+    an issue that you want to include in a project but also want to
+    include in the normal triage process (typically because it is useful
+    to resolve this issue for general reasons in addition to for that
+    one project), then introduce a note in the project that references
+    the issue, but don't actually add the issue to the project. For
+    example, if an issue is partly for the sake of improving performance
+    but also partly for some other purpose, then do *not* add that issue
+    to the performance project; instead, add a note in the performance
+    project that references this issue.
+    
+#### Strategies for dealing with issues during an issue triage
+
+During an issue triage, we aim to either increase or decrease the
+visibility/priority of most issues; the "no action" choice should only
+be done for a minority of issues. Possible actions are:
+
+* To increase an issue's visibility/priority:
+
+  * Add the `priority: high` label
+  
+  * Assign it to someone (which generally indicates that that person
+    should work on the issue relatively soon)
+    
+  * Add it to the upcoming tags project
+  
+  * Add the `tag: simple bfb` label, so that it will be considered for
+    the next "simple bfb" tag
+    
+* To decrease an issue's visibility/priority:
+
+  * Close it, adding the appropriate `closed` label
+  
+  * Add the `priority: low` label
+  
+  * Add the `blocked: dependency` label
+    
+* Other actions:
+
+  * Add the issue to a project; then, in the future, the issue will be
+    considered in the planning process for that project rather than our
+    standard triaging process; however, see [the note above about adding
+    issues to projects](#adding-issues-to-projects)
+  
+  * Do nothing (this should only be done for a minority of issues)
 
 ### No `type` label
 
