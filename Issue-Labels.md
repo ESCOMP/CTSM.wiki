@@ -178,18 +178,18 @@ This excludes:
 * Issues in projects: these are excluded under the assumption that
   projects have their own prioritization / triaging process
   
-  * <a id="adding-issues-to-projects"></a>**Note about adding issues to
-    projects:** Adding an issue to a project removes it from our normal
-    triage process. So, if there is an issue that you want to include in
-    a project but also want to include in the normal triage process
-    (typically because it is useful to resolve this issue for general
-    reasons in addition to for that one project), then introduce a note
-    in the project that references the issue, but don't actually add the
-    issue to the project. For example, if an issue is partly for the
-    sake of improving performance but also partly for some other
-    purpose, then do *not* add that issue to the performance project;
-    instead, add a note in the performance project that references this
-    issue.
+  <a id="adding-issues-to-projects"></a>
+  * **Note about adding issues to projects:** Adding an issue to a
+    project removes it from our normal triage process. So, if there is
+    an issue that you want to include in a project but also want to
+    include in the normal triage process (typically because it is useful
+    to resolve this issue for general reasons as well as for that one
+    project), then introduce a note in the project that references the
+    issue, but don't actually add the issue to the project. For example,
+    if an issue is partly for the sake of improving performance but also
+    partly for some other purpose, then do *not* add that issue to the
+    performance project; instead, add a note in the performance project
+    that references this issue.
     
 #### Strategies for dealing with issues during an issue triage
 
