@@ -204,7 +204,7 @@ be done for a minority of issues. Possible actions are:
   * Assign it to someone (which generally indicates that that person
     should work on the issue relatively soon)
     
-  * Add it to the upcoming tags project
+  * Add it to the [Upcoming tags project](https://github.com/ESCOMP/ctsm/projects/6)
   
   * Add the `tag: simple bfb` label, so that it will be considered for
     the next "simple bfb" tag
