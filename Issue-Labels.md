@@ -40,7 +40,7 @@ reviewing it multiple times.)
     capabilities or improve the behavior of existing capabilities. The
     changes can be of a scientific or purely software (e.g., user
     interface) nature; if this involves major new science, the issue
-    should also be given the `tag: en - major new science` label. Note
+    should also be given the `tag: enh - major new science` label. Note
     that, if the issue mainly involves changing internal code structure
     rather than external behavior, it should be given the `type: code
     cleanup` label rather than this one.
@@ -133,7 +133,7 @@ people find certain classes of issues later.
   problems where the model runs but gives incorrect results (which is
   often worse than crashing).
   
-* `tag: en - major new science`: This tag can be applied to
+* `tag: enh - major new science`: This tag can be applied to
   enhancements, and means that this enhancement brings in major new
   science capabilities.
 
