@@ -150,6 +150,25 @@ people find certain classes of issues later.
 * `tag: good first issue`: This would be a good issue for someone who is
   just starting to contribute to CTSM.
   
+* `tag: next`: We have identified this as an issue that should get some
+  attention soon (e.g., in the next week or two). This differs from
+  `priority`: even low priority issues may be tagged `next`, e.g., if we
+  want to look back and see if this is still an issue. Often an issue
+  will be given this a label during an issue triage to note that someone
+  should look at this and either resolve it or decide what to do about
+  it.
+  
+  * This label should be removed once the near-term action has been
+    taken, so that only issues that still need some near-term action
+    keep this label. (e.g., if you look into an issue and decide it
+    should be low priority to actually resolve it, then the `tag: next`
+    label should be removed.)
+  
+  * Not all issues that are being actively worked on need to have this
+    label: this label is meant as a convenient way to remember what we
+    have decided to work on next, but if you don't need this label in
+    order to remember the issue, then there's no need to apply it.
+  
 * `tag: simple bfb`: This issue should be relatively easy to fix and
   should not change answers for any configuration (i.e., it is
   bit-for-bit). Therefore, it is a good candidate for being combined
@@ -167,9 +186,22 @@ people find certain classes of issues later.
 
 ### Issues that should be reviewed regularly
 
-#### Starting point for search
+#### Before doing this search
+
+Before doing the below search, we should first review any outstanding
+`next` issues to see what near-term priorities still need to be done (or
+if there are any `next` issues that should have that label removed):
+
+[is:issue is:open label:"tag: next"](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+next%22)
+
+
+#### Search for issues that should be reviewed regularly
+
+A starting point for this search is:
 
 [is:issue is:open -label:"priority: low" -label:"blocked: dependency" no:project](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22priority%3A+low%22+-label%3A%22blocked%3A+dependency%22+no%3Aproject)
+
+On top of that, we will often filter on specific types, etc.
 
 #### Notes on what this excludes
 
@@ -204,9 +236,13 @@ During an issue triage, we aim to either increase or decrease the
 visibility/priority of most issues; the "no action" choice should only
 be done for a minority of issues. Possible actions are:
 
-* To increase an issue's visibility/priority:
+* To increase an issue's visibility/priority, do one or more of the
+  following:
 
   * Add the `priority: high` label
+  
+  * Add the `tag: next` label, indicating that someone should look at
+    this more in the next week or two
   
   * Assign it to someone (which generally indicates that that person
     should work on the issue relatively soon)
@@ -219,7 +255,8 @@ be done for a minority of issues. Possible actions are:
   * Add the `tag: good first issue` label, so that it will be considered
     for new contributors to CTSM
     
-* To decrease an issue's visibility/priority:
+* To decrease an issue's visibility/priority, do one or more of the
+  following:
 
   * Close it, adding the appropriate `closed` label
   
