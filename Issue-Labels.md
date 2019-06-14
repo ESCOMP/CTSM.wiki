@@ -150,9 +150,6 @@ people find certain classes of issues later.
 * `tag: good first issue`: This would be a good issue for someone who is
   just starting to contribute to CTSM.
   
-* `tag: lilac`: This issue is for the sake of the LILAC project
-  (https://github.com/NCAR/lilac)
-
 * `tag: simple bfb`: This issue should be relatively easy to fix and
   should not change answers for any configuration (i.e., it is
   bit-for-bit). Therefore, it is a good candidate for being combined
