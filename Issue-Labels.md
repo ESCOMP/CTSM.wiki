@@ -209,6 +209,9 @@ be done for a minority of issues. Possible actions are:
   * Add the `tag: simple bfb` label, so that it will be considered for
     the next "simple bfb" tag
     
+  * Add the `tag: good first issue` label, so that it will be considered
+    for new contributors to CTSM
+    
 * To decrease an issue's visibility/priority:
 
   * Close it, adding the appropriate `closed` label
