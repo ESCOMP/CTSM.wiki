@@ -95,9 +95,11 @@ if the condition blocking a given issue no longer applies.
   won't start working on it until that issue is resolved. Both issues
   should reference the other issue somewhere in their comments:
   
-  * The blocked issue should use the phrase `Blocked by #XXX`
+  * The blocked issue should use the phrase `Blocked by #XXX` in a
+    comment
   
-  * The blocking issue should use the phrase `Blocks #XXX`
+  * **The blocking issue should be given the label, `tag: blocker`**,
+    and should use the phrase `Blocks #XXX` in a comment
 
 ### closed
 
@@ -121,6 +123,14 @@ fixed.
 
 These are miscellaneous labels that can be applied to any issue to help
 people find certain classes of issues later.
+
+* `tag: blocker`: This tag should be used for issues that are blocking
+  some other issue. The other issue should have the label, `blocked:
+  dependency`. This issue should use the phrase `Blocks #XXX` in a
+  comment. The purpose of this label is to help us remember to remove
+  the `blocked: dependency` label from the other issue once this one is
+  resolved; in addition, by calling out that this issue is a blocker, we
+  may give it higher priority.
 
 * `tag: bug - critical`: This tag can be applied to bugs, and means that
   this bug causes significant problems in important model
