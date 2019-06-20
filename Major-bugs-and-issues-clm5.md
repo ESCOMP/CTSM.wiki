@@ -25,12 +25,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has not yet been fixed.
 
-* [Issue#573](https://github.com/ESCOMP/ctsm/issues/573): Snow depth increase due to inconsistent snow cover fraction calculation
-
-  In the presence of surface water, the old and new snow cover fractions are inconsistently calculated in subroutine "SnowCompaction". This can result in significant negative compaction (snow depth increase) during snow melt.
-
-  This bug has not yet been fixed.
-
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MASTER
 
 * [Issue#624](https://github.com/ESCOMP/ctsm/issues/624): QNOEVAP history output is incorrect.
@@ -58,6 +52,12 @@ The following summarizes major bugs and issues found since the release of CLM5
   This bug has been fixed on the release branch (release-clm5.0.16).
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER BUT NOT ON THE RELEASE BRANCH
+
+* [Issue#573](https://github.com/ESCOMP/ctsm/issues/573): Snow depth increase due to inconsistent snow cover fraction calculation
+
+  In the presence of surface water, the old and new snow cover fractions are inconsistently calculated in subroutine "SnowCompaction". This can result in significant negative compaction (snow depth increase) during snow melt.
+
+  This bug has been fixed on master (ctsm1.0.dev047) but not on the release branch.
 
 * [Issue#704](https://github.com/ESCOMP/ctsm/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
 
