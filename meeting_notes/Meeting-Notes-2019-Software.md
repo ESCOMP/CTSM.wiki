@@ -13,6 +13,13 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 
+# July 3rd, 2019, Next CLM-CMT Meeting:
+
+## Agenda
+- [ ] Erik: FAN Project, only a couple can make changes. Can we open that up? Looks like we can edit the level of
+access to projects for a team to the project board. The default seems to be pretty high level.
+- [ ] Erik: Along same lines there is no "tiage" level for access, we possibly should put some people in this level.
+
 # June 12, 2019: CLM-CMT meeting
 
 ## Agenda
