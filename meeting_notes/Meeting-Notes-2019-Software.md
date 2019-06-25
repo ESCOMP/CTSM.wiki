@@ -16,9 +16,10 @@
 # July 3rd, 2019, Next CLM-CMT Meeting:
 
 ## Agenda
-- [ ] Erik: FAN Project, only a couple can make changes. Can we open that up? Looks like we can edit the level of
-access to projects for a team to the project board. The default seems to be pretty high level.
-- [ ] Erik: Along same lines there is no "tiage" level for access, we possibly should put some people in this level.
+- [ ] Erik: FAN Project, only a couple people can make changes. Can we open that up? Looks like we can edit the level of
+access to projects for a team to the project board. The default seems to be a pretty high level.
+- [ ] Erik: Along same lines there is a "triage" level for access, we possibly should put some people in this level.
+- [ ] Erik: The change in disk space on glade to have a clock on all data. Does that apply to our inputdata and forcing data? Is it going to be deleting our input data if it doesn't happen to be used often enough?
 
 # June 12, 2019: CLM-CMT meeting
 
