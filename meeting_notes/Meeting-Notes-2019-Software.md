@@ -23,6 +23,7 @@ access to projects for a team to the project board. The default seems to be a pr
 - [ ] Erik: The cn-matrix branch substantially lowers the tolerance for CN balance checks and CNPrecision when matrixcn is on. We've now started asking them about it. What do we do to move forward on this? And do I put any time into the other things I was working on?
 - [ ] Erik: At the workshop John Dennis suggested we directly output in CMIP format (so time-series and with CMIP names and units). Is this something we want to work on? I can see how to do this by adding a new namelist item, and some new history data types (we can't base it solely on what's existing)
 - [ ] Erik: CESM Software Eng. group asked for priorities. I'm curious to match what we thought with what scientist's think.
+- [ ] Erik: Should we try to get master to a regular cime tag?
 
 # June 12, 2019: CLM-CMT meeting
 
