@@ -19,7 +19,10 @@
 - [ ] Erik: Machine change requires a new cime tag for both master and release-clm5.0. Should we send out a message about this being a problem to ctsm-dev? What's our plan to get this fixed for CESM and CTSM?
 - [ ] Erik: FAN Project, only a couple people can make changes. Can we open that up? Looks like we can edit the level of
 access to projects for a team to the project board. The default seems to be a pretty high level.
-- [ ] Erik: Along same lines there is a "triage" level for access, we possibly should put some people in this level.
+- [ ] Erik: Along same lines there is a "triage" level for access, we
+  possibly should put some people in this level.
+  - Bill: Thanks for pointing out that new feature. I'd suggest that we
+    turn the CTSM-read team into a CTSM-triage team.
 - [ ] Erik: The change in disk space on glade to have a clock on all data. Does that apply to our inputdata and forcing data? Is it going to be deleting our input data if it doesn't happen to be used often enough?
 - [ ] Erik: The cn-matrix branch substantially lowers the tolerance for CN balance checks and CNPrecision when matrixcn is on. We've now started asking them about it. What do we do to move forward on this? And do I put any time into the other things I was working on?
 - [ ] Erik: At the workshop John Dennis suggested we directly output in CMIP format (so time-series and with CMIP names and units). Is this something we want to work on? I can see how to do this by adding a new namelist item, and some new history data types (we can't base it solely on what's existing)
