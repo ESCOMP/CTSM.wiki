@@ -1,3 +1,8 @@
+# July 8, 2019: CLM-CMT
+
+## Agenda
+- [ ] Bill (if time): bug triage
+
 # Next Thursday meeting
 
 ## Agenda
@@ -13,25 +18,115 @@
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
 
-# July 3rd, 2019, Next CLM-CMT Meeting:
+# July 3, 2019: CLM-CMT Meeting:
 
 ## Agenda
-- [ ] Erik: Machine change requires a new cime tag for both master and release-clm5.0. Should we send out a message about this being a problem to ctsm-dev? What's our plan to get this fixed for CESM and CTSM?
-- [ ] Erik: FAN Project, only a couple people can make changes. Can we open that up? Looks like we can edit the level of
-access to projects for a team to the project board. The default seems to be a pretty high level.
-- [ ] Erik: Along same lines there is a "triage" level for access, we
+- [x] Erik: Machine change requires a new cime tag for both master and
+  release-clm5.0. Should we send out a message about this being a
+  problem to ctsm-dev? What's our plan to get this fixed for CESM and
+  CTSM?
+- [x] Erik: FAN Project, only a couple people can make changes. Can we
+  open that up? Looks like we can edit the level of access to projects
+  for a team to the project board. The default seems to be a pretty high
+  level.
+- [x] Erik: Along same lines there is a "triage" level for access, we
   possibly should put some people in this level.
   - Bill: Thanks for pointing out that new feature. I'd suggest that we
     turn the CTSM-read team into a CTSM-triage team.
-- [ ] Erik: The change in disk space on glade to have a clock on all data. Does that apply to our inputdata and forcing data? Is it going to be deleting our input data if it doesn't happen to be used often enough?
-- [ ] Erik: The cn-matrix branch substantially lowers the tolerance for CN balance checks and CNPrecision when matrixcn is on. We've now started asking them about it. What do we do to move forward on this? And do I put any time into the other things I was working on?
-- [ ] Erik: At the workshop John Dennis suggested we directly output in CMIP format (so time-series and with CMIP names and units). Is this something we want to work on? I can see how to do this by adding a new namelist item, and some new history data types (we can't base it solely on what's existing)
-- [ ] Erik: CESM Software Eng. group asked for priorities. I'm curious to match what we thought with what scientist's think.
-- [ ] Erik: Should we try to get master to a regular cime tag?
-- [ ] Erik: Note latest ctsm issue where a symlink to a file (rather than through a directory) saves the symlink itself and NOT the datafile. Symlinks for directories seem to work as expected.
-- [ ] Erik: NOTE: I've had to use patch to bring the release changes to master. I wasn't
-able to get it to work through git merges, or even git apply. But, doing patches
-by hand has been working.
+- [x] Erik: The change in disk space on glade to have a clock on all
+  data. Does that apply to our inputdata and forcing data? Is it going
+  to be deleting our input data if it doesn't happen to be used often
+  enough?
+- [x] Erik: The cn-matrix branch substantially lowers the tolerance for
+  CN balance checks and CNPrecision when matrixcn is on. We've now
+  started asking them about it. What do we do to move forward on this?
+  And do I put any time into the other things I was working on?
+- [x] Erik: At the workshop John Dennis suggested we directly output in
+  CMIP format (so time-series and with CMIP names and units). Is this
+  something we want to work on? I can see how to do this by adding a new
+  namelist item, and some new history data types (we can't base it
+  solely on what's existing)
+- [x] Erik: CESM Software Eng. group asked for priorities. I'm curious
+  to match what we thought with what scientist's think.
+- [x] Erik: Should we try to get master to a regular cime tag?
+- [x] Erik: Note latest ctsm issue where a symlink to a file (rather
+  than through a directory) saves the symlink itself and NOT the
+  datafile. Symlinks for directories seem to work as expected.
+- [x] Erik: NOTE: I've had to use patch to bring the release changes to
+  master. I wasn't able to get it to work through git merges, or even
+  git apply. But, doing patches by hand has been working.
+- [x] Bill: tag planning
+
+## Sam's next priorities
+
+In addition to what he's working on now:
+- https://github.com/ESCOMP/ctsm/issues/279
+- https://github.com/ESCOMP/ctsm/issues/728
+- https://github.com/ESCOMP/ctsm/issues/729
+
+## Canopy iterations
+
+Sam couldn't find any solution that led to consistent improvement. So he
+feels that we should leave this as is for now.
+
+## Triage permission level
+
+From some experimentation after the meeting: triage permission level
+currently does NOT give you the ability to edit projects. However, Bill
+went ahead and changed the CTSM team to have triage permission levels
+anyway, because it will be helpful to allow those people to edit issue
+labels.
+
+Bill sent a feature request to GitHub asking them to give people with
+triage permission levels the ability to modify projects.
+
+## CN Matrix branch: changed tolerances
+
+For precision control:
+- In our standard code: Erik recalls that we ran into trouble with
+  setting all negative values to 0, so we just set slightly negative
+  values to 0, and leave very negative values as is.
+- It looks like, on the CN Matrix branch, very negative values are now
+  set to 0. (Though it may be that there is a window of moderately
+  negative values that are left as is?)
+
+A separate issue is the general relaxation of tolerances in the balance
+checks.
+- Erik wonders if there is some process that is left out.
+- Path forward: ask the developer about this first, and see if he's able
+  to provide guidance or figure this out. Ask if he has any hypotheses
+  about this.
+  
+## Outputting directly in CMIP format
+
+Dave feels this should be a CESM-wide decision: there probably isn't
+much benefit in our doing it if it isn't being done CESM-wide.
+
+The easiest thing is changing the field names and units. Changing to
+write out time series rather than time slices is harder, though Erik
+sees a way this could be done.
+
+## SEWG survey
+
+If we ask the scientists, we could reframe it as: what are the
+priorities of a scientist, and/or in which of these area(s) do they feel
+CTSM could particularly need work.
+
+## Getting master to a cime tag
+
+Bill: maybe not super-high priority. More important is adding a test to
+the prealpha test suite that would expose the problem on hobart. (Though
+that may not have helped in this particular case.)
+
+## Moving diffs from release to master
+
+Part of the problem is that there were file renames.
+
+https://stackoverflow.com/questions/32843857/git-cherry-pick-with-target-file-renamed/32844015
+and
+https://stackoverflow.com/questions/9772598/backport-changes-from-renamed-file
+and https://diego.assencio.com/?index=3a9fab02df4edf42cf495bf087b37c2d
+suggest solutions for cherry-pick. Negin suggests --find-renames.
 
 # June 12, 2019: CLM-CMT meeting
 
