@@ -29,6 +29,9 @@ access to projects for a team to the project board. The default seems to be a pr
 - [ ] Erik: CESM Software Eng. group asked for priorities. I'm curious to match what we thought with what scientist's think.
 - [ ] Erik: Should we try to get master to a regular cime tag?
 - [ ] Erik: Note latest ctsm issue where a symlink to a file (rather than through a directory) saves the symlink itself and NOT the datafile. Symlinks for directories seem to work as expected.
+- [ ] Erik: NOTE: I've had to use patch to bring the release changes to master. I wasn't
+able to get it to work through git merges, or even git apply. But, doing patches
+by hand has been working.
 
 # June 12, 2019: CLM-CMT meeting
 
