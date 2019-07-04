@@ -118,6 +118,20 @@ Bill: maybe not super-high priority. More important is adding a test to
 the prealpha test suite that would expose the problem on hobart. (Though
 that may not have helped in this particular case.)
 
+Update after the meeting: Erik says:
+- I checked to make sure there were prealpha tests in our testlist for
+  hobart and there is. So Chris would've run into cime issue #3142 if he
+  would've done prealpha testing on that cime tag he made for me.
+- Do we as a practice make them run prealpha testing before trying out a
+  cime tag in ctsm? I'm not sure there's a clear procedural way to
+  prevent this problem in the future, when I needed a cime tag to make
+  the ctsm tag. I think they do make cime tags before testing, and if
+  problems are found in testing they then make a new cime tag. So we
+  could try to only use cime tags that have gone through prealpha
+  testing. But, the cesm tag had both the cime and ctsm tag in it -- so
+  do you do a round of testing with only a cime update when new cime
+  tags are made?
+
 ## Moving diffs from release to master
 
 Part of the problem is that there were file renames.
