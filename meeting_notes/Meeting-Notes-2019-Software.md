@@ -3,6 +3,7 @@
 ## Agenda
 - [ ] Erik: Issue #741 has been a problem for several CMIP simulations (Keith L., Simone, Peter). Keith L. has a solution, and Keith O. has a better one. What should we do about this?
 - [ ] Erik: According to Bill's notes. inputdata won't be on a clock, but our forcing data will be. That's probably OK for the data that's imported into svn inputdata. But, would be a problem for data that's not which we sometimes have (such as CRUJRA, Princeton, ERAI). So do we need to periodically have a script that touches all the files or store in svn?
+- [ ] Erik: Marysa's SLIM model. What's the priority/timeline on bringing this in?
 - [ ] Erik: zenhub, I installed the extension. Negin, have you used some of these new features and know how to use them? Some of it's tied into certain types of agile software methodology. It seems worth looking into just for that reason.
 - [ ] Erik: FYI. There's a way to set organization level project access, but didn't find one for repository level.
 - [ ] Bill (if time): bug triage
