@@ -1,12 +1,11 @@
-# July 8, 2019: CLM-CMT
+# Next CLM-CMT meeting
 
 ## Agenda
-- [ ] Erik: Issue #741 has been a problem for several CMIP simulations (Keith L., Simone, Peter). Keith L. has a solution, and Keith O. has a better one. What should we do about this?
-- [ ] Erik: According to Bill's notes. inputdata won't be on a clock, but our forcing data will be. That's probably OK for the data that's imported into svn inputdata. But, would be a problem for data that's not which we sometimes have (such as CRUJRA, Princeton, ERAI). So do we need to periodically have a script that touches all the files or store in svn?
-- [ ] Erik: Marysa's SLIM model. What's the priority/timeline on bringing this in?
-- [ ] Erik: zenhub, I installed the extension. Negin, have you used some of these new features and know how to use them? Some of it's tied into certain types of agile software methodology. It seems worth looking into just for that reason.
-- [ ] Erik: FYI. There's a way to set organization level project access, but didn't find one for repository level.
-- [ ] Bill (if time): bug triage
+- [ ] Erik: zenhub, I installed the extension. Negin, have you used some
+  of these new features and know how to use them? Some of it's tied into
+  certain types of agile software methodology. It seems worth looking
+  into just for that reason.
+- [ ] Bill (if time): Bug triage: next up in "type: bug": #48
 
 # Next Thursday meeting
 
@@ -22,6 +21,29 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
+
+# July 8, 2019: CLM-CMT
+
+## Agenda
+- [x] Erik: Issue #741 has been a problem for several CMIP simulations
+  (Keith L., Simone, Peter). Keith L. has a solution, and Keith O. has a
+  better one. What should we do about this?
+- [x] Erik: According to Bill's notes. inputdata won't be on a clock,
+  but our forcing data will be. That's probably OK for the data that's
+  imported into svn inputdata. But, would be a problem for data that's
+  not which we sometimes have (such as CRUJRA, Princeton, ERAI). So do
+  we need to periodically have a script that touches all the files or
+  store in svn?
+- [x] Erik: Marysa's SLIM model. What's the priority/timeline on
+  bringing this in?
+- [x] Erik: FYI. There's a way to set organization level project access,
+  but didn't find one for repository level.
+- [x] Bill (if time): bug triage
+
+## Forcing data that might be scrubbed
+
+Not sure what we want to do about this... might need to talk with the
+broader group about this.
 
 # July 3, 2019: CLM-CMT Meeting:
 
