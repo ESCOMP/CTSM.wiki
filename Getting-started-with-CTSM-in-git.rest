@@ -70,6 +70,10 @@ to longer and more comprehensive):
 * For a glossary of common terms used in git and GitHub documentation, see the `GitHub
   glossary <https://help.github.com/articles/github-glossary/>`__.
 
+* For a brief overview of git and GitHub, including example workflows and links to more
+  in-depth resources, we recommend `GitHub's Git Handbook
+  <https://guides.github.com/introduction/git-handbook/>`__.
+
 * For a hands-on introduction, we recommend `Software Carpentry's git tutorial
   <http://swcarpentry.github.io/git-novice/>`__.
 
