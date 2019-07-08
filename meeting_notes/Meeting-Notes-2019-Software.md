@@ -1,6 +1,9 @@
 # July 8, 2019: CLM-CMT
 
 ## Agenda
+- [ ] Erik: According to Bill's notes. inputdata won't be on a clock, but our forcing data will be. That's probably OK for the data that's imported into svn inputdata. But, would be a problem for data that's not which we sometimes have. So do we need to periodically have a script that touches all the files or store in svn?
+- [ ] Erik: zenhub, I installed the extension. Negin, have you used some of these new features and know how to use them? Some of it's tied into certain types of agile software methodology. It seems worth looking into just for that reason.
+- [ ] Erik: FYI. There's a way to set organization level project access, but didn't find one for repository level.
 - [ ] Bill (if time): bug triage
 
 # Next Thursday meeting
