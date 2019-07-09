@@ -10,6 +10,7 @@
 # Next Thursday meeting
 
 ## Agenda
+- [ ] Bill S / Sam: UI for https://github.com/ESCOMP/ctsm/issues/728
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
   start at 5? This would align the CTSM dev tags with our
   physics/configuration version numbers. Originally we thought we'd have
