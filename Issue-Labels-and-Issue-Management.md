@@ -1,3 +1,26 @@
+# Table of Contents
+
+<!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc) -->
+
+* [Issue management / triage](#issue-management--triage)
+   * [Check every week](#check-every-week)
+      * [Review issues labeled next](#review-issues-labeled-next)
+      * [Check whether there are critical bugs that should be added to the "high priority" project](#check-whether-there-are-critical-bugs-that-should-be-added-to-the-high-priority-project)
+      * [Review high priority issues](#review-high-priority-issues)
+      * [Review project boards for any upcoming releases](#review-project-boards-for-any-upcoming-releases)
+      * [Review upcoming tags](#review-upcoming-tags)
+   * [Periodically review and triage the issue backlog](#periodically-review-and-triage-the-issue-backlog)
+      * [Search for issues that should be reviewed regularly](#search-for-issues-that-should-be-reviewed-regularly)
+      * [Notes on what this excludes](#notes-on-what-this-excludes)
+      * [Strategies for dealing with issues during an issue triage](#strategies-for-dealing-with-issues-during-an-issue-triage)
+   * [Finding issues without a type label](#finding-issues-without-a-type-label)
+* [Issue labels](#issue-labels)
+   * [type](#type)
+   * [priority](#priority)
+   * [blocked](#blocked)
+   * [closed](#closed)
+   * [tag](#tag)
+
 ## Issue management / triage
 
 ### Check every week
