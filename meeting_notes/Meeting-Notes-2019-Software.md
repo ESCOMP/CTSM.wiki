@@ -11,6 +11,8 @@
 
 ## Agenda
 - [ ] Bill S / Sam: UI for https://github.com/ESCOMP/ctsm/issues/728
+- [ ] Bill S / Sam: Issue with 5 layers and BGC:
+  https://github.com/ESCOMP/ctsm/pull/759#issuecomment-509867394
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
   start at 5? This would align the CTSM dev tags with our
   physics/configuration version numbers. Originally we thought we'd have
