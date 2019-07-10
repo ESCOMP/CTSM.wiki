@@ -86,9 +86,9 @@ This excludes:
   * **Note about closing projects:** For similar reasons, you need to be
     careful when closing a project. If there are any still-open issues
     in the project, they will not be considered in our normal triage
-    process. Thus, when closing a project, either (a) ensure that there
-    are no open issues left in the project, or (b) delete the project
-    rather than just closing it.
+    process. Thus, **when closing a project, either (a) ensure that
+    there are no open issues left in the project, or (b) delete the
+    project rather than just closing it.**
     
 #### Strategies for dealing with issues during an issue triage
 
