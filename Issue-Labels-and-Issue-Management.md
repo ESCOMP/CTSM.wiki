@@ -1,15 +1,49 @@
-## Some good starting points for issue searches
+## Issue management / triage
 
-### Issues that should be reviewed regularly
+### Check every week
 
-#### Before doing this search
+#### Review issues labeled `next`
 
-Before doing the below search, we should first review any outstanding
-`next` issues to see what near-term priorities still need to be done (or
-if there are any `next` issues that should have that label removed):
+Every week, we should review any outstanding `next` issues to see what
+near-term priorities still need to be done (or if there are any `next`
+issues that should have that label removed):
 
 [is:issue is:open label:"tag: next"](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+next%22)
 
+#### Check whether there are critical bugs that should be added to the "high priority" project
+
+Many bugs with the "critical" tag should be given the "priority: high"
+label and added to the "high priority" project. We should frequently
+check to make sure none of these fall through the cracks, via this
+search:
+
+[is:issue is:open label:"tag: bug - critical" -project:ESCOMP/ctsm/25](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+bug+-+critical%22+-project%3AESCOMP%2Fctsm%2F25+)
+
+#### Review high priority issues
+
+Review the [High priority project
+board](https://github.com/ESCOMP/ctsm/projects/25); make sure issues are
+prioritized appropriately and are not falling through the cracks.
+
+Also check whether there are any issues newly-labeled "priority: high"
+that are not yet in this board: Click on "add cards", then search for:
+`is:open label:"priority: high"`. (Note that the important thing for
+issue triage is that an issue be on this board. The label is mainly
+useful as a visual indicator that an issue is high priority when viewing
+a big list of issues. So it's okay if an issue is on this board but
+doesn't have the "priority: high" label.)
+
+#### Review project boards for any upcoming releases
+
+We should have a project board for each upcoming release. For releases
+coming up soon, review the project board weekly; for releases further
+out, we should review the project board every few weeks.
+
+#### Review upcoming tags
+
+Review the [Upcoming tags project board](https://github.com/ESCOMP/ctsm/projects/6)
+
+### Periodically review and triage the issue backlog
 
 #### Search for issues that should be reviewed regularly
 
@@ -17,7 +51,9 @@ A starting point for this search is:
 
 [is:issue is:open -label:"priority: low" -label:"blocked: dependency" no:project](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22priority%3A+low%22+-label%3A%22blocked%3A+dependency%22+no%3Aproject)
 
-On top of that, we will often filter on specific types, etc.
+On top of that, we will often filter on specific types. Typically, we'll
+pick one type (e.g., "bug") and take as many weeks as is necessary to go
+through all issues of that type before moving on to the next type.
 
 #### Notes on what this excludes
 
@@ -55,7 +91,8 @@ be done for a minority of issues. Possible actions are:
 * To increase an issue's visibility/priority, do one or more of the
   following:
 
-  * Add the `priority: high` label
+  * Add the `priority: high` label and add it to the [High priority
+project](https://github.com/ESCOMP/ctsm/projects/25)
   
   * Add the `tag: next` label, indicating that someone should look at
     this more in the next week or two
@@ -89,7 +126,7 @@ be done for a minority of issues. Possible actions are:
   
   * Do nothing (this should only be done for a minority of issues)
 
-### No `type` label
+### Finding issues without a `type` label
 
 All issues should have a type label. Those that don't may be missed in
 issue reviews.
@@ -175,6 +212,12 @@ priority.
 
 * `priority: high`: This issue should be addressed soon
 
+  * **Issues with this label should also be added to the [High priority
+project board](https://github.com/ESCOMP/ctsm/projects/25)**. The
+important thing for issue triage is that an issue be on this board. The
+label is mainly useful as a visual indicator that an issue is high
+priority when viewing a big list of issues.
+
 * `priority: low`: This issue can be deferred for a while
 
 ### blocked
@@ -254,7 +297,8 @@ people find certain classes of issues later.
   want to look back and see if this is still an issue. Often an issue
   will be given this a label during an issue triage to note that someone
   should look at this and either resolve it or decide what to do about
-  it.
+  it. This can also be added to flag an issue as needing follow-up in
+  our next weekly meeting.
   
   * This label should be removed once the near-term action has been
     taken, so that only issues that still need some near-term action
