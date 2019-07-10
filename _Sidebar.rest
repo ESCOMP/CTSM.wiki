@@ -28,7 +28,8 @@
   * `List of common problems to watch out for when developing / reviewing code
     <https://github.com/ESCOMP/ctsm/wiki/List-of-common-problems>`_
 
-  * `Issue labels <https://github.com/ESCOMP/ctsm/wiki/Issue-Labels>`_
+  * `Issue labels and issue management
+    <https://github.com/ESCOMP/ctsm/wiki/Issue-Labels-and-Issue-Management>`_
 
   * `PR labels <https://github.com/ESCOMP/ctsm/wiki/PR-Labels>`_
 
