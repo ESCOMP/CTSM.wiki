@@ -50,7 +50,7 @@ that are not yet in the "high priority" project board, via this search:
 [is:issue is:open label:"priority: high" -project:ESCOMP/ctsm/25](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22priority%3A+high%22+-project%3AESCOMP%2Fctsm%2F25)
 
 Add any resulting issues to the board. (One way to do this is from the
-project board: Click on "add cards", then search for: `is:open is:issue
+project board: Click on "add cards", then search for: `is:issue is:open
 label:"priority: high"`; add any resulting cards to the board.) (Note
 that the important thing for issue triage is that an issue be on this
 board. The label is mainly useful as a visual indicator that an issue is
