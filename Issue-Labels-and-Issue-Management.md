@@ -12,10 +12,10 @@ issues that should have that label removed):
 
 #### Check whether there are critical bugs that should be added to the "high priority" project
 
-Many bugs with the "critical" tag should be given the "priority: high"
-label and added to the "high priority" project. We should frequently
-check to make sure none of these fall through the cracks, via this
-search:
+Many (though not necessarily all) bugs with the "critical" tag should be
+given the "priority: high" label and added to the "high priority"
+project. We should frequently check to make sure none of these fall
+through the cracks, via this search:
 
 [is:issue is:open label:"tag: bug - critical" -project:ESCOMP/ctsm/25](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+bug+-+critical%22+-project%3AESCOMP%2Fctsm%2F25+)
 
@@ -27,11 +27,12 @@ prioritized appropriately and are not falling through the cracks.
 
 Also check whether there are any issues newly-labeled "priority: high"
 that are not yet in this board: Click on "add cards", then search for:
-`is:open label:"priority: high"`. (Note that the important thing for
-issue triage is that an issue be on this board. The label is mainly
-useful as a visual indicator that an issue is high priority when viewing
-a big list of issues. So it's okay if an issue is on this board but
-doesn't have the "priority: high" label.)
+`is:open label:"priority: high"`; add any resulting cards to the
+board. (Note that the important thing for issue triage is that an issue
+be on this board. The label is mainly useful as a visual indicator that
+an issue is high priority when viewing a big list of issues. So it's
+okay if an issue is on this board but doesn't have the "priority: high"
+label.)
 
 #### Review project boards for any upcoming releases
 
@@ -81,6 +82,13 @@ This excludes:
     partly for some other purpose, then do *not* add that issue to the
     performance project; instead, add a note in the performance project
     that references this issue.
+    
+  * **Note about closing projects:** For similar reasons, you need to be
+    careful when closing a project. If there are any still-open issues
+    in the project, they will not be considered in our normal triage
+    process. Thus, when closing a project, either (a) ensure that there
+    are no open issues left in the project, or (b) delete the project
+    rather than just closing it.
     
 #### Strategies for dealing with issues during an issue triage
 
