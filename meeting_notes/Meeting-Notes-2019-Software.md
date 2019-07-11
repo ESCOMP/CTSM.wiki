@@ -21,6 +21,9 @@
   oldfflag == 0 cannot be combined with subgridflag == 0? (That seems to
   be the case based on
   https://github.com/ESCOMP/ctsm/issues/503#issuecomment-419185688)
+- [ ] Bill S: Are the conditionals on `use_subgrid_fluxes` in
+  BulkDiag_NewSnowDiagnostics (at least the first two) really supposed
+  to be on `oldfflag`?
 - [ ] Bill S: For oldfflag, we have: (1) `int_snow` is limited based on
   `frac_snow` computed the new way, then (2) `frac_snow` is recomputed
   the old way. Is that really what's intended? If so, that's going to
