@@ -16,6 +16,11 @@
 - [ ] Bill S / Sam: Issue with 5 layers and BGC:
   https://github.com/ESCOMP/ctsm/pull/759#issuecomment-509867394
   https://github.com/ESCOMP/ctsm/pull/759#issuecomment-510255272
+- [ ] Bill S: oldfflag == 1 cannot be combined with subgridflag == 1
+  (https://github.com/ESCOMP/ctsm/issues/502). Is it also the case that
+  oldfflag == 0 cannot be combined with subgridflag == 0? (That seems to
+  be the case based on
+  https://github.com/ESCOMP/ctsm/issues/503#issuecomment-419185688)
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
   start at 5? This would align the CTSM dev tags with our
   physics/configuration version numbers. Originally we thought we'd have
