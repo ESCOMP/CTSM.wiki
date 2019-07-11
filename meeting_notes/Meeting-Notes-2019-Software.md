@@ -12,25 +12,25 @@
 # Next Thursday meeting
 
 ## Agenda
-- [ ] Bill S / Sam: UI for https://github.com/ESCOMP/ctsm/issues/728
-- [ ] Bill S / Sam: Issue with 5 layers and BGC:
+- [x] Bill S / Sam: UI for https://github.com/ESCOMP/ctsm/issues/728
+- [x] Bill S / Sam: Issue with 5 layers and BGC:
   https://github.com/ESCOMP/ctsm/pull/759#issuecomment-509867394
   https://github.com/ESCOMP/ctsm/pull/759#issuecomment-510255272
-- [ ] Bill S: oldfflag == 1 cannot be combined with subgridflag == 1
+- [x] Bill S: oldfflag == 1 cannot be combined with subgridflag == 1
   (https://github.com/ESCOMP/ctsm/issues/502). Is it also the case that
   oldfflag == 0 cannot be combined with subgridflag == 0? (That seems to
   be the case based on
   https://github.com/ESCOMP/ctsm/issues/503#issuecomment-419185688)
-- [ ] Bill S: Are the conditionals on `use_subgrid_fluxes` in
+- [x] Bill S: Are the conditionals on `use_subgrid_fluxes` in
   BulkDiag_NewSnowDiagnostics (at least the first two) really supposed
   to be on `oldfflag`?
-- [ ] Bill S: For oldfflag, we have: (1) `int_snow` is limited based on
+- [x] Bill S: For oldfflag, we have: (1) `int_snow` is limited based on
   `frac_snow` computed the new way, then (2) `frac_snow` is recomputed
   the old way. Is that really what's intended? If so, that's going to
   make https://github.com/ESCOMP/ctsm/issues/503#issuecomment-419185688
   messy. (Note that `int_snow` seems to be used in at least one place
   even with oldfflag: for compaction during melt.)
-- [ ] Bill S: Should we change our CTSM dev tag version numbering to
+- [x] Bill S: Should we change our CTSM dev tag version numbering to
   start at 5? This would align the CTSM dev tags with our
   physics/configuration version numbers. Originally we thought we'd have
   separate numbering for CLM vs. NWP, but if we're planning to have the
@@ -41,6 +41,68 @@
   - On the other hand, once we make this change, I don't think we should
     change back to 1 again, so we should be pretty sure we want to make
     this change before making it.
+    
+## Specifying soil layers dynamically
+
+In general, we assume nlevgrnd = nlevsoi + 5. The exception is the
+5-layer case for NWP.
+
+One problem Sam ran into is: in the 5 layer case, nlevgrnd = nlevsoi,
+which causes problems for some BGC code: the BGC code assumes that there
+is an extra layer below nlevsoi.
+
+Sean feels the BGC code should be general enough to handle the case
+nlevgrnd = nlevsoi - presumably transfers at bottom layer should
+be 0. Charlie could probably answer this more definitively.
+
+But maybe in the short-term, set nlevsoi = 4 for the NWP case. We should
+then rename `5SL_3m` to `4SL_2m`. Sam will make this change.
+
+Long-term, Sean suggests getting rid of nlevgrnd and using nbedrock to
+set this dynamically. One issue is that nlevsoi really affects the cost
+of the model, especially for BGC - and especially for spinup.
+
+For now, user interface should be:
+- Specify dz that includes nlevgrnd
+- If you specify that, then also need to set max number of soil layers
+  (i.e., nlevsoi). For now, we require that this be one less than the
+  vector length, or less.
+
+What do we want to do for out-of-the-box cases? Use string or have the
+new vector of values? For now, maybe stick with string; we may decide to
+change that later.
+
+## Version numbering
+
+Bill S: Should we change our CTSM dev tag version numbering to start at
+5? This would align the CTSM dev tags with our physics/configuration
+version numbers. Originally we thought we'd have separate numbering for
+CLM vs. NWP, but if we're planning to have the same numbering for both,
+then it seems to make sense to align our tag numbers with these version
+numbers.
+- On the one hand, I'd like to make this change sooner rather than
+  later, to avoid too much confusion.
+- On the other hand, once we make this change, I don't think we should
+  change back to 1 again, so we should be pretty sure we want to make
+  this change before making it.
+    
+Mike doesn't see a problem with bumping up the code version to 5. His
+main concern is that he could see pressure to increase the version
+number more frequently. People are fine with this (we can increment by
+.1 instead of .5 moving forward).
+
+People are generally happy with the idea Bill proposed of going to tag
+versioning of 5.x. But let's sit on it for a little while before making
+the change.
+
+## Questions about oldfflag / subgridflag
+
+Sean: It *is* okay for oldfflag == 0 with subgridflag == 0.
+
+The conditionals on `use_subgrid_fluxes` really should use that, though
+they may need some tweaking.
+
+`int_snow` should only be needed when oldfflag == 0.
 
 # July 8, 2019: CLM-CMT
 
