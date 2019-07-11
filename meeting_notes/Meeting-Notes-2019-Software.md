@@ -21,6 +21,12 @@
   oldfflag == 0 cannot be combined with subgridflag == 0? (That seems to
   be the case based on
   https://github.com/ESCOMP/ctsm/issues/503#issuecomment-419185688)
+- [ ] Bill S: For oldfflag, we have: (1) `int_snow` is limited based on
+  `frac_snow` computed the new way, then (2) `frac_snow` is recomputed
+  the old way. Is that really what's intended? If so, that's going to
+  make https://github.com/ESCOMP/ctsm/issues/503#issuecomment-419185688
+  messy. (Note that `int_snow` seems to be used in at least one place
+  even with oldfflag: for compaction during melt.)
 - [ ] Bill S: Should we change our CTSM dev tag version numbering to
   start at 5? This would align the CTSM dev tags with our
   physics/configuration version numbers. Originally we thought we'd have
