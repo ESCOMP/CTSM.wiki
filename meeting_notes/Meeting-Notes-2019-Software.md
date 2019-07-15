@@ -15,7 +15,12 @@
 Allows use of epics. Bill: similar to github projects, but he likes
 github projects better.
 
-Bill's thinking: maybe too much right now.
+Bill's thinking: ZenHub may be too much right now. But he doesn't feel
+strongly about this.
+
+Conclusions: let's stick with issue labels & GitHub projects for now,
+but if someone ends up trying ZenHub and likes it, they could show
+others.
 
 # Next Thursday meeting
 
