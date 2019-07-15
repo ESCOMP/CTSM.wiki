@@ -1,13 +1,21 @@
 # Next CLM-CMT meeting
 
 ## Agenda
-- [ ] Erik: zenhub, I installed the extension. Negin, have you used some
+- [x] Erik: zenhub, I installed the extension. Negin, have you used some
   of these new features and know how to use them? Some of it's tied into
   certain types of agile software methodology. It seems worth looking
   into just for that reason.
-- [ ] Bill: Go through "every week" items:
+- [x] Bill: Go through "every week" items:
   https://github.com/ESCOMP/ctsm/wiki/Issue-Labels-and-Issue-Management#check-every-week
-- [ ] Bill (if time): Bug triage: next up in "type: bug": #48
+- [x] Bill (if time): Bug triage: next up in "type: bug": #48
+  - Note: we didn't do this
+  
+## ZenHub
+
+Allows use of epics. Bill: similar to github projects, but he likes
+github projects better.
+
+Bill's thinking: maybe too much right now.
 
 # Next Thursday meeting
 
