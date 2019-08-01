@@ -1,4 +1,10 @@
-# Next CLM-CMT meeting
+# Next CLM-CMT meeting:
+
+## Agenda
+- [ ] Bill: go through recently-opened issues (in the last few weeks)
+  (determine if any are high priority)
+
+# July 15, 2019: CLM-CMT Meeting:
 
 ## Agenda
 - [x] Erik: zenhub, I installed the extension. Negin, have you used some
@@ -22,7 +28,7 @@ Conclusions: let's stick with issue labels & GitHub projects for now,
 but if someone ends up trying ZenHub and likes it, they could show
 others.
 
-# Next Thursday meeting
+# July 11, 2019
 
 ## Agenda
 - [x] Bill S / Sam: UI for https://github.com/ESCOMP/ctsm/issues/728
