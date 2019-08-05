@@ -4,6 +4,72 @@
 - [ ] Bill: go through recently-opened issues (in the last few weeks)
   (determine if any are high priority)
 
+# August 5, 2019: Special meeting on design of SnowCoverFractionMod
+
+Bill led a discussion on the design of the object-oriented
+SnowCoverFractionMod, related to
+https://github.com/ESCOMP/ctsm/pull/769#discussion_r310183971
+
+Present: Bill Sacks, Mariana Vertenstein, Erik Kluzek, Sean Swenson,
+Will Wieder.
+
+Some conclusions from this:
+
+- We discussed pros & cons of object orientation vs. a purely procedural
+  implementation. The main con of object orientation is the difficulty
+  in handling a new parameterization that requires some additional
+  inputs: with the current implementation, this would require small
+  changes to all of the existing methods in order for the code to
+  compile. (Some alternative solutions to this problem are sketched out
+  here:
+  https://github.com/billsacks/prototypes-clm-polymorphism_with_different_interfaces)
+  Pros of object orientation are:
+  - Avoids the need for select case statements sprinkled throughout the
+    code
+  - Allows you to have data that is local to a specific parameterization
+  - Lends itself better to unit testing - specifically, replacing a
+    dependency with a stub at runtime in the unit tests
+  The software engineers felt that the pros of object orientation
+  outweigh the cons; Sean and Will did not object.
+- We'll use separate files for each piece; this removes the
+  infrastructurey abstract interface from the science code, and keeps
+  each science parameterization separate (making it easier to see what
+  to do if you want to introduce a new parameterization). The files will
+  be:
+  1. abstract interface
+  2. factory method (ideally would be in the same file as (1), but can't
+     be because of circular dependencies)
+  3. ny07 implementation
+  4. sl12 implementation
+- Because this leads to a proliferation of files, at some point we'll
+  probably want to organize the biogeophys directory into
+  subdirectories. We weren't sure how to do this, though, so we're
+  deferring this until we have even more files and/or a better sense of
+  how we want to organize these files. Sean was initially suggesting
+  separate "science" vs. "infrastructure" subdirectories, but Bill and
+  Mariana felt that it's best to have (for example) all of the files for
+  SnowCoverFraction next to each other in the same subdirectory. Another
+  possibility could be subdirectories for snow, soil, etc. We could also
+  have a subdirectory for the various Water* modules.
+- Within a given file, we'll put the science routines first, and the
+  infrastructure (initialization) routines later. We'll use section
+  headers (as in IrrigationMod) to clearly denote these two sections of
+  the file.
+- We discussed whether to go back to existing code and reorganize it
+  according to this discussion. Bill thinks it mostly follows what we've
+  already discussed, except that infrastructure comes before
+  science. Should we flip infrastructure and science, at least for the
+  handful of other cases that have multiple OO implementations (so, for
+  which we have a file for the base class, a file for each
+  implementation, and a file for the factory)? Feeling is: not for
+  now. Main concern is that doing this reorganization will interfere
+  with outstanding branches, particularly CNMatrix (causing
+  hard-to-resolve merge conflicts). So for now, we'll apply this moving
+  forward; at some point we may go back and fix up older modules.
+- Let's spell out the options as SwensonLawrence2012 rather than SL12 -
+  in code as well as namelist options.
+  
+
 # July 15, 2019: CLM-CMT Meeting:
 
 ## Agenda
