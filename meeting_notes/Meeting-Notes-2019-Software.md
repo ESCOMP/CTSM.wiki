@@ -3,6 +3,8 @@
 ## Agenda
 - [ ] Bill: go through recently-opened issues (in the last few weeks)
   (determine if any are high priority)
+- [ ] Bill: Silently allowing `use_init_interp` in a branch run (this
+  was confusing for the tutorial)
 
 # August 5, 2019: Special meeting on design of SnowCoverFractionMod
 
