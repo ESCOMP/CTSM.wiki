@@ -1,16 +1,46 @@
 # Next CLM-CMT meeting:
 
 ## Agenda
-- [ ] Bill: go through recently-opened issues (in the last few weeks)
+- [x] Bill: go through recently-opened issues (in the last few weeks)
   (determine if any are high priority)
-- [ ] Bill: Silently allowing `use_init_interp` in a branch run (this
+- [x] Bill: Silently allowing `use_init_interp` in a branch run (this
   was confusing for the tutorial)
-- [ ] Erik: FYI: There is a claim that cheyenne is now more stable. Sheri says that CMIP simulations ran over the weekend, but she did have one MPT launch error. They also see worse MPI performance since the last shutdown. Queues will still be down for the afternoon this week.
-- [ ] Erik: FYI. pre-millennial 1 & 2 degree tomorrow. release-clm5.0.27 today. TRENDY dataset branch tomorrow, and create new f09 datasets for Bgc-Crop tomorrow.
-- [ ] Erik: CN matrix project. We added a project board for it, had a meeting last Friday. There are people working on the CN matrix spinup, but there is more to do (10-year averaging). Will had the impression that the spinup had more details (and art to it) besides just turning it on.
-- [ ] Erik: TRENDY CN-matrix and shifting cultivation merge. Peter is looking this over. I'll try a merge to see how nasty the conflicts are. Anything else we should do? Note, CN-matrix isn't passing tests. What do we do about that?
-- [ ] Erik: TRENDY branch -- should we put some to all of the TRENDY changes in place so that it can run out of the box? Or leave that for Danica?
-- [ ] Erik: FYI FAN branch. Will try to do another telecon next week when Julius is available.
+- [x] Erik: FYI: There is a claim that cheyenne is now more
+  stable. Sheri says that CMIP simulations ran over the weekend, but she
+  did have one MPT launch error. They also see worse MPI performance
+  since the last shutdown. Queues will still be down for the afternoon
+  this week.
+- [x] Erik: FYI. pre-millennial 1 & 2 degree tomorrow. release-clm5.0.27
+  today. TRENDY dataset branch tomorrow, and create new f09 datasets for
+  Bgc-Crop tomorrow.
+- [x] Erik: CN matrix project. We added a project board for it, had a
+  meeting last Friday. There are people working on the CN matrix spinup,
+  but there is more to do (10-year averaging). Will had the impression
+  that the spinup had more details (and art to it) besides just turning
+  it on.
+- [x] Erik: TRENDY CN-matrix and shifting cultivation merge. Peter is
+  looking this over. I'll try a merge to see how nasty the conflicts
+  are. Anything else we should do? Note, CN-matrix isn't passing
+  tests. What do we do about that?
+- [x] Erik: TRENDY branch -- should we put some to all of the TRENDY
+  changes in place so that it can run out of the box? Or leave that for
+  Danica?
+- [x] Erik: FYI FAN branch. Will try to do another telecon next week
+  when Julius is available.
+- [x] Bill: next tasks for Sam?
+  
+## Silently allowing `use_init_interp` in a branch run?
+
+Bill argues for silently ignoring this in a branch run.
+
+Erik and Dave are okay with this.
+
+Dave suggests putting in the log file some message saying that we're
+ignoring this because it's a branch run.
+
+## TRENDY
+
+We shouldn't spend time trying to get this out-of-the-box.
 
 # August 5, 2019: Special meeting on design of SnowCoverFractionMod
 
