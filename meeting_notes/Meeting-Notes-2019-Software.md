@@ -5,6 +5,9 @@
   (determine if any are high priority)
 - [ ] Bill: Silently allowing `use_init_interp` in a branch run (this
   was confusing for the tutorial)
+- [ ] Erik: FYI. pre-millennial 1 & 2 degree tomorrow. release-clm5.0.27 today. TRENDY dataset branch tomorrow.
+- [ ] Erik: TRENDY CN-matrix and shifting cultivation merge. Peter is looking this over. I'll try a merge to see how nasty the conflicts are. Anything else we should do? Note, CN-matrix isn't passing tests. What do we do about that?
+- [ ] Erik: TRENDY branch -- should we put some to all of the TRENDY changes in place so that it can run out of the box? Or leave that for Danica?
 
 # August 5, 2019: Special meeting on design of SnowCoverFractionMod
 
