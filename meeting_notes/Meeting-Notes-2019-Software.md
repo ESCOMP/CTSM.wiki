@@ -1,3 +1,9 @@
+# August 22, 2019
+
+## Agenda
+
+- [ ] User interface for https://github.com/escomp/ctsm/issues/729
+
 # August 12, 2019: CLM software meeting
 
 # Aug-19, 2019
