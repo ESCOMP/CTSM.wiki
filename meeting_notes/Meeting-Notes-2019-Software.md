@@ -1,4 +1,4 @@
-# Next CLM-CMT meeting:
+# August 12, 2019: CLM software meeting
 
 # Aug-19, 2019
 
