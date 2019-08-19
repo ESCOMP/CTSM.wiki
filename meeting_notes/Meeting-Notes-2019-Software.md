@@ -1,17 +1,16 @@
-# August 22, 2019
-
-## Agenda
-
-- [ ] User interface for https://github.com/escomp/ctsm/issues/729
-
-# August 12, 2019: CLM software meeting
-
-# Aug-19, 2019
+# Aug-26, 2019 CLM CMT meeting
 
 ## Agenda
 - [ ] Erik: Note limit of 30 tags in git hub mailer. They are moving cronjobs over to a different server.
 
-# Aug-12, 2019
+# August 22, 2019 CTSM software
+
+## Agenda
+
+- [ ] User interface for https://github.com/escomp/ctsm/issues/729
+- [ ] Erik: Naoki is having trouble getting PIO to initialize without taking too long.
+
+# August 12, 2019: CLM software meeting
 
 ## Agenda
 - [x] Bill: go through recently-opened issues (in the last few weeks)
