@@ -1,5 +1,12 @@
 # Next CLM-CMT meeting:
 
+# Aug-19, 2019
+
+## Agenda
+- [ ] Erik: Note limit of 30 tags in git hub mailer.
+
+# Aug-12, 2019
+
 ## Agenda
 - [x] Bill: go through recently-opened issues (in the last few weeks)
   (determine if any are high priority)
