@@ -3,7 +3,7 @@
 # Aug-19, 2019
 
 ## Agenda
-- [ ] Erik: Note limit of 30 tags in git hub mailer.
+- [ ] Erik: Note limit of 30 tags in git hub mailer. They are moving cronjobs over to a different server.
 
 # Aug-12, 2019
 
