@@ -8,6 +8,8 @@
 
   * `Major bugs/issues in CLM5 <https://github.com/ESCOMP/ctsm/wiki/Major-bugs-and-issues-clm5>`_
 
+  * `Answer-changing tags <https://github.com/ESCOMP/ctsm/wiki/Answer-changing-tags>`_
+
 * Tutorials
 
   * `Git and CTSM Development Workflow <https://github.com/ESCOMP/ctsm/wiki/Tutorials>`_
