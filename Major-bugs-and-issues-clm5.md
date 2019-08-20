@@ -15,7 +15,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
    c13Land, c13Litter, c13Soil, netAtmosLandC13Flux, rac13, rhc13, c14Land, c14Litter, c14Soil, netAtmosLandC14Flux, rac14, rhc14
 
-   This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
+   This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files generated from historical runs have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
 
 * [Issue#592](https://github.com/ESCOMP/ctsm/issues/592): Use of C13/C14 timeseries for non-transient control cases gives incorrect input when run long enough
 
