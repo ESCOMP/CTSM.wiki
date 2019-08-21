@@ -10,7 +10,9 @@ these old bugs we should move over to github?
 ## Agenda
 
 - [ ] User interface for https://github.com/escomp/ctsm/issues/729
-- [ ] Erik: Naoki is having trouble getting PIO to initialize without taking too long.
+- [ ] Erik: Naoki is having trouble getting PIO to initialize without
+  taking too long.
+- [ ] Schedule WRF meeting
 
 # August 12, 2019: CLM software meeting
 
