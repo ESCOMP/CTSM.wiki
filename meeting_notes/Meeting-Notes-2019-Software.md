@@ -2,6 +2,8 @@
 
 ## Agenda
 - [ ] Erik: Note limit of 30 tags in git hub mailer. They are moving cronjobs over to a different server.
+- [ ] Erik: They are removing bugz.cgd.ucar.edu, which we used for history of closed bugs. Are there any of
+these old bugs we should move over to github?
 
 # August 22, 2019 CTSM software
 
