@@ -132,3 +132,89 @@ point. He found that diffs are larger than roundoff but same climate:
 GOOD!
 
 ### Tags that have NOT yet been completely verified to be climate preserving
+
+* ctsm1.0.dev040: Move some hard-coded parameters from code to params.nc
+  file
+  * Single-precision roundoff-level changes to four parameters
+  
+* ctsm1.0.dev041: Add water tracers to CanopyHydrologyMod
+  * Just roundoff-level changes
+  
+* ctsm1.0.dev042: Rename, correct, and simplify parameters `dewmx` and
+  `sno_stor_max`
+  * Just roundoff-level changes
+  
+* **ctsm1.0.dev043 [SC]**: Fix FUN bug (`frac_ideal_C_use` was backwards in
+  regard to `delta_CN`), and replace Ball-Berry mbbopt with the CLM4.5
+  version
+  * FUN bug fix affects any case with use_fun=.true. (so Clm50Bgc
+    compsets). Climate is similar but not identical: "Our assessment is
+    that the impact is relatively small, but would affect climate;
+    however it doesn’t appear to strongly affect transient C response."
+    See ChangeLog entry for this tag for pointers to diagnostics run on
+    just this change.
+  * Ball-Berry parameter fix just affects Clm5.0 cases with Ball-Berry
+    method (so, by default, just Clm50Nwp compsets)
+    
+* **ctsm1.0.dev045 [SC]**: Recalculate h2osno for the sake of SnowCapping
+  * Answer changes are expected to be small, since this should just
+    change the timing of snow capping a bit, but I haven't looked
+    closely at the magnitude of the answer changes.
+    
+* ctsm1.0.dev046: Separate the two uses of h2osno
+  * For standard configurations, just roundoff-level changes
+  * Greater than roundoff-level changes for cases for which number of
+    snow layers is less in the case than in its initial conditions file,
+    due to fixing #749
+    
+* **ctsm1.0.dev047 [SC]**: Fix negative snow compaction during snow melt
+  * Sean Swenson and Keith Oleson looked at impacts via a run of the
+    LMWG diagnostics package
+  * Overall, this doesn't look climate changing, but could potentially
+    have a significant impact on select grid cells, and on some
+    variables in polar regions
+  * For more details, see notes in ChangeLog entry for this tag
+  
+* ctsm1.0.dev048: Updates for buildlib changes and cime and externals
+  updates
+  * Just roundoff-level changes for cases with RTM, due to update in the
+    version of RTM
+    
+* ctsm1.0.dev049: Update mosart and intel to intel-19 on cheyenne
+  * Roundoff-level changes due to externals updates
+  
+* ctsm1.0.dev050: dz --> dz_lake bug-fix in LakeTemperatureMod.F90 line
+  960
+  * Just changes answers in diagnostic variable, WTGQ, for cases with
+    use_lch4 = .true.
+  
+* ctsm1.0.dev051: Update water tracers for remainder of first stage of
+  hydrology
+  * Just roundoff-level changes in `FSH_PRECIP_CONVERSION`,
+    `FSH_TO_COUPLER`, `l2x_Fall_sen` due to refactored calculation of
+    `FSH_PRECIP_CONVERSION`
+
+* ctsm1.0.dev053: Soil layer definition clean-up and user-defined option
+  * Just changes answers for NWP configurations
+  
+* ctsm1.0.dev056: Start adding water tracers to LakeHydrology, and
+  related refactoring
+  * Just roundoff-level changes
+  
+* **ctsm1.0.dev057 [SC]**: Fix frac_sno bugs
+  * Two bug fixes with significant answer changes:
+    * Fix lake frac_sno always being 0
+      (https://github.com/ESCOMP/ctsm/issues/783). This fixes the albedo
+      calculation (and possibly others) over snow-covered lake surfaces.
+    * Fix threshold for explicit snow pack initiation to use
+      `frac_sno_eff`, not `frac_sno`
+      (https://github.com/ESCOMP/ctsm/issues/785). For standard runs
+      (which have `use_subgrid_fluxes` = .true.), this just changes
+      answers for urban columns. This also changes answers more widely
+      for runs with `use_subgrid_fluxes` = .false.
+  * In addition, a roundoff-level change: Rewrite Swenson & Lawrence
+    2012 frac_sno equation to be more straightforward and less sensitive
+    to roundoff errors (https://github.com/ESCOMP/ctsm/issues/784)
+  * Expected to be same climate in general, because the only impacts are
+    on urban and lake points, which represent a small fraction of most
+    grid cells. However, this needs further investigation.
