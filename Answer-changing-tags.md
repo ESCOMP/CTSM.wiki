@@ -75,7 +75,7 @@ in more than just a handful of diagnostic fields.
 
 * ctsm1.0.dev022: Set tracer version of irrigation fluxes
   * Roundoff-level changes with groundwater irrigation
-  * Roundoff-level changes in the diagnostic field, QIRRIG_FROM_SURFACE
+  * Roundoff-level changes in the diagnostic field, `QIRRIG_FROM_SURFACE`
   * No need to do verification of this
 
 * ctsm1.0.dev028: Interpolate out-of-the-box initial conditions and
@@ -115,16 +115,13 @@ Opened https://github.com/ESCOMP/ctsm/issues/691 for tags up to this point
 
 * ctsm1.0.dev036: Fix carbon isotope bug that caused wrong answers for
   isotopes under transient land-use change
-  * Fix for ciso bug
   * Just changes answers for ciso cases
   * This is also on the release branch (release-clm5.0.22)
 
 * ctsm1.0.dev037: Change year alignment for present-day I compsets
-  * Changes year alignment for present-day I compsets
   * Just changes answers for I2000 cases
 
 * **ctsm1.0.dev039 [SC]**: Remove excess canopy liquid/snow regardless of temperature
-  * Remove excess canopy liquid/snow regardless of temperature
   * We want to do more thorough testing of this tag
 
 (2019-05-03) Keith ran the diagnostics package on the changes up to this
