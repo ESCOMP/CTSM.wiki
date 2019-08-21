@@ -11,9 +11,7 @@ Tags in **bold**, with the additional designator **[SC]** (for
 differences from the release-clm5.0 branch in standard configurations,
 in more than just a handful of diagnostic fields.
 
-### List of answer-changing tags
-
-#### Changes that have been satisfactorily verified to be climate preserving
+### Tags that have been satisfactorily verified to be climate preserving
 
 * **ctsm1.0.dev001 [SC]**: Begin separating SoilHydrology flux calculations
   * Larger than roundoff-level changes expected from the following:
@@ -133,4 +131,4 @@ Opened https://github.com/ESCOMP/ctsm/issues/691 for tags up to this point
 point. He found that diffs are larger than roundoff but same climate:
 GOOD!
 
-#### Changes that have NOT yet been completely verified to be climate preserving
+### Tags that have NOT yet been completely verified to be climate preserving
