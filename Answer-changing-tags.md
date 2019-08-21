@@ -11,7 +11,7 @@ Tags in **bold**, with the additional designator **[SC]** (for
 differences from the release-clm5.0 branch in standard configurations,
 in more than just a handful of diagnostic fields.
 
-<b>Test</b>
+<mark>Test</mark>
 
 ### Tags that have been satisfactorily verified to be climate preserving
 
