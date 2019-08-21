@@ -6,16 +6,17 @@ This page lists answer-changing tags on master since ctsm1.0.dev001,
 which is the first tag not on the release-clm5.0 branch. Some of these
 are significantly answer-changing, and others are just roundoff-level.
 
-Tags in **bold**, with the additional designator **[SC]** (for
-"significant change") are expected to have greater than roundoff-level
-differences from the release-clm5.0 branch in standard configurations,
-in more than just a handful of diagnostic fields.
+Tags in **bold**, with the additional designator **[SIGNIFICANT]** are
+expected to have greater than roundoff-level differences from the
+release-clm5.0 branch in standard configurations, in more than just a
+handful of diagnostic fields.
 
 :bangbang: Test again
 
 ### Tags that have been satisfactorily verified to be climate preserving
 
-* **ctsm1.0.dev001 [SC]**: Begin separating SoilHydrology flux calculations
+* :bangbang: **ctsm1.0.dev001 [SIGNIFICANT]**: Begin separating
+  SoilHydrology flux calculations
   * Larger than roundoff-level changes expected from the following:
     * Include `qflx_h2osfc_surf` in BGC code: expected to be same climate
     * Two changes just affecting VIC
@@ -62,7 +63,7 @@ in more than just a handful of diagnostic fields.
   * Roundoff-level changes in sensible heat flux; everything else bfb
   * No need to do verification of this
   
-* **ctsm1.0.dev019 [SC]**: Rework cold start initialization of wa and zwt
+* :bangbang: **ctsm1.0.dev019 [SIGNIFICANT]**: Rework cold start initialization of wa and zwt
   * Larger-than-roundoff changes for CLM50 cold start and transient (Hist) cases; expected to be same climate
   * It might be worth doing more thorough testing of this tag
 
@@ -123,7 +124,7 @@ Opened https://github.com/ESCOMP/ctsm/issues/691 for tags up to this point
 * ctsm1.0.dev037: Change year alignment for present-day I compsets
   * Just changes answers for I2000 cases
 
-* **ctsm1.0.dev039 [SC]**: Remove excess canopy liquid/snow regardless of temperature
+* :bangbang: **ctsm1.0.dev039 [SIGNIFICANT]**: Remove excess canopy liquid/snow regardless of temperature
   * We want to do more thorough testing of this tag
 
 (2019-05-03) Keith ran the diagnostics package on the changes up to this
@@ -143,7 +144,7 @@ GOOD!
   `sno_stor_max`
   * Just roundoff-level changes
   
-* **ctsm1.0.dev043 [SC]**: Fix FUN bug (`frac_ideal_C_use` was backwards in
+* :bangbang: **ctsm1.0.dev043 [SIGNIFICANT]**: Fix FUN bug (`frac_ideal_C_use` was backwards in
   regard to `delta_CN`), and replace Ball-Berry mbbopt with the CLM4.5
   version
   * FUN bug fix affects any case with use_fun=.true. (so Clm50Bgc
@@ -155,7 +156,7 @@ GOOD!
   * Ball-Berry parameter fix just affects Clm5.0 cases with Ball-Berry
     method (so, by default, just Clm50Nwp compsets)
     
-* **ctsm1.0.dev045 [SC]**: Recalculate h2osno for the sake of SnowCapping
+* :bangbang: **ctsm1.0.dev045 [SIGNIFICANT]**: Recalculate h2osno for the sake of SnowCapping
   * Answer changes are expected to be small, since this should just
     change the timing of snow capping a bit, but I haven't looked
     closely at the magnitude of the answer changes.
@@ -166,7 +167,7 @@ GOOD!
     snow layers is less in the case than in its initial conditions file,
     due to fixing #749
     
-* **ctsm1.0.dev047 [SC]**: Fix negative snow compaction during snow melt
+* :bangbang: **ctsm1.0.dev047 [SIGNIFICANT]**: Fix negative snow compaction during snow melt
   * Sean Swenson and Keith Oleson looked at impacts via a run of the
     LMWG diagnostics package
   * Overall, this doesn't look climate changing, but could potentially
@@ -200,7 +201,7 @@ GOOD!
   related refactoring
   * Just roundoff-level changes
   
-* **ctsm1.0.dev057 [SC]**: Fix frac_sno bugs
+* :bangbang: **ctsm1.0.dev057 [SIGNIFICANT]**: Fix frac_sno bugs
   * Two bug fixes with significant answer changes:
     * Fix lake frac_sno always being 0
       (https://github.com/ESCOMP/ctsm/issues/783). This fixes the albedo
