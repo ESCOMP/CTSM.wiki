@@ -11,8 +11,6 @@ expected to have greater than roundoff-level differences from the
 release-clm5.0 branch in standard configurations, in more than just a
 handful of diagnostic fields.
 
-:bangbang: Test again
-
 ### Tags that have been satisfactorily verified to be climate preserving
 
 * :bangbang: **ctsm1.0.dev001 [SIGNIFICANT]**: Begin separating
