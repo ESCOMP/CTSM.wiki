@@ -6,10 +6,130 @@ This page lists answer-changing tags on master since ctsm1.0.dev001,
 which is the first tag not on the release-clm5.0 branch. Some of these
 are significantly answer-changing, and others are just roundoff-level.
 
-Tags that still need some verification are <span
-style="background-color: #FFFF00">HHH: highlighted</span> and annotated
-with "HHH" for easy searching.
-
-<mark>Marked text</mark>
+Tags in **bold** are expected to have greater than roundoff-level
+differences from the release-clm5.0 branch in standard configurations,
+in more than just a handful of diagnostic fields.
 
 ### List of answer-changing tags
+
+* **ctsm1.0.dev001**: Begin separating SoilHydrology flux calculations
+  * Larger than roundoff-level changes expected from the following:
+    * Include `qflx_h2osfc_surf` in BGC code: expected to be same climate
+    * Two changes just affecting VIC
+    * A change just affecting the QOVER diagnostic field
+  * Additional roundoff-level changes
+  * Keith Oleson ran the 9-timestep verification test, with comparison
+    against release-clm5.0.01. This passed. (See also
+    https://github.com/ESCOMP/ctsm/issues/690)
+    
+* ctsm1.0.dev002: Fix NFIX flux variables so special land-units are
+  zeroed out, tools update, add some *_MAX fields on mksurfdata_map for
+  transient cases
+  * Changes answers for all clm5_0 BGC cases
+  * This is on the release branch; no need to do verification of it
+  
+* ctsm1.0.dev004: Add some new diagnostic fields, fix a few issues,
+  update cmip6 output
+  * Changes answers for year-2000 cases
+  * This is on the release branch; no need to do verification of it
+  
+* ctsm1.0.dev007: Avoid glacier dynamic landunit adjustments in first
+  time step
+  * Changes answers for startup / hybrid runs that include CISM (even
+    NOEVOLVE) and do not use init_interp. Changes can be larger than
+    roundoff.
+  * This is on the release branch; no need to do verification of it
+
+* ctsm1.0.dev008: Update 1850 ndep file and last year for streams for
+  Historical transient cases
+  * Changes answers for 1850 and 20th century cases; expected to be similar climate.
+  * This is on the release branch; no need to do verification of it
+
+* ctsm1.0.dev013: Fix the fact that transient Bgc and SP cases had
+  constant crop area in time
+  * Significant answer changes for these transient non-crop cases
+  * This is on the release branch; no need to do verification of it
+
+* ctsm1.0.dev016: Update cime, fix FATES DEBUG token, add script to
+  easily run system tests
+  * Changes answers due to datm update: new presaero and CO2 datasets
+  * No need to do verification of this
+
+* ctsm1.0.dev018: Water tracer updates for initial things in driver loop
+  * Roundoff-level changes in sensible heat flux; everything else bfb
+  * No need to do verification of this
+  
+* **ctsm1.0.dev019**: Rework cold start initialization of wa and zwt
+  * Larger-than-roundoff changes for CLM50 cold start and transient (Hist) cases; expected to be same climate
+  * It might be worth doing more thorough testing of this tag
+
+* ctsm1.0.dev020: New options for irrigation and crop fsat
+  * No longer resets `wa_col` to `aquifer_water_baseline` every time step
+  * Differences only observed for cold start tests or when using a CLM45
+    initial conditions file in a CLM50 case, but it's possible that
+    other configurations would see differences rarely
+  * It might be worth doing more thorough testing of this tag. This
+    doesn't seem too important, but this could be combined with other
+    tag(s) in doing some additional testing.
+
+* ctsm1.0.dev022: Set tracer version of irrigation fluxes
+  * Roundoff-level changes with groundwater irrigation
+  * Roundoff-level changes in the diagnostic field, QIRRIG_FROM_SURFACE
+  * No need to do verification of this
+
+* ctsm1.0.dev028: Interpolate out-of-the-box initial conditions and
+  remove expensive tests
+  * Changes answers for cases that require interpolation of
+    out-of-the-box initial conditions
+  * I was a bit suspicious of the changes in this tag. However, given
+    that this only affects cases that require interpolation of
+    out-of-the-box initial conditions, this probably won't affect most
+    scientifically-important configurations, and also wouldn't be picked
+    up by standard diagnostics runs.
+  * So no need to do verification of this
+  
+* ctsm1.0.dev030: Update CIME; hookup expected test fails
+  * cime update resulted in differences for `f19_g17` (roundoff-level) and `T31_g37`
+  * No need to do verification of this
+  
+* ctsm1.0.dev031: Subtract virtual states to reduce dynbal fluxes for
+  transient glaciers
+  * Large answer changes for runs with transient glaciers
+  * For runs with transient vegetation, roundoff-level changes in dynbal fluxes
+  * Large changes in diagnostic variables `ICE_CONTENT1`,
+    `LIQUID_CONTENT1` and `HEAT_CONTENT1`, over grid cells containing some
+    glacier area
+  * No need to do verification of this
+
+* ctsm1.0.dev034: Change clm4_5: Use Justin Perket snow on vegetation
+  * Just changes answers for clm45
+  * No need to do verification of this
+  
+* ctsm1.0.dev035: Change h2ocan to a purely diagnostic variable
+  * Replaces uses of h2ocan with snocan + liqcan
+  * Expected to be just roundoff-level, but some differences seen in the test suite raised suspicions
+  * We should do more thorough testing of this tag
+
+Opened https://github.com/ESCOMP/ctsm/issues/691 for tags up to this point
+
+* ctsm1.0.dev036: Fix carbon isotope bug that caused wrong answers for
+  isotopes under transient land-use change
+  * Fix for ciso bug
+  * Just changes answers for ciso cases
+  * This is also on the release branch (release-clm5.0.22)
+
+* ctsm1.0.dev037: Change year alignment for present-day I compsets
+  * Changes year alignment for present-day I compsets
+  * Just changes answers for I2000 cases
+
+* **ctsm1.0.dev039**: Remove excess canopy liquid/snow regardless of temperature
+  * Remove excess canopy liquid/snow regardless of temperature
+  * We want to do more thorough testing of this tag
+
+(2019-05-03) Keith ran the diagnostics package on the changes up to this
+point. He found that diffs are larger than roundoff but same climate:
+GOOD!
+
+**Changes above this point have been satisfactorily verified to be climate
+preserving. Changes below this point have NOT yet been completely
+verified to be climate-preserving.**
