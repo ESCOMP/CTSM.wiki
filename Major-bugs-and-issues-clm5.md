@@ -68,13 +68,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on master (ctsm1.0.dev057) but not on the release branch.
 
-* [Issue#785](https://github.com/ESCOMP/ctsm/issues/785): Threshold for explicit snow pack initiation should use frac_sno_eff, not frac_sno
-
-  This affects (a) runs with use_subgrid_fluxes = .false. (NOT the default); (b) urban points in all runs. The impact should be fairly small in both cases, since this just changes the timing of when an explicit snow pack is initiated, rather than using an unresolved (0-layer) snow pack.
-   However, no formal simulations have been done to assess the impact on climate.
-
-  This bug has been fixed on master (ctsm1.0.dev057) but not on the release branch.
-
 * [Issue#783](https://github.com/ESCOMP/ctsm/issues/783): frac_sno is always 0 for lake points
 
   No formal simulations have been done to assess the impact on climate.
