@@ -2,6 +2,13 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MASTER NOR ON THE RELEASE BRANCH
 
+* [Issue#780](https://github.com/ESCOMP/ctsm/issues/780): Possible bugs in CNFireLi2016Mod.F90
+   
+   A conversion of latitude from degrees to radians is not being done in the computation of "ig" (total ignitions).
+   Diagnostics of the effects are available on the gitub issue page.
+
+   This bug has not yet been fixed.
+
 * [Issue#675](https://github.com/ESCOMP/ctsm/issues/675): Enabling carbon isotopes changes answers for transient cases
    
    13C and 14C soil C, litter C, root C, and soil respiration are incorrect in simulations with land cover change.
