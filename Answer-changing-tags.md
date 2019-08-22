@@ -126,8 +126,9 @@ Opened https://github.com/ESCOMP/ctsm/issues/691 for tags up to this point
   * We want to do more thorough testing of this tag
 
 (2019-05-03) Keith ran the diagnostics package on the changes up to this
-point. He found that diffs are larger than roundoff but same climate:
-GOOD!
+point, with comparison against release-clm5.0.01 (comparing
+1989-2014). He found that diffs are larger than roundoff but same
+climate: GOOD!
 
 ### Tags that have NOT yet been completely verified to be climate preserving
 
