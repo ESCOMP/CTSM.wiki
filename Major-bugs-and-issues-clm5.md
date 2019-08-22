@@ -6,6 +6,7 @@ The following summarizes major bugs and issues found since the release of CLM5
    
    A conversion of latitude from degrees to radians is not being done in the computation of "ig" (total ignitions).
    Diagnostics of the effects are available on the gitub issue page.
+   Another possible bug was verified to be correct as is.
 
    This bug has not yet been fixed.
 
