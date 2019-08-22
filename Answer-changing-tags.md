@@ -217,3 +217,8 @@ climate: GOOD!
   * Expected to be same climate in general, because the only impacts are
     on urban and lake points, which represent a small fraction of most
     grid cells. However, this needs further investigation.
+
+* :bangbang: ctsm1.0.dev058: **ctsm1.0.dev058 [SIGNIFICANT]**: Soil texture
+  interpolation bug fix
+  * Can change which soil layer from the surface dataset is used for a
+    given model layer
