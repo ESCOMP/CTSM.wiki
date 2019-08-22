@@ -1,18 +1,30 @@
 # Aug-26, 2019 CLM CMT meeting
 
 ## Agenda
-- [ ] Erik: Note limit of 30 tags in git hub mailer. They are moving cronjobs over to a different server.
-- [ ] Erik: They are removing bugz.cgd.ucar.edu, which we used for history of closed bugs. Are there any of
-these old bugs we should move over to github?
+- [ ] Erik: Note limit of 30 tags in git hub mailer. They are moving
+  cronjobs over to a different server.
+- [ ] Erik: They are removing bugz.cgd.ucar.edu, which we used for
+  history of closed bugs. Are there any of these old bugs we should move
+  over to github?
 
 # August 22, 2019 CTSM software
 
 ## Agenda
 
-- [ ] User interface for https://github.com/escomp/ctsm/issues/729
-- [ ] Erik: Naoki is having trouble getting PIO to initialize without
+- [x] User interface for https://github.com/escomp/ctsm/issues/729
+- [x] Erik: Naoki is having trouble getting PIO to initialize without
   taking too long.
-- [ ] Schedule WRF meeting
+- [x] Schedule WRF meeting
+
+## LILAC / CTSM inclusion in WRF
+
+Some questions:
+- Timing of this - feasible for next WRF release?
+- Should WRF-LILAC interface go in LILAC repo or WRF repo?
+- What requirements do we need to hit for build, for the sake of
+  release?
+- What requirements do we need to hit for tool chain, for the sake of
+  release?
 
 # August 12, 2019: CLM software meeting
 
