@@ -11,7 +11,11 @@ expected to have greater than roundoff-level differences from the
 release-clm5.0 branch in standard configurations, in more than just a
 handful of diagnostic fields.
 
-### Tags that have been satisfactorily verified to be climate preserving
+### Tags that have been satisfactorily investigated
+
+**The following tags have been satisfactorily investigated, and either
+confirmed to be climate preserving or have answer changes in line with
+expectations.**
 
 * :bangbang: **ctsm1.0.dev001 [SIGNIFICANT]**: Begin separating
   SoilHydrology flux calculations
@@ -130,8 +134,6 @@ point, with comparison against release-clm5.0.01 (comparing
 1989-2014). He found that diffs are larger than roundoff but same
 climate: GOOD!
 
-### Tags that have NOT yet been completely verified to be climate preserving
-
 * ctsm1.0.dev040: Move some hard-coded parameters from code to params.nc
   file
   * Single-precision roundoff-level changes to four parameters
@@ -222,3 +224,31 @@ climate: GOOD!
   interpolation bug fix
   * Can change which soil layer from the surface dataset is used for a
     given model layer
+
+(2019-08-26) Keith Oleson ran the diagnostics package on changes up to
+this point.
+- Keith says:
+  - I went ahead and ran a comparison of ctsm1.0.dev058 to the last run
+    I did with ctsm1.0.dev039:
+    http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d058_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d058_2deg_GSWP3V1_hist.1995_2014-clm50_cesm20Rctsm10d039_2deg_GSWP3V1_hist.1995_2014/setsIndex.html
+  - Differences are certainly larger than roundoff.  Vegetation appears
+    to be a bit more productive (only by about 1% or so), particularly
+    in the tropics.  Runoff is lower in the tropics.  The spatial
+    patterns of changes look quite similar to those associated with the
+    FUN bug (fixed in ctsm1.0.dev043):
+    http://webext.cgd.ucar.edu/I20TR/clm50_release-clm5.0.15_delta_CN_FUNbug_2deg_GSWP3V1_hist/lnd/clm50_release-clm5.0.15_delta_CN_FUNbug_2deg_GSWP3V1_hist.1995_2014-clm50_release-clm5.0.15_2deg_GSWP3V1_hist.1995_2014/setsIndex.html
+  - There is an overall increase in snow-covered fraction and albedo in
+    the polar regions, particularly over gridcells with lakes, I assume
+    this is because of the frac_sno lake bug fix.
+  - Overall, I not sure we could say that these changes are
+    climate-preserving.  In particular, the coupled climate could be
+    sensitive to the changes in the northern hemisphere due to the
+    concentration of lakes, particularly in Canada.
+- From follow-up discussion with Keith Oleson and Dave Lawrence, the
+  feeling was that this investigation is sufficient to not be concerned
+  about unanticipated major consequences of the above tags.
+
+
+### Tags that have NOT yet been satisfactorily investigated
+
+(None yet.)
