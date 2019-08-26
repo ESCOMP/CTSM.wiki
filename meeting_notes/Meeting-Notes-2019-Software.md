@@ -11,7 +11,9 @@
   The nag compiler is showing that some tests show these assumed sizes are 
   wrong. Our standard for this is to pass in arrays as "(:)" and then use SHR_ASSERT
   to make sure it's the right size. I'm nervous that this is being done wrong on the
-  matrix branch. It's makes me untrusting of the branch as a whole.
+  matrix branch. It's makes me untrusting of the branch as a whole. I also noticed that
+  Chris made committed changes that change answers for the matrix solution, and I thought
+  he wasn't doing anything to change answers.
 - [ ] Erik: Note, I closed the "future" and "clm5" milestones. We should maybe delete the "future"
   one. The cesm2.1.1 milestone is still open waiting for changes to go to master.
  The other open milestone is cesm2.1.2.
