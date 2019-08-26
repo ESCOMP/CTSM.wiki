@@ -12,6 +12,7 @@
   wrong. Our standard for this is to pass in arrays as "(:)" and then use SHR_ASSERT
   to make sure it's the right size. I'm nervous that this is being done wrong on the
   matrix branch. It's makes me untrusting of the branch as a whole.
+- [ ] Erik: FYI. Need to put more effort in the Delft project.
 - [ ] Erik: Mariana would like the paramsfile update to come in quickly. Order of
   Fire/bug and that tag?
 - [ ] Erik: Some questions on "next" issues.
