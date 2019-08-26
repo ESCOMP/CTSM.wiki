@@ -20,6 +20,7 @@
 - [ ] Erik: Mariana would like the paramsfile update to come in quickly. Order of
   Fire/bug and that tag?
 - [ ] Erik: Some questions on "next" issues.
+- [ ] Negin: Preparing an agenda for meeting with WRF people. What are the main points we'd like to discuss in tomorrow's meeting?
 
 # August 22, 2019 CTSM software
 
