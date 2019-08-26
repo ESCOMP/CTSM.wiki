@@ -1,28 +1,41 @@
 # Aug-26, 2019 CLM CMT meeting
 
 ## Agenda
-- [ ] Erik: Note limit of 30 tags in git hub mailer. They are moving
+- [x] Erik: Note limit of 30 tags in git hub mailer. They are moving
   cronjobs over to a different server.
-- [ ] Erik: They are removing bugz.cgd.ucar.edu, which we used for
+- [x] Erik: They are removing bugz.cgd.ucar.edu, which we used for
   history of closed bugs. Are there any of these old bugs we should move
   over to github? Bill worked out a plan with Mark Moore to move all the
   bugs over to a NCAR github repo using Ben's scripts.
-- [ ] Erik: CN Matrix branch has argument arrays passed in with a set size.
-  The nag compiler is showing that some tests show these assumed sizes are 
-  wrong. Our standard for this is to pass in arrays as "(:)" and then use SHR_ASSERT
-  to make sure it's the right size. I'm nervous that this is being done wrong on the
-  matrix branch. It's makes me untrusting of the branch as a whole. I also noticed that
-  Chris made committed changes that change answers for the matrix solution, and I thought
-  he wasn't doing anything to change answers.
-- [ ] Erik: Note, I closed the "future" and "clm5" milestones. We should maybe delete the "future"
-  one. The cesm2.1.1 milestone is still open waiting for changes to go to master.
- The other open milestone is cesm2.1.2.
-- [ ] Erik: FYI. Need to put more effort in the Delft project. Bill -- I think you
+- [x] Erik: CN Matrix branch has argument arrays passed in with a set
+  size.  The nag compiler is showing that some tests show these assumed
+  sizes are wrong. Our standard for this is to pass in arrays as "(:)"
+  and then use SHR_ASSERT to make sure it's the right size. I'm nervous
+  that this is being done wrong on the matrix branch. It's makes me
+  untrusting of the branch as a whole. I also noticed that Chris made
+  committed changes that change answers for the matrix solution, and I
+  thought he wasn't doing anything to change answers.
+- [x] Erik: Note, I closed the "future" and "clm5" milestones. We should
+  maybe delete the "future" one. The cesm2.1.1 milestone is still open
+  waiting for changes to go to master.  The other open milestone is
+  cesm2.1.2.
+- [x] Erik: FYI. Need to put more effort in the Delft project. Bill -- I think you
   and I should discuss this.
-- [ ] Erik: Mariana would like the paramsfile update to come in quickly. Order of
+- [x] Erik: Mariana would like the paramsfile update to come in quickly. Order of
   Fire/bug and that tag?
-- [ ] Erik: Some questions on "next" issues.
-- [ ] Negin: Preparing an agenda for meeting with WRF people. What are the main points we'd like to discuss in tomorrow's meeting?
+- [x] Erik: Some questions on "next" issues.
+- [x] Negin: Preparing an agenda for meeting with WRF people. What are
+  the main points we'd like to discuss in tomorrow's meeting?
+- [x] Bill: Follow up on Erik's recent issues about threading
+  
+## CN Matrix branch issues
+
+Given these issues, Dave suggests not trying to use this for TRENDY
+runs.
+
+## Milestones
+
+We're fine with deleting the "future" milestone.
 
 # August 22, 2019 CTSM software
 
