@@ -5,7 +5,16 @@
   cronjobs over to a different server.
 - [ ] Erik: They are removing bugz.cgd.ucar.edu, which we used for
   history of closed bugs. Are there any of these old bugs we should move
-  over to github?
+  over to github? Bill worked out a plan with Mark Moore to move all the
+  bugs over to a NCAR github repo using Ben's scripts.
+- [ ] Erik: CN Matrix branch has argument arrays passed in with a set size.
+  The nag compiler is showing that some tests show these assumed sizes are 
+  wrong. Our standard for this is to pass in arrays as "(:)" and then use SHR_ASSERT
+  to make sure it's the right size. I'm nervous that this is being done wrong on the
+  matrix branch. It's makes me untrusting of the branch as a whole.
+- [ ] Erik: Mariana would like the paramsfile update to come in quickly. Order of
+  Fire/bug and that tag?
+- [ ] Erik: Some questions on "next" issues.
 
 # August 22, 2019 CTSM software
 
