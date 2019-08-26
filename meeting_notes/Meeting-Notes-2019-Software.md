@@ -12,6 +12,9 @@
   wrong. Our standard for this is to pass in arrays as "(:)" and then use SHR_ASSERT
   to make sure it's the right size. I'm nervous that this is being done wrong on the
   matrix branch. It's makes me untrusting of the branch as a whole.
+- [ ] Erik: Note, I closed the "future" and "clm5" milestones. We should maybe delete the "future"
+  one. The cesm2.1.1 milestone is still open waiting for changes to go to master.
+ The other open milestone is cesm2.1.2.
 - [ ] Erik: FYI. Need to put more effort in the Delft project. Bill -- I think you
   and I should discuss this.
 - [ ] Erik: Mariana would like the paramsfile update to come in quickly. Order of
