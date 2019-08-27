@@ -86,6 +86,9 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 * [Issue#538](https://github.com/ESCOMP/ctsm/issues/538): In transient pft simulations with use_crop=.false., %crop does not advance from 1850 values
 
-  In traditional transient pft simulations with use_crop = .false., %crop does not advance from 1850 values.
+  Configurations affected: 
+  All transient pft configurations with create_crop_landunit = .true. and use_crop = .false. (which requires do_transient_crops = .false.)
 
   This bug has been fixed on master (ctsm1.0.dev013) and on the release branch (release-clm5.0.11).
+
+  No CMIP6 simulations are affected.
