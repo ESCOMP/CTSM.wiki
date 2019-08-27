@@ -68,11 +68,15 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on master (ctsm1.0.dev057) but not on the release branch.
 
+  ALL CMIP6 simulations are affected.
+
 * [Issue#783](https://github.com/ESCOMP/ctsm/issues/783): frac_sno is always 0 for lake points
 
   No formal simulations have been done to assess the impact on climate.
 
   This bug has been fixed on master (ctsm1.0.dev057) but not on the release branch.
+
+  ALL CMIP6 simulations are affected.
 
 * [Issue#704](https://github.com/ESCOMP/ctsm/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
 
@@ -81,6 +85,8 @@ The following summarizes major bugs and issues found since the release of CLM5
   Our assessment is that the impact is relatively small, but would affect climate; however it doesn’t appear to strongly affect transient C response.
 
   This bug has been fixed on master (ctsm1.0.dev043) but not on the release branch.
+
+  ALL CMIP6 simulations are affected.
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER AND THE RELEASE BRANCH
 
@@ -91,4 +97,4 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on master (ctsm1.0.dev013) and on the release branch (release-clm5.0.11).
 
-  No CMIP6 simulations are affected.
+  NO CMIP6 simulations are affected.
