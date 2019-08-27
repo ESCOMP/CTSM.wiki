@@ -14,7 +14,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 * [Issue#675](https://github.com/ESCOMP/ctsm/issues/675): Enabling carbon isotopes changes answers for transient cases
    
-   13C and 14C soil C, litter C, root C, and soil respiration are incorrect in simulations with land cover change.
+   13C and 14C soil C, litter C, root C, and soil respiration (below-ground quantities) are incorrect in simulations with land cover change. Above-ground quantities are ok.
 
    During land cover transition, 14C and 13C root carbon that should be transferred into 14C and 13C litter pools is 
    mistakenly transferred to the bulk C litter pool.  This has effectively no impact on bulk C or anything downstream in 
@@ -24,6 +24,10 @@ The following summarizes major bugs and issues found since the release of CLM5
    The following variables published on ESG have been removed for all transient simulations (currently this is: amip, deforest-globe, historical, land-hist):
 
    c13Land, c13Litter, c13Soil, netAtmosLandC13Flux, rac13, rhc13, c14Land, c14Litter, c14Soil, netAtmosLandC14Flux, rac14, rhc14
+
+   The following above-ground variables are ok and have not been removed from ESG:
+
+   c13Veg, c14Veg, gppc13, and gppc14
 
    This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files generated from historical runs have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
 
