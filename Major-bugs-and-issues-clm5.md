@@ -68,7 +68,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on master (ctsm1.0.dev057) but not on the release branch.
 
-  ALL CMIP6 simulations are affected.
+  ALL CMIP6 simulations are affected (by (b) only as above).
 
 * [Issue#783](https://github.com/ESCOMP/ctsm/issues/783): frac_sno is always 0 for lake points
 
