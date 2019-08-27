@@ -59,6 +59,10 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on the release branch (release-clm5.0.16).
 
+  The following CMIP6 simulations are affected:
+
+
+
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER BUT NOT ON THE RELEASE BRANCH
 
 * [Issue#785](https://github.com/ESCOMP/ctsm/issues/785): Threshold for explicit snow pack initiation should use frac_sno_eff, not frac_sno
