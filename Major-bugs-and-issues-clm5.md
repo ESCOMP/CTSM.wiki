@@ -39,7 +39,9 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   QNOEVAP output from publicly available simulations has been removed.
 
-  This bug has been fixed on the release branch (release-clm5.0.20)
+  This bug has been fixed on the release branch (release-clm5.0.20).
+
+  The following CMIP6 simulations are affected:
 
 * [PR#611](https://github.com/ESCOMP/ctsm/pull/611): Reseed generic crops and increase totvegc threshold from 0 to 1
 
