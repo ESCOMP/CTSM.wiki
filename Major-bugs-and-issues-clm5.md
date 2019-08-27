@@ -10,6 +10,8 @@ The following summarizes major bugs and issues found since the release of CLM5
 
    This bug has not yet been fixed.
 
+  ALL CMIP6 simulations are affected.
+
 * [Issue#675](https://github.com/ESCOMP/ctsm/issues/675): Enabling carbon isotopes changes answers for transient cases
    
    13C and 14C soil C, litter C, root C, and soil respiration are incorrect in simulations with land cover change.
@@ -32,6 +34,8 @@ The following summarizes major bugs and issues found since the release of CLM5
   No current spinups are affected.
 
   This bug has not yet been fixed.
+
+  NO CMIP6 simulations are affected.
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MASTER
 
