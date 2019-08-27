@@ -21,7 +21,7 @@ The following summarizes major bugs and issues found since the release of CLM5
    the coupled system. It affects 13C and 14C soil C, litter C, root C, and soil respiration where there has been land 
    cover change.  Note that all runs without land cover change are unaffected.
 
-   The following variables published on ESG have been removed for all transient simulations (currently this is: amip, deforest-globe, historical, land-hist):
+   The following variables published on ESG have been removed for all transient simulations (currently this is: amip, deforest-globe, historical, land-hist, land-hist-altStartYear, land-hist-cruNcep, land-hist-princeton, ssp126, ssp126-ssp370Lu, ssp370, ssp370-ssp126Lu, ssp585):
 
    c13Land, c13Litter, c13Soil, netAtmosLandC13Flux, rac13, rhc13, c14Land, c14Litter, c14Soil, netAtmosLandC14Flux, rac14, rhc14
 
