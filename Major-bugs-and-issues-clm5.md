@@ -31,6 +31,8 @@ The following summarizes major bugs and issues found since the release of CLM5
 
    This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files generated from historical runs have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
 
+  The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/ctsm/wiki/ISSUE675_CMIP6_SIMS.txt)
+
 * [Issue#592](https://github.com/ESCOMP/ctsm/issues/592): Use of C13/C14 timeseries for non-transient control cases gives incorrect input when run long enough
 
   1850 or 2000 compsets non-transient simulations with CLM4.5/CLM5.0 and isotopes on will be using constant 1850 conditions until you run for more than 1850 years, when it will start running through the transient atm C13/C14 time-series instead of using constant 1850 conditions.
@@ -49,7 +51,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on the release branch (release-clm5.0.20).
 
-  The following CMIP6 simulations are affected:
+  The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/ctsm/wiki/ISSUE624_CMIP6_SIMS.txt)
 
 * [PR#611](https://github.com/ESCOMP/ctsm/pull/611): Reseed generic crops and increase totvegc threshold from 0 to 1
 
@@ -73,9 +75,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This bug has been fixed on the release branch (release-clm5.0.16).
 
-  The following CMIP6 simulations are affected:
-
-
+  The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/ctsm/wiki/ISSUE545_CMIP6_SIMS.txt)
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER BUT NOT ON THE RELEASE BRANCH
 
