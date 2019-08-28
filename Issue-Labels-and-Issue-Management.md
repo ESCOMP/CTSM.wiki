@@ -217,7 +217,7 @@ reviewing it multiple times.)
 
   * `type: tests`: Additions or changes to tests (either unit tests or
     system tests). (Other issue types, such as enhancements, often
-    involve adding tests as well. Issues with the `type: tests` label
+    involve adding or removing tests as well. Issues with the `type: tests` label
     are *just* about adding/changing tests.)
 
 * Issues *not* requiring code (or documentation) changes (at least, not
