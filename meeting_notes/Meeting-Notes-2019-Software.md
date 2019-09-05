@@ -1,3 +1,28 @@
+# September 5, 2019
+
+## CMake build
+
+Joe feels that it will be easier to maintain and could give additional
+value if CTSM has its own standalone cmake build (not putting the CTSM
+standalone build in LILAC). Then people could build CTSM for various
+purposes outside of a cime case.
+
+Others feel that make sense.
+
+## Debrief about WRF meeting
+
+We should keep in mind that it seems like land models in WRF and MPAS
+will probably be linked in via the CPF.
+
+Mike emphasizes that the footprint of this should be small in WRF, in
+that there aren't new variables they need (since we're only passing back
+things that are already there). And allowing them to remove the old CLM
+could help them.
+
+Is it okay that CTSM will write its own history file (in contrast to
+with Noah-MP, where land variables are included in the main history
+files)? It seems like this will be okay.
+
 # Aug-26, 2019 CLM CMT meeting
 
 ## Agenda
