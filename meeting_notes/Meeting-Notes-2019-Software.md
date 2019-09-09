@@ -1,3 +1,9 @@
+# September 9, 2019
+
+## Agenda
+
+- [ ] Erik: surface datasets that Chris is making?
+
 # September 5, 2019
 
 ## CMake build
