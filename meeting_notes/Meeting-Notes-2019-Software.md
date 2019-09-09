@@ -2,7 +2,12 @@
 
 ## Agenda
 
-- [ ] Erik: surface datasets that Chris is making?
+- [x] Erik: surface datasets that Chris is making?
+- [x] Bug triage
+
+## Bug triage
+
+Next up will be #64 in "type: bug"
 
 # September 5, 2019
 
