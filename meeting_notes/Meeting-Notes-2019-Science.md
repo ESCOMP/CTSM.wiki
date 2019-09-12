@@ -1,3 +1,13 @@
+# September 11, 2019
+
+## LILAC update (Negin S.)
+
+Stan Benjamin and Ethan Gutmann asked about the possibility of running
+CTSM with the same processor decomposition as the atmosphere, in order
+to avoid the overhead of a global processor redistribution. Negin and
+Bill S answered: LILAC provides that flexibility, though some work would
+be needed in CTSM to allow it to reuse the atmosphere decomposition.
+
 # May 1, 2019
 
 The below notes capture some of the discussion, but do not attempt to
