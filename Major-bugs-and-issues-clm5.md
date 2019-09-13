@@ -10,16 +10,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   ALL CMIP6 simulations are affected.
 
-* [Issue#780](https://github.com/ESCOMP/ctsm/issues/780): Possible bugs in CNFireLi2016Mod.F90
-   
-   A conversion of latitude from degrees to radians is not being done in the computation of "ig" (total ignitions).
-   Diagnostics of the effects are available on the gitub issue page.
-   Another possible bug was verified to be correct as is.
-
-   This bug has not yet been fixed.
-
-  ALL CMIP6 simulations are affected.
-
 * [Issue#675](https://github.com/ESCOMP/ctsm/issues/675): Enabling carbon isotopes changes answers for transient cases
    
    13C and 14C soil C, litter C, root C, and soil respiration (below-ground quantities) are incorrect in simulations with land cover change. Above-ground quantities are ok.
@@ -86,6 +76,16 @@ The following summarizes major bugs and issues found since the release of CLM5
   The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/ctsm/wiki/ISSUE545_CMIP6_SIMS.txt)
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER BUT NOT ON THE RELEASE BRANCH
+
+* [Issue#780](https://github.com/ESCOMP/ctsm/issues/780): Possible bugs in CNFireLi2016Mod.F90
+   
+   A conversion of latitude from degrees to radians is not being done in the computation of "ig" (total ignitions).
+   Diagnostics of the effects are available on the gitub issue page.
+   Another possible bug was verified to be correct as is.
+
+   This bug has been fixed on master (ctsm1.0.dev063) but not on the release branch.
+
+   ALL CMIP6 simulations are affected.
 
 * [Issue#785](https://github.com/ESCOMP/ctsm/issues/785): Threshold for explicit snow pack initiation should use frac_sno_eff, not frac_sno
 
