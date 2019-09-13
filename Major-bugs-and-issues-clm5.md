@@ -47,7 +47,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   QNOEVAP output from publicly available simulations has been removed.
 
-  This bug has been fixed on the release branch (release-clm5.0.20).
+  This bug has been fixed on the release branch (release-clm5.0.20) but not on master.
 
   The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/ctsm/wiki/ISSUE624_CMIP6_SIMS.txt)
 
@@ -55,7 +55,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/ctsm/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the isssue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
 
-  This bug has been fixed on the release branch (release-clm5.0.20).
+  This bug has been fixed on the release branch (release-clm5.0.20) but not on master.
 
   NO CMIP6 simulations are affected.
 
@@ -63,7 +63,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This is due to the fact that a large negative flux is coming from xsmrpool_to_atm_patch, which occurs at harvest in a single time step.  This was fixed by dribbling the flux at crop harvest to the atmosphere over about a half year.
 
-  This bug has been fixed on the release branch (release-clm5.0.16).
+  This bug has been fixed on the release branch (release-clm5.0.16) but not on master.
 
   NO CMIP6 simulations are affected.
 
@@ -71,7 +71,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This can impact science in scenario runs where the snowpack melts.
 
-  This bug has been fixed on the release branch (release-clm5.0.16).
+  This bug has been fixed on the release branch (release-clm5.0.16) but not on master.
 
   The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/ctsm/wiki/ISSUE545_CMIP6_SIMS.txt)
 
