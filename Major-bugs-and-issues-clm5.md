@@ -2,6 +2,14 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MASTER NOR ON THE RELEASE BRANCH
 
+* [Issue#803](https://github.com/ESCOMP/ctsm/issues/803): Assumption that building width (Wb) equals street width can be relaxed and Wb can be derived from morphology
+
+  There is an implicit assumption in the urban building energy model that building width equals street width. However, this assumption can/should be relaxed and building width can be derived from the morphology dataset.  A simulation with the new equations indicate that as expected, for froof=0.5, answers are identical (because H/Ws = H/Wb). Differences in other cases depend on the degree of departure from froof=0.5 and the presence and magnitude of space heating and air conditioning. A full assessment of differences by variable, season, density type, and region can be found in the attached file in [Issue#803](https://github.com/ESCOMP/ctsm/issues/803).
+
+  This bug has not yet been fixed.
+
+  ALL CMIP6 simulations are affected.
+
 * [Issue#780](https://github.com/ESCOMP/ctsm/issues/780): Possible bugs in CNFireLi2016Mod.F90
    
    A conversion of latitude from degrees to radians is not being done in the computation of "ig" (total ignitions).
