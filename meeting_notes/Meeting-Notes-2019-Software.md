@@ -1,3 +1,14 @@
+# September 23, 2019
+
+## Agenda
+
+- [ ] Bill: Next tasks for Sam
+- [ ] Bill: Attendees at meeting with Ben
+- [ ] Bill: https://github.com/ESCOMP/ctsm/issues/674 (nlevgrnd <
+  nlevurb): Do we want to work to allow nlevgrnd = 4 (which may be
+  causing the problems), or is it enough to allow 5 <= nlevgrnd <
+  nlevurb? Should Keith keep working on this, or someone else?
+
 # September 9, 2019
 
 ## Agenda
