@@ -9,7 +9,8 @@
   causing the problems), or is it enough to allow 5 <= nlevgrnd <
   nlevurb? Should Keith keep working on this, or someone else?
 - [ ] Erik: FAN branch. NFERTILIZATION was divided out in NFERTILIZATION (just commercial) and NMANURE.
-  Is having NFERTILIZATION remain the sum how we should do it? Also FYI gnu is really slow.
+  Is having NFERTILIZATION remain the sum how we should do it? Also FYI gnu is really slow, and there might
+  be a threading problem (and Julius leaves soon in mid October)
 - [ ] Erik: FAN branch. As implemented now fan is turned on by an option to CLM_BLDNML_OPTS. This is similar
   to other fields going to the coupler (drydep, megan, fire-emiss), but it also controls two CLM namelist items.
   Should we change how this is done?
