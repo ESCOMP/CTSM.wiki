@@ -19,7 +19,8 @@
   seen performance issues (too much memory is allocated, and subscripts may be ordered the wrong way).
 - [ ] Erik: FYI. for the Delft project I'm working on a change to mksurfdata so that you can prescribe the PFT/CFT 
   fractions, but use the PCT_NATVEG, and PCT_CROP from the dataset. This will allow us to set all veg types everywhere
-  to see what grows for LGM conditions.
+  to see what grows for LGM conditions (it also simplifies some nasty logic that was still in place to read in old raw PFT
+ datasets without crop).
 
 # September 9, 2019
 
