@@ -2,25 +2,46 @@
 
 ## Agenda
 
-- [ ] Bill: Next tasks for Sam
-- [ ] Bill: Attendees at meeting with Ben
-- [ ] Bill: https://github.com/ESCOMP/ctsm/issues/674 (nlevgrnd <
+- [x] Bill: Attendees at meeting with Ben
+- [x] Bill: https://github.com/ESCOMP/ctsm/issues/674 (nlevgrnd <
   nlevurb): Do we want to work to allow nlevgrnd = 4 (which may be
   causing the problems), or is it enough to allow 5 <= nlevgrnd <
   nlevurb? Should Keith keep working on this, or someone else?
-- [ ] Erik: FAN branch. NFERTILIZATION was divided out in NFERTILIZATION (just commercial) and NMANURE.
-  Is having NFERTILIZATION remain the sum how we should do it? Also FYI gnu is really slow, and there might
+- [x] Erik: FAN branch. NFERTILIZATION was divided out in NFERTILIZATION
+  (just commercial) and NMANURE.  Is having NFERTILIZATION remain the
+  sum how we should do it? Also FYI gnu is really slow, and there might
   be a threading problem (and Julius leaves soon in mid October)
-- [ ] Erik: FAN branch. As implemented now fan is turned on by an option to CLM_BLDNML_OPTS. This is similar
-  to other fields going to the coupler (drydep, megan, fire-emiss), but it also controls two CLM namelist items.
-  Should we change how this is done?
-- [ ] Erik: CN-matrix branch. I've added SHR_ASSERT* statements, and checking for error conditions. Chris has also
-  improved the CN error balance, check. I'm still seeing 50 tests fail, but it is working better. Note, also I've 
-  seen performance issues (too much memory is allocated, and subscripts may be ordered the wrong way).
-- [ ] Erik: FYI. for the Delft project I'm working on a change to mksurfdata so that you can prescribe the PFT/CFT 
-  fractions, but use the PCT_NATVEG, and PCT_CROP from the dataset. This will allow us to set all veg types everywhere
-  to see what grows for LGM conditions (it also simplifies some nasty logic that was still in place to read in old raw PFT
- datasets without crop).
+- [x] Erik: FAN branch. As implemented now fan is turned on by an option
+  to `CLM_BLDNML_OPTS`. This is similar to other fields going to the
+  coupler (drydep, megan, fire-emiss), but it also controls two CLM
+  namelist items.  Should we change how this is done?
+- [x] Erik: CN-matrix branch. I've added SHR_ASSERT* statements, and
+  checking for error conditions. Chris has also improved the CN error
+  balance, check. I'm still seeing 50 tests fail, but it is working
+  better. Note, also I've seen performance issues (too much memory is
+  allocated, and subscripts may be ordered the wrong way).
+- [x] Erik: FYI. for the Delft project I'm working on a change to
+  mksurfdata so that you can prescribe the PFT/CFT fractions, but use
+  the `PCT_NATVEG`, and `PCT_CROP` from the dataset. This will allow us to
+  set all veg types everywhere to see what grows for LGM conditions (it
+  also simplifies some nasty logic that was still in place to read in
+  old raw PFT datasets without crop).
+- [x] Bill: Next tasks for Sam
+
+## FAN branch
+
+Fertilization diagnostics: Dave suggests keeping the two coming out
+separately, with different names, like `NFERT_MANURE` and
+`NFERT_INDUSTRIAL` (but come up with the right name for the
+latter). Though Dave notes that this would affect our cmip scripts.
+
+gnu slowness with FAN: This isn't just a factor of 2 or 3, but a HUGE
+difference. Possibly related to outputting a lot to log files???
+
+Use of `CLM_BLDNML_OPTS`: Bill's suggestion is to use a separate xml
+variable for this (doesn't like `CLM_BLDNML_OPTS`).
+
+## 
 
 # September 9, 2019
 
