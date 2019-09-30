@@ -2,13 +2,41 @@
 
 ## Agenda
 
-- [ ] Bill: Erik, can you give your okay to my draft email to Mark on
+- [x] Bill: Erik, can you give your okay to my draft email to Mark on
   Bugzilla?
-- [ ] Bill: Uppercasing github repos (CTSM, RTM, MOSART, PTCLM), but
+- [x] Bill: Uppercasing github repos (CTSM, RTM, MOSART, PTCLM), but
   plan to keep ctsm-docs. Any objections?
-- [ ] Bill: Negin: helping with WRF GeoGrid to surface dataset
+- [x] Bill: Negin: helping with WRF GeoGrid to surface dataset
   conversion?
+  
+## Uppercasing github repos
 
+No objections to this
+
+## WRF GeoGrid conversion
+
+Negin has scripts to convert GeoGrid to SCRIP... we'll start with that.
+
+## mksurfdat toolchain: portability across platforms
+
+Discussion of https://github.com/ESCOMP/ctsm/issues/645
+
+Bill: bigger picture of this issue includes build of mksurfdata_map,
+etc.... we haven't worked out the details of that. (We don't want to
+rely on the cime configure script, because we want this to be usable on
+machines that haven't been ported to cime.)
+
+Probably assume ocgis is installed system-wide rather than having ocgis
+be an external of ctsm.
+
+Probably provide instructions for people to do the necessary
+installations, rather than trying to manage that ourselves. (Note that
+the conda install is a one-time thing per machine. Then you do a 'conda
+activate' to activate the appropriate environment.)
+
+## Issue triage
+
+Next up in bug triage will be bug #90
 
 # September 23, 2019
 
