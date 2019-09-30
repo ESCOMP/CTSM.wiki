@@ -4,6 +4,8 @@
 
 - [ ] Bill: Erik, can you give your okay to my draft email to Mark on
   Bugzilla?
+- [ ] Bill: Uppercasing github repos (CTSM, RTM, MOSART, PTCLM), but
+  plan to keep ctsm-docs. Any objections?
 
 # September 23, 2019
 
