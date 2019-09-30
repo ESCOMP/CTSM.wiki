@@ -6,6 +6,9 @@
   Bugzilla?
 - [ ] Bill: Uppercasing github repos (CTSM, RTM, MOSART, PTCLM), but
   plan to keep ctsm-docs. Any objections?
+- [ ] Bill: Negin: helping with WRF GeoGrid to surface dataset
+  conversion?
+
 
 # September 23, 2019
 
