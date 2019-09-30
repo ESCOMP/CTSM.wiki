@@ -1,3 +1,10 @@
+# September 30, 2019
+
+## Agenda
+
+- [ ] Bill: Erik, can you give your okay to my draft email to Mark on
+  Bugzilla?
+
 # September 23, 2019
 
 ## Agenda
