@@ -1,0 +1,6 @@
+=====================
+ This page has moved
+=====================
+
+This page has moved to `Quick start to CTSM development with git
+<https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git#21learning-git>`__.
