@@ -1,6 +1,13 @@
 .. Selected Presentations::
 Land-atmosphere coupling (September 11, 2019)
 
+* `LILAC Update - Negin Sobhani
+  <https://drive.google.com/open?id=1EsNFSZNcxCzT4zxmxA8yvpGb2vu5liOb>`__
+* `Using turbulence-resolving simulation to understand biosphere-atmosphere exchange - Ned Patton
+  <https://drive.google.com/open?id=1eoPJrSXIbs1F_UncxteU3RnybOPBLK4K>`__
+* `Land-atmosphere interactions - Mike Ek
+  <https://drive.google.com/open?id=1Eu4zNQK6akenORoqWuGe8GTCmvb5M0Eg>`__
+
 CTSM Advisory Committee Meeting (May 22, 2019)
 
 * `CTSM Update - Dave Lawrence
