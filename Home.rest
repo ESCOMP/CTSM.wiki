@@ -5,10 +5,10 @@ See the sidebar for links to pages.
 Two particularly useful pages for getting started with git are:
 
 * `Getting started with CTSM in git
-  <https://github.com/ESCOMP/ctsm/wiki/Getting-started-with-CTSM-in-git>`_
+  <https://github.com/ESCOMP/CTSM/wiki/Getting-started-with-CTSM-in-git>`_
 
 * `Recommended git setup
-  <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_
+  <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_
 
 Two pages helpful for CTSM development are the community forum and the ctsm-dev email list:
 

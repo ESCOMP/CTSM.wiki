@@ -26,7 +26,7 @@ expectations.**
   * Additional roundoff-level changes
   * Keith Oleson ran the 9-timestep verification test, with comparison
     against release-clm5.0.01. This passed. (See also
-    https://github.com/ESCOMP/ctsm/issues/690)
+    https://github.com/ESCOMP/CTSM/issues/690)
     
 * ctsm1.0.dev002: Fix NFIX flux variables so special land-units are
   zeroed out, tools update, add some *_MAX fields on mksurfdata_map for
@@ -116,7 +116,7 @@ expectations.**
   * Expected to be just roundoff-level, but some differences seen in the test suite raised suspicions
   * We should do more thorough testing of this tag
 
-Opened https://github.com/ESCOMP/ctsm/issues/691 for tags up to this point
+Opened https://github.com/ESCOMP/CTSM/issues/691 for tags up to this point
 
 * ctsm1.0.dev036: Fix carbon isotope bug that caused wrong answers for
   isotopes under transient land-use change
@@ -205,17 +205,17 @@ climate: GOOD!
 * :bangbang: **ctsm1.0.dev057 [SIGNIFICANT]**: Fix frac_sno bugs
   * Two bug fixes with significant answer changes:
     * Fix lake frac_sno always being 0
-      (https://github.com/ESCOMP/ctsm/issues/783). This fixes the albedo
+      (https://github.com/ESCOMP/CTSM/issues/783). This fixes the albedo
       calculation (and possibly others) over snow-covered lake surfaces.
     * Fix threshold for explicit snow pack initiation to use
       `frac_sno_eff`, not `frac_sno`
-      (https://github.com/ESCOMP/ctsm/issues/785). For standard runs
+      (https://github.com/ESCOMP/CTSM/issues/785). For standard runs
       (which have `use_subgrid_fluxes` = .true.), this just changes
       answers for urban columns. This also changes answers more widely
       for runs with `use_subgrid_fluxes` = .false.
   * In addition, a roundoff-level change: Rewrite Swenson & Lawrence
     2012 frac_sno equation to be more straightforward and less sensitive
-    to roundoff errors (https://github.com/ESCOMP/ctsm/issues/784)
+    to roundoff errors (https://github.com/ESCOMP/CTSM/issues/784)
   * Expected to be same climate in general, because the only impacts are
     on urban and lake points, which represent a small fraction of most
     grid cells. However, this needs further investigation.

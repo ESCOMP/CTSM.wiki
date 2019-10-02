@@ -45,7 +45,7 @@ with appropriate release notes.
 
 ## Branch tags
 
-Branch tags can be pushed to the ESCOMP/ctsm repo in limited
+Branch tags can be pushed to the ESCOMP/CTSM repo in limited
 circumstances - e.g., when a given code version is needed for a major
 set of production runs.
 

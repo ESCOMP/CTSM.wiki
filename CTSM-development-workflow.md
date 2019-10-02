@@ -100,7 +100,7 @@ PR_NUM=$1
 PR_REPO=$2
 PR_BRANCH=$3
 
-REF_REPO=git@github.ESCOMP/ctsm.git
+REF_REPO=git@github.ESCOMP/CTSM.git
 
 PR_DIR=pr${PR_NUM}
 mkdir -p ${PR_DIR}

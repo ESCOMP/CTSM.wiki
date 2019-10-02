@@ -12,7 +12,7 @@ Quick start
 To download and start using CTSM, pointing to the latest release code,
 execute the following commands::
 
-  git clone -b release-clm5.0 https://github.com/ESCOMP/ctsm.git clm5.0
+  git clone -b release-clm5.0 https://github.com/ESCOMP/CTSM.git clm5.0
   cd clm5.0
   ./manage_externals/checkout_externals
 
@@ -57,7 +57,7 @@ your CTSM directory.
 The following instructions describe the basic development workflow in generic terms. If
 you prefer to see a tutorial-style specific example, see the `May 30, 2018 tutorial,
 "Using git and GitHub with CTSM"
-<https://github.com/ESCOMP/ctsm/wiki/Tutorials#may-30-2018-using-git-and-github-with-ctsm>`_.
+<https://github.com/ESCOMP/CTSM/wiki/Tutorials#may-30-2018-using-git-and-github-with-ctsm>`_.
 
 .. _learning-git:
 
@@ -102,18 +102,18 @@ Setting up git
 
 First, make sure you have set up your GitHub and git environments, as
 described in `Recommended git setup
-<https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_. If you
+<https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_. If you
 have used GitHub and git for other projects, it's likely that you've
 already done everything necessary in this respect.
 
 Creating a fork
 ===============
 
-The main CTSM repository (https://github.com/escomp/ctsm) is read-only
+The main CTSM repository (https://github.com/ESCOMP/CTSM) is read-only
 for most people. Thus, to do development that you want to share with
 others (or share with yourself easily across machines), you will need to
 create a fork of this repository on GitHub. To do so, click the "Fork"
-button at the top right of https://github.com/escomp/ctsm, and create a
+button at the top right of https://github.com/ESCOMP/CTSM, and create a
 fork in your personal GitHub user account. You only need to do this
 once: you'll have one GitHub fork to hold all of your branches. [#]_
 
@@ -142,7 +142,7 @@ having a separate clone for each branch. [#]_
 To create a new clone with a new branch, starting from master, do the
 following. First, make a new clone of the main repository [#]_::
 
-  git clone --origin escomp https://github.com/ESCOMP/ctsm.git ctsm_MYBRANCH
+  git clone --origin escomp https://github.com/ESCOMP/CTSM.git ctsm_MYBRANCH
   cd ctsm_MYBRANCH
 
 (where you should use some descriptive name in place of ``MYBRANCH``).
@@ -156,7 +156,7 @@ Finally, get the externals you'll need to run a case::
   ./manage_externals/checkout_externals
 
 **Do not commit changes directly to the master branch** (or any similar
-branches that you got from ESCOMP/ctsm, such as release branches). While
+branches that you got from ESCOMP/CTSM, such as release branches). While
 we have set up safeguards to ensure that you cannot accidentally push
 your changes back to the ESCOMP repository, you will create headaches
 for yourself if your version of master diverges from the true master
@@ -213,7 +213,7 @@ replacing ``GITUSER`` with your GitHub username.
 .. [#] You only need to do the ``git remote add`` command once per
        clone. The URL used here assumes that you have set up ssh keys,
        as described in `Recommended git setup
-       <https://github.com/ESCOMP/ctsm/wiki/Recommended-git-setup>`_. If
+       <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_. If
        you have not done so, you can use the URL
        ``https://github.com/GITUSER/ctsm.git``.
 
@@ -255,7 +255,7 @@ need to submit a GitHub Pull Request. To do this:
 
 5. In the "Open a pull request" page, confirm the forks and branches
    being used for the pull request. On the left you should see "base
-   fork: ESCOMP/ctsm" and "base: master". On the right you should see
+   fork: ESCOMP/CTSM" and "base: master". On the right you should see
    "head fork: GITUSER/ctsm" and "compare: MYBRANCH" (where GITUSER will
    be your git username, and MYBRANCH will be the branch you'd like
    brought to master).

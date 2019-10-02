@@ -1,6 +1,6 @@
 Pull Requests (PRs) can be given a number of different labels. All PRs
 should be given a `status` label. Other labels are optional. Some [issue
-labels](https://github.com/ESCOMP/ctsm/wiki/Issue-Labels) can also apply
+labels](https://github.com/ESCOMP/CTSM/wiki/Issue-Labels) can also apply
 to PRs.
 
 

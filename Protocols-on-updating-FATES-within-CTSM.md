@@ -81,7 +81,7 @@ A FATES developer creates a Pull Request for any changes that went into the NCAR
 
 In order to faster synchronize FATES API development we have a permanent branch in CTSM called fates_next_api that allows a development path forward for a change in FATES that also requires a change in CTSM. Eventually and periodically this branch will come to the trunk of CTSM by the normal process outlined above. But, in order for FATES development to happen faster, we have this fates branch on ESCOMP/CTSM for both FATES developers and users.
 
-1. FATES or CTSM developer creates a Pull Request on ESCOMP/ctsm to the fates_next_api branch. The changes for the PR should have run the fates test-list on any one of the machines for fates testing: cheyenne, hobart, or lawrencium-lr3
+1. FATES or CTSM developer creates a Pull Request on ESCOMP/CTSM to the fates_next_api branch. The changes for the PR should have run the fates test-list on any one of the machines for fates testing: cheyenne, hobart, or lawrencium-lr3
 2. The PR in 1 is approved by a different developer than the one that created it.
 3. The changes to fates_next_api then are brought in as a Pull Request for CTSM by the normal process above.
 4. Periodically the fates_next_api will need to updated to tags brought in CTSM master. This should be done as a Pull Request in the process as at the start of this process. It should only be done for CTSM tags and only as needed.

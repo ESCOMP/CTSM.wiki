@@ -23,7 +23,7 @@ password when pushing to or pulling from GitHub.
 
 See https://help.github.com/articles/connecting-to-github-with-ssh/ for
 instructions. After doing this, you can use the ssh form of GitHub URLs
-(e.g., ``git@github.com:ESCOMP/ctsm.git``) in place of the https form.
+(e.g., ``git@github.com:ESCOMP/CTSM.git``) in place of the https form.
 
 Configuring other GitHub settings
 =================================
@@ -276,4 +276,4 @@ Here are details on the above prompt, if you're interested:
 ============================
 
 For resources on getting more help with git, see the wiki page on `Getting started with
-CTSM in git <https://github.com/ESCOMP/ctsm/wiki/Getting-started-with-CTSM-in-git#21learning-git>`__.
+CTSM in git <https://github.com/ESCOMP/CTSM/wiki/Getting-started-with-CTSM-in-git#21learning-git>`__.

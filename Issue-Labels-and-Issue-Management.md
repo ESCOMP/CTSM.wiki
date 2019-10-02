@@ -31,7 +31,7 @@ Every week, we should review any outstanding `next` issues to see what
 near-term priorities still need to be done (or if there are any `next`
 issues that should have that label removed):
 
-[is:issue is:open label:"tag: next"](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+next%22)
+[is:issue is:open label:"tag: next"](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+next%22)
 
 #### Check whether there are critical bugs that should be added to the "high priority" project
 
@@ -40,14 +40,14 @@ given the "priority: high" label and added to the "high priority"
 project. We should frequently check to make sure none of these fall
 through the cracks, via this search:
 
-[is:issue is:open label:"tag: bug - critical" -project:ESCOMP/ctsm/25](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+bug+-+critical%22+-project%3AESCOMP%2Fctsm%2F25+)
+[is:issue is:open label:"tag: bug - critical" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+bug+-+critical%22+-project%3AESCOMP%2Fctsm%2F25+)
 
 #### Review high priority issues
 
 First, check whether there are any issues newly-labeled "priority: high"
 that are not yet in the "high priority" project board, via this search:
 
-[is:issue is:open label:"priority: high" -project:ESCOMP/ctsm/25](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22priority%3A+high%22+-project%3AESCOMP%2Fctsm%2F25)
+[is:issue is:open label:"priority: high" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22priority%3A+high%22+-project%3AESCOMP%2Fctsm%2F25)
 
 Add any resulting issues to the board. (One way to do this is from the
 project board: Click on "add cards", then search for: `is:issue is:open
@@ -58,7 +58,7 @@ high priority when viewing a big list of issues. So it's okay if an
 issue is on this board but doesn't have the "priority: high" label.)
 
 Then review the [High priority project
-board](https://github.com/ESCOMP/ctsm/projects/25); make sure issues are
+board](https://github.com/ESCOMP/CTSM/projects/25); make sure issues are
 prioritized appropriately and are not falling through the cracks.
 
 #### Review project boards for any upcoming releases
@@ -69,7 +69,7 @@ out, we should review the project board every few weeks.
 
 #### Review upcoming tags
 
-Review the [Upcoming tags project board](https://github.com/ESCOMP/ctsm/projects/6)
+Review the [Upcoming tags project board](https://github.com/ESCOMP/CTSM/projects/6)
 
 ### Periodically review and triage the issue backlog
 
@@ -77,7 +77,7 @@ Review the [Upcoming tags project board](https://github.com/ESCOMP/ctsm/projects
 
 A starting point for this search is:
 
-[is:issue is:open -label:"priority: low" -label:"blocked: dependency" no:project](https://github.com/ESCOMP/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22priority%3A+low%22+-label%3A%22blocked%3A+dependency%22+no%3Aproject)
+[is:issue is:open -label:"priority: low" -label:"blocked: dependency" no:project](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22priority%3A+low%22+-label%3A%22blocked%3A+dependency%22+no%3Aproject)
 
 On top of that, we will often filter on specific types. Typically, we'll
 pick one type (e.g., "bug") and take as many weeks as is necessary to go
@@ -127,7 +127,7 @@ be done for a minority of issues. Possible actions are:
   following:
 
   * Add the `priority: high` label and add it to the [High priority
-project](https://github.com/ESCOMP/ctsm/projects/25)
+project](https://github.com/ESCOMP/CTSM/projects/25)
   
   * Add the `tag: next` label, indicating that someone should look at
     this more in the next week or two
@@ -135,7 +135,7 @@ project](https://github.com/ESCOMP/ctsm/projects/25)
   * Assign it to someone (which generally indicates that that person
     should work on the issue relatively soon)
     
-  * Add it to the [Upcoming tags project](https://github.com/ESCOMP/ctsm/projects/6)
+  * Add it to the [Upcoming tags project](https://github.com/ESCOMP/CTSM/projects/6)
   
   * Add the `tag: simple bfb` label, so that it will be considered for
     the next "simple bfb" tag
@@ -166,7 +166,7 @@ project](https://github.com/ESCOMP/ctsm/projects/25)
 All issues should have a type label. Those that don't may be missed in
 issue reviews.
 
-[is:issue is:open -label:"type: -discussion" -label:"type: -investigation" -label:"type: -support" -label:"type: bug" -label:"type: code cleanup" -label:"type: documentation" -label:"type: enhancement" -label:"type: tests"](https://github.com/escomp/ctsm/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22type%3A+-discussion%22+-label%3A%22type%3A+-investigation%22+-label%3A%22type%3A+-support%22+-label%3A%22type%3A+bug%22+-label%3A%22type%3A+code+cleanup%22+-label%3A%22type%3A+documentation%22+-label%3A%22type%3A+enhancement%22+-label%3A%22type%3A+tests%22+)
+[is:issue is:open -label:"type: -discussion" -label:"type: -investigation" -label:"type: -support" -label:"type: bug" -label:"type: code cleanup" -label:"type: documentation" -label:"type: enhancement" -label:"type: tests"](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22type%3A+-discussion%22+-label%3A%22type%3A+-investigation%22+-label%3A%22type%3A+-support%22+-label%3A%22type%3A+bug%22+-label%3A%22type%3A+code+cleanup%22+-label%3A%22type%3A+documentation%22+-label%3A%22type%3A+enhancement%22+-label%3A%22type%3A+tests%22+)
 
 ## Issue labels
 
@@ -249,7 +249,7 @@ priority.
 * `priority: high`: This issue should be addressed soon
 
   * **Issues with this label should also be added to the [High priority
-project board](https://github.com/ESCOMP/ctsm/projects/25)**. The
+project board](https://github.com/ESCOMP/CTSM/projects/25)**. The
 important thing for issue triage is that an issue be on this board. The
 label is mainly useful as a visual indicator that an issue is high
 priority when viewing a big list of issues.
