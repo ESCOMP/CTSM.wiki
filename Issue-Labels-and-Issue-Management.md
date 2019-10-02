@@ -40,14 +40,14 @@ given the "priority: high" label and added to the "high priority"
 project. We should frequently check to make sure none of these fall
 through the cracks, via this search:
 
-[is:issue is:open label:"tag: bug - critical" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+bug+-+critical%22+-project%3AESCOMP%2Fctsm%2F25+)
+[is:issue is:open label:"tag: bug - critical" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+bug+-+critical%22+-project%3AESCOMP%2FCTSM%2F25+)
 
 #### Review high priority issues
 
 First, check whether there are any issues newly-labeled "priority: high"
 that are not yet in the "high priority" project board, via this search:
 
-[is:issue is:open label:"priority: high" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22priority%3A+high%22+-project%3AESCOMP%2Fctsm%2F25)
+[is:issue is:open label:"priority: high" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22priority%3A+high%22+-project%3AESCOMP%2FCTSM%2F25)
 
 Add any resulting issues to the board. (One way to do this is from the
 project board: Click on "add cards", then search for: `is:issue is:open
