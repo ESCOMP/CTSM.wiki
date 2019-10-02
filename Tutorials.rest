@@ -8,6 +8,10 @@ This two-hour tutorial built on the previous tutorial, with a specific emphasis 
 / GitHub workflow for CTSM, as well as some specific use cases that are commonly
 encountered by scientists working with CTSM.
 
+**See also** `Quick start to CTSM development with git
+<https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git>`__ **which
+covers many of the essentials of this tutorial in a more abbreviated fashion**.
+
 * `CTSM git tutorial notes
   <https://drive.google.com/open?id=1twEqAW8WEne6Y5YNS5JDkk7KIRqkTx3ToXEkKQYGqOc>`__
 
@@ -18,7 +22,11 @@ encountered by scientists working with CTSM.
  April 18, 2018: Git workflow
 ==============================
 
-This three-hour tutorial covered git essentials and tips on working with CTSM in git:
+This three-hour tutorial covered git essentials and tips on working with CTSM in git.
+
+**See also** `Quick start to CTSM development with git
+<https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git>`__ **which
+covers many of the essentials of this tutorial in a more abbreviated fashion**.
 
 * Slides and notes
 
