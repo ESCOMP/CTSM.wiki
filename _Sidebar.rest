@@ -18,8 +18,8 @@
 
 * Development guides
 
-  * `Getting started with CTSM in git
-    <https://github.com/ESCOMP/CTSM/wiki/Getting-started-with-CTSM-in-git>`_
+  * `Quick start to CTSM development with git
+    <https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git>`_
 
   * `Recommended git setup
     <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_

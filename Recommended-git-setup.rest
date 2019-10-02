@@ -275,5 +275,6 @@ Here are details on the above prompt, if you're interested:
  Getting more help with git
 ============================
 
-For resources on getting more help with git, see the wiki page on `Getting started with
-CTSM in git <https://github.com/ESCOMP/CTSM/wiki/Getting-started-with-CTSM-in-git#21learning-git>`__.
+For resources on getting more help with git, see the wiki page on `Quick start to CTSM
+development with git
+<https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git#21learning-git>`__.
