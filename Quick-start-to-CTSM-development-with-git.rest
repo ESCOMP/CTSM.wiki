@@ -222,6 +222,84 @@ replacing ``GITUSER`` with your GitHub username.
        run ``git push`` and ``git pull`` from this branch in the future
        without having to specify any other arguments.
 
+Merging in recent changes from master
+=====================================
+
+For long-term developments, it is often the case that you want to keep your branch
+up-to-date with the latest changes on master. This can be because you want to incorporate
+bug fixes or new features. In addition, if you are planning to eventually merge your
+branch back into the main repository (via a pull request), then it's a good idea to
+periodically pull in updates from master to reduce the potential for conflicts in the
+end. For the latter case, a good time to do this merge from master is just before you
+start making new changes to your branch after you have stepped away from it for some time.
+
+**Before following the instructions in this section, run** ``git status`` **to make sure
+you don't have any uncommitted changes. If you do have uncommitted changes, either commit
+them or undo them before proceeding.** [#]_
+
+The first step is to get the latest changes from ESCOMP/CTSM::
+
+  git fetch escomp
+
+Before merging these changes into your branch, it's helpful to know what tag your branch
+is up-to-date with and what the latest tag is on master. This can be done with [#]_::
+
+  git describe
+  git describe escomp/master
+
+The first command will tell you the tag your branch is up-to-date with. The output of this
+command will look like ``ctsm1.0.dev060-2-g5428b8e2``, where the first part, before the
+dash (``ctsm1.0.dev060``) tells you the tag your branch is up-to-date with, the second
+part (``2``) tells you how many commits ahead of that tag you are (i.e., commits on your
+branch that aren't in that tag), and the third part (``g5428b8e2``) gives the ID of the
+current commit on your branch (ignore the first ``g``, which just tells you this is a git
+repository).
+
+The second command will tell you the latest tag on master. The output of this command will
+typically be shorter, like ``ctsm1.0.dev068``, which tells you that the latest tag on
+master is ``ctsm1.0.dev068``. So in this case, when you merge the latest version of master
+into your branch, you will get all of the changes that have been made between
+``ctsm1.0.dev060`` and ``ctsm1.0.dev068`` [#]_.
+
+You can then merge the latest version of master into your branch with::
+
+  git merge escomp/master
+
+If the merge went smoothly, your editor should pop up, letting you type a commit message
+(or just use the default commit message, which describes the merge you just did). When you
+save and close your editor, the merge is complete; you can confirm this by rerunning ``git
+describe``, which should now show you as being up-to-date with the latest tag from
+``escomp/master``.
+
+However, it's also possible that there were conflicts that git couldn't resolve. Git will
+give you a message about this, and will leave the merge in an uncommitted state. The `Pro
+Git book <https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging>`__
+gives some information on resolving conflicts, as does a `Tutorial we put together
+<https://drive.google.com/open?id=1twEqAW8WEne6Y5YNS5JDkk7KIRqkTx3ToXEkKQYGqOc>`__. **Bear
+in mind, though, that conflict resolution can be challenging and error-prone; this is a
+common source of bugs in the model.** If you're not sure of what you're doing, ask for
+help. After resolving conflicts, it's a good idea to check the diffs in the conflicted
+file, both from the previous version of your branch and from master (see the tutorial link
+above for more details).
+
+If you're not ready to deal with the conflicts right now, you can back out to the state
+you were in before starting the merge with::
+
+  git merge --abort
+
+
+.. [#] For help with undoing uncommitted changes, see the `Pro Git book
+       <https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things>`__.
+
+.. [#] The commands in this section assume that your branch is currently checked out. That
+       will typically be the case if you are following the instructions in this guide.
+
+.. [#] Occasionally, master will contain commits beyond the last tag. For CTSM, these
+       untagged changes are typically just documentation or other minor changes. Even if
+       ``git describe`` shows that ``escomp/master`` has commits beyond the last tag, you
+       can still follow all of the instructions here.
+
+
 Rerunning ``checkout_externals``
 ================================
 
