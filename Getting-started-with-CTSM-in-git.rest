@@ -171,7 +171,7 @@ You can then use the standard git workflow to commit your changes::
 
 If/when you want to share your changes, you can do so with [#]_::
 
-  git remote add GITUSER git@github.com:GITUSER/ctsm.git
+  git remote add GITUSER git@github.com:GITUSER/CTSM.git
   git push -u GITUSER MYBRANCH
 
 replacing ``GITUSER`` with your GitHub username.
@@ -215,7 +215,7 @@ replacing ``GITUSER`` with your GitHub username.
        as described in `Recommended git setup
        <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_. If
        you have not done so, you can use the URL
-       ``https://github.com/GITUSER/ctsm.git``.
+       ``https://github.com/GITUSER/CTSM.git``.
 
        The ``-u`` (or ``--set-upstream``) argument to ``git push`` sets
        the upstream of MYBRANCH to GITUSER/MYBRANCH. This way, you can
@@ -245,7 +245,7 @@ need to submit a GitHub Pull Request. To do this:
    `Basic development workflow`_
 
 2. Navigate to your fork on github
-   (``https://github.com/GITUSER/ctsm``)
+   (``https://github.com/GITUSER/CTSM``)
 
 3. In the "Branch" pull-down menu on the right, select the correct
    branch
@@ -256,7 +256,7 @@ need to submit a GitHub Pull Request. To do this:
 5. In the "Open a pull request" page, confirm the forks and branches
    being used for the pull request. On the left you should see "base
    fork: ESCOMP/CTSM" and "base: master". On the right you should see
-   "head fork: GITUSER/ctsm" and "compare: MYBRANCH" (where GITUSER will
+   "head fork: GITUSER/CTSM" and "compare: MYBRANCH" (where GITUSER will
    be your git username, and MYBRANCH will be the branch you'd like
    brought to master).
 
