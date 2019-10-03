@@ -82,7 +82,7 @@ to longer and more comprehensive):
 
 * For a comprehensive reference, we highly recommend the free pdf book `Pro Git
   <https://git-scm.com/book/en/v2>`__. The first three chapters, along with sections 6.1
-  and 6.2 on GitHub, are particularly useful if you're getting started with git. [#]_
+  and 6.2 on GitHub, are particularly useful if you're getting started with git. [1]_
 
 Git also offers extensive built-in help, although it can be hard to
 understand until you are familiar with basic git concepts::
@@ -90,7 +90,7 @@ understand until you are familiar with basic git concepts::
   git help
   git help COMMAND
 
-.. [#] You can skip the last section of chapter 3, on rebasing, until
+.. [1] You can skip the last section of chapter 3, on rebasing, until
        you have more experience with git. It's easy to cause problems
        for yourself or others with rebasing. Furthermore, we recommend
        avoiding rebasing if you have done any scientific runs with a
@@ -115,9 +115,9 @@ others (or share with yourself easily across machines), you will need to
 create a fork of this repository on GitHub. To do so, click the "Fork"
 button at the top right of https://github.com/ESCOMP/CTSM, and create a
 fork in your personal GitHub user account. You only need to do this
-once: you'll have one GitHub fork to hold all of your branches. [#]_
+once: you'll have one GitHub fork to hold all of your branches. [2]_
 
-.. [#] The ESCOMP CTSM repository is public. This means that your fork
+.. [2] The ESCOMP CTSM repository is public. This means that your fork
        will also be publicly readable (but only writeable by you, unless
        you add collaborators). If you want to keep your developments
        private for some time, you can avoid pushing them to your
@@ -137,17 +137,17 @@ some circumstances this can be helpful. However, checking out a
 different branch in an existing clone can interfere with any ongoing
 cases that you created from that clone, and can make it hard to
 reproduce what you've done later. So, as a general rule, we recommend
-having a separate clone for each branch. [#]_
+having a separate clone for each branch. [3]_
 
 To create a new clone with a new branch, starting from master, do the
-following. First, make a new clone of the main repository [#]_::
+following. First, make a new clone of the main repository [4]_::
 
   git clone --origin escomp https://github.com/ESCOMP/CTSM.git ctsm_MYBRANCH
   cd ctsm_MYBRANCH
 
 (where you should use some descriptive name in place of ``MYBRANCH``).
 
-Then create a new branch for your work [#]_::
+Then create a new branch for your work [5]_::
 
   git checkout -b MYBRANCH master
 
@@ -169,20 +169,20 @@ You can then use the standard git workflow to commit your changes::
   git add ...
   git commit
 
-If/when you want to share your changes, you can do so with [#]_::
+If/when you want to share your changes, you can do so with [6]_::
 
   git remote add GITUSER git@github.com:GITUSER/CTSM.git
   git push -u GITUSER MYBRANCH
 
 replacing ``GITUSER`` with your GitHub username.
 
-.. [#] Once you have become comfortable with git, a good alternative to
+.. [3] Once you have become comfortable with git, a good alternative to
        having separate clones is to use `git worktree
        <https://git-scm.com/docs/git-worktree>`_. This gives you a
        separate working directory that shares branches, remotes,
        etc. with your original clone.
 
-.. [#] Doing the initial clone of the main ESCOMP repository (rather
+.. [4] Doing the initial clone of the main ESCOMP repository (rather
        than of your personal fork) ensures that the master branch is set
        up to track ESCOMP's CTSM master branch. This connection to
        ESCOMP's master branch is typically what you want: trying to work
@@ -200,7 +200,7 @@ replacing ``GITUSER`` with your GitHub username.
        remotes to be named explicitly with their GitHub username or
        organization name.
 
-.. [#] This assumes that you want to create your branch starting from
+.. [5] This assumes that you want to create your branch starting from
        the latest version of the master branch. The master branch
        contains the latest development code, and is often the best
        starting point for new developments. However, in some cases you
@@ -210,7 +210,7 @@ replacing ``GITUSER`` with your GitHub username.
        modified version). In that case, you can replace ``master`` with
        the tag you want to start from.
 
-.. [#] You only need to do the ``git remote add`` command once per
+.. [6] You only need to do the ``git remote add`` command once per
        clone. The URL used here assumes that you have set up ssh keys,
        as described in `Recommended git setup
        <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_. If
@@ -235,14 +235,14 @@ start making new changes to your branch after you have stepped away from it for 
 
 **Before following the instructions in this section, run** ``git status`` **to make sure
 you don't have any uncommitted changes. If you do have uncommitted changes, either commit
-them or undo them before proceeding.** [#]_
+them or undo them before proceeding.** [7]_
 
 The first step is to get the latest changes from ESCOMP/CTSM::
 
   git fetch escomp
 
 Before merging these changes into your branch, it's helpful to know what tag your branch
-is up-to-date with and what the latest tag is on master. This can be done with [#]_::
+is up-to-date with and what the latest tag is on master. This can be done with [8]_::
 
   git describe
   git describe escomp/master
@@ -259,7 +259,7 @@ The second command will tell you the latest tag on master. The output of this co
 typically be shorter, like ``ctsm1.0.dev068``, which tells you that the latest tag on
 master is ``ctsm1.0.dev068``. So in this case, when you merge the latest version of master
 into your branch, you will get all of the changes that have been made between
-``ctsm1.0.dev060`` and ``ctsm1.0.dev068`` [#]_.
+``ctsm1.0.dev060`` and ``ctsm1.0.dev068`` [9]_.
 
 You can then merge the latest version of master into your branch with::
 
@@ -288,13 +288,13 @@ you were in before starting the merge with::
   git merge --abort
 
 
-.. [#] For help with undoing uncommitted changes, see the `Pro Git book
+.. [7] For help with undoing uncommitted changes, see the `Pro Git book
        <https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things>`__.
 
-.. [#] The commands in this section assume that your branch is currently checked out. That
+.. [8] The commands in this section assume that your branch is currently checked out. That
        will typically be the case if you are following the instructions in this guide.
 
-.. [#] Occasionally, master will contain commits beyond the last tag. For CTSM, these
+.. [9] Occasionally, master will contain commits beyond the last tag. For CTSM, these
        untagged changes are typically just documentation or other minor changes. Even if
        ``git describe`` shows that ``escomp/master`` has commits beyond the last tag, you
        can still follow all of the instructions here.
