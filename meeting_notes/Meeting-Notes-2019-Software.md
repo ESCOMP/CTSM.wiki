@@ -4,6 +4,7 @@
 
 - [ ] Erik: Next weeks meeting day/time?
 - [ ] Erik: Note, I started removing "branch: release" labels from issues that are on the release branch, but not master.
+- [ ] Erik: Anything else needed for cesm2.1.2 release?
 - [ ] Erik: CN matrix work
 - [ ] Erik: FAN project
 - [ ] Erik: mizuRoute into ctsm/cime?
