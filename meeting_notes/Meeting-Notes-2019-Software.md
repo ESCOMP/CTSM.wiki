@@ -8,7 +8,7 @@
 run because we aren't doing simulations for them, so datasets don't exist (ndep and presaero are missing [CO2, C13/C14, and landuse change do exist]).
 - [ ] Erik: CN matrix work
 - [ ] Erik: FAN project
-- [ ] Erik: mizuRoute into ctsm/cime?
+- [ ] Erik: mizuRoute into ctsm/cime? Maybe we should make a R compset that runs stubs with DLND and ROF component?
 
 # September 30, 2019
 
