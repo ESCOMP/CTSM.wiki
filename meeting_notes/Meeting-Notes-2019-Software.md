@@ -1,3 +1,11 @@
+# October 9th, 2019
+
+## Agenda
+
+- [ ] Erik: CN matrix work
+- [ ] Erik: FAN project
+- [ ] Erik: mizuRoute into ctsm/cime?
+
 # September 30, 2019
 
 ## Agenda
