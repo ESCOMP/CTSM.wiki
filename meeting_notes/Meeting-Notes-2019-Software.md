@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] Erik: Next weeks meeting day/time?
 - [ ] Erik: CN matrix work
 - [ ] Erik: FAN project
 - [ ] Erik: mizuRoute into ctsm/cime?
