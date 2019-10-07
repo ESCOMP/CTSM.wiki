@@ -4,7 +4,8 @@
 
 - [ ] Erik: Next weeks meeting day/time?
 - [ ] Erik: Note, I started removing "branch: release" labels from issues that are on the release branch, but not master.
-- [ ] Erik: Anything else needed for cesm2.1.2 release?
+- [ ] Erik: Anything else needed for cesm2.1.2 release? Note, that Tier II SSP future scenarios can't be 
+run because we aren't doing simulations for them, so datasets don't exist (ndep and presaero are missing [CO2, C13/C14, and landuse change do exist]).
 - [ ] Erik: CN matrix work
 - [ ] Erik: FAN project
 - [ ] Erik: mizuRoute into ctsm/cime?
