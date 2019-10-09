@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] Negin: Python help?
 - [ ] Erik: Next weeks meeting day/time?
 - [ ] Erik: Note, I started removing "branch: release" labels from issues that are on the release branch, but not master.
 - [ ] Erik: Anything else needed for cesm2.1.2 release? Note, that Tier II SSP future scenarios can't be 
