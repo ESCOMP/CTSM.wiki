@@ -2,7 +2,7 @@
 
 ## Agenda
 
-- [ ] Negin: Python help?
+- [x] Negin: Python help?
 - [x] Erik: Next weeks meeting day/time?
 - [x] Erik: Note, I started removing "branch: release" labels from
   issues that are on the release branch, but not master.
