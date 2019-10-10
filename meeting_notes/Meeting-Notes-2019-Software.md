@@ -3,13 +3,62 @@
 ## Agenda
 
 - [ ] Negin: Python help?
-- [ ] Erik: Next weeks meeting day/time?
-- [ ] Erik: Note, I started removing "branch: release" labels from issues that are on the release branch, but not master.
-- [ ] Erik: Anything else needed for cesm2.1.2 release? Note, that Tier II SSP future scenarios can't be 
-run because we aren't doing simulations for them, so datasets don't exist (ndep and presaero are missing [CO2, C13/C14, and landuse change do exist]).
-- [ ] Erik: CN matrix work
-- [ ] Erik: FAN project
-- [ ] Erik: mizuRoute into ctsm/cime? Maybe we should make a R compset that runs stubs with DLND and ROF component?
+- [x] Erik: Next weeks meeting day/time?
+- [x] Erik: Note, I started removing "branch: release" labels from
+  issues that are on the release branch, but not master.
+- [x] Erik: Anything else needed for cesm2.1.2 release? Note, that Tier
+  II SSP future scenarios can't be run because we aren't doing
+  simulations for them, so datasets don't exist (ndep and presaero are
+  missing [CO2, C13/C14, and landuse change do exist]).
+- [x] Erik: CN matrix work
+- [x] Erik: FAN project
+- [x] Erik: mizuRoute into ctsm/cime? Maybe we should make a R compset
+  that runs stubs with DLND and ROF component?
+- [x] Bill: Bin Peng's visit: goals, how much should I help, etc.
+  
+## python help
+
+Dave supports Negin helping scientists with this (along with Joe), as
+long as it doesn't become too much of a time sink.
+
+## branch: release labels
+
+Erik is adding this label to things that need to go on the release
+branch. If it's on the release branch but not yet master, then he
+removes this tag.
+
+## CN Matrix work
+
+Erik resolved the major problems where the array sizes weren't large
+enough (wasn't allocating enough space when fire was happening). There's
+one other problem he's fixing, then he thinks he'll have something
+that's working.
+
+Seems like balance check is working now.
+
+Should we do a simulation now that we have something that's working?
+Dave feels we should; Danica or Keith could do this. Should merge with
+the TRENDY branch, so can redo TRENDY simulations using the CN Matrix
+work. We can also do a performance assessment at that time. Once the
+simulation is done (or at least running), we should talk to Yiqi.
+
+Erik notes that he sees a bunch of performance things that could be
+done. Dave feels we should see how much this is getting used before we
+spend a lot more time on it.
+
+## Coupling MizuRoute
+
+Erik: worth making an R compset, with DLND and ROF? Bill thinks so, for
+testing.
+
+Dave: Would be worried about going down this rabbit hole, though, since
+for now we could run with CTSM.
+
+Let's talk more about this on Friday.
+
+## Issue triage
+
+Next up in our bug triage will be #135
 
 # September 30, 2019
 
