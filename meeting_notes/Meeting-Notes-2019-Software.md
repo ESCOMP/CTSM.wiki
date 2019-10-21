@@ -1,4 +1,11 @@
-# October 9th, 2019
+# October 21, 2019
+
+## Agenda
+
+- [ ] Bill: https://github.com/ESCOMP/CTSM/issues/118 - should this be
+  assigned to Keith & Sean?
+
+# October 9, 2019
 
 ## Agenda
 
