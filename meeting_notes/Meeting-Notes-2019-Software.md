@@ -5,9 +5,17 @@
 - [ ] Bill: https://github.com/ESCOMP/CTSM/issues/118 - should this be
   assigned to Keith & Sean?
 - [ ] Erik: FAN stream datasets at 0.5x0.5, f09, f19. So assume should use f09 and f19
-  for f09, f19, and then interpolate f19 for lower resolutions explicitly, and then 0.5x0.5
-  for everything else.
+  for f09, f19, and then interpolate f19 for lower resolutions explicitly (T62,T31,T5,T21, 4x5, 10x15, ne4np4, ne16np4), and 
+  then 0.5x0.5 for everything else.
 - [ ] Erik: FYI. CN-matrix I'm tracking down a change that makes a bunch of the tests to fail.
+- [ ] Erik: Still stuck on threading bug fix for soil moisture streams. It seems to me it shouldn't 
+   change answers and yet it does. One thing that makes this difficult is that it changes results at
+   the beginning of the time-step, but other physics will draw it away from the input values. So I can't
+   just verify that it's the same as the input dataset. So I'm adding an extra history variable that I can
+   verify it's identical to the input dataset. I talked to Sean about this situation, he thought that having
+   it done at the beginning of the time-step is correct, so that you can view the deviation from the dataset as
+   what the physics is trying to pull the solution toward. So the difference between the model and the dataset
+   could be something useful to look at.
 
 # October 9, 2019
 
