@@ -6,8 +6,12 @@
   assigned to Keith & Sean?
 - [ ] Erik: FAN stream datasets at 0.5x0.5, f09, f19. So assume should use f09 and f19
   for f09, f19, and then interpolate f19 for lower resolutions explicitly (T62,T31,T5,T21, 4x5, 10x15, ne4np4, ne16np4), and 
-  then 0.5x0.5 for everything else.
-- [ ] Erik: FYI. CN-matrix I'm tracking down a change that makes a bunch of the tests to fail.
+  then 0.5x0.5 for everything else. By, the way the issue with running FAN for 2000_control, was
+  actually for interpolating the FAN dataset to a different resolution. With the new datasets the
+  interpolation should work now.
+- [ ] Erik: FYI. CN-matrix I'm tracking down a change that makes a bunch of the tests to fail (C balance error).
+  Chris committed several changes that were NOT just to spinup mode. I think I need to show that those
+  are causing problems and have Chris resolve it.
 - [ ] Erik: Still stuck on threading bug fix for soil moisture streams. It seems to me it shouldn't 
    change answers and yet it does. One thing that makes this difficult is that it changes results at
    the beginning of the time-step, but other physics will draw it away from the input values. So I can't
@@ -16,6 +20,7 @@
    it done at the beginning of the time-step is correct, so that you can view the deviation from the dataset as
    what the physics is trying to pull the solution toward. So the difference between the model and the dataset
    could be something useful to look at.
+- [ ] Erik: What should go in the CESM2.2.0 release from CTSM's perspective?
 
 # October 9, 2019
 
