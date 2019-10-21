@@ -4,6 +4,10 @@
 
 - [ ] Bill: https://github.com/ESCOMP/CTSM/issues/118 - should this be
   assigned to Keith & Sean?
+- [ ] Erik: FAN stream datasets at 0.5x0.5, f09, f19. So assume should use f09 and f19
+  for f09, f19, and then interpolate f19 for lower resolutions explicitly, and then 0.5x0.5
+  for everything else.
+- [ ] Erik: FYI. CN-matrix I'm tracking down a change that makes a bunch of the tests to fail.
 
 # October 9, 2019
 
