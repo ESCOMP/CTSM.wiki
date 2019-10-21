@@ -29,9 +29,10 @@
 
 Every week, we should review any outstanding `next` issues to see what
 near-term priorities still need to be done (or if there are any `next`
-issues that should have that label removed):
+issues that should have that label removed) (note: this search also
+includes PRs):
 
-[is:issue is:open label:"tag: next"](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+next%22)
+[is:open label:"tag: next"](https://github.com/ESCOMP/CTSM/labels/tag%3A%20next)
 
 #### Check whether there are critical bugs that should be added to the "high priority" project
 
@@ -45,9 +46,10 @@ through the cracks, via this search:
 #### Review high priority issues
 
 First, check whether there are any issues newly-labeled "priority: high"
-that are not yet in the "high priority" project board, via this search:
+that are not yet in the "high priority" project board, via this search
+(note: this search also includes PRs):
 
-[is:issue is:open label:"priority: high" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22priority%3A+high%22+-project%3AESCOMP%2FCTSM%2F25)
+[is:open label:"priority: high" -project:ESCOMP/CTSM/25](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22priority%3A+high%22+-project%3AESCOMP%2FCTSM%2F25+)
 
 Add any resulting issues to the board. (One way to do this is from the
 project board: Click on "add cards", then search for: `is:issue is:open
