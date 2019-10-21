@@ -21,6 +21,7 @@
    what the physics is trying to pull the solution toward. So the difference between the model and the dataset
    could be something useful to look at.
 - [ ] Erik: What should go in the CESM2.2.0 release from CTSM's perspective?
+- [ ] Erik: Should Bill and I talk about the LGM spinup?
 
 # October 9, 2019
 
