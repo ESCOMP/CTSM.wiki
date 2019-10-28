@@ -14,6 +14,7 @@ https://docs.google.com/document/d/1gYesvDTF1nxoiSaiNaST0oOmiLtGDFjBtGlF8P8okJM
    the vertical soil C/N profile. Right now there is a _vr array that needs to be set
    to zero in all cases. But, the better way to do it might be to NOT use it when vr is off.
    Should I do that?
+- [ ] Erik: Did Sam get answers with mask identical to before, or just reasonably close now?
 
 # October 21, 2019
 
