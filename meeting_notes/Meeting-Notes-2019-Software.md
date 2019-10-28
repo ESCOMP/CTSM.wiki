@@ -15,6 +15,11 @@ https://docs.google.com/document/d/1gYesvDTF1nxoiSaiNaST0oOmiLtGDFjBtGlF8P8okJM
    to zero in all cases. But, the better way to do it might be to NOT use it when vr is off.
    Should I do that?
 - [ ] Erik: Did Sam get answers with mask identical to before, or just reasonably close now?
+- [ ] Erik: I'm adding a new history variable for the prescribed soil
+   moisture to get the stream value read in from the file (applied
+  to all soil columns, not just nat-veg as is done in the code, 
+  and with the time-interpolation applied). Plan to have it as an optional
+  history variable, only allowed if prescribed soil moisture is turned on.
 
 # October 21, 2019
 
