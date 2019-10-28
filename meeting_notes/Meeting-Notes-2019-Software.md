@@ -2,17 +2,18 @@
 
 ## Agenda
 
-[ ] Erik: mizuRoute changes for CESM
+- [ ] Erik: mizuRoute changes for CESM
 https://docs.google.com/document/d/1gYesvDTF1nxoiSaiNaST0oOmiLtGDFjBtGlF8P8okJM
-[ ] Erik: Julius found using the half degree dataset for f19 gets about
+- [ ] Erik: Julius found using the half degree dataset for f19 gets about
   20% more output (because of variability in the dataset). So we should
   probably use the prepared datasets for f09 and f19 and then half degree
   for everything else.
-[ ] Erik: With above should we look into adding a conservative mapping option
+- [ ] Erik: With above should we look into adding a conservative mapping option
   to streams?
-[ ] Erik: Chris figured out CN-matrix issue. One issue is running with and without
+- [ ] Erik: Chris figured out CN-matrix issue. One issue is running with and without
    the vertical soil C/N profile. Right now there is a _vr array that needs to be set
    to zero in all cases. But, the better way to do it might be to NOT use it when vr is off.
+   Should I do that?
 
 # October 21, 2019
 
