@@ -1,3 +1,38 @@
+# Next Thursday ctsm-software meeting
+
+## Agenda
+
+- [ ] Bill: proposed naming conventions (see below)
+
+## Proposed naming conventions
+
+### Bill's notes before the meeting
+
+We currently are inconsistent in our naming of modules, types,
+subroutines, etc. I'd like to propose the following moving forward. I
+don't plan to go back and change old code any time soon, but would like
+to have more consistency moving forward, and we can document this for
+the sake of new code coming in. I don't care very much about the
+particular conventions we choose, but I would like us to have *some*
+convention here.
+
+- Module names: `PascalCase`. For the increasingly-common case where we
+  have both a type and some science in a single module
+  (object-oriented), I'd say no need to end this in Type or Mod (since
+  it's ambiguous which should be used). We can continue to use Type for
+  "dumb" types and Mod for typeless modules... though maybe it makes
+  sense to start dropping "Mod" on the latter, too?
+  
+- Subroutines and functions: `PascalCase`
+  
+- Type names: `lowercase_with_underscores`
+
+- Variable names: `lowercase_with_underscores`
+
+- Constants: `lowercase_with_underscores` (I have often used
+  `UPPERCASE_WITH_UNDERSCORES` in the past, and I could see sticking
+  with that, too)
+
 # October 28, 2019
 
 ## Agenda
