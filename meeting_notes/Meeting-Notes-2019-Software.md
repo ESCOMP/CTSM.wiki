@@ -21,7 +21,9 @@ convention here.
   (object-oriented), I'd say no need to end this in Type or Mod (since
   it's ambiguous which should be used). We can continue to use Type for
   "dumb" types and Mod for typeless modules... though maybe it makes
-  sense to start dropping "Mod" on the latter, too?
+  sense to start dropping "Mod" on the latter... and maybe it also makes
+  sense to drop "Type" on types (it may be a "dumb" type now, but may
+  grow to have some logic attached to it).
   
 - Subroutines and functions: `PascalCase`
   
