@@ -10,6 +10,10 @@
   into master - vs. cleaning it up after the fact? And specifically,
   what standards do we want FAN to meet before integrating it? (And
   should I help with its review?)
+  - I'd be okay with features coming in in an "experimental" mode with
+    lower standards, as long as we have standards for doing more careful
+    reviews before something moves out of "experimental" to "standard /
+    production-ready" modes.
 
 ## Proposed naming conventions
 
