@@ -2,7 +2,14 @@
 
 ## Agenda
 
+- [ ] Bill: Concerns about shanty-town development: FAN, etc., where the
+  code looks so different from most CTSM code, and doesn't follow
+  typical patterns
 - [ ] Bill: proposed naming conventions (see below)
+- [ ] Bill: What stadards should we hold code to before we integrate it
+  into master - vs. cleaning it up after the fact? And specifically,
+  what standards do we want FAN to meet before integrating it? (And
+  should I help with its review?)
 
 ## Proposed naming conventions
 
