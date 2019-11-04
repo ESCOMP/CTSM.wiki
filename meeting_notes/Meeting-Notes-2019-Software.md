@@ -50,14 +50,42 @@ convention here.
 
 ## Agenda
 
-- [ ] Bill: Talk about APSIM and it's use of XML input files
-- [ ] Erik: On release branch I brought in the change to PATH, but PGI is still not running on izumi
-- [ ] Erik: For mizuRoute, I think I should make the initial buildnml that will just make a hardwired namelist.
-   It will listen to a couple CESM variables, but mostly be fixed. The initial cut won't be able to use use_nl_mizuroute
-   to change anything, that will need to be a stage-II development. Does this all sound good? See updates Naoki has
-   made to the doc:   https://docs.google.com/document/d/1gYesvDTF1nxoiSaiNaST0oOmiLtGDFjBtGlF8P8okJM
-- [ ] Erik: Still have unexpected answer change
-- [ ] Bill: small tag with testing just on izumi
+- [x] Erik: On release branch I brought in the change to PATH, but PGI
+  is still not running on izumi
+- [x] Erik: For mizuRoute, I think I should make the initial buildnml
+   that will just make a hardwired namelist.  It will listen to a couple
+   CESM variables, but mostly be fixed. The initial cut won't be able to
+   use `user_nl_mizuroute` to change anything, that will need to be a
+   stage-II development. Does this all sound good? See updates Naoki has
+   made to the doc:
+   https://docs.google.com/document/d/1gYesvDTF1nxoiSaiNaST0oOmiLtGDFjBtGlF8P8okJM
+- [x] Erik: Still have unexpected answer change
+- [x] Bill: small tag with testing just on izumi
+
+## pgi on izumi on release branch
+
+Feeling is: let's not worry about this for now
+
+## mizuroute parameter input
+
+We're okay with not having support for `user_nl_mizuroute`, etc. for
+now.
+
+## Unexpected answer change with soil moisture stream
+
+He did figure out some issues:
+- Issue with quietly allowing missing values on dataset
+- Linear interpolation of stream doesn't trap the spval, but instead
+  averages the spval with something else. (Ideally, it seems like the
+  streams would trap spval and avoid trying to interpolate it, but not
+  sure if that's possible with streams.)
+  
+However, he's still having a problem with the unexpected answer change
+that arose when he put in place the threading fix. Erik has done a fair
+amount of checking to rule out that there's something terribly wrong
+with the new code; as far as he can tell, the new code seems to be
+working right. Dave suggests letting this go; we're all okay with that.
+
 
 # October 28, 2019
 
