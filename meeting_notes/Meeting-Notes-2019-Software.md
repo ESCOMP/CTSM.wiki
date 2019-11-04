@@ -46,6 +46,18 @@ convention here.
   `UPPERCASE_WITH_UNDERSCORES` in the past, and I could see sticking
   with that, too)
 
+# November 4th, 2019
+
+## Agenda
+
+- [ ] Bill: Talk about APSIM and it's use of XML input files
+- [ ] Erik: On release branch I brought in the change to PATH, but PGI is still not running on izumi
+- [ ] Erik: For mizuRoute, I think I should make the initial buildnml that will just make a hardwired namelist.
+   It will listen to a couple CESM variables, but mostly be fixed. The initial cut won't be able to use use_nl_mizuroute
+   to change anything, that will need to be a stage-II development. Does this all sound good? See updates Naoki has
+   made to the doc:   https://docs.google.com/document/d/1gYesvDTF1nxoiSaiNaST0oOmiLtGDFjBtGlF8P8okJM
+- [ ] Erik: Still have unexpected answer change
+
 # October 28, 2019
 
 ## Agenda
