@@ -57,6 +57,7 @@ convention here.
    to change anything, that will need to be a stage-II development. Does this all sound good? See updates Naoki has
    made to the doc:   https://docs.google.com/document/d/1gYesvDTF1nxoiSaiNaST0oOmiLtGDFjBtGlF8P8okJM
 - [ ] Erik: Still have unexpected answer change
+- [ ] Bill: small tag with testing just on izumi
 
 # October 28, 2019
 
