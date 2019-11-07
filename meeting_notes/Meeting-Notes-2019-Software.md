@@ -2,11 +2,12 @@
 
 ## Agenda
 
-- [ ] Bill: Concerns about shanty-town development: FAN, etc., where the
+- [x] Bill: APSIM
+- [x] Bill: Concerns about shanty-town development: FAN, etc., where the
   code looks so different from most CTSM code, and doesn't follow
   typical patterns
-- [ ] Bill: proposed naming conventions (see below)
-- [ ] Bill: What stadards should we hold code to before we integrate it
+- [x] Bill: proposed naming conventions (see below)
+- [x] Bill: What stadards should we hold code to before we integrate it
   into master - vs. cleaning it up after the fact? And specifically,
   what standards do we want FAN to meet before integrating it? (And
   should I help with its review?)
@@ -14,6 +15,39 @@
     lower standards, as long as we have standards for doing more careful
     reviews before something moves out of "experimental" to "standard /
     production-ready" modes.
+- [x] Naoki: ESMF mesh file
+
+## CLM5.5 (CTSM5.5) - or CLM5.1 (CTSM5.1)
+
+There are a number of science changes that have been waiting to come
+in. Are we ready to start things going on a 5.5 - or 5.1 - version?
+
+One reason we haven't moved ahead with this yet is because we were
+waiting for the python version in order to have more robust handling of
+multiple version numbers. But since that might still be a while, we
+should probably just move ahead with something a bit ugly for now.
+
+Our proposal (which we'd like to run by the SSC):
+- Let's count by .1 instead of .5
+- Let's renumber CTSM to 5 so that CTSM and CLM science versioning are
+  connected
+- In the future, as soon as we're done with one version (say, 5.1), we'd
+  introduce a science option for the next version (say, 5.2) so that new
+  options could go into that.
+  
+## Style guide
+
+Let's gradually work up a stylistic guide. Feeling is that we should ask
+people to follow these, but maybe don't need to be completely strict
+about it.
+
+Each variable should have a meaningful name, with description and units.
+
+Style for subroutine headers.
+
+Standard for spacing (i.e., indentation)
+
+If there's a module we particularly like, point to that.
 
 ## Proposed naming conventions
 
@@ -45,6 +79,31 @@ convention here.
 - Constants: `lowercase_with_underscores` (I have often used
   `UPPERCASE_WITH_UNDERSCORES` in the past, and I could see sticking
   with that, too)
+  
+### Discussion
+
+Sean's feeling: prefers lowercase with underscore, at least for
+variables, less strong of a feeling for modules.
+
+Maybe go with lowercase with underscores for everything except module
+names.
+
+For constants:
+- Negin: prefers all caps for constants.
+- Dave: prefers lowercase
+- Bill: used to prefer caps, now prefers lowercase
+
+Ending with "Mod" or "Type"? Feeling is: get rid of "Mod", but keep
+"Type" for things that are truly just dumb types without significant
+science code?
+
+## General thoughts on allowing others to bring in options that we may not want
+
+Should we have constraints on people bringing things in that we may not
+want and don't want to support (e.g., from agencies)? Dave feels we
+should be pretty open in terms of small things (e.g., a few-line
+parameterization), though we should put more control on bigger things
+like a whole new crop model.
 
 # November 4th, 2019
 
