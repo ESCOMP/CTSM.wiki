@@ -19,6 +19,7 @@
 - [ ] Erik: Note, on incrementing by .1 rather than .5. Once, a number is introduced
   it sets up a set of defaults to preserve going forward. Changes that aren't just a default
   change, will end up changing answers for a larger set of versions.
+- [ ] Erik: Should fates be updated for ctsm2.1.2?
 
 # Nov, 7th, CTSM Software meeting
 
