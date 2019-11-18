@@ -20,6 +20,9 @@
   it sets up a set of defaults to preserve going forward. Changes that aren't just a default
   change, will end up changing answers for a larger set of versions.
 - [ ] Erik: Should fates be updated for ctsm2.1.2?
+- [ ] Erik: For variable-mesh toolkit they asked to have the ability to have a single directory you can
+  put all your files in, and for the model to recognize and use them from there. This
+  would be both for CAM and CLM.
 
 # Nov, 7th, CTSM Software meeting
 
