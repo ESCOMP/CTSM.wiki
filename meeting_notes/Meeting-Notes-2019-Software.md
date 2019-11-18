@@ -31,6 +31,7 @@
   could take advantage of for mizuRoute.
 - [ ] Erik: Question is MOSART being developed for E3SM, but not CTSM? If so can we bring in changes
   they are making for CESM?
+- [ ] Erik: NOTE: CN-matrix telecon meeting on Friday
 
 # Nov, 7th, CTSM Software meeting
 
