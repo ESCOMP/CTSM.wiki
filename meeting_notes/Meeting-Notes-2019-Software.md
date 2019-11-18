@@ -1,6 +1,6 @@
 # Next Thursday ctsm-software meeting
 
-# Nov, 18th, CLM Software meeting
+# Dec, 2nd, CLM Software meeting
 
 ## Agenda
 
