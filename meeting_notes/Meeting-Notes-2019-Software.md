@@ -1,5 +1,27 @@
 # Next Thursday ctsm-software meeting
 
+# Nov, 18th, CLM Software meeting
+
+## Agenda
+
+- [ ] Erik: Question about last meeting I missed on case for constants? I like
+  caps for CPP tokens, but otherwise for non-CPP. I saw that Negin liked caps
+  for constants, and Bill lowercase.
+- [ ] Erik: Following up again, how do we encourage outside people to follow
+  coding style? I've tried to tell people to follow the style, but haven't had
+  too much luck in getting to actually change their code.
+- [ ] Erik: Follow up on Mod.F90 and Type.F90 endings. I see the point in changing
+  this. It would be cleanest if we change the code all at once, so we have the examples
+  we want people to see.
+- [ ] Erik: When can we add a ctsm5_1 placeholder? Also note that if we use ctsm5_1 this
+  enables the perl code to use it's current system of comparing version numbers for specific
+  namelist items.
+- [ ] Erik: Note, on incrementing by .1 rather than .5. Once, a number is introduced
+  it sets up a set of defaults to preserve going forward. Changes that aren't just a default
+  change, will end up changing answers for a larger set of versions.
+
+# Nov, 7th, CTSM Software meeting
+
 ## Agenda
 
 - [x] Bill: APSIM
@@ -7,7 +29,7 @@
   code looks so different from most CTSM code, and doesn't follow
   typical patterns
 - [x] Bill: proposed naming conventions (see below)
-- [x] Bill: What stadards should we hold code to before we integrate it
+- [x] Bill: What standards should we hold code to before we integrate it
   into master - vs. cleaning it up after the fact? And specifically,
   what standards do we want FAN to meet before integrating it? (And
   should I help with its review?)
@@ -101,7 +123,7 @@ science code?
 
 We had some discussion of Bill's agenda item:
 
-What stadards should we hold code to before we integrate it into
+What standards should we hold code to before we integrate it into
 master - vs. cleaning it up after the fact? And specifically, what
 standards do we want FAN to meet before integrating it? (And should I
 help with its review?)
