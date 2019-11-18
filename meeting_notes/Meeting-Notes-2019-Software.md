@@ -27,6 +27,10 @@
   put all your files in, and for the model to recognize and use them from there. This
   would be both for CAM and CLM.
 - [ ] Erik: FTI. Based on feedback planning on $CASE.mizuRoute.r.yyyy-mm-dd-sssss.nc being filenames
+- [ ] Erik: FYI. E3SM people are setting up runoff forcing for DLND. So this is something we
+  could take advantage of for mizuRoute.
+- [ ] Erik: Question is MOSART being developed for E3SM, but not CTSM? If so can we bring in changes
+  they are making for CESM?
 
 # Nov, 7th, CTSM Software meeting
 
