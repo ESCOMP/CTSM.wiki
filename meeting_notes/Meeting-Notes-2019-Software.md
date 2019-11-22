@@ -25,10 +25,10 @@
 - [ ] Erik: Should fates be updated for ctsm2.1.2?
 - [ ] Erik: For variable-mesh toolkit they asked to have the ability to have a single directory you can
   put all your files in, and for the model to recognize and use them from there. This
-  would be both for CAM and CLM.
+  would be both for CAM and CLM. See: https://docs.google.com/document/d/1a2yqh2qzf3Xt4dzT7ZiGrXnjHsPkagdB_xxQsh-Rdf4/edit#heading=h.aeg729lw6d19
 - [ ] Erik: FTI. Based on feedback planning on $CASE.mizuRoute.r.yyyy-mm-dd-sssss.nc being filenames
 - [ ] Erik: FYI. E3SM people are setting up runoff forcing for DLND. So this is something we
-  could take advantage of for mizuRoute. See: https://docs.google.com/document/d/1a2yqh2qzf3Xt4dzT7ZiGrXnjHsPkagdB_xxQsh-Rdf4/edit#heading=h.aeg729lw6d19
+  could take advantage of for mizuRoute.
 - [ ] Erik: Question is MOSART being developed for E3SM, but not CTSM? If so can we bring in changes
   they are making for CESM?
 - [ ] Erik: CN Matrix code has updates for non-matrix that happen in CN?StateUpdate?Mod.F90, but the corresponding update for matrix happens in a different place. I don't think this is good. Chris was arguing that having these updates in StateUpdate is bad, but that argues to put both the Matrix update and the non-Matrix update elsewhere as well. I think they should be handled in the same way, rather than a different way.
