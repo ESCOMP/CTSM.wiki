@@ -31,8 +31,10 @@
   could take advantage of for mizuRoute.
 - [ ] Erik: Question is MOSART being developed for E3SM, but not CTSM? If so can we bring in changes
   they are making for CESM?
-- [ ] Erik: CN Matrix code has updates for non-matrix that happen in CN?StateUpdate?Mod.F90, but the corresponding update for matrix happens in a different place. I don't think this is good. Chris was arguing that having these updates in StateUpdate is bad, but that argues to put both the Matrix update and the non-Matrix update elsewhere as well. I think they should be handled in the same way, rather than a different way.
-- [ ] Erik: Option to run with a climatological forcing, rather than cycling over years?
+- [ ] Erik: CN Matrix code has updates for non-matrix that happen in CN?StateUpdate?Mod.F90, but the corresponding update for matrix happens in a different place. I don't think this is good. Chris was arguing that having these updates in StateUpdate is bad, but that argues to put both the Matrix update and the non-Matrix update elsewhere as well. I think they should be handled in the same way, rather than a different way. Part of this is because the real state updates don't
+actually happen until the matrix operations, so the code that replaces the state updates isn't quite doing the
+same thing.
+- [ ] Erik: Option to run with a "climatological" forcing, rather than cycling over years? A true three hour climatology would have constant drizzling rain, so might not be suitable. But, you could construct some type of "average" day for each month, that would only span a single year, but represent the climatological average.
 
 # Nov, 7th, CTSM Software meeting
 
