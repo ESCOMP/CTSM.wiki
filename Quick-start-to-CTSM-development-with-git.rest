@@ -269,7 +269,8 @@ If the merge went smoothly, your editor should pop up, letting you type a commit
 (or just use the default commit message, which describes the merge you just did). When you
 save and close your editor, the merge is complete; you can confirm this by rerunning ``git
 describe``, which should now show you as being up-to-date with the latest tag from
-``escomp/master``.
+``escomp/master``. **You should then rerun** ``checkout_externals`` **in case
+Externals.cfg, Externals_CLM.cfg or Externals_cime.cfg changed in the merge.**
 
 However, it's also possible that there were conflicts that git couldn't resolve. Git will
 give you a message about this, and will leave the merge in an uncommitted state. The `Pro
@@ -303,10 +304,10 @@ you were in before starting the merge with::
 Rerunning ``checkout_externals``
 ================================
 
-**You need to rerun** ``checkout_externals`` **whenever Externals.cfg
-has changed** (unless you have already manually updated the relevant
-external(s) to have the correct branch/tag checked out). Common times
-when this is needed are:
+**You need to rerun** ``checkout_externals`` **whenever Externals.cfg, Externals_CLM.cfg
+or Externals_cime.cfg have changed** (unless you have already manually updated the
+relevant external(s) to have the correct branch/tag checked out). Common times when this
+is needed are:
 
 * After checking out a new CTSM branch/tag
 
