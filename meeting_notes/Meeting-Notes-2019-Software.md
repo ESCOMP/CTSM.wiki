@@ -24,14 +24,15 @@
   that .5 versions were CLM-standalone and .0 versions were fully
   coupled versions. Those would be the only ones tuned. So my assumption
   would be that the other versions wouldn't be tuned, but we'd still be
-  preserving their answers? (at least to some level).
+  preserving their answers? (at least to some level). Would tuning changes
+ be applied to all versions or just the finalized .0, .5 versions?
 - [ ] Erik: Should fates be updated for ctsm2.1.2?
 - [ ] Erik: For variable-mesh toolkit they asked to have the ability to
   have a single directory you can put all your files in, and for the
   model to recognize and use them from there. This would be both for CAM
   and CLM. See:
   https://docs.google.com/document/d/1a2yqh2qzf3Xt4dzT7ZiGrXnjHsPkagdB_xxQsh-Rdf4/edit#heading=h.aeg729lw6d19
-- [ ] Erik: FTI. Based on feedback planning on
+- [ ] Erik: FYI. Based on feedback planning on
   $CASE.mizuRoute.r.yyyy-mm-dd-sssss.nc being filenames
 - [ ] Erik: FYI. E3SM people are setting up runoff forcing for DLND. So
   this is something we could take advantage of for mizuRoute.
