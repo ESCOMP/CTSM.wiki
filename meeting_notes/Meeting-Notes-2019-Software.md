@@ -26,7 +26,9 @@
   would be that the other versions wouldn't be tuned, but we'd still be
   preserving their answers? (at least to some level). Would tuning changes
  be applied to all versions or just the finalized .0, .5 versions?
-- [ ] Erik: Should fates be updated for ctsm2.1.2?
+- [ ] Erik: Should fates be updated for ctsm2.1.2? Also there is a MOSART
+  bug fix that could be updated on the release branch (cold start fix
+  and 8th degree file fix). Should that be done?
 - [ ] Erik: For variable-mesh toolkit they asked to have the ability to
   have a single directory you can put all your files in, and for the
   model to recognize and use them from there. This would be both for CAM
