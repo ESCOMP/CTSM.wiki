@@ -32,6 +32,8 @@
   model to recognize and use them from there. This would be both for CAM
   and CLM. See:
   https://docs.google.com/document/d/1a2yqh2qzf3Xt4dzT7ZiGrXnjHsPkagdB_xxQsh-Rdf4/edit#heading=h.aeg729lw6d19
+  I'm meeting with them next Wednesday, will present the solution used
+  in PTCLM where a user-mods directory is created that can be used.
 - [ ] Erik: FYI. Based on feedback planning on
   $CASE.mizuRoute.r.yyyy-mm-dd-sssss.nc being filenames
 - [ ] Erik: FYI. E3SM people are setting up runoff forcing for DLND. So
