@@ -26,23 +26,23 @@
   would be that the other versions wouldn't be tuned, but we'd still be
   preserving their answers? (at least to some level). Would tuning changes
  be applied to all versions or just the finalized .0, .5 versions?
-- [ ] Erik: Should fates be updated for ctsm2.1.2? Also there is a MOSART
+- [x] Erik: Should fates be updated for ctsm2.1.2? Also there is a MOSART
   bug fix that could be updated on the release branch (cold start fix
   and 8th degree file fix). Should that be done?
-- [ ] Erik: For variable-mesh toolkit they asked to have the ability to
+- [x] Erik: For variable-mesh toolkit they asked to have the ability to
   have a single directory you can put all your files in, and for the
   model to recognize and use them from there. This would be both for CAM
   and CLM. See:
   https://docs.google.com/document/d/1a2yqh2qzf3Xt4dzT7ZiGrXnjHsPkagdB_xxQsh-Rdf4/edit#heading=h.aeg729lw6d19
   I'm meeting with them next Wednesday, will present the solution used
   in PTCLM where a user-mods directory is created that can be used.
-- [ ] Erik: FYI. Based on feedback planning on
+- [x] Erik: FYI. Based on feedback planning on
   $CASE.mizuRoute.r.yyyy-mm-dd-sssss.nc being filenames
-- [ ] Erik: FYI. E3SM people are setting up runoff forcing for DLND. So
+- [x] Erik: FYI. E3SM people are setting up runoff forcing for DLND. So
   this is something we could take advantage of for mizuRoute.
-- [ ] Erik: Question is MOSART being developed for E3SM, but not CTSM?
+- [x] Erik: Question is MOSART being developed for E3SM, but not CTSM?
   If so can we bring in changes they are making for CESM?
-- [ ] Erik: CN Matrix code has updates for non-matrix that happen in
+- [x] Erik: CN Matrix code has updates for non-matrix that happen in
   CN?StateUpdate?Mod.F90, but the corresponding update for matrix
   happens in a different place. I don't think this is good. Chris was
   arguing that having these updates in StateUpdate is bad, but that
@@ -52,16 +52,16 @@
   updates don't actually happen until the matrix operations, so the code
   that replaces the state updates isn't quite doing the same thing. For now
   I have comments in the code to direct between the two.
-- [ ] Erik: I updated CN matrix with linking the Matrix spinup method in.
+- [x] Erik: I updated CN matrix with linking the Matrix spinup method in.
   The short spinup tests (SPP) run fine. There is a longer 3-month test
   that isn't running (and it didn't run before either).
-- [ ] Erik: Option to run with a "climatological" forcing, rather than
+- [x] Erik: Option to run with a "climatological" forcing, rather than
   cycling over years? A true three hour climatology would have constant
   drizzling rain, so might not be suitable. But, you could construct
   some type of "average" day for each month, that would only span a
   single year, but represent the climatological average.
-- [ ] Bill: including LILAC in CTSM repo?
-- [ ] Bill: Next Thurs software meeting?
+- [x] Bill: including LILAC in CTSM repo?
+- [x] Bill: Next Thurs software meeting?
 
 ## Style guide
 
@@ -91,7 +91,37 @@ Given that we're no longer tied to CESM versions, it may be unavoidable
 to have somewhat more frequent versions than before - but we don't want
 to go crazy with this.
 
-## 
+## FATES updates
+
+Bill and Dave feel that FATES should be updated on master and not on the
+release branch. But Erik says this is the opposite of what the FATES
+group had decided. He'll talk to them about this.
+
+## CN Matrix: location of state updates
+
+Some matrix updates are done alongside the non-matrix counterparts in
+the CN?StateUpdate?Mod files, whereas others happen in different
+places. We generally agree that it makes sense to have everything done
+in the CN?StateUpdate?Mod files, so that analogous code is kept
+together.
+
+In the CN Matrix case, note that the actual state updates aren't
+happening there: it's setting matrix elements, and the state updates
+happen during the later matrix solve.
+
+Bill asks: In the CN Matrix case, are there separate state updates for
+the different pieces that are done separately in the non-CN matrix piece
+(StateUpdate1, StateUpdate2, StateUpdate3)? Or are they all done
+together? The latter seems like it might be questionable
+scientifically. This question is tied in with the original one, because
+it is a little confusing to have the matrix state updates done somewhere
+other than the state update routines, and it seems ideal if both methods
+are doing their state updates at the same time.
+
+## Including LILAC in CTSM repository?
+
+Dave & Erik are fine either way. Bill, Mariana and Negin will discuss
+this further tomorrow.
 
 # Nov, 7th, CTSM Software meeting
 
