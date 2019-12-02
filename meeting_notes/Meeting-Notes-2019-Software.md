@@ -46,7 +46,11 @@
   elsewhere as well. I think they should be handled in the same way,
   rather than a different way. Part of this is because the real state
   updates don't actually happen until the matrix operations, so the code
-  that replaces the state updates isn't quite doing the same thing.
+  that replaces the state updates isn't quite doing the same thing. For now
+  I have comments in the code to direct between the two.
+- [ ] Erik: I updated CN matrix with linking the Matrix spinup method in.
+  The short spinup tests (SPP) run fine. There is a longer 3-month test
+  that isn't running (and it didn't run before either).
 - [ ] Erik: Option to run with a "climatological" forcing, rather than
   cycling over years? A true three hour climatology would have constant
   drizzling rain, so might not be suitable. But, you could construct
