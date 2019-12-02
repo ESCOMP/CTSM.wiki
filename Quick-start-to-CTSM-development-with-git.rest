@@ -237,6 +237,13 @@ start making new changes to your branch after you have stepped away from it for 
 you don't have any uncommitted changes. If you do have uncommitted changes, either commit
 them or undo them before proceeding.** [#]_
 
+**Also, you generally should NOT update to the latest version of master if you have
+ongoing cases that are being run out of this directory. Existing cases can be in an
+inconsistent or invalid state after some code updates, so any cases created with your old
+code version should no longer be used with the updated version.** If you need to maintain
+the usability of old cases, then you should create a separate git clone for this update
+and any further development.
+
 The first step is to get the latest changes from ESCOMP/CTSM::
 
   git fetch escomp
