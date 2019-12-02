@@ -4,20 +4,20 @@
 
 ## Agenda
 
-- [ ] Erik: Question about last meeting I missed on case for constants?
+- [x] Erik: Question about last meeting I missed on case for constants?
   I like caps for CPP tokens, but otherwise for non-CPP. I saw that
   Negin liked caps for constants, and Bill lowercase.
-- [ ] Erik: Following up again, how do we encourage outside people to
+- [x] Erik: Following up again, how do we encourage outside people to
   follow coding style? I've tried to tell people to follow the style,
   but haven't had too much luck in getting to actually change their
   code.
-- [ ] Erik: Follow up on Mod.F90 and Type.F90 endings. I see the point
+- [x] Erik: Follow up on Mod.F90 and Type.F90 endings. I see the point
   in changing this. It would be cleanest if we change the code all at
   once, so we have the examples we want people to see.
-- [ ] Erik: When can we add a ctsm5_1 placeholder? Also note that if we
-  use ctsm5_1 this enables the perl code to use it's current system of
+- [x] Erik: When can we add a `ctsm5_1` placeholder? Also note that if we
+  use `ctsm5_1` this enables the perl code to use it's current system of
   comparing version numbers for specific namelist items.
-- [ ] Erik: Note, on incrementing by .1 rather than .5. Once, a number
+- [x] Erik: Note, on incrementing by .1 rather than .5. Once, a number
   is introduced it sets up a set of defaults to preserve going
   forward. Changes that aren't just a default change, will end up
   changing answers for a larger set of versions. The previous view was
@@ -60,7 +60,38 @@
   drizzling rain, so might not be suitable. But, you could construct
   some type of "average" day for each month, that would only span a
   single year, but represent the climatological average.
+- [ ] Bill: including LILAC in CTSM repo?
 - [ ] Bill: Next Thurs software meeting?
+
+## Style guide
+
+For constants: Erik prefers lowercase in general, caps for CPP. We're
+happy with this.
+
+How to get people to follow this? Probably best to present it up-front.
+
+Mod.F90 and Type.F90 endings: Erik suggests changing this all at once.
+
+## ctsm5.1
+
+For now, this would require duplicating a bunch of default xml entries.
+
+Dave feels that it's really getting time to do this.
+
+There are two larger outstanding changes that are desired:
+- Albedo changes (requires a different param file)
+- Biomass heat storage
+
+## Thoughts about incrementing version numbers by 0.1 or 0.5
+
+Erik has concerns about having more versions that we're supporting. This
+extra complexity has a real cost.
+
+Given that we're no longer tied to CESM versions, it may be unavoidable
+to have somewhat more frequent versions than before - but we don't want
+to go crazy with this.
+
+## 
 
 # Nov, 7th, CTSM Software meeting
 
