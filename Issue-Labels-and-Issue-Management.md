@@ -168,7 +168,7 @@ project](https://github.com/ESCOMP/CTSM/projects/25)
 All issues should have a type label. Those that don't may be missed in
 issue reviews.
 
-[is:issue is:open -label:"type: -discussion" -label:"type: -investigation" -label:"type: -support" -label:"type: bug" -label:"type: code cleanup" -label:"type: documentation" -label:"type: enhancement" -label:"type: tests"](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22type%3A+-discussion%22+-label%3A%22type%3A+-investigation%22+-label%3A%22type%3A+-support%22+-label%3A%22type%3A+bug%22+-label%3A%22type%3A+code+cleanup%22+-label%3A%22type%3A+documentation%22+-label%3A%22type%3A+enhancement%22+-label%3A%22type%3A+tests%22+)
+[is:issue is:open -label:"type: -discussion" -label:"type: -external" -label:"type: -investigation" -label:"type: -support" -label:"type: bug" -label:"type: code cleanup" -label:"type: documentation" -label:"type: enhancement" -label:"type: tests"](https://github.com/ESCOMP/CTSM/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3A%22type%3A+-discussion%22+-label%3A%22type%3A+-external%22+-label%3A%22type%3A+-investigation%22+-label%3A%22type%3A+-support%22+-label%3A%22type%3A+bug%22+-label%3A%22type%3A+code+cleanup%22+-label%3A%22type%3A+documentation%22+-label%3A%22type%3A+enhancement%22+-label%3A%22type%3A+tests%22)
 
 ## Issue labels
 
@@ -231,6 +231,10 @@ reviewing it multiple times.)
 
   * `type: -discussion`: This issue's resolution involves discussion
     within the github issue page.
+    
+  * `type: -external`: This issue really needs to be resolved in some
+    other repository. We have an issue here just for the sake of project
+    or task management / tracking.
 
   * `type: -investigation`: A task that involves some investigation. For
     example, this could involve performance evaluations. As opposed to
