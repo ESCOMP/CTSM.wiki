@@ -53,6 +53,8 @@
   * `Protocols for updating FATES
     <https://github.com/ESCOMP/CTSM/wiki/Protocols-on-updating-FATES-within-CTSM>`_
 
+  * `LILAC developer info <https://github.com/ESCOMP/CTSM/wiki/LILAC-developer-info>`_
+
 * Meetings
 
   * `2019 CTSM software engineering meeting notes
