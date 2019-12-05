@@ -1,4 +1,27 @@
-# Next Thursday ctsm-software meeting
+# Dec 5, 2019
+
+## LILAC status
+
+Discussion on lilac_in:
+- Do we want the mesh files in here or in `lnd_in` / `mosart_in`? LILAC
+  doesn't actually need the lnd or rof mesh files. Bill suggests putting
+  those in `lnd_in` / `mosart_in` because they are grid-dependent and so
+  we might be able to pick up the correct file more easily if we have
+  logic in the component's build-namelist script, though note that LILAC
+  does need the atmosphere mesh file.
+
+Discussion on ctsm.cfg:
+- Mike asks if we can move this information into the wrf
+  namelist. Currently, the issue is that this is read into python, which
+  knows how to parse a config file but not a Fortran namelist formatted
+  file. We could write a little python function to find the right
+  namelist group and either read it directly or convert it to a config
+  file.
+  - Bill note: Could / should we leverage
+    https://pypi.org/project/f90nml/
+
+River coupling: Mariana will put in a logical to turn it off. Mike notes
+that WRF people won't care about river coupling.
 
 # Dec, 2nd, CLM Software meeting
 
