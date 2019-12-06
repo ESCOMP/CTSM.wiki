@@ -1,3 +1,11 @@
+# Dec 9th, 2019
+
+## CLM Software
+
+## Agenda
+
+- [ ] Erik -- met with Naoki on mizuRoute, will meet with Mariana
+
 # Dec 5, 2019
 
 ## LILAC status
