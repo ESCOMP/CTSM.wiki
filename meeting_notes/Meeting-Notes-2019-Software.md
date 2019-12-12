@@ -9,6 +9,7 @@
    have the written text. If the code is going to be understood and followed, I think it HAS to be written
    out. Having a softlink says "I don't care about this -- it's someone else's problem". So I want to push
    back against this desire. But, I'm likely to need to do more education and advocacy on this.
+- [ ] Bill - Massive module renaming: https://github.com/ESCOMP/CTSM/issues/869
 
 # Dec 5, 2019
 
