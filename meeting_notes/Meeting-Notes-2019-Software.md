@@ -4,7 +4,7 @@
 
 ## Agenda
 
-- [ ] Erik -- met with Naoki on mizuRoute, will meet with Mariana. Note, that we won't allow for multi-instance
+- [ ] Erik -- met with Naoki/Mariana on mizuRoute. Naoki is going to do the nuopc cap prototype with Erik and Mariana's help. Note, that we won't allow for multi-instance for the initial version.
   ROF when running with mizuRoute.
 - [ ] Erik -- note, there are changes in cime needed to get a standalone mizuRoute (new "R" compset) working 
   through CESM. The path that makes the most sense is to make a R2000MOSART compset to pave the way. 
