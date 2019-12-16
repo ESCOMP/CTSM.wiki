@@ -4,12 +4,25 @@
 
 ## Agenda
 
-- [ ] Erik -- met with Naoki on mizuRoute, will meet with Mariana
+- [ ] Erik -- met with Naoki on mizuRoute, will meet with Mariana. Note, that we won't allow for multi-instance
+  ROF when running with mizuRoute.
+- [ ] Erik -- note, there are changes in cime needed to get a standalone mizuRoute (new "R" compset) working 
+  through CESM. The path that makes the most sense is to make a R2000MOSART compset to pave the way. 
+  The additions in MOSART itself are small.
 - [ ] Erik -- Code of Conduct. Mariana and Jim asked to have a softlink to the DOI for it, rather than
    have the written text. If the code is going to be understood and followed, I think it HAS to be written
    out. Having a softlink says "I don't care about this -- it's someone else's problem". So I want to push
    back against this desire. But, I'm likely to need to do more education and advocacy on this.
 - [ ] Bill - Massive module renaming: https://github.com/ESCOMP/CTSM/issues/869
+- [ ] Erik -- We noticed that the User's Guide links aren't working. This is just a holdover from the transition from docBook. The links, figures and tables need to be gone through one by one to fix them.
+- [ ] Erik -- we met with the VR mesh people. We are going to use user-mods directories and changes to config_grid.xml
+   as largely the way forward. There's also the suggestion of a few changes in cime and CAM to help this effort as well.
+   And one request for CLM which is to remove setting of resolution in namelist_definition_ctsm.xml, see next.
+- [ ] Erik -- To remove setting of resolution in namelist_definition_ctsm.xml we need to read the list of resolutions
+   from config_grid, probably using query_config. We have a perl script to do this among other things, this needs to be
+   extended to use query_config. Or should be redone in python. Possibly, cime already has python code to read 
+   the list of resolutions. 
+   I thought there was an issue for this, but don't see it, so should create an issue for this.
 
 # Dec 5, 2019
 
