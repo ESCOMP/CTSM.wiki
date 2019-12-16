@@ -8,7 +8,10 @@
   ROF when running with mizuRoute.
 - [ ] Erik -- note, there are changes in cime needed to get a standalone mizuRoute (new "R" compset) working 
   through CESM. The path that makes the most sense is to make a R2000MOSART compset to pave the way. 
-  The additions in MOSART itself are small.
+  The additions in MOSART itself are small. Some of the work for DLND I also need to do for Delft. We'll also
+  need to run a case for mizuRoute to run on.
+- [ ] Erik -- We need to run an I compset with CPLHIST data saved to use in DLND (I2000Clm50SP. GSWP3 forcing, at half degree), save the output so we can use it for the future. I could ask Naoki to run his case with extra CPLHIST output.
+- [ ] Erik -- Naoki proposes three resolutions for mizuRoute: HDMA, MERIT, NHD
 - [ ] Erik -- Code of Conduct. Mariana and Jim asked to have a softlink to the DOI for it, rather than
    have the written text. If the code is going to be understood and followed, I think it HAS to be written
    out. Having a softlink says "I don't care about this -- it's someone else's problem". So I want to push
