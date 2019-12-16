@@ -4,28 +4,75 @@
 
 ## Agenda
 
-- [ ] Erik -- met with Naoki/Mariana on mizuRoute. Naoki is going to do the nuopc cap prototype with Erik and Mariana's help. Note, that we won't allow for multi-instance for the initial version.
-  ROF when running with mizuRoute.
-- [ ] Erik -- note, there are changes in cime needed to get a standalone mizuRoute (new "R" compset) working 
-  through CESM. The path that makes the most sense is to make a R2000MOSART compset to pave the way. 
-  The additions in MOSART itself are small. Some of the work for DLND I also need to do for Delft. We'll also
-  need to run a case for mizuRoute to run on.
-- [ ] Erik -- We need to run an I compset with CPLHIST data saved to use in DLND (I2000Clm50SP. GSWP3 forcing, at half degree), save the output so we can use it for the future. I could ask Naoki to run his case with extra CPLHIST output.
-- [ ] Erik -- Naoki proposes three resolutions for mizuRoute: HDMA, MERIT, NHD. They have hundreds of thousands of polygons and millions of fine scale vertices, so the syntax we've used for degrees or nlat x nlon don't work here.
-- [ ] Erik -- Code of Conduct. Mariana and Jim asked to have a softlink to the DOI for it, rather than
-   have the written text. If the code is going to be understood and followed, I think it HAS to be written
-   out. Having a softlink says "I don't care about this -- it's someone else's problem". So I want to push
-   back against this desire. But, I'm likely to need to do more education and advocacy on this.
-- [ ] Bill - Massive module renaming: https://github.com/ESCOMP/CTSM/issues/869
-- [ ] Erik -- We noticed that the User's Guide links aren't working. This is just a holdover from the transition from docBook. The links, figures and tables need to be gone through one by one to fix them.
-- [ ] Erik -- we met with the VR mesh people. We are going to use user-mods directories and changes to config_grid.xml
-   as largely the way forward. There's also the suggestion of a few changes in cime and CAM to help this effort as well.
-   And one request for CLM which is to remove setting of resolution in namelist_definition_ctsm.xml, see next.
-- [ ] Erik -- To remove setting of resolution in namelist_definition_ctsm.xml we need to read the list of resolutions
-   from config_grid, probably using query_config. We have a perl script to do this among other things, this needs to be
-   extended to use query_config. Or should be redone in python. Possibly, cime already has python code to read 
-   the list of resolutions. 
-   I thought there was an issue for this, but don't see it, so should create an issue for this.
+- [x] Erik -- met with Naoki/Mariana on mizuRoute. Naoki is going to do
+  the nuopc cap prototype with Erik and Mariana's help. Note, that we
+  won't allow for multi-instance for the initial version.  ROF when
+  running with mizuRoute.
+- [x] Erik -- note, there are changes in cime needed to get a standalone
+  mizuRoute (new "R" compset) working through CESM. The path that makes
+  the most sense is to make a R2000MOSART compset to pave the way.  The
+  additions in MOSART itself are small. Some of the work for DLND I also
+  need to do for Delft. We'll also need to run a case for mizuRoute to
+  run on.
+- [x] Erik -- We need to run an I compset with CPLHIST data saved to use
+  in DLND (I2000Clm50SP. GSWP3 forcing, at half degree), save the output
+  so we can use it for the future. I could ask Naoki to run his case
+  with extra CPLHIST output.
+- [x] Erik -- Naoki proposes three resolutions for mizuRoute: HDMA,
+  MERIT, NHD. They have hundreds of thousands of polygons and millions
+  of fine scale vertices, so the syntax we've used for degrees or nlat x
+  nlon don't work here.
+- [x] Erik -- Code of Conduct. Mariana and Jim asked to have a softlink
+   to the DOI for it, rather than have the written text. If the code is
+   going to be understood and followed, I think it HAS to be written
+   out. Having a softlink says "I don't care about this -- it's someone
+   else's problem". So I want to push back against this desire. But, I'm
+   likely to need to do more education and advocacy on this.
+- [x] Bill - Massive module renaming:
+  https://github.com/ESCOMP/CTSM/issues/869
+- [x] Erik -- We noticed that the User's Guide links aren't
+  working. This is just a holdover from the transition from docBook. The
+  links, figures and tables need to be gone through one by one to fix
+  them.
+- [x] Erik -- we met with the VR mesh people. We are going to use
+   user-mods directories and changes to `config_grid.xml` as largely the
+   way forward. There's also the suggestion of a few changes in cime and
+   CAM to help this effort as well.  And one request for CLM which is to
+   remove setting of resolution in `namelist_definition_ctsm.xml`, see
+   next.
+- [x] Erik -- To remove setting of resolution in
+   `namelist_definition_ctsm.xml` we need to read the list of resolutions
+   from `config_grid`, probably using `query_config`. We have a perl script
+   to do this among other things, this needs to be extended to use
+   `query_config`. Or should be redone in python. Possibly, cime already
+   has python code to read the list of resolutions.  I thought there was
+   an issue for this, but don't see it, so should create an issue for
+   this.
+
+## Removing the list of valid resolutions in namelist_definition
+
+One stumbling block to adding a new resolution is that CTSM lists valid
+resolutions.
+
+This is needed for the sake of some tools.
+
+Erik suggests querying `config_grids` for this. 
+
+Bill wonders if it might be hard to determine the resolutions that are
+valid for CTSM based on this, and whether we should instead keep a
+hard-coded list of resolutions, but put that list in some different xml
+variable so that it isn't checked in a system run, but is only used for
+the toolchain.
+
+## mizuRoute grids
+
+Is there a problem with having names that don't describe the resolution?
+There probably isn't anything we can do about that.
+
+But we may want to at least clearly distinguish between global
+vs. regional grid. e.g., prefix of 'global' or 'conus', or maybe
+'global' is implied. Maybe have a prefix of 'r' for all regional cases,
+or some other way to easily distinguish regional grids.
 
 # Dec 5, 2019
 
