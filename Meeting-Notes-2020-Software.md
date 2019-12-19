@@ -1,8 +1,8 @@
-## Jan/10/2020
+# Jan/10/2020
 
-# CLM Software
+## CLM Software
 
-# Agenda
+## Agenda
 
 - [ ] Erik: mizuRoute notes. First version will not handle frozen stream. First version will pass zero's for mizuRoute export state. First version import and export state on same grid, but in general this is NOT true for mizuRoute.
 - [ ] Erik: Need to add some new paramdata fields for Fang's Fire changes. I think this should be handled by checking if they exist and if not, set values to nan. Then if used the code will choke. We could also handle it by checking version of the file or some such thing. Or put them all files.
