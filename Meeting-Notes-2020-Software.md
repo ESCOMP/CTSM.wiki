@@ -1,9 +1,10 @@
-# Jan/10/2020
+# Jan/15/2020
 
 ## CLM Software
 
 ## Agenda
 
+- [ ] Erik: FYI. Keith had some examples of pictures and references in the User's Guide (UG). I added most of the pictures (all but one) and the references to them. Still need to do more references and the last picture (which also includes discussion of mksurfdata_map).
 - [ ] Erik: mizuRoute notes. First version will not handle frozen stream. First version will pass zero's for mizuRoute export state. First version import and export state on same grid, but in general this is NOT true for mizuRoute. Initial version of the "namelist" control file will be to read in the same version, convert it into a python dictionary, and then possibly change the values according to CESM XML settings. The first version will ignore user_nl_mizuRoute, but the next version could read it, but only in the mizuRoute input control file format. But, it will allow you to make changes to the control file from user_nl_mizuRoute. A future version could change it so that user_nl_mizuRoute expects namelist format as other user_nl_* files.
 - [ ] Erik: Need to add some new paramdata fields for Fang's Fire changes. I think this should be handled by checking if they exist and if not, set values to nan. Then if used the code will choke. We could also handle it by checking version of the file or some such thing. Or put them on all files.
 - [ ] Erik: I'm adding a ctsm5_1 physics option on Fang's branch, and compsets for it. One thing is that it looks like for archiving, if the compset has _CTSM5_1%BGC-CROP_ in the name, it seems to expect filenames with ".ctsm" in them. I haven't tracked this down in the cime code, but it does seem to work this way, and the change isn't too hard. Is this OK? I'm also assuming we want plain .ctsm" and not with a version number ".ctsm5". It looks like adding version numbers works without trouble.
