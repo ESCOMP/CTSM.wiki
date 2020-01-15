@@ -211,8 +211,8 @@ reviewing it multiple times.)
   * `type: enhancement`: Code additions/modifications that bring in new
     capabilities or improve the behavior of existing capabilities. The
     changes can be of a scientific or purely software (e.g., user
-    interface) nature; if this involves major new science, the issue
-    should also be given the `tag: enh - major new science` label. Note
+    interface) nature; if this involves new science capabilities, the
+    issue should also be given the `tag: enh - new science` label. Note
     that, if the issue mainly involves changing internal code structure
     rather than external behavior, it should be given the `type: code
     cleanup` label rather than this one.
@@ -326,9 +326,11 @@ people find certain classes of issues later.
   problems where the model runs but gives incorrect results (which is
   often worse than crashing).
   
-* `tag: enh - major new science`: This tag can be applied to
-  enhancements, and means that this enhancement brings in major new
-  science capabilities.
+* `tag: enh - new science`: This tag can be applied to enhancements, and
+  means that this enhancement brings in new science capabilities. Issues
+  with this label are generally those that are worth highlighting to
+  scientific audiences, such as in a list of ongoing or completed
+  enhancements presented at a CESM working group meeting.
 
 * `tag: good first issue`: This would be a good issue for someone who is
   just starting to contribute to CTSM.
