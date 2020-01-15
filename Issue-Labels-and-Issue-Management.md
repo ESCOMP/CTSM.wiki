@@ -292,13 +292,13 @@ fixed.
 * `closed: duplicate`: This issue is a duplicate of another issue. The
   duplicate issue number should be noted in an issue comment.
   
-* `closed: invalid`: This is not really an issue. For example, someone
-  may have thought there was a bug, but in fact the code is operating as
-  intended or there was user error.
-  
 * `closed: moved`: This is an issue with some other component, so the
   issue has been moved to a different repository.
 
+* `closed: non-issue`: This is not really an issue. For example, someone
+  may have thought there was a bug, but in fact the code is operating as
+  intended or there was user error.
+  
 * `closed: wontfix`: We have decided not to fix this bug, not to
   implement this enhancement, etc.
   
