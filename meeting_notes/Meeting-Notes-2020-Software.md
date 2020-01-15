@@ -1,0 +1,160 @@
+# Jan 15, 2020 - CLM Software
+
+## Agenda
+
+- [x] Erik: FYI. Keith had some examples of pictures and references in
+  the User's Guide (UG). I added most of the pictures (all but one)
+  and the references to them. Still need to do more references and the
+  last picture (which also includes discussion of mksurfdata_map).
+- [x] Erik: mizuRoute notes. First version will not handle frozen
+  stream. First version will pass zero's for mizuRoute export
+  state. First version import and export state on same grid, but in
+  general this is NOT true for mizuRoute. mizuRoute is going to
+  initially expect ice, direct-to-ocean runoff and irrigation fields
+  from, but will ignore them.
+- [x] Erik: Initial version of the "namelist" control file will be to
+  read in the same version, convert it into a python dictionary, and
+  then possibly change the values according to CESM XML settings. The
+  first version will ignore `user_nl_mizuRoute`, but the next version
+  could read it, but only in the mizuRoute input control file
+  format. But, it will allow you to make changes to the control file
+  from `user_nl_mizuRoute`. A future version could change it so that
+  `user_nl_mizuRoute` expects namelist format as other `user_nl_*`
+  files.
+- [x] Erik: In the nuopc driver we should turn off ice,
+  direct-to-ocean and irrigation sent to mizuRoute if they are turned
+  off. Also flooding will be off and ignored in mizuRoute. Note, the
+  nuopc driver for dlnd, only handles cism, will need to be extended
+  to have a ROF standalone setup. The MCT driver is more general in
+  this respect.
+- [x] Erik: We need a cime branch for mizuRoute (that will eventually
+  come to cime master). It needs some changes to get mizuRoute to work
+  as a component, and to have rof standalone. We also need to check
+  that mizuRoute grids are correct by looking at the ID's rather than
+  grid centers (mizuRoute grids don't have grid centers and with
+  thousands of vertices it doesn't make sense to calculate them). I
+  plan to put this branch on my fork.
+- [x] Erik: mizuRoute runs with a river network file that's different
+  than the catchments that's used for input. We can translate it to
+  the input grid, but some catchments don't have rivers, so runoff
+  will directly pass through in these areas.
+- [x] Erik: Need to add some new paramdata fields for Fang's Fire
+  changes. I think this should be handled by checking if they exist
+  and if not, set values to nan. Then if used the code will choke. We
+  could also handle it by checking version of the file or some such
+  thing. Or put them on all files.
+- [x] Erik: I'm adding a `ctsm5_1` physics option on Fang's branch, and
+  compsets for it. One thing is that it looks like for archiving, if
+  the compset has `_CTSM5_1%BGC-CROP_` in the name, it seems to expect
+  filenames with ".ctsm" in them. I haven't tracked this down in the
+  cime code, but it does seem to work this way, and the change isn't
+  too hard. Is this OK? I'm also assuming we want plain .ctsm" and not
+  with a version number ".ctsm5". It looks like adding version numbers
+  works without trouble.
+- [x] Erik: Fang's branch also has a change to btran2 (which is just
+  for her Fire model). I'm handling that with a hydrology namelist
+  item. The fire changes are done with a new module
+  CNFireLi2021Mod.F90 and new fire_method='li2021gswpfrc'.
+- [x] Erik: Working on tag for Friday's release.
+- [x] Bill: Changed "closed: invalid" to "closed: non-issue". Any
+  better suggestions?
+- [x] Negin: Naming conventions have few exceptions that we need to
+  discuss, laid out in #869. What do you think about them?
+
+## mizuRoute
+
+### mizuRoute frozen stream
+
+MOSART has a bunch of different options for handling frozen runoff. Do
+we want to support all of them in mizuRoute?
+
+Dave: We probably need to go through it a little bit to think about
+this; his guess is that the current MOSART default is fine, but would
+like to think through this some more.
+
+### mizuRoute import and export grid
+
+There may be catchments with no river network segments. We may need to
+handle this by having runoff that lands there going directly to the
+ocean.
+
+This probably won't change the way we do mapping (relative to how we
+do it for, say, MOSART): We generate mapping from all polygons to the
+ocean. But it just means that there will be some more interior cells
+that actually generate a non-zero runoff.
+
+Dave: We'll need to be careful to think hard about conservation once
+this is coupled.
+
+### Direct-to-ocean runoff
+
+Bill: this may be designed to handle negative runoff, to avoid river
+volume going negative.
+
+## Fire parameters
+
+Let's just do the simple thing of adding parameters to all three
+parameter files (clm45, clm50, clm51).
+
+Also include https://github.com/ESCOMP/CTSM/issues/206
+
+## Compset naming for 5.1 physics
+
+For now, we should stick with `_CLM51`
+- No underscore between 5 and 1
+- Use CLM for now, since cime expects this in some compset matches in
+  some places
+  
+cime also expects the model name to be in the file name.
+
+So at some point we need to go through and completely change
+references to `clm` to `ctsm` throughout ctsm itself, cime and cesm.
+
+## Prescribed soil moisture
+
+Dave suggests adding a little in the user's guide about this.
+
+Erik thinks the temporal frequency can be whatever you want.
+
+Can you use this to prescribe soil moisture from some other source? In
+principle, yes, but it would probably not make sense. It's really
+meant to cut off a feedback by prescribing soil moisture from some
+other CTSM run.
+
+## Staying on top of big developments
+
+How should we stay on top of ongoing big developments?
+
+We have a label, "enh: major new science". Maybe the thing to do is to
+get better about opening a new issue for things like this as the
+developments start.
+
+We should at least get better about doing this for things we're
+working on in-house.
+
+Let's change the label to just "enh: new science". This will apply to
+major and minor stuff, if it adds new science capabilities (basically,
+the sorts of things that Dave and Will would want to stay on top of
+and announce to the working group).
+
+## Module naming
+
+For files starting with `clm_`, replace with `ctsm_`
+
+`ctsm_NcdIoUtils`
+
+`ctsm_PftCon`
+
+`ctsm_Atm2LndType`
+
+`ctsm_CNFun`
+
+`ctsm_NutrientCompetitionPhys45`
+
+`ctsm_Methane`
+
+`ctsm_Ozone...`
+
+`ctsm_LilacCap`
+
+`ctsm_LilacAtmCap`
