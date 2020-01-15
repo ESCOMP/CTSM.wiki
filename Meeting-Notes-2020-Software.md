@@ -57,3 +57,4 @@
 - [ ] Bill: Changed "closed: invalid" to "closed: non-issue". Any better
   suggestions?
   
+- [ ] Negin: Naming conventions have few exceptions that we need to discuss, laid out in #869. What do you think about them?
