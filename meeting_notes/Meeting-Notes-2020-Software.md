@@ -1,3 +1,12 @@
+# Jan 27, 2020 - CLM Software
+
+## Agenda
+
+- [ ] Bill: Do we still want to encourage people to use issues for
+  support requests? Now that the forums are better, I'm somewhat
+  inclined to point people there for support requests (e.g.,
+  https://github.com/ESCOMP/CTSM/issues/890)
+
 # Jan 15, 2020 - CLM Software
 
 ## Agenda
