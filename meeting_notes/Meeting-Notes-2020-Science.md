@@ -1,3 +1,30 @@
+# January 23, 2020 - CTSM-Agriculture
+
+## Bill Sacks: Overview of a few crop phenology datasets
+
+### Discussion of what we might want to do in CTSM moving forward
+
+Let's consider having spatially-explicit planting date windows for each
+crop, based on Bill's dataset.
+
+To get interannual variability, we could change the time within that
+window based on some rules, using shorter-term indicators than what we
+currently use - i.e., ditching the current metric of GDD since the start
+of the year, since that probably has low correlation with planting
+dates. These metrics could include soil moisture (soil moisture not too
+wet, not too dry).
+
+We probably won't focus on trying to capture long-term trends for now,
+since those are probably based partly on technology / management rather
+than just climate.
+
+Once we have ingested this data set, we could also have an option to use
+fixed, specified dates (e.g., the midpoint of the planting date
+range). And actually, it could be useful to do an initial sensitivity
+experiment: how sensitive are various model results to the planting date
+when it is varied from the start date to the end date of the planting
+window in each region?
+
 # January 22, 2020
 
 ## Mike Barlage - CTSM-WRF coupling
