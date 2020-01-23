@@ -11,12 +11,12 @@
 
 ## Agenda
 
-- [ ] Bill - Do we want SLIM coupled to WRF through LILAC? You made it
+- [x] Bill - Do we want SLIM coupled to WRF through LILAC? You made it
   sound like we might. If this is a desire, this would require a
   significant rethinking in either the LILAC design (decoupling it from
   CTSM) or the intended SLIM design (e.g., incorporating it as a
   top-level option in CTSM rather than as its own repository).
-- [ ] Bill - What are our high-level priorities for the WRF-CTSM
+- [x] Bill - What are our high-level priorities for the WRF-CTSM
   coupling and the NWP configuration in general? And what is the
   timeframe on which we want to deliver these things? Some major things
   I can think of are:
@@ -29,6 +29,47 @@
   - Streamlined toolchain
   - Initialization method
   
+## Discussion between Bill S, Dave L and Mariana V
+
+We ended up not having a full meeting, but here are some brief notes
+from a discussion between Bill S, Dave L and Mariana V on the above
+agenda items.
+
+### SLIM
+
+Not worth rethinking LILAC design at this point for the possibility of
+bringing SLIM into WRF rather than CTSM.
+
+A more likely path forward, that Dave would like for a number of
+reasons, would be making LILAC part of the CTSM repository rather than
+a completely separate component.
+
+Bill feels that would be doable, though probably more difficult than
+having it be a totally separate component. The biggest challenges in
+doing this in a usable and maintainable way would likely be on the
+scripting side.
+
+### Priorities for WRF-CTSM coupling and NWP configuration
+
+From Bill's list above:
+- WRF scientific validation and improvement
+  - Mike together with Sam?
+- Improved build process
+  - Bill will work on this at high priority
+- Computational performance
+  - Unclear when this will be worked on further
+- Restart capabilities in WRF-CTSM
+  - Unclear when this will be worked on further
+- Improved data model capabilities in LILAC
+  - Unclear when this will be worked on further (probably not needed
+    for WRF, but may be needed for other atmosphere models)
+- Improved UI for setting CTSM inputs
+  - Bill will work on this at high priority, at least to get some
+    small improvements in place
+- Streamlined toolchain
+  - We'll continue to try to make gradual progress on this
+- Initialization method
+  - We need to have more discussion on this
 
 # Jan 15, 2020 - CLM Software
 
