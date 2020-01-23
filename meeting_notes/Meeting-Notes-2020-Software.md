@@ -7,6 +7,29 @@
   inclined to point people there for support requests (e.g.,
   https://github.com/ESCOMP/CTSM/issues/890)
 
+# Jan 23, 2020
+
+## Agenda
+
+- [ ] Bill - Do we want SLIM coupled to WRF through LILAC? You made it
+  sound like we might. If this is a desire, this would require a
+  significant rethinking in either the LILAC design (decoupling it from
+  CTSM) or the intended SLIM design (e.g., incorporating it as a
+  top-level option in CTSM rather than as its own repository).
+- [ ] Bill - What are our high-level priorities for the WRF-CTSM
+  coupling and the NWP configuration in general? And what is the
+  timeframe on which we want to deliver these things? Some major things
+  I can think of are:
+  - WRF scientific validation and improvement
+  - Improved build process
+  - Computational performance
+  - Restart capabilities in WRF-CTSM
+  - Improved data model capabilities in LILAC
+  - Improved UI for setting CTSM inputs
+  - Streamlined toolchain
+  - Initialization method
+  
+
 # Jan 15, 2020 - CLM Software
 
 ## Agenda
