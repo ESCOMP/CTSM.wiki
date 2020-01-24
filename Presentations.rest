@@ -1,4 +1,13 @@
 .. Selected Presentations::
+WRF-LILAC-CTSM Coupling (January 22, 2019)
+
+* `Preliminary WRF-CTSM(NWP) results - Mike Barlage 
+  <https://drive.google.com/open?id=1Jb0x724snlYoOYsyozCx43jFXtZ7ol7T>`__
+* `Description of WRF-LILAC-CTSM coupling infrastructure - Bill Sacks, Negin Sobhani, Mariana Vertenstein
+  <https://drive.google.com/a/ucar.edu/file/d/1Jc5r6aZeicXG_U6cK6eBlLAXClQSnUvU/view?usp=sharing>`__
+* `CTSM Science Development Activities - Dave Lawrence
+  <https://docs.google.com/presentation/d/1lCEeKOjmy-wP3-HJxJu_bYF0UfUX9I0CkMdNEf9flIg/edit?usp=sharing>`__
+
 Land-atmosphere coupling (September 11, 2019)
 
 * `LILAC Update - Negin Sobhani
