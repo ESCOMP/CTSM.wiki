@@ -12,7 +12,9 @@ window based on some rules, using shorter-term indicators than what we
 currently use - i.e., ditching the current metric of GDD since the start
 of the year, since that probably has low correlation with planting
 dates. These metrics could include soil moisture (soil moisture not too
-wet, not too dry).
+wet, not too dry) and/or antecedent precipitation (in some regions), absence of
+snow, and soil temperatures (10cm?) above freezing.  A literature review
+may turn up additional or more refined possibilities.
 
 We probably won't focus on trying to capture long-term trends for now,
 since those are probably based partly on technology / management rather
