@@ -7,6 +7,8 @@
   inclined to point people there for support requests (e.g.,
   https://github.com/ESCOMP/CTSM/issues/890)
 
+- [ ] Negin: I've noticed many of CTSM issues are related to LILAC. But currently, there is not a separate label for LILAC issues. Adding a separate label such as `tag: LILAC` (or something similar) will make finding issues related to LILAC much easier. This can be a temporary label for when we are actively working on LILAC.
+
 # Jan 23, 2020
 
 ## Agenda
