@@ -861,14 +861,14 @@ The following tests should be run:
 
 * ``run_sys_tests -s aux_clm -c PREVIOUS_TAG -g NEW_TAG`` on cheyenne
 
-* ``run_sys_tests -s aux_clm -c PREVIOUS_TAG -g NEW_TAG`` on hobart
+* ``run_sys_tests -s aux_clm -c PREVIOUS_TAG -g NEW_TAG`` on izumi
 
 These take a few hours to run. You may have to wait 6 hours or so for cheyenne's intel
 test suite to complete.
 
 If you don't have permissions to create a new directory in the baseline directory space on
 a machine (``$CESMDATAROOT/cesm_baselines`` on cheyenne and ``/fs/cgd/csm/ccsm_baselines``
-on hobart), you can:
+on izumi), you can:
 
 1. Make your own ``cesm_baselines`` directory in a space you control (I recommend using
    your scratch directory)
@@ -889,12 +889,22 @@ Expected test failures
 Although we do our best to keep all of the system tests passing, there are typically a few
 that are expected to fail at any given time. So, before you spend time looking into a
 failure from a test suite, you should check to see if it is in the list of expected
-failures. This list is maintained under the CTSM checkout, at
+failures. **If you are using the** ``cs.status.fails`` **script created by**
+``run_sys_tests``, **then expected failures are noted for you in the test
+results. Otherwise, read the rest of this section to how to find expected failures
+manually.**
+
+The list of expected failures is maintained under the CTSM checkout, at
 ``cime_config/testdefs/ExpectedTestFails.xml``. Search for the failing test and see if it
 appears there; if so, confirm that it is failing in the same phase as before. For example,
 if you see::
 
-  FAIL SMS_D.f10_f10_musgs.I2000Clm50BgcCrop.hobart_pgi.clm-crop RUN
+  <test name="ERS_Lm20_Mmpi-serial.1x1_smallvilleIA.I2000Clm50BgcCropGs.cheyenne_gnu.clm-monthly">
+    <phase name="RUN">
+      <status>FAIL</status>
+      <issue>#158</issue>
+    </phase>
+  </test>
 
 then a ``FAIL`` in the ``RUN`` phase for this test is acceptable, but a failure in an
 earlier phase (such as during the build) would indicate a new problem.
