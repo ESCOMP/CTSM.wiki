@@ -16,7 +16,7 @@ wet, not too dry) and/or antecedent precipitation (in some regions), absence of
 snow, and soil temperatures (10cm?) above freezing.  A literature review
 may turn up additional or more refined possibilities. 
 
-Related to this, Beth Drewniak tested a few additional planting date rules in ELM based on a paper by Dobor et al. (2016) in AgForMet. This analysis builds on a series of rules to see which provided the most reliability. The soil moisture rule is pretty broad (between 20-80% saturation). Beth added it to the ELM climate driven planting date, but didn’t see much of an impact. There is a trend toward earlier planting in the ELM planting date model, but it is very small.
+Related to this, Beth Drewniak tested a few additional planting date rules in ELM based on a paper by Dobor et al. (2016). This analysis builds on a series of rules to see which provided the most reliability. The soil moisture rule is pretty broad (between 20-80% saturation). Beth added it to the ELM climate driven planting date, but didn’t see much of an impact. There is a trend toward earlier planting in the ELM planting date model, but it is very small.
 
 We probably won't focus on trying to capture long-term trends for now,
 since those are probably based partly on technology / management rather
