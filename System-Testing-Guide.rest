@@ -891,7 +891,7 @@ that are expected to fail at any given time. So, before you spend time looking i
 failure from a test suite, you should check to see if it is in the list of expected
 failures. **If you are using the** ``cs.status.fails`` **script created by**
 ``run_sys_tests``, **then expected failures are noted for you in the test
-results. Otherwise, read the rest of this section to how to find expected failures
+results. Otherwise, read the rest of this section to learn how to find expected failures
 manually.**
 
 The list of expected failures is maintained under the CTSM checkout, at
