@@ -2,19 +2,92 @@
 
 ## Agenda
 
-- [ ] Bill: Do we still want to encourage people to use issues for
+- [x] Bill: Do we still want to encourage people to use issues for
   support requests? Now that the forums are better, I'm somewhat
   inclined to point people there for support requests (e.g.,
   https://github.com/ESCOMP/CTSM/issues/890)
+- [x] Negin: I've noticed many of CTSM issues are related to LILAC. But
+  currently, there is not a separate label for LILAC issues. Adding a
+  separate label such as `tag: LILAC` (or something similar) will make
+  finding issues related to LILAC much easier. This can be a temporary
+  label for when we are actively working on LILAC.
+- [x] Erik: Sean identified a potential problem with the
+  cosine(sol-zenith) angle forcing. I think there is an inequality that
+  is off (something like should be >, but is >=, or vice-versa).
+- [x] Erik: Katie pointed out a problem she had with linking clm5.0.000
+  on cheyenne. I finally had her update the cime version, which we think
+  should give identical answers. Should we point this out as a problem
+  with the solution?
+- [x] Erik - Bin pointed out a inconsistency in directory names. Should
+  I make an issue on this (as a WONTFIX) to document it for others that
+  notice the same thing?
+- [x] Erik -- We are close on mizuRoute. I can now create a case with
+  it. Still more work to get it to compile and run. Our first version
+  may need to run with CTSM, so I don't have to modify to get standalone
+  DLND working for ROF components. I will also need to put some grids in
+  inputdata/rof/mizuRoute/ancil_dir (is it OK to store this in CESM
+  inputdata and svn?). I have a branch of cime to get it started, will
+  need to also add some grids that CESM recognizes.
+- [x] Erik - I figured out the matrix changes needed for shifting
+  cultivation. There are a few detailed questions I may need verified
+  from Chris and Peter L. (wood product gain, xsmrpool). And I have a
+  question for Chris on one issue that only applies to harvesting for
+  fine root Carbon. But, the same issue doesn't apply to shifting
+  cultivation so it shouldn't affect the code changes I'm working on.
 
-- [ ] Negin: I've noticed many of CTSM issues are related to LILAC. But currently, there is not a separate label for LILAC issues. Adding a separate label such as `tag: LILAC` (or something similar) will make finding issues related to LILAC much easier. This can be a temporary label for when we are actively working on LILAC.
-- [ ] Erik: Sean identified a potential problem with the cosine(sol-zenith) angle forcing. I think there is an inequality that is off (something like should be >, but is >=, or vice-versa).
-- [ ] Erik: Katie pointed out a problem she had with linking clm5.0.000 on cheyenne. I finally had her update the cime version, which we think should give identical answers. Should we point this out as a problem with the solution?
-- [ ] Erik - Bin pointed out a inconsistency in directory names. Should I make an issue on this (as a WONTFIX) to document it for others that notice the same thing?
-- [ ] Erik -- We are close on mizuRoute. I can now create a case with it. Still more work to get it to compile and run. Our first version may need to run with CTSM, so I don't have to modify to get standalone DLND working for ROF components. I will also need to put some grids in inputdata/rof/mizuRoute/ancil_dir (is it OK to store this in CESM inputdata and svn?). I have a branch of cime to get it started, will need to also add some grids that CESM recognizes.
-- [ ] Erik - I figured out the matrix changes needed for shifting cultivation. There are a few detailed questions I may need verified from Chris and Peter L. (wood product gain, xsmrpool). And I have a question for Chris
-  on one issue that only applies to harvesting for fine root Carbon. But, the same issue doesn't apply to
-   shifting cultivation so it shouldn't affect the code changes I'm working on.
+## Support requests
+
+People agree: point users to forums for this.
+
+## LILAC issue label?
+
+Bill: We have the LILAC project; feels it gets cumbersome to have both a
+project and an issue.
+
+We'll think about introducing additional columns in the LILAC project
+board to facilitate understanding the issues in there: e.g., a
+discussion column, and a longer term column.
+
+## Issue with cosine(sol-zenith) angle forcing
+
+Sean found an issue with this forcing. It seems like forcing is off by
+one time step.
+
+This affects all land-only simulations.
+
+Where should we fix this? Dave suggests fixing it both on the release
+branch and master. But don't need to get it into cesm2.1.2. (In fact, we
+should do a simulation before putting this change in.)
+
+## Review of https://github.com/ESCOMP/CTSM/pull/884
+
+Some possible things needed:
+- Create new variable distinguishing from food
+- Need their new param file
+
+## Making it easier to find new features, etc.
+
+Dave and Will would like an easier way to find what new features have
+been added to the model since X time.
+
+We currently have wiki pages like
+https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags and we could
+add another for new features, but that doesn't feel ideal.
+
+We could also use the ChangeSum and/or ChangeLog for this. Some ideas
+are:
+- Come up with a short code for type of tag, like [F] for new
+  feature. This would go in the one-line summary; then you could search
+  the ChangeSum.
+- Add a new section of the ChangeLog that asks about this - e.g., "Does
+  this tag add a fully-functional, significant new feature", with a
+  checkbox like we have for the major science changes in the ChangeLog,
+  so you can search the changelog for checked boxes with some given
+  text.
+  
+Bill asks Will and Dave to come up with a list of the kinds of things
+they'd like to query, then we can come up with a solution that lets them
+(and others) find this information more easily.
 
 # Jan 23, 2020
 
