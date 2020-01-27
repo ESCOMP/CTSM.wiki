@@ -12,6 +12,9 @@
 - [ ] Erik: Katie pointed out a problem she had with linking clm5.0.000 on cheyenne. I finally had her update the cime version, which we think should give identical answers. Should we point this out as a problem with the solution?
 - [ ] Erik - Bin pointed out a inconsistency in directory names. Should I make an issue on this (as a WONTFIX) to document it for others that notice the same thing?
 - [ ] Erik -- We are close on mizuRoute. I can now create a case with it. Still more work to get it to compile and run. Our first version may need to run with CTSM, so I don't have to modify to get standalone DLND working for ROF components. I will also need to put some grids in inputdata/rof/mizuRoute/ancil_dir. I have a branch of cime to get it started, will need to also add some grids that CESM recognizes.
+- [ ] Erik - I figured out the matrix changes needed for shifting cultivation. I have a question for Chris
+  on one issue that only applies to harvesting for fine root Carbon. But, the same issue doesn't apply to
+   shifting cultivation so it shouldn't affect the code changes I'm working on.
 
 # Jan 23, 2020
 
