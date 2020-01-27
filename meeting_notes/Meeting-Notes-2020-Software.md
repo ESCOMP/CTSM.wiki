@@ -8,6 +8,10 @@
   https://github.com/ESCOMP/CTSM/issues/890)
 
 - [ ] Negin: I've noticed many of CTSM issues are related to LILAC. But currently, there is not a separate label for LILAC issues. Adding a separate label such as `tag: LILAC` (or something similar) will make finding issues related to LILAC much easier. This can be a temporary label for when we are actively working on LILAC.
+- [ ] Erik: Sean identified a potential problem with the cosine(sol-zenith) angle forcing. I think there is an inequality that is off (something like should be >, but is >=, or vice-versa).
+- [ ] Erik: Katie pointed out a problem she had with linking clm5.0.000 on cheyenne. I finally had her update the cime version, which we think should give identical answers. Should we point this out as a problem with the solution?
+- [ ] Erik - Bin pointed out a inconsistency in directory names. Should I make an issue on this (as a WONTFIX) to document it for others that notice the same thing?
+- [ ] Erik -- We are close on mizuRoute. I can now create a case with it. Still more work to get it to compile and run. Our first version may need to run with CTSM, so I don't have to modify to get standalone DLND working for ROF components. I will also need to put some grids in inputdata/rof/mizuRoute/ancil_dir. I have a branch of cime to get it started, will need to also add some grids that CESM recognizes.
 
 # Jan 23, 2020
 
