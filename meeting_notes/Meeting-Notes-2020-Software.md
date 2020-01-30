@@ -31,7 +31,7 @@
 
 - ???: Some other smallish LILAC needs (see https://github.com/ESCOMP/CTSM/projects/23)
 
-- ???: More work on performance
+- ???: More work on CTSM performance
 
 - ???: Restart capabilities in WRF-CTSM
 
