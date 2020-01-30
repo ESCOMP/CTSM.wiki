@@ -40,6 +40,25 @@
 
 - ???: Initialization method
 
+### Negin's thoughts before the meeting:
+
+- Coupling aerosols + dust from WRF-Chem to CTSM.
+
+- Sending emissions from CTSM to WRF-Chem.
+
+- LILAC for coupling river to WRF-CTSM. The capability is already there. 
+
+- WRF vs. CTSM timesteps. Do we want to run CTSM on every WRF timestep?
+
+   - What is the forcings timestep?
+
+   - What is the timestep CTSM cycles through?
+
+   - What timestep do we want to write CTSM output? (potential for speedup)
+
+
+
+
 # Jan 27, 2020 - CLM Software
 
 ## Agenda
