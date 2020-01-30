@@ -1,3 +1,45 @@
+# Jan 30, 2020
+
+## Agenda
+
+- [ ] Bill: upcoming tasks / priorities for WRF-CTSM coupling and NWP
+  work
+  
+## Upcoming tasks priorities for WRF-CTSM coupling and NWP work
+
+### Bill's thoughts before meeting
+
+- DONE: Things I have done in the last couple of days:
+  - Send roughness lengths
+  - Working on rework of sending stop time (nearly done)
+
+- Bill & Mike: there are still some things I want to go through with you
+  in the WRF implementation
+  
+- Bill: Add automated test for LILAC
+
+- Bill: Slightly improve ease of namelist generation
+
+- Bill: Bring lilac_cap branch to CTSM master
+
+- Bill: LILAC build system
+
+- Bill: a bit more software validation (manual examination of coupling
+  fields)
+
+- Mike & Sam: Scientific validation & improvement
+
+- ???: Some other smallish LILAC needs (see https://github.com/ESCOMP/CTSM/projects/23)
+
+- ???: More work on performance
+
+- ???: Restart capabilities in WRF-CTSM
+
+- ???: Improved data model capabilities in LILAC (probably not needed
+  for WRF, but may be needed for other atmosphere models)
+
+- ???: Initialization method
+
 # Jan 27, 2020 - CLM Software
 
 ## Agenda
