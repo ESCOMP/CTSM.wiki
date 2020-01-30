@@ -42,9 +42,9 @@
 
 ### Negin's thoughts before the meeting:
 
-- Coupling aerosols + dust from WRF-Chem to CTSM.
+- Coupling aerosols + dust from WRF-Chem to CTSM. [ long-term?]
 
-- Sending emissions from CTSM to WRF-Chem.
+- Sending emissions from CTSM to WRF-Chem. [long-term?]
 
 - LILAC for coupling river to WRF-CTSM. The capability is already there. 
 
