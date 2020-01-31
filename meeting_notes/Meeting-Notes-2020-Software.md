@@ -2,7 +2,7 @@
 
 ## Agenda
 
-- [ ] Bill: upcoming tasks / priorities for WRF-CTSM coupling and NWP
+- [x] Bill: upcoming tasks / priorities for WRF-CTSM coupling and NWP
   work
   
 ## Upcoming tasks priorities for WRF-CTSM coupling and NWP work
@@ -29,7 +29,8 @@
 
 - Mike & Sam: Scientific validation & improvement
 
-- ???: Some other smallish LILAC needs (see https://github.com/ESCOMP/CTSM/projects/23)
+- ???: Some other smallish LILAC needs (see
+  https://github.com/ESCOMP/CTSM/projects/23)
 
 - ???: More work on CTSM performance
 
@@ -56,8 +57,128 @@
 
    - What timestep do we want to write CTSM output? (potential for speedup)
 
+### Meeting discussion
 
+#### Fields possibly needed by WRF, with various schemes
 
+Mike: There are some other fields that we may need to send, depending on
+the boundary layer scheme being used.
+- Some schemes want a surface temperature and exchange coefficient
+- One possibility is to calculate things like bulk Richardsons number
+  consistent with the bulk fluxes.
+- One problem is fluxes that cancel out despite having an average
+  temperature difference between the atmosphere and land surface.
+  
+Mike would like to talk to some people to see what is reasonable
+here. Mike doesn't feel we can handle every possible WRF scheme. There
+are probably 2-3 schemes that are used by nearly everyone (though
+unfortunately the most popular 2 schemes have different requirements).
+
+One possibility would be to take the average fluxes coming out of CTSM
+and use a surface layer scheme to determine the fields needed by the
+boundary layer scheme.
+- Feeling is that this is probably a reasonable approach
+
+#### NWP output option
+
+Mike: Would it make sense to have a small subset of fields that come out
+more frequently (e.g., hourly)?
+- We could do this in the elegant, long-term way (which Erik proposed a
+  while ago)
+- But in the short-term, we can use the `user_nl` mechanism for this
+
+#### Scientific validation
+
+Mike and Sam will work on this.
+
+Mike suggests looking at two configurations
+- The current "regional climate" configuration (1 month)
+- A more NWP-ish case (~ 3 days)
+  - Initial conditions is very important for this
+
+Dave: one approach would be starting by focusing on the 1 month (or even
+a full year) to work out basic issues, like are we passing some fields
+wrong - without needing to worry on initial conditions. Then once you
+figure that out, we can work on initial conditions.
+- Mike: Hasn't yet looked at whether it's a growing bias or if it starts
+  from day 1
+  
+Negin: should we also look at different regions?
+- Mike: eventually, yes, but for now let's focus on CONUS. The community
+  could help once we have a good CONUS simulation.
+  
+#### Initial conditions
+
+In Noah-MP, soil moisture & soil temperature taken from some source of
+atmosphere & land initial conditions. WRF preprocessor (WPS)
+interpolates source values to the model grid.
+
+This leads to a model inconsistency. The preferred thing is to do a
+spinup with your actual land model, but people don't do that very often.
+
+Mike would suggest that we do something like this for CTSM. For WRF and
+MPAS we can try to use the existing system.
+
+Dave: Need to think separately about:
+- What do we want to do for WRF?
+- What do we want to do for other models in general?
+  - We could start by just providing a set of initial conditions from an
+    offline run with observed atmospheric forcings.
+
+WRF passes fields through to the land model in the first time step (or
+maybe could be in initialization): soil moisture and temperature fields,
+and some snow fields.
+- We could think about doing this in CTSM.
+- We could think about reusing some of the init_interp vertical
+  interpolation for this purpose.
+  
+Mike notes that a lot of what we're talking about is to make things easy
+for an average WRF user. For more rigorous applications, you'd probably
+do an initial offline spinup.
+
+What is the priority / time frame of this?
+- Dave: maybe start by doing a brute force / manual thing where we get
+  CTSM initial conditions to match Noah-MP's (from standard WRF) for our
+  initial validation.
+- In parallel - or maybe starting in a few months: work on passing
+  information from WRF preprocessor into CTSM at initialization and
+  overwrite information in CTSM based on that.
+
+It might be a good idea to talk to another modeling group, like SAM,
+before embarking on this.
+
+#### Performance
+
+Lower priority than the scientific issues
+
+Should we investigate the land model coupling frequency? Possibly.
+
+One first thing to try is turning off output to see how much the hourly
+output cost.
+
+Performance probably more important for operational community than
+research community.
+
+Sean: Would it be possible to buffer output so that you wait until you
+have a bunch of output time steps before actually writing output?
+
+Is there a significant cost in reading the aerosols?
+- Erik: since the data are monthly, it shouldn't have a huge cost.
+
+#### Restart capabilities
+
+This is something we'll need at some point, but the question is the
+urgency.
+
+Probably the current state is okay - that you need to manually set the
+initial conditions upon the restart.
+
+#### River
+
+Probably not high priority for WRF runs
+
+Erik: Currently, we can't create a regional river file. But Sean points
+out that you can use a global grid for it.
 
 # Jan 27, 2020 - CLM Software
 
