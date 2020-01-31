@@ -330,7 +330,14 @@ people find certain classes of issues later.
   means that this enhancement brings in new science capabilities. Issues
   with this label are generally those that are worth highlighting to
   scientific audiences, such as in a list of ongoing or completed
-  enhancements presented at a CESM working group meeting.
+  enhancements presented at a CESM working group meeting. This label can
+  also apply to primarily software engineering developments if they give
+  new capabilities of broad scientific interest.
+  
+  * Note that some big enhancements are given their own project
+    board. For these, we should have a small place-holder issue with
+    this label (along with `type: enhancement`) so that these big
+    enhancements show up in searches for this label.
 
 * `tag: good first issue`: This would be a good issue for someone who is
   just starting to contribute to CTSM.
