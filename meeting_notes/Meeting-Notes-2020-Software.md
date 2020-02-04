@@ -1,3 +1,9 @@
+# Feb 6, 2020
+
+## Agenda
+
+- [ ] Bill: canceling next Monday's meeting? (I probably can't make it)
+
 # Jan 30, 2020
 
 ## Agenda
