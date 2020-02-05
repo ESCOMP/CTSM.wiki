@@ -3,6 +3,11 @@
 ## Agenda
 
 - [ ] Bill: canceling next Monday's meeting? (I probably can't make it)
+- [ ] Erik: concern over the demonstrated difficulty in maintaining both non-matrix and matrix
+   version of BGC code. Currently requires expert help. I'm more spun up on it now. The fundamental
+   issue is in the reason that the state updates are separated. We need a robust solution in the matrix
+   version to prevent negative pools as processes are added into the system. We could develop an automatic
+   check/change that happened when a new flux was added to the matrix solution.
 
 # Jan 30, 2020
 
