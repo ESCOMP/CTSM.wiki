@@ -2,18 +2,74 @@
 
 ## Agenda
 
-- [ ] Bill: canceling next Monday's meeting? (I probably can't make it)
-- [ ] Erik: concern over the demonstrated difficulty in maintaining both non-matrix and matrix
-   version of BGC code. Currently requires expert help. I'm more spun up on it now. The fundamental
-   issue is in the reason that the state updates are separated. We need a robust solution in the matrix
-   version to prevent negative pools as processes are added into the system. We could develop an automatic
-   check/change that happened when a new flux was added to the matrix solution.
-- [ ] DML: From Maria Val Martin: I have created a surface file at 0.23x0.31 with 78 PFTS for 2000 and 
-   am happy to share it. It is about 29 Gb. I have also the user_datm.streams.txt.Anomaly.Forcing.* files
+- [x] Bill: canceling next Monday's meeting? (I probably can't make it)
+- [x] Erik: concern over the demonstrated difficulty in maintaining both
+   non-matrix and matrix version of BGC code. Currently requires expert
+   help. I'm more spun up on it now. The fundamental issue is in the
+   reason that the state updates are separated. We need a robust
+   solution in the matrix version to prevent negative pools as processes
+   are added into the system. We could develop an automatic check/change
+   that happened when a new flux was added to the matrix solution.
+- [x] DML: From Maria Val Martin: I have created a surface file at
+   0.23x0.31 with 78 PFTS for 2000 and am happy to share it. It is about
+   29 Gb. I have also the user_datm.streams.txt.Anomaly.Forcing.* files
    for the ssp-rcp runs
-- [ ] DML: Priorities for Sam
-- [ ] Erik: We had some discussion about SLIM over email. Bill asks this question "One particular thing I'd want to understand is if there might be the desire to do a hybrid approach where you use SLIM for some things but not everything, which would argue strongly for incorporating SLIM in CTSM, but would also push us in certain directions with the design."
-- [ ] Erik: Cubed sphere fv dycore files from John Truesdale.
+- [x] DML: Priorities for Sam
+- [x] Erik: We had some discussion about SLIM over email. Bill asks this
+  question "One particular thing I'd want to understand is if there
+  might be the desire to do a hybrid approach where you use SLIM for
+  some things but not everything, which would argue strongly for
+  incorporating SLIM in CTSM, but would also push us in certain
+  directions with the design."
+- [x] Erik: Cubed sphere fv dycore files from John Truesdale.
+
+## Meeting plan
+
+We'll just stick with having meetings Thursdays. Usually it will be CLM
+software, but sometimes we'll use it for bigger picture CTSM
+things. Mike will just attend for the latter (we'll let him know ahead
+of time).
+
+## Maintaining CN-Matrix code
+
+Erik is the only one here who has spent enough time getting up to speed
+with this that he could maintain it moving forward.
+
+Dave feels that we should at least continue somewhat pushing forward
+with this, partly because of the benefits it could bring, and partly
+because the long-term vision of hydrology is to do a matrix solve, so it
+would be nice if BGC had that capability, too. (Even though we're not
+sure if the hydrology will ever reach the hoped-for point in this
+respect.)
+
+One desire would be to have some checks that fail if you forget to make
+a necessary change in the matrix solution.
+
+## 0.23x0.31 resolution
+
+Plan is to provide out-of-the-box capability for this resolution for all
+of the SSPs.
+
+Want this on both master and the release branch. (People will probably
+use it more from the release branch.)
+
+## SLIM
+
+Is there any need for a hybrid approach where you use CTSM for some
+things and SLIM for others?
+- Dave's sense is probably not
+
+Dave's desire is that it should be relatively seamless to turn on SLIM,
+so either having it in the CTSM repo or having it be an external of CTSM
+could work.
+
+## FV3 grids
+
+Dave's feeling: Let John maintain it until it becomes an official CESM
+resolution.
+
+So we won't have tests for this ourselves; if something breaks, it's on
+the CAM group to fix it.
 
 # Jan 30, 2020
 
