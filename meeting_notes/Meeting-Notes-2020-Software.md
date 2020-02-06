@@ -8,6 +8,10 @@
    issue is in the reason that the state updates are separated. We need a robust solution in the matrix
    version to prevent negative pools as processes are added into the system. We could develop an automatic
    check/change that happened when a new flux was added to the matrix solution.
+- [ ] DML: From Maria Val Martin: I have created a surface file at 0.23x0.31 with 78 PFTS for 2000 and 
+   am happy to share it. It is about 29 Gb. I have also the user_datm.streams.txt.Anomaly.Forcing.* files
+   for the ssp-rcp runs
+- [ ] DML: Priorities for Sam
 
 # Jan 30, 2020
 
