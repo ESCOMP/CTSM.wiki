@@ -12,6 +12,7 @@
    am happy to share it. It is about 29 Gb. I have also the user_datm.streams.txt.Anomaly.Forcing.* files
    for the ssp-rcp runs
 - [ ] DML: Priorities for Sam
+- [ ] Erik: We had some discussion about SLIM over email. Bill asks this question "One particular thing I'd want to understand is if there might be the desire to do a hybrid approach where you use SLIM for some things but not everything, which would argue strongly for incorporating SLIM in CTSM, but would also push us in certain directions with the design."
 
 # Jan 30, 2020
 
