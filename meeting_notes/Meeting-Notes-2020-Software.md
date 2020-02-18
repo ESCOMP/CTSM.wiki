@@ -1,3 +1,9 @@
+# Feb 20, 2020
+
+## Agenda
+
+- [ ] Bill: replying regarding coupling CTSM to GFS
+
 # Feb 6, 2020
 
 ## Agenda
