@@ -2,21 +2,62 @@
 
 ## Agenda
 
-- [ ] Bill: helping during LMWG: If people get in touch ahead of time,
+- [x] Bill: helping during LMWG: If people get in touch ahead of time,
   I'd be happy to schedule times to help individuals during some of the
   talks.
-- [ ] Bill: replying regarding coupling CTSM to GFS
+- [x] Bill: replying regarding coupling CTSM to GFS
   - Whether LILAC would be the right choice depends on their
     architecture: is this a hub-and-spoke system, or are they wanting to
     call CTSM directly from the atmosphere? At first I assumed the
     latter, but given that they also have an ocean component, that may
     not be right.
-- [ ] Erik: TRENDY matrix simulation. do_grossunrep=T causes Carbon balance
-    errors with matrix on. Even with do_harvest=F and use_soil_matrixcn=F.
-    I also added the checks that Chris suggested, which were mostly about
-    issues when grossunrep and harvest on at the same time.
-- [ ] Erik: mizuRoute we have the build working. Naoki is figuring out more
-    details in the high level cpl code.
+- [x] Erik: TRENDY matrix simulation. `do_grossunrep=T` causes Carbon
+    balance errors with matrix on. Even with `do_harvest=F` and
+    `use_soil_matrixcn=F`.  I also added the checks that Chris
+    suggested, which were mostly about issues when grossunrep and
+    harvest on at the same time.
+- [x] Erik: mizuRoute we have the build working. Naoki is figuring out
+    more details in the high level cpl code.
+    
+## GFS coupling
+
+Mike thinks that land model is probably called from within GFS (not hub
+and spoke).
+
+Bill will follow up with them about this.
+
+## TRENDY matrix simulation
+
+Erik's guess is that the problem with `do_grossunrep` may be due to the
+lack of calling `CNPrecisionControl` at intermediate times.
+
+## Option to overwrite runoff with prescribed runoff for certain regions
+
+https://github.com/ESCOMP/CTSM/issues/928
+
+Erik asks if this is useful for other purposes, so whether it's worth
+the time to put in more general applications. We can see theoretically
+interesting things you could do with this, though no specific near-term
+needs come to mind.
+
+Dave suggests implementing this specifically for now, then we can
+generalize it later if that would be useful.
+
+## Release merge to master
+
+This is getting painful because master has diverged enough from the
+release branch. Moving forward, it could be best to merge things to both
+places right up-front rather than saving things for a big merge like
+this.
+
+## Compset naming for CTSM 5.1
+
+Bill & Dave feel that, long-term, it would be good to have consistency
+in compset long names: always using "CTSM" rather than "CLM", and also
+(as Dave points out) explicitly having something like "CTSM51%CLM-SP"
+(rather than having CLM implied and only being explicit about NWP).
+
+But we could either get there incrementally or all at once.
 
 # Feb 6, 2020
 
