@@ -6,6 +6,11 @@
   I'd be happy to schedule times to help individuals during some of the
   talks.
 - [ ] Bill: replying regarding coupling CTSM to GFS
+  - Whether LILAC would be the right choice depends on their
+    architecture: is this a hub-and-spoke system, or are they wanting to
+    call CTSM directly from the atmosphere? At first I assumed the
+    latter, but given that they also have an ocean component, that may
+    not be right.
 
 # Feb 6, 2020
 
