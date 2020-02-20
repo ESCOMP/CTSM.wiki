@@ -2,6 +2,9 @@
 
 ## Agenda
 
+- [ ] Bill: helping during LMWG: If people get in touch ahead of time,
+  I'd be happy to schedule times to help individuals during some of the
+  talks.
 - [ ] Bill: replying regarding coupling CTSM to GFS
 
 # Feb 6, 2020
