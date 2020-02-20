@@ -11,6 +11,12 @@
     call CTSM directly from the atmosphere? At first I assumed the
     latter, but given that they also have an ocean component, that may
     not be right.
+- [ ] Erik: TRENDY matrix simulation. do_grossunrep=T causes Carbon balance
+    errors with matrix on. Even with do_harvest=F and use_soil_matrixcn=F.
+    I also added the checks that Chris suggested, which were mostly about
+    issues when grossunrep and harvest on at the same time.
+- [ ] Erik: mizuRoute we have the build working. Naoki is figuring out more
+    details in the high level cpl code.
 
 # Feb 6, 2020
 
