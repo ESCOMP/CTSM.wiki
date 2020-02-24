@@ -3,9 +3,9 @@
 ## Agenda:
 
 - [ ] Erik/Will: LMWG side meetings. Let's assign the list of people asking for help out to specific people. Those assigned should then schedule with them over email. If they want to come to every second of the LMWG meeting and aren't available afterwards, Thursday would be the only time for discussion. Most people will be able to schedule while something else is going on. List of people: 
-Katie Murenbeeld (FATES LOGGING) (Ryan and Erik)
-Pei-Ling (soil change over time) (Peter and Erik?)
-Yanyan (Porting problem to CONSTANCE for transient landuse) (?)
+* Katie Murenbeeld (FATES LOGGING) (Ryan and Erik)
+* Pei-Ling (soil change over time) (Peter and Erik?)
+* Yanyan (Porting problem to CONSTANCE for transient landuse) (?)
 
 - [ ] Erik/Will: Fan PR and biofuels PR. How can we encourage these to be completed?
 
