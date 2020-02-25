@@ -6,7 +6,7 @@
 * Katie Murenbeeld (FATES LOGGING) (Ryan and Erik)
 * Pei-Ling (soil change over time) (Peter)
 * Yanyan (Porting problem to CONSTANCE for transient landuse) (?)
-* wenFu (Fire in CAM) (?)
+* wenFu (Fire in CAM) (?) (mainly needs to meet with scientists, but I will note that there's a good chunk of SE involved here as well)
 * Grace (CLM driven with CAM) (?)
 * Mingjie (SIF branch) (?)
 * Marysa (SLIM) (?)
