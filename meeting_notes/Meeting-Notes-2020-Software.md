@@ -2,16 +2,25 @@
 
 ## Agenda:
 
-- [ ] Erik/Will: LMWG side meetings. Let's assign the list of people asking for help out to specific people. Those assigned should then schedule with them over email. If they want to come to every second of the LMWG meeting and aren't available afterwards, Thursday would be the only time for discussion. Most people will be able to schedule while something else is going on. List of people: 
-* Katie Murenbeeld (FATES LOGGING) (Ryan and Erik)
-* Pei-Ling (soil change over time) (Peter)
-* Yanyan (Porting problem to CONSTANCE for transient landuse) (?)
-* wenFu (Fire in CAM) (?) (mainly needs to meet with scientists, but I will note that there's a good chunk of SE involved here as well)
-* Grace (CLM driven with CAM) (?)
-* Mingjie (SIF branch) (?)
-* Marysa (SLIM) (?)
-
+- [ ] Erik/Will: LMWG side meetings. Let's assign the list of people
+  asking for help out to specific people. Those assigned should then
+  schedule with them over email. If they want to come to every second of
+  the LMWG meeting and aren't available afterwards, Thursday would be
+  the only time for discussion. Most people will be able to schedule
+  while something else is going on.
+  * List of people:
+    * Katie Murenbeeld (FATES LOGGING) (Ryan and Erik)
+    * Pei-Ling (soil change over time) (Peter)
+    * Yanyan (Porting problem to CONSTANCE for transient landuse) (?)
+    * wenFu (Fire in CAM) (?) (mainly needs to meet with scientists, but
+      I will note that there's a good chunk of SE involved here as well)
+    * Grace (CLM driven with CAM) (?)
+    * Mingjie (SIF branch) (?)
+    * Marysa (SLIM) (?)
+  * Bill: See
+    https://docs.google.com/spreadsheets/d/1OVSvjzcVRG5WJm9OUWiy4j0sH2h1cdthvXStyBY702w/edit#gid=0
 - [ ] Erik/Will: Fan PR and biofuels PR. How can we encourage these to be completed?
+- [ ] Bill: Following up about coupling CLM to GFS
 
 # Feb 20, 2020
 
