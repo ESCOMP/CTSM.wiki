@@ -22,6 +22,7 @@
 - [ ] Erik/Will: Fan PR and biofuels PR. How can we encourage these to be completed?
 - [ ] Bill: Following up about coupling CLM to GFS
 - [ ] Erik: Have a branch for CMIP5 surface datasets. Peter had to recreate raw datasets for this. I assume this doesn't need to come in, in any form. There will be a few datasets that could be used for simulations though.
+- [ ] Erik: Marius is having a Least Valid Date problem with datm for some single point cases he's trying to run with FATES (fates_next_api). I've looked over his files and don't see a problem. He doesn't get the problem when using CTSM-master, only fates_next_api. And it worked previously for an older fates_next_api version. See issue #931.
 
 # Feb 20, 2020
 
