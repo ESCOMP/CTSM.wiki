@@ -2,7 +2,7 @@
 
 ## Agenda:
 
-- [ ] Erik/Will: LMWG side meetings. Let's assign the list of people
+- [x] Erik/Will: LMWG side meetings. Let's assign the list of people
   asking for help out to specific people. Those assigned should then
   schedule with them over email. If they want to come to every second of
   the LMWG meeting and aren't available afterwards, Thursday would be
@@ -19,10 +19,45 @@
     * Marysa (SLIM) (?)
   * Bill: See
     https://docs.google.com/spreadsheets/d/1OVSvjzcVRG5WJm9OUWiy4j0sH2h1cdthvXStyBY702w/edit#gid=0
-- [ ] Erik/Will: Fan PR and biofuels PR. How can we encourage these to be completed?
-- [ ] Bill: Following up about coupling CLM to GFS
-- [ ] Erik: Have a branch for CMIP5 surface datasets. Peter had to recreate raw datasets for this. I assume this doesn't need to come in, in any form. There will be a few datasets that could be used for simulations though.
-- [ ] Erik: Marius is having a Least Valid Date problem with datm for some single point cases he's trying to run with FATES (fates_next_api). I've looked over his files and don't see a problem. He doesn't get the problem when using CTSM-master, only fates_next_api. And it worked previously for an older fates_next_api version. See issue #931.
+- [x] Erik/Will: Fan PR and biofuels PR. How can we encourage these to
+  be completed?
+- [x] Bill: Following up about coupling CLM to GFS
+- [x] Erik: Have a branch for CMIP5 surface datasets. Peter had to
+  recreate raw datasets for this. I assume this doesn't need to come in,
+  in any form. There will be a few datasets that could be used for
+  simulations though.
+- [x] Erik: Marius is having a Least Valid Date problem with datm for
+  some single point cases he's trying to run with FATES
+  (`fates_next_api`). I've looked over his files and don't see a
+  problem. He doesn't get the problem when using CTSM-master, only
+  `fates_next_api`. And it worked previously for an older
+  `fates_next_api` version. See issue #931.
+  
+## FAN
+
+Will and Dave suggest that we bring this in in its semi-working form,
+with caveats. We'll add a test for it, but not try to get it compatible
+with things like hillslope hydrology (multiple vegetated columns) for
+now. Then it will at least be available to people who want to use it. We
+can then reevaluate after some time to see if there has been interest in
+it; if not, then we could pull it.
+
+## Biofuels
+
+We need to look at what she has done to address our points.
+
+## Updating contrib tools
+
+e.g., for https://github.com/ESCOMP/CTSM/issues/935
+
+Feeling is: if the fix is fairly trivial, go ahead and do it.
+
+## Support for negative years
+
+https://github.com/ESCOMP/CTSM/issues/934
+
+If implementation ends up being simple to bring to master, do
+so. Otherwise, maybe not.
 
 # Feb 20, 2020
 
