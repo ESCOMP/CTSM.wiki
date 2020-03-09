@@ -342,6 +342,9 @@ people find certain classes of issues later.
 * `tag: good first issue`: This would be a good issue for someone who is
   just starting to contribute to CTSM.
   
+* `tag: large`: This is a large project that will take a few weeks or
+  more.
+  
 * `tag: next`: We have identified this as an issue that should get some
   attention soon (e.g., in the next week or two). This differs from
   `priority`: even low priority issues may be tagged `next`, e.g., if we
