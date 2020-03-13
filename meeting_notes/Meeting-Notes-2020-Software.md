@@ -1,3 +1,27 @@
+# March 13, 2020 - Meeting on support for experimental CAM grids
+
+Meeting with Adam Herrington, Chris Fischer, Peter Lauritzen, Dave
+Lawrence, Erik Kluzek, Mariana Vertenstein, Bill Sacks
+
+Feeling is that we're generally happy to bring in new grids that CAM
+needs, but for disk space reasons, we're more hesitant to support
+transient cases via landuse_timeseries files. Adam feels that's
+reasonable for at least the high-resolution grids: he's just been
+running F2000 cases; Peter agrees.
+
+For new grids that are becoming supported (examples now are: ne30pg3,
+ne120pg3, ARCTIC, ARCTICGRIS, CONUS, FV3 (C96)), we are happy to bring
+them in as fully-supported in CTSM, including that we'll regenerate the
+surface datasets whenever needed.
+
+However, for grids that are truly still experimental (only used by a
+couple of people, not yet hardened in terms of grid definition, unsure
+if they'll become supported, etc.), feeling from CTSM group is that it
+would be best to use the new (not-yet-implemented) cime feature that
+allows using a user_mods directory for this purpose.
+
+We also asked for some way to know what grids are no longer supported.
+
 # Mar 12, 2020
 
 ## Agenda:
