@@ -23,7 +23,8 @@ allows using a user_mods directory for this purpose.
 We also asked for some way to know what grids are no longer supported.
 The list of grids we currently consider supported is (360x720cru,48x96,0.9x1.25,1.9x2.5,10x15,4x5,ne30np4,
 +(nldas2 for NMP, e16np4 for testing, f05 for full Chemistry, T42 for SCAM, ne120np4 for high-resolution SE)
-And we have an extensive list of single point and regional grids for use in CLM.
+And we have an extensive list of single point and regional grids for use in CLM. Erik
+would like to remove T31 for example.
 
 # Mar 12, 2020
 
