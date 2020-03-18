@@ -6,11 +6,11 @@ and 1 ensemble of runs at 4x5 were conducted.  Here are the results of
 that analysis. 
 
 The first table below shows Cost and LND run time for various configurations
-and resolutions at the default setting for NTASKS (60 for 1deg, 50 for 2deg, 16 for 4X5).  
+and resolutions at the default setting for NTASKS (60 for 1deg, 50 for 2deg, 16 for 4X5).
+One ensemble member for each.   
 
 The second table/plot shows Cost and TOT (total), ATM, LND run time for the BGC/Crop configuration 
 at 1 deg for various NTASKS.  Shown is the average results for three ensembles of runs.
-One ensemble member for each. 
 
 The third table/plot shows Cost and TOT (total), ATM, LND run time for the BGC 
 configuration at 4x5 for various NTASKS (one ensemble member).
