@@ -1,19 +1,35 @@
 # Marth 19, 2020 
 
-- [ ] Erik: Note, this change somehow got left off of the fates update on release (https://github.com/ESCOMP/CTSM/pull/820/files). I'm not sure why. I'd like to figure it out
-so it doesn't accidentally happen again.
-- [ ] Erik: I get a Nitrogen balance error when I test the TRENDY branch starting at 1700
-using Danica's 1700-01-01 startup file, and shifting cultivation on, when it goes to 1701 (whether I start
-at 1700-12-31 or 1700-01-01). This is with isotopes and harvesting off. I have also found the bug that Chris found was completely my fault, and it wasn't in place
-elsewhere. I am trying to look into why I checked in something that I saw as an obvious bug, when Chris pointed
-it out.
-- [ ] Erik: Note, I got permission from Will, Dave, and Danica to remove 360x720 as a supported grid (I'll replace it's use in testing with f09_g17, unless it's already done). I'm 
-getting Adam and John T. to get their new grids to have SCRIP grid files, mapping files, as well as fsurdat
-files in their PR's for their support (and they'll have 1850, 2000, 1850-2015, and 1850-2100 for SSP5-8.5). I'm OK with having SCRIP grid and mapping files in place, but nervous about supporting lot's of experimental grids and having
-to create all them anytime we update surface datasets.
-- [ ] Erik: I've created a start at how to update BGC or soil-BGC with matrix. Here:https://github.com/ESCOMP/CTSM/wiki/How-to-add-new-biogeochem-or-soilbiogeochem-changes-to-the-CN-Matrix-solution
-- [ ] Erik: Note I found an issue with the use of a very small denominator 1.e-30 in the Matrix code. I added a note
-to the CN Matrix PR. Should we run with my change (likely small change to answers), or do something different, or don't worry about it until we run into it again? 
+- [ ] Erik: Note, this change somehow got left off of the fates update
+  on release (https://github.com/ESCOMP/CTSM/pull/820/files). I'm not
+  sure why. I'd like to figure it out so it doesn't accidentally happen
+  again.
+- [ ] Erik: I get a Nitrogen balance error when I test the TRENDY branch
+  starting at 1700 using Danica's 1700-01-01 startup file, and shifting
+  cultivation on, when it goes to 1701 (whether I start at 1700-12-31 or
+  1700-01-01). This is with isotopes and harvesting off. I have also
+  found the bug that Chris found was completely my fault, and it wasn't
+  in place elsewhere. I am trying to look into why I checked in
+  something that I saw as an obvious bug, when Chris pointed it out.
+- [ ] Erik: Note, I got permission from Will, Dave, and Danica to remove
+  360x720 as a supported grid (I'll replace it's use in testing with
+  f09_g17, unless it's already done). I'm getting Adam and John T. to
+  get their new grids to have SCRIP grid files, mapping files, as well
+  as fsurdat files in their PR's for their support (and they'll have
+  1850, 2000, 1850-2015, and 1850-2100 for SSP5-8.5). I'm OK with having
+  SCRIP grid and mapping files in place, but nervous about supporting
+  lot's of experimental grids and having to create all them anytime we
+  update surface datasets.
+- [ ] Erik: I've created a start at how to update BGC or soil-BGC with
+  matrix. Here:https://github.com/ESCOMP/CTSM/wiki/How-to-add-new-biogeochem-or-soilbiogeochem-changes-to-the-CN-Matrix-solution
+- [ ] Erik: Note I found an issue with the use of a very small
+  denominator 1.e-30 in the Matrix code. I added a note to the CN Matrix
+  PR. Should we run with my change (likely small change to answers), or
+  do something different, or don't worry about it until we run into it
+  again?
+- [ ] Bill: For biofuels PR, I plan to introduce a single-point dataset
+  for testing that has miscanthus and switchgrass, and run a multi-year
+  cold-start ciso test with that dataset.
 
 # March 13, 2020 - Meeting on support for experimental CAM grids
 
