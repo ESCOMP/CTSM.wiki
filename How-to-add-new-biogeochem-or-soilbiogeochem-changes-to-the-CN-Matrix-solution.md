@@ -1,8 +1,16 @@
 # How to add the CN Matrix solution to new BGC or soil-BGC changes
 
+For an example set of changes for this look at the dynGrossUnrepMod.F90 and
+CN?StateUpdate2Mod.F90 code that goes along with it (CStateUpdate2g and NStateUpdate2g).
+ 
 ## Changes to CN?StateUpdate Code
 
 ### Most state updates are removed
+
+Exceptions:
+* xsmrpool
+* transfer pools
+* possibly new feature specific storage pools
 
 An "if ( .not. use_matrixcn )"
 
