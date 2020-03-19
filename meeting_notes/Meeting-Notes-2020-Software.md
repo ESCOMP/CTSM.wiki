@@ -31,7 +31,9 @@
   for testing that has miscanthus and switchgrass, and run a multi-year
   cold-start ciso test with that dataset.
 
-- [ ] Negin: Virtual coffee time or maybe virtual lunch gatherings for land group.  
+- [ ] Negin: For WRF-CTSM runs, I would like to create a Jupyter Notebook which includes all the steps necessary for creating surface datasets from WRF geogrid files. This will give all the future users to know exactly the steps necessary and give them the chance to explore the dataset, etc. As we are moving forward with OCGIS and the new toolchain, we will update this Jupyter notebook to reflect the latest developments.
+
+- [ ] Negin: Virtual coffee time or maybe virtual lunch gatherings for the land group.  
 
 # March 13, 2020 - Meeting on support for experimental CAM grids
 
