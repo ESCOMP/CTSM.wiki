@@ -1,17 +1,17 @@
-# Marth 19, 2020 
+# March 19, 2020 
 
-- [ ] Erik: Note, this change somehow got left off of the fates update
+- [x] Erik: Note, this change somehow got left off of the fates update
   on release (https://github.com/ESCOMP/CTSM/pull/820/files). I'm not
   sure why. I'd like to figure it out so it doesn't accidentally happen
   again.
-- [ ] Erik: I get a Nitrogen balance error when I test the TRENDY branch
+- [x] Erik: I get a Nitrogen balance error when I test the TRENDY branch
   starting at 1700 using Danica's 1700-01-01 startup file, and shifting
   cultivation on, when it goes to 1701 (whether I start at 1700-12-31 or
   1700-01-01). This is with isotopes and harvesting off. I have also
   found the bug that Chris found was completely my fault, and it wasn't
   in place elsewhere. I am trying to look into why I checked in
   something that I saw as an obvious bug, when Chris pointed it out.
-- [ ] Erik: Note, I got permission from Will, Dave, and Danica to remove
+- [x] Erik: Note, I got permission from Will, Dave, and Danica to remove
   360x720 as a supported grid (I'll replace it's use in testing with
   f09_g17, unless it's already done). I'm getting Adam and John T. to
   get their new grids to have SCRIP grid files, mapping files, as well
@@ -20,20 +20,45 @@
   SCRIP grid and mapping files in place, but nervous about supporting
   lot's of experimental grids and having to create all them anytime we
   update surface datasets.
-- [ ] Erik: I've created a start at how to update BGC or soil-BGC with
+- [x] Erik: I've created a start at how to update BGC or soil-BGC with
   matrix. Here:https://github.com/ESCOMP/CTSM/wiki/How-to-add-new-biogeochem-or-soilbiogeochem-changes-to-the-CN-Matrix-solution
-- [ ] Erik: Note I found an issue with the use of a very small
+- [x] Erik: Note I found an issue with the use of a very small
   denominator 1.e-30 in the Matrix code. I added a note to the CN Matrix
   PR. Should we run with my change (likely small change to answers), or
   do something different, or don't worry about it until we run into it
   again?
-- [ ] Bill: For biofuels PR, I plan to introduce a single-point dataset
+- [x] Bill: For bioenergy PR, I plan to introduce a single-point dataset
   for testing that has miscanthus and switchgrass, and run a multi-year
   cold-start ciso test with that dataset.
+- [x] Bill: bioenergy will require CN Matrix change
+- [x] Negin: For WRF-CTSM runs, I would like to create a Jupyter
+  Notebook which includes all the steps necessary for creating surface
+  datasets from WRF geogrid files. This will give all the future users
+  to know exactly the steps necessary and give them the chance to
+  explore the dataset, etc. As we are moving forward with OCGIS and the
+  new toolchain, we will update this Jupyter notebook to reflect the
+  latest developments.
+- [x] Negin: Virtual coffee time or maybe virtual lunch gatherings for
+  the land group.
 
-- [ ] Negin: For WRF-CTSM runs, I would like to create a Jupyter Notebook which includes all the steps necessary for creating surface datasets from WRF geogrid files. This will give all the future users to know exactly the steps necessary and give them the chance to explore the dataset, etc. As we are moving forward with OCGIS and the new toolchain, we will update this Jupyter notebook to reflect the latest developments.
+## Issue with use of 1.e-30 in matrix code
 
-- [ ] Negin: Virtual coffee time or maybe virtual lunch gatherings for the land group.  
+Bill: surprised that a division by 1e-30 would cause a crash, because
+double precision should allow representation of numbers up to 10^308,
+but using 1e-15 seems as good as 1e-30 here, so our feeling is go ahead
+with the change to 1e-15.
+
+## Years for new grids
+
+The standard thing we'll do is just create a year-2000 dataset. We'll
+only create others (1850, landuse_timeseries) if specifically requested
+for a given grid.
+
+## SSP extension
+
+We'll do this on the release branch. Erik will create a tag that
+includes the raw datasets, then another with the new
+`landuse_timeseries` and compset.
 
 # March 13, 2020 - Meeting on support for experimental CAM grids
 
@@ -58,10 +83,12 @@ would be best to use the new (not-yet-implemented) cime feature that
 allows using a user_mods directory for this purpose.
 
 We also asked for some way to know what grids are no longer supported.
-The list of grids we currently consider supported is (360x720cru,48x96,0.9x1.25,1.9x2.5,10x15,4x5,ne30np4,
-+(nldas2 for NMP, e16np4 for testing, f05 for full Chemistry, T42 for SCAM, ne120np4 for high-resolution SE)
-And we have an extensive list of single point and regional grids for use in CLM. Erik
-would like to remove T31 for example.
+The list of grids we currently consider supported is
+(360x720cru,48x96,0.9x1.25,1.9x2.5,10x15,4x5,ne30np4, +(nldas2 for NMP,
+e16np4 for testing, f05 for full Chemistry, T42 for SCAM, ne120np4 for
+high-resolution SE) And we have an extensive list of single point and
+regional grids for use in CLM. Erik would like to remove T31 for
+example.
 
 # Mar 12, 2020
 
