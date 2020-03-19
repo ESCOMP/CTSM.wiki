@@ -31,6 +31,8 @@
   for testing that has miscanthus and switchgrass, and run a multi-year
   cold-start ciso test with that dataset.
 
+- [ ] Negin: Virtual coffee time or maybe virtual lunch gatherings for land group.  
+
 # March 13, 2020 - Meeting on support for experimental CAM grids
 
 Meeting with Adam Herrington, Chris Fischer, Peter Lauritzen, Dave
