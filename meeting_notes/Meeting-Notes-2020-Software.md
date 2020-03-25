@@ -1,7 +1,24 @@
 # March 26, 2020
 
-- [ ] Erik: Should we check for identically zero array of nhx and noy from the coupler and abort? It looks like that's going to be the best signal from CAM (both short and long term) that ndep being sent from CAM is valid or not.
-- [ ] Erik: The other idea (that I don't recommend) is if an ndep file isn't found and CAM is being run, build-namelist sets the ndep file to "do_not_read_this_file.nc" and if that's the file the model try's to read in -- it abort's at initialization.
+- [ ] Erik: Should we check for identically zero array of nhx and noy
+  from the coupler and abort? It looks like that's going to be the best
+  signal from CAM (both short and long term) that ndep being sent from
+  CAM is valid or not.
+  - Bill: I don't like the idea of having code that checks whether all
+    values on a given processor are zero (if that's what you're
+    suggesting here): this leads to a dependence of the check on
+    processor count. e.g., at very high processor counts, might it be
+    that all of the grid cells on one processor have 0 values by chance,
+    because there are only a few grid cells on that processor?
+- [ ] Erik: The other idea (that I don't recommend) is if an ndep file
+  isn't found and CAM is being run, build-namelist sets the ndep file to
+  `"do_not_read_this_file.nc"` and if that's the file the model try's to
+  read in -- it abort's at initialization.
+  - Bill: Is your objection to this that it dies at runtime rather than
+    preview_namelists time? My feeling is that it's good to catch
+    problems at preview_namelists time when doing so is relatively easy,
+    but that if we need to add significant extra complexity to do that,
+    then dying at runtime is just fine.
 
 # March 19, 2020 
 
