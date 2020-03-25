@@ -1,3 +1,8 @@
+# March 26, 2020
+
+- [ ] Erik: Should we check for identically zero array of nhx and noy from the coupler and abort? It looks like that's going to be the best signal from CAM (both short and long term) that ndep being sent from CAM is valid or not.
+- [ ] Erik: The other idea (that I don't recommend) is if an ndep file isn't found and CAM is being run, build-namelist sets the ndep file to "do_not_read_this_file.nc" and if that's the file the model try's to read in -- it abort's at initialization.
+
 # March 19, 2020 
 
 - [x] Erik: Note, this change somehow got left off of the fates update
