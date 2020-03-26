@@ -23,6 +23,14 @@
 - [ ] Erik: Should the 2100-2300 extension change go to master or does
 it just need to be on CESM2.1 release? Since, the datasets are created
 you could still run there, even if there aren't compsets for it.
+- [ ] Erik: We've made progress in mizuRoute, but are currently stuck with it
+dying in esmf_mesh create (for the HDMA grid). Mariana had the idea
+to use the MOSART half degree grid, that get's a little further, but still
+dying. I do have the MOSART nuopc case to compare to, and using the same
+grid helps to figure things out.
+- [ ] Erik: CN matrix spinup? Is the new procedure the same, but with AD
+spinup at step zero with matrix off for 20 years rather than 5? Are we going
+to try other resolutions or configurations?
 
 # March 19, 2020 
 
