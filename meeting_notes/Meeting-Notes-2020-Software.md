@@ -9,7 +9,9 @@
     suggesting here): this leads to a dependence of the check on
     processor count. e.g., at very high processor counts, might it be
     that all of the grid cells on one processor have 0 values by chance,
-    because there are only a few grid cells on that processor?
+    because there are only a few grid cells on that processor? 
+  - Erik: That is true, actually I think that zero ndep is bad even for
+    a single point. 
 - [ ] Erik: The other idea (that I don't recommend) is if an ndep file
   isn't found and CAM is being run, build-namelist sets the ndep file to
   `"do_not_read_this_file.nc"` and if that's the file the model try's to
@@ -19,6 +21,11 @@
     problems at preview_namelists time when doing so is relatively easy,
     but that if we need to add significant extra complexity to do that,
     then dying at runtime is just fine.
+  - Erik: Yes, runtime rather than preview_namelist I see as a problem.
+    I think I'm OK with this dummy file situation if we check that CAM 
+    is running, so it would only happen in a case that ndep might be passed.
+    I don't like doing this for cases with datm, where we know ndep will never
+    be passed.
 - [ ] Erik: We should update manage_externals on master.
 - [ ] Erik: Should the 2100-2300 extension change go to master or does
 it just need to be on CESM2.1 release? Since, the datasets are created
