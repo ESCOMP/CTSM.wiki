@@ -38,6 +38,24 @@ grid helps to figure things out.
 - [ ] Erik: CN matrix spinup? Is the new procedure the same, but with AD
 spinup at step zero with matrix off for 20 years rather than 5? Are we going
 to try other resolutions or configurations?
+- [ ] Bill: Leah Birch PR. Some big questions / needs:
+  - Note that I'm asking for quite a lot of changes, including a
+    significant rework of the parameters governing offset
+  - Should at least some of these changes be done in a
+    backwards-compatible way, controlled by one or more namelist flags
+    and pulling parameters out to file? If so, should we do those
+    changes or ask her to?
+  - What should be done together, and what should be separated into
+    separate PRs? This question is connected to the first: We generally
+    try to separate answer-changing modifications from those that are
+    introducing a new option but are answer-preserving for existing
+    configurations. So, if we're going to make some of this
+    non-answer-changing (via namelist flags), then that should be kept
+    separate from any answer changes.
+    - Especially note the one-line bug fix that seems unrelated to the
+      rest of this PR
+  - Use of 3rd soil layer rather than a depth-based criteria
+  - Should have a full scientific review
 
 # March 19, 2020 
 
