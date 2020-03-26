@@ -19,6 +19,10 @@
     problems at preview_namelists time when doing so is relatively easy,
     but that if we need to add significant extra complexity to do that,
     then dying at runtime is just fine.
+- [ ] Erik: We should update manage_externals on master.
+- [ ] Erik: Should the 2100-2300 extension change go to master or does
+it just need to be on CESM2.1 release? Since, the datasets are created
+you could still run there, even if there aren't compsets for it.
 
 # March 19, 2020 
 
