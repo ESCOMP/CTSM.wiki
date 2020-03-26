@@ -1,6 +1,6 @@
 # March 26, 2020
 
-- [ ] Erik: Should we check for identically zero array of nhx and noy
+- [x] Erik: Should we check for identically zero array of nhx and noy
   from the coupler and abort? It looks like that's going to be the best
   signal from CAM (both short and long term) that ndep being sent from
   CAM is valid or not.
@@ -12,13 +12,13 @@
     because there are only a few grid cells on that processor? 
   - Erik: That is true, actually I think that zero ndep is bad even for
     a single point. 
-- [ ] Erik: The other idea (that I don't recommend) is if an ndep file
+- [x] Erik: The other idea (that I don't recommend) is if an ndep file
   isn't found and CAM is being run, build-namelist sets the ndep file to
   `"do_not_read_this_file.nc"` and if that's the file the model try's to
   read in -- it abort's at initialization.
   - Bill: Is your objection to this that it dies at runtime rather than
-    preview_namelists time? My feeling is that it's good to catch
-    problems at preview_namelists time when doing so is relatively easy,
+    `preview_namelists` time? My feeling is that it's good to catch
+    problems at `preview_namelists` time when doing so is relatively easy,
     but that if we need to add significant extra complexity to do that,
     then dying at runtime is just fine.
   - Erik: Yes, runtime rather than preview_namelist I see as a problem.
@@ -26,19 +26,19 @@
     is running, so it would only happen in a case that ndep might be passed.
     I don't like doing this for cases with datm, where we know ndep will never
     be passed.
-- [ ] Erik: We should update manage_externals on master.
-- [ ] Erik: Should the 2100-2300 extension change go to master or does
-it just need to be on CESM2.1 release? Since, the datasets are created
-you could still run there, even if there aren't compsets for it.
-- [ ] Erik: We've made progress in mizuRoute, but are currently stuck with it
-dying in esmf_mesh create (for the HDMA grid). Mariana had the idea
-to use the MOSART half degree grid, that get's a little further, but still
-dying. I do have the MOSART nuopc case to compare to, and using the same
-grid helps to figure things out.
-- [ ] Erik: CN matrix spinup? Is the new procedure the same, but with AD
-spinup at step zero with matrix off for 20 years rather than 5? Are we going
-to try other resolutions or configurations?
-- [ ] Bill: Leah Birch PR. Some big questions / needs:
+- [x] Erik: We should update manage_externals on master.
+- [x] Erik: Should the 2100-2300 extension change go to master or does
+  it just need to be on CESM2.1 release? Since, the datasets are created
+  you could still run there, even if there aren't compsets for it.
+- [x] Erik: We've made progress in mizuRoute, but are currently stuck
+  with it dying in esmf_mesh create (for the HDMA grid). Mariana had the
+  idea to use the MOSART half degree grid, that get's a little further,
+  but still dying. I do have the MOSART nuopc case to compare to, and
+  using the same grid helps to figure things out.
+- [x] Erik: CN matrix spinup? Is the new procedure the same, but with AD
+  spinup at step zero with matrix off for 20 years rather than 5? Are we
+  going to try other resolutions or configurations?
+- [x] Bill: Leah Birch PR. Some big questions / needs:
   - Note that I'm asking for quite a lot of changes, including a
     significant rework of the parameters governing offset
   - Should at least some of these changes be done in a
@@ -56,6 +56,33 @@ to try other resolutions or configurations?
       rest of this PR
   - Use of 3rd soil layer rather than a depth-based criteria
   - Should have a full scientific review
+- [x] Bill - documentation source to master; new images repo
+
+## Getting ndep from atmosphere
+
+There was agreement that, long-term, atmosphere should always provide
+ndep. Note that we had the same problem with prescribed aerosols; it's
+really the same solution. However, this could take a while.
+
+Could check if CAM is providing 0s for ndep. But feeling is that it
+could be reasonable for ndep to be 0 sometimes. For example, Negin
+points out that someone could be doing an experiment where they 0 out
+ndep.
+
+Regarding putting in place additional checks at `preview_namelists`
+time: feeling is that it's probably okay to leave things as is for now,
+unless this is shown to be a common vulnerability.
+
+## CN Matrix spinup
+
+Still doing some scientific evaluation of this.
+
+## Leah Birch's PR
+
+Dave's feeling is that all these changes should probably come in
+independently of each other (as opposed to having some high-level
+flags).
+
 
 # March 19, 2020 
 
