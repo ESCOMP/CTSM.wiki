@@ -1,132 +1,299 @@
-## Getting Started
+## Intro to the CTSM documentation
 
-The CLM documentation is written using reStructuredText markup language. 
-ReStructuredText is a markup language, like HTML, markdown or latex. 
+The CTSM documentation is written using [reStructuredText markup
+language](http://www.sphinx-doc.org/en/stable/rest.html).
+ReStructuredText is a markup language, like HTML, markdown or
+latex. (See below for more resources on learning reStructuredText.)
 
-Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
+[Sphinx](http://www.sphinx-doc.org/en/stable/index.html) is a python
+tool for publishing reStructuredText documents in other formats such as
+HTML and PDF.
 
-The CLM documentation is stored in the gh-pages branch of the ESCOMP/ctsm-docs repository.
-The sphinx generated HTML pages are accessible from URL [http://escomp.github.io/ctsm-docs/doc/build/html/index.html](http://escomp.github.io/ctsm-docs/doc/build/html/index.html)
+The CTSM documentation source is stored in the `doc/source` directory of
+the main CTSM repository. The built documentation is stored in the
+gh-pages branch of the [ESCOMP/ctsm-docs
+repository](https://github.com/escomp/ctsm-docs). The Sphinx-generated
+HTML pages are accessible from URL
+[https://escomp.github.io/ctsm-docs/](https://escomp.github.io/ctsm-docs/)
 
-Here are the steps for working with the ESCOMP/ctsm-docs documentation:
+## One-time setup needed for a given machine
 
-* Official CIME github wiki is: https://github.com/ESMCI/cime/wiki/CIME-Git-Workflow  
-**NOTE: THE ABOVE DOCUMENT GIVES SOME ADVICE IN TERMS OF ONE TIME CONFIG SETTINGS YOU SHOULD DO ON EACH MACHINE YOU’LL BE USING. IF YOU DON’T CONFIGURE, GIT WILL COMPLAIN WITH EACH COMMIT.  YOU SHOULDN'T HAVE TO WORRY ABOUT THIS IF YOU ARE WORKING ON CGD MACHINES**
+The following packages need to be installed on the machine where you
+want to build the documentation:
+- Git-LFS (git large file support; needed to obtain or modify image files)
+- Sphinx
+- The correct version of the Sphinx theme we use
 
-* If you have access to the CGD systems, then you should use the CGD linux systems to do this work (sunshine.cgd.ucar.edu or thorodin.cgd.ucar.edu are known to work properly).  If you don't have access, then you will need python/sphinx installed on your machine (see below).  DO NOT USE yellowstone/cheyenne/geyser/caldera.
+These instructions have been tested on a Mac. Previously, support for
+the documentation build was also provided on CGD Linux machines (e.g.,
+sunshine.cgd.ucar.edu and thorodin.cgd.ucar.edu), but this may not work
+currently due to requirements for git-lfs and the necessary Sphinx
+theme. We will update these instructions as we add support on CGD
+machines.
 
-* You can also get python/sphinx installed for your laptop. The document below tells you how, or you can get help from CGD ISG if you are at NCAR.
-https://github.com/ESMCI/cime/wiki/Working-with-Sphinx-and-reStructuredText
+### Installing git-lfs
 
-* If you are using your local machine, make sure sphinx is installed. 
-See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
+Follow the instructions on the [Git LFS
+page](https://git-lfs.github.com/) for installing git-lfs on your
+platform.
 
-* To load python/sphinx on CGD machines:
-  > module load lang/python/2.7.14
+On a mac using homebrew, this can be done with:
 
-* Get the current source from github by cloning the gh-pages branch to your local machine, this will create the directory `CLM_Doc` (note that the User's Guide as well as the Tech Note are in this repository). Note that you should only have to do this once.  `CLM_Doc` will act as your sandbox.
+```
+brew install git-lfs
+```
 
-  > git clone -b gh-pages https://github.com/ESCOMP/ctsm-docs.git CLM_Doc
+**Although the actual installation only needs to be done once per
+machine, each user who wants to use it must run the following command to
+set up git-lfs for your user account on this machine:**
 
-* You will want to make sure you are up to date with changes made to gh-pages before you actually begin making your changes.  To do this:
+```
+git lfs install
+```
 
-  > git pull
+### Installing Sphinx and the necessary Sphinx theme
 
-  Note that a "git pull " command does both the fetch and the merge in one step as
-  opposed to a "git fetch origin gh-pages" followed by a "git merge gh-pages".
+Sphinx and the necessary Sphinx theme are python packages that can be
+installed with `pip install`:
 
-* NOTE: The User's Guide also uses files from the CTSM checkout so currently requires you to checkout the CLM5.0 release under your directory as well:
+```
+pip install sphinx
+pip install git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
+```
 
-  > cd doc/source
-  > git checkout -b release-clm5.0 https://github.com/ESCOMP/ctsm.git clm5.0
-  > cd clm5.0
-  > ./manage_externals/checkout_externals
+For more details on installing Sphinx, see the [Sphinx
+documentation](http://www.sphinx-doc.org/en/stable/install.html).
 
-* Edit the *.rst pages of interest in the `~/CLM_Doc/doc/source/tech_note` directories using a text editor as needed
+*You may then need to update your PATH environment variable to include
+the path to the* `sphinx-build` *script.*
 
-* You may generate the html pages locally using sphinx by running
+### Optionally installing rst2pdf
 
-   > make html .  # Will make the html pages for BOTH the tech note as well as the User's Guide
+If you want to build a pdf version of the documentation, then you may
+also need rst2pdf. This can be done with:
 
-  in the ~/CLM_Doc/doc directory as often as you want to view your changes, but do not commit the regenerated html.
-  This will avoid conflicts in the generated html (see below for commit steps).  
-  Note: you may need to update your PATH environment variable to include the 
-  path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build
- 
-* For Windows (to perform the make):
+```
+pip install rst2pdf
+```
 
-  > sphinx-build -b html sourcedir builddir 
+## Management of image files
 
-* View your changes in a local browser window using:
+Image files are tracked using Git LFS (Large File Support). The images
+are stored in GitHub's, but aren't actually part of the main repository.
+Instead, the repository contains small text files that direct git-lfs to
+the appropriate storage location on GitHub.
 
-  > open ~/CLM_Doc/doc/build/html/index.html &  OR
+For the most part, you can remain blissfully unaware of the details of
+how this works. For example, if you want to add a new image file to the
+repository, the process is just like adding any other file to the
+repository, as long as you have installed git-lfs. In addition, building
+the documentation does not require any additional steps - again, as long
+as you have installed git-lfs. But here are some notes that may help
+you:
 
-  > firefox ~/CLM_Doc/doc/build/html/index.html &  OR
+### Obtaining the image files
 
-  > konqueror ~/CLM_Doc/doc/build/html/index.html & 
+We have configured git-lfs for CTSM so that it does *not* pull down any
+images by default, since these images are only rarely needed. If you
+have cloned CTSM or updated an existing clone and want to get the latest
+version of the image files, you can run:
 
-* When you're finished with your changes, from the top level directory do the following to reset the generated html to whatever it was on the remote:
+```
+git lfs pull --exclude=""
+```
 
-  >  make clean 
+Note that this is done automatically when building the documentation
+via the Makefile, as described below.
+
+### Seeing what files are tracked by git-lfs
+
+To see what file types (extensions) are tracked by git-lfs, run the
+following from within your CTSM clone:
+
+```
+git lfs track
+```
+
+To see every file currently being managed by git-lfs, run the following
+from within your CTSM clone:
+
+```
+git lfs ls-files --exclude=""
+```
+
+### Adding a new image file type
+
+If you want to add a new image file type, with an extension not
+currently being managed by git-lfs, use this process **before** adding
+the file to the git repository. Note that this assumes that you are in
+the top-level directory of your CTSM clone:
+
+```
+git lfs track "*.extension"
+git add .gitattributes
+git commit -m "Use git-lfs for *.extension files"
+```
+
+Then you can check that it worked by running `git lfs track`. Finally,
+you can add your new file with standard `git add` and `git commit`
+commands.
+
+## Procedure for building the html documentation
+
+The following procedure assumes you have a clone of CTSM that is checked
+out at the branch from which you want to build documentation, and that
+you have run `./manage_externals/checkout_externals` to update your
+externals in your checkout (this is needed to get the README files in
+`PTCLM`, which are referenced by the documentation build).
+
+### Building a test version of the documentation for your own review
+
+If you are simply building a test version of the documentation for your
+own review, you can do this in a temporary folder anywhere you
+want. (But you may want to follow a procedure similar to the one
+documented below for updating the official html documentation: That
+allows you to do an incremental build rather than building the whole
+documentation from scratch, which can take about 1/2 hour. You can just
+avoid committing and pushing when following that procedure, if all you
+want is to preview the documentation for your own review.) For example,
+to do this in a directory named `my-ctsm-docs` in your home directory,
+do the following from the `doc` directory of your CTSM clone:
+
+```
+mkdir ~/my-ctsm-docs
+make BUILDDIR=~/my-ctsm-docs/ html
+```
+
+You can then view your changes in a local browser window using a command
+like one of these:
+
+```
+open ~/my-ctsm-docs/html/index.html
+firefox ~/my-ctsm-docs/html/index.html
+konqueror ~/my-ctsm-docs/html/index.html
+```
+
+(Note that the version dropdown menu will not work in these local
+previews.)
+
+### Updating the official html documentation
+
+If you want to update the official html documentation, follow the below
+procedure. (You can also use this procedure if you only intend to build
+a test version for your own review. This can be helpful because this
+procedure allows for an incremental build rather than building the
+entire documentation from scratch.) First clone the ctsm-docs repository
+to somewhere outside of your main CTSM repository. Here we'll assume
+that you are cloning this to your home directory:
+
+```
+cd ~
+git clone https://github.com/ESCOMP/ctsm-docs.git
+```
+
+Or, if you already have a copy of ctsm-docs, make sure it is up-to-date
+as follows:
+
+```
+cd ~/ctsm-docs
+git checkout -- .
+git pull
+```
+
+Next, `cd` to the `doc` directory of your main CTSM clone; for example,
+if CTSM is also checked out in your home directory:
+
+```
+cd ~/ctsm/doc
+```
+
+Then, to perform an incremental build (only updating files that need to
+be updated), run the following. **Note that the following assumes you
+are building the documentation for the master branch; if you are
+building the documentation for one of the release branches, replace**
+`master` **with the appropriate version.**
+
+```
+make BUILDDIR=~/ctsm-docs/versions/master/ html
+```
+
+However, if there have been significant changes to the documentation
+since the last documentation build, and you are intending to push the
+new build back to GitHub, it's probably best to first clean out the old
+build in order to remove any no-longer-relevant files. The downside of
+doing this is that the full documentation rebuild will take about 1/2
+hour:
+
+```
+make BUILDDIR=~/ctsm-docs/versions/master/ clean
+make BUILDDIR=~/ctsm-docs/versions/master/ html
+```
+
+You can preview the documentation as noted above.
+
+Then commit and push the rebuilt documentation as follows:
+
+```
+cd ~/ctsm-docs
+git add .
+git commit -m "YOUR MESSAGE"
+git push origin gh-pages
+```
+
+Within a few minutes, the official documentation at
+[https://escomp.github.io/ctsm-docs/](https://escomp.github.io/ctsm-docs/)
+will be updated automatically. Note that you can also fork the ctsm-docs
+repository and push the gh-pages branch to your fork to allow others to
+preview the documentation before you overwrite the official
+documentation.
+
+### Adding a new version
+
+If you want to add a new version of the built documentation, so that it
+appears in the dropdown menu, follow this process:
+
+- In the ctsm-docs repository, create a new directory under `versions`
+  with the name of the new version. Our convention is that this name
+  should be the same as the name of the branch in the main CTSM
+  repository that contains this version of the documentation source.
   
-  >  git checkout -- build
+- In the ctsm-docs repository, add a line in the file
+  `versions/versions.json`. Note that each line is a colon-delimited
+  mapping; the name before the colon is the directory name (i.e., the
+  name of the directory you just created, which is the same as the
+  branch name in the CTSM repository), and the name after the colon is
+  the version name that you want to appear in the dropdown menu. Make
+  sure there is a comma at the end of every line except for the last in
+  this file.
 
-* Make sure that you are still up to date with repo:
+- In the main CTSM repository, check out the branch from which you want
+  to build the documentation.
+  
+- In the main CTSM repository, edit the file `doc/source/conf.py`: edit
+  the `version` and `release` variables (these should probably be the
+  same as the version name that will appear in the dropdown menu) and
+  anything else that needs to be changed for this release (`copyright`,
+  etc.)
+  
+- Build the documentation as described above, being sure to specify your
+  new directory for `BUILDDIR`.
 
-   >  git pull
+## Building a pdf of the tech note
 
-* Check for the status of your files:
+To build a pdf of the tech note (note that we currently do not support
+building a pdf of the user's guide), do the following from the `doc`
+directory of your CTSM clone:
 
-   >  git status
+```
+mkdir ~/my-ctsm-docs-pdf
+make BUILDDIR=~/my-ctsm-docs-pdf/ latexpdf
+```
 
-* You will need to stage each of the identified files for your commit (they will be identified as either "Changes not staged for commit" or as "Untracked files" if they are new files) by doing this, e.g.:
+The pdf will appear at `~/my-ctsm-docs-pdf/latex/clmdoc.pdf`.
 
-   > git add doc/source/tech_note/Surface_Albedos/CLM50_Tech_Note_Surface_Albedos.rst
+## Resources for learning markup with reStructuredText and using Sphinx.
 
-* Check again for the status of your files to make sure you got all of them
-
-   > git status
-
-* Commit your changes:
-
-   > git commit -m "I fixed some things"
-
-* Push changes back to the github gh-pages branch.
-
-  > git push origin gh-pages
-
-* Notify Keith Oleson or Erik Kluzek (oleson@ucar.edu or erik@ucar.edu) and one of them will generate and commit the html files
-
-Once that's done, the resulting URL with the html generated pages is:
-
-[http://escomp.github.io/ctsm-docs/doc/build/html/index.html](http://escomp.github.io/ctsm-docs/doc/build/html/index.html)
-
-* To generate a pdf of the technical note
-
-  > cd doc
-
-  > make -f Makefile.tech_note latexpdf
-
-  The pdf will be here doc/build/tech_note/latex/clmdoc.pdf
-
-* To generate a pdf of the user's guide
-
-  > cd doc
-
-  > make -f Makefile.users_guide latexpdf
-
-  The pdf will be here build/users_guide/latex/clmdoc.pdf
-
-  DO NOT COMMIT the pdf and associated files.  Before committing, do a make clean (Note: this will also remove your html 
-  build).  Then do a git checkout -- doc/build to reset the generated html to whatever it was on the remote.
-***
-
-Here are some resources for learning markup with reStructuredText and using Sphinx.
-
-* [reStructuredText Primer] (http://www.sphinx-doc.org/en/stable/rest.html)
-* [ReST Syntax] (https://wiki.typo3.org/ReST_Syntax)
-* [Sphinx (including how to get Sphinx)] (http://www.sphinx-doc.org/en/stable/)
-* [reStructured syntax] (http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
-
-For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend:
-> sudo port install py27-sphinx
+* [reStructuredText Primer](http://www.sphinx-doc.org/en/stable/rest.html)
+* [ReST Syntax](https://wiki.typo3.org/ReST_Syntax)
+* [Sphinx (including how to get Sphinx)](http://www.sphinx-doc.org/en/stable/)
+* [reStructured syntax](http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
