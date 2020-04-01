@@ -1,3 +1,8 @@
+# April 2, 2020
+
+- [ ] Bill: Erik, do you want to review the documentation PR any further
+  before I merge it?
+
 # March 26, 2020
 
 - [x] Erik: Should we check for identically zero array of nhx and noy
