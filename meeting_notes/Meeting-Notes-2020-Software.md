@@ -2,7 +2,9 @@
 
 - [ ] Bill: Erik, do you want to review the documentation PR any further
   before I merge it?
-
+- [ ] Bill: Dave, do you want us to increase the priority of getting
+  restarts working in WRF-CTSM?
+  
 # March 26, 2020
 
 - [x] Erik: Should we check for identically zero array of nhx and noy
