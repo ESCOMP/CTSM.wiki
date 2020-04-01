@@ -79,7 +79,7 @@ pip install rst2pdf
 ## Management of image files
 
 Image files are tracked using Git LFS (Large File Support). The images
-are stored in GitHub's, but aren't actually part of the main repository.
+are stored somewhere on GitHub, but aren't actually part of the main repository.
 Instead, the repository contains small text files that direct git-lfs to
 the appropriate storage location on GitHub.
 
