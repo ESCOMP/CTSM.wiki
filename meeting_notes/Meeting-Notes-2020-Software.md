@@ -1,9 +1,18 @@
 # April 2, 2020
 
-- [ ] Bill: Erik, do you want to review the documentation PR any further
+- [x] Bill: Erik, do you want to review the documentation PR any further
   before I merge it?
-- [ ] Bill: Dave, do you want us to increase the priority of getting
+- [x] Bill: Dave, do you want us to increase the priority of getting
   restarts working in WRF-CTSM?
+  
+## PFT-specific behavior for arctic phenology
+
+Let's introduce a new parameter, `is_cold_pft`, on the parameter
+file. For now that will be used to trigger the new phenology logic. We
+might use this later to trigger Leuning vs. Kattge.
+
+We could apply `is_cold_pft` to all cold PFTs, but the phenology change
+would only apply to PFTs that are both deciduous and cold.
   
 # March 26, 2020
 
