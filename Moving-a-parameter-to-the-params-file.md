@@ -92,7 +92,7 @@ ncgen -o clm5_params.c190829_wjs.c200403.nc params_modified.cdl
 ```
 
 (Here, I have added my initials, wjs, and the creation date of this new
-file to the end of the file name.
+file to the end of the file name.)
 
 ### Diff the old and new parameter files and save the diff
 
@@ -199,10 +199,13 @@ patch -p0 -o params_modified.cdl < paramdiffs_wjs.c200403.patch
 ```
 
 This will create a file named `params_modified.cdl` starting with
-`params_old.cdl` and applying your differences from before. (Just as
+`params_old.cdl` and applying your differences from before. Just as
 with merging branches in git, though, sometimes there are conflicts that
-cannot be resolved automatically. Dealing with that situation is outside
-the scope of this guide.)
+cannot be resolved automatically. The `patch` utility will point out
+that there are conflicts, and will save the "rejected hunks" to a file;
+you can then insert just these changes manually. Note that it is normal
+for there to be a conflict in the very first line of the file, which
+gives the file name; you don't need to resolve that one.
 
 Then regenerate the parameter file with:
 
