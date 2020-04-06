@@ -251,4 +251,117 @@ this point.
 
 ### Tags that have NOT yet been satisfactorily investigated
 
-(None yet.)
+* ctsm1.0.dev060: In SnowWater, truncate small h2osoi residuals
+  * Expected to be just roundoff-level changes
+  * Contains new endrun calls to ensure that these states don't go
+    significantly negative. These endrun calls weren't triggered in the
+    test suite, but it's possible that they'll be triggered in rare
+    circumstances in a production run. These endrun calls help ensure
+    that the changes in this tag really are only roundoff-level: as long
+    as these endrun calls aren't triggered, the differences really
+    should be just roundoff-level (unless there was a bug in the
+    refactoring in this tag)
+    
+* :bangbang: **ctsm1.0.dev063 [SIGNIFICANT]**: Two answer changing fixes
+  (fire, DWT_SLASH)
+  * Significant answer changes for non-SP CLM50 cases
+  * LMWG diagnostics run on the fire change:
+    http://webext.cgd.ucar.edu/I20TR/clm50_cesm20R_2deg_GSWP3V1_issue780_hist/lnd/clm50_cesm20R_2deg_GSWP3V1_issue780_hist.1995_2014-clm50_cesm20R_2deg_GSWP3V1_hist.1995_2014/setsIndex.html
+    
+* ctsm1.0.dev064: User defined top-two snow layers
+  * Just roundoff-level changes
+  
+* :bangbang: **ctsm1.0.dev065 [SIGNIFICANT]**: Add water tracers to SnowWater
+  * Changes were expected to be just roundoff-level, but were recently
+    found to lead to large differences in rare circumstances, due to
+    https://github.com/ESCOMP/CTSM/issues/965 . Once the fix is in place
+    for that bug (expected in ctsm1.0.dev088), the changes in this tag
+    will once again be expected to be just roundoff-level.
+
+* ctsm1.0.dev069: Misc. code cleanup and minor bug fixes
+  * Changes just in select diagnostic fields, which are now averaged
+    over only vegetated landunits: BTRAN, BTRANMN, RSSHA, RSSUN, ROOTR,
+    ROOTR_COLUMN, RRESIS; and possibly NFIRE
+
+* ctsm1.0.dev071: Split CanopyTemperature into separate pieces
+  * Just changes answers for the diagnostic field `QFLX_EVAP_VEG`
+
+* :bangbang: **ctsm1.0.dev073 [SIGNIFICANT]**: Fix bug in calculation of
+  dqgdT
+  * Expected to be greater than roundoff-level differences, but same
+    climate
+  * Based on limited investigation, changes in daily-average latent heat
+    flux appear to be typically 0.01 W m-2 or less
+  * This warrants greater investigation
+  
+* ctsm1.0.dev074: For lakes: when reading finidat, set frac_sno=1 if
+  `h2osno_total` > 0
+  * Expected to be greater than roundoff-level differences, but same
+    climate
+  * The only change is in initial lake `frac_sno`. This should only
+    affect the start of the simulation, and only over lake points.
+    
+* :bangbang: **ctsm1.0.dev075 [SIGNIFICANT]**: Lakes: Adjust frac_sno
+  after updating 0-layer snow pack for dew & sublimation
+  * Expected to be greater than roundoff-level differences, but same
+    climate
+  * Changes are introduced only over lake columns, and these changes
+    should be small, since they only relate to the setting of `frac_sno`
+    when there is dew or sublimation on a very thin snow pack.
+  * Although the direct changes should only affect lakes, they can cause
+    answer changes in other columns in some circumstances, seemingly due
+    to the nonlocal interactions caused by the dependence of methane on
+    TWS (see
+    https://github.com/ESCOMP/CTSM/issues/658#issuecomment-546740771 for
+    more details).
+    
+* ctsm1.0.dev076: Set `frac_sno_eff=0` if `frac_sno` is 0; avoid
+  unnecessary calls to QSat
+  * Just changes the diagnostic field `FSNO_EFF`
+  
+* :bangbang: **ctsm1.0.dev077 [SIGNIFICANT]**: Consistently use
+  `frac_sno_eff` rather than `frac_sno` in qg calculations
+  * Expected to be greater than roundoff-level differences, but same
+    climate; but not investigated carefully
+  * For standard configurations with `use_subgrid_fluxes` true, just
+    changes answers over urban pervious road (but this can affect other
+    landunits, seemingly due to the nonlocal interactions caused by the
+    dependence of methane on TWS; see
+    https://github.com/ESCOMP/CTSM/issues/658#issuecomment-546740771 for
+    more details).
+  * Note that this might be a small step backwards in terms of the
+    accuracy of surface humidity for urban pervious road, but was
+    desired for consistency and to facilitate upcoming cleanup.
+  
+* :bangbang: **ctsm1.0.dev078 [SIGNIFICANT]**: Fix rootr calculation
+  with use_hydrstress true
+  * Greater than roundoff-level differences, but same climate; impacts
+    Clm50Bgc cases (cases with both use_hydrstress=.true. and methane
+    active)
+  * Problems with `ROOTR` and `ROOTR_COLUMN` impact the system in BGC
+    configurations via affecting the methane code.
+  * See https://github.com/ESCOMP/CTSM/issues/812 for more details. For
+    details on the differences, see
+    https://github.com/ESCOMP/CTSM/issues/812#issuecomment-547924289
+  * LMWG diagnostics run on these changes:
+    http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d074_2deg_GSWP3V1_rootr_hist/lnd/clm50_ctsm10d074_2deg_GSWP3V1_rootr_hist.1995_2014-clm50_ctsm10d074_2deg_GSWP3V1_hist.1995_2014/setsIndex.html
+
+* ctsm1.0.dev080: Update externals, minor fixes to work with latest
+  cime, get nuopc cap working
+  * Only changes answers for f10 resolution (which is just used for
+    software testing), due to https://github.com/esmci/cime/pull/3186
+
+* ctsm1.0.dev082: Rename variables to avoid confusion; fix QSNOEVAP
+  diagnostic
+  * Just changes answers for the diagnostic field QSNOEVAP
+  * Possibility of other answer changes in rare circumstances, not
+    observed in testing
+    
+* ctsm1.0.dev086: Updates to NUOPC cap and minor fixes to ncdio_pio
+  * Differences only when using the NUOPC driver
+  
+* ctsm1.0.dev087: Change hard-coded soil layers in phenology to use a
+  target depth
+  * Just changes answers for Non-SP cases with NWP or non-standard soil
+    layer structures: no answer changes for standard CLM45 or CLM50
+    configurations
