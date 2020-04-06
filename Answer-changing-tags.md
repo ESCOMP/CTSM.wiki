@@ -248,9 +248,6 @@ this point.
   feeling was that this investigation is sufficient to not be concerned
   about unanticipated major consequences of the above tags.
 
-
-### Tags that have NOT yet been satisfactorily investigated
-
 * ctsm1.0.dev060: In SnowWater, truncate small h2osoi residuals
   * Expected to be just roundoff-level changes
   * Contains new endrun calls to ensure that these states don't go
@@ -301,6 +298,16 @@ this point.
   * The only change is in initial lake `frac_sno`. This should only
     affect the start of the simulation, and only over lake points.
     
+(2019-10-30) Keith Oleson ran the LMWG diagnostics on ctsm1.0.dev074
+vs. ctsm1.0.dev058:
+http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d074_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d074_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d058_2deg_GSWP3V1_hist.1995_2014/setsIndex.html
+. His feeling was that it shows just minor differences. He added in an
+email (2020-04-06) "I don't see any significant changes in climate, but
+others should also look. There are some interesting patterns of change
+(although small) in FAREA_BURNED."
+
+### Tags that have NOT yet been satisfactorily investigated
+
 * :bangbang: **ctsm1.0.dev075 [SIGNIFICANT]**: Lakes: Adjust frac_sno
   after updating 0-layer snow pack for dew & sublimation
   * Expected to be greater than roundoff-level differences, but same
