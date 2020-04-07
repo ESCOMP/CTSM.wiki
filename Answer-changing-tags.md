@@ -372,3 +372,11 @@ others should also look. There are some interesting patterns of change
   * Just changes answers for Non-SP cases with NWP or non-standard soil
     layer structures: no answer changes for standard CLM45 or CLM50
     configurations
+
+* :bangbang: **ctsm1.0.dev088 [SIGNIFICANT]**: Fix bug in snow aerosol
+  numerics (causes occasional HUGE aerosol values)
+  * Fixes bug in ctsm1.0.dev065
+  * By itself, this tag can lead to significant answer changes, at least
+    occasionally. However when combined with the changes in
+    ctsm1.0.dev065, answer changes should be only roundoff-level (since
+    this undoes an inadvertent change in ctsm1.0.dev065).
