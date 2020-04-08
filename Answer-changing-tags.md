@@ -306,8 +306,6 @@ email (2020-04-06) "I don't see any significant changes in climate, but
 others should also look. There are some interesting patterns of change
 (although small) in FAREA_BURNED."
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * :bangbang: **ctsm1.0.dev075 [SIGNIFICANT]**: Lakes: Adjust frac_sno
   after updating 0-layer snow pack for dew & sublimation
   * Expected to be greater than roundoff-level differences, but same
@@ -380,3 +378,22 @@ others should also look. There are some interesting patterns of change
     occasionally. However when combined with the changes in
     ctsm1.0.dev065, answer changes should be only roundoff-level (since
     this undoes an inadvertent change in ctsm1.0.dev065).
+
+(2020-04-08) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm1.0.dev089 with ctsm1.0.dev074 (the last tag for which he ran
+diagnostics to check on ctsm answer-changing tags). Results are here: 
+http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d089_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d089_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d074_2deg_GSWP3V1_hist.1995_2014/setsIndex.html
+He notes:
+- This comparison includes the following "significant" tags listed on the answer-changing tags page:
+  - Lakes: Adjust frac_sno after updating 0-layer snow pack for dew & sublimation
+  - Consistently use frac_sno_eff rather than frac_sno in qg calculations
+  - Fix rootr calculation with use_hydrstress true
+  - Fix bug in snow aerosol numerics (causes occasional HUGE aerosol values)
+- I don't see any climate-changing effects here, differences are quite small in key fields.
+- Note that there was a separate set of simulations to assess the rootr
+  fix.  This was judged to be greater than roundoff-level differences,
+  but same climate.
+
+
+### Tags that have NOT yet been satisfactorily investigated
+
