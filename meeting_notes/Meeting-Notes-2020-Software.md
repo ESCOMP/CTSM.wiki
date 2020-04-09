@@ -1,8 +1,49 @@
 # April 9, 2020
 
-- [ ] Will: Gogkhan's list for CTSM5.1/CESM2.2
-- [ ] Erik: "Badges" on main CTSM page
-- [ ] Erik: Include totvegcthresh change with Luna bug fixes?
+- [x] Will: Gogkhan's list for CTSM5.1/CESM2.2
+- [x] Erik: "Badges" on main CTSM page
+- [x] Erik: Include totvegcthresh change with Luna bug fixes?
+- [x] Bill: documentation
+
+## Impact of LUNA bug fixes
+
+These have a pretty large impact, based on an 1850 run. Want to do a
+full evaluation, with a full spinup and a transient run.
+
+Should we bring these in in a way that preserves old (buggy) behavior
+for CLM5.0, or let this differ? It may depend on whether this improves -
+or at least, doesn't degrade - overall behavior.
+
+We may also consider the initialization of vcmax to be a bug that we'd
+fix at the same time (i.e., also in a non-backwards-compatible way).
+
+## List of features for CTSM5.1/CESM2.2/CESM2.3
+
+At what point do we start pointing to master? We're already pointing to
+master in the beta tags for CESM2.2, so we'd have to change course if we
+wanted to use the clm5.0 release branch in CESM2.2.
+
+There's some question of whether CESM2.2 will be used for
+scientifically-validated coupled configurations. We should double-check
+with Gokhan, Mariana and others whether people are happy with (possibly
+significant) answer changes in CESM2.2.
+
+One thing we might want to target is having hillslopes in sooner rather
+than later. (Side-note: Sean has gotten atmospheric downscaling working
+with hillslopes.)
+
+We still need to figure out what 5.1 is going to be. A working plan
+could be the outstanding PRs plus hillslopes and biomass heat storage.
+
+## Other answer changes
+
+We can also include the totvegcthresh change with the Luna bug fixes, in
+the same or different tags.
+
+Another is the cime change for off-by-a-timestep solar forcing. We
+should also bring that in.
+
+## 
 
 # April 2, 2020
 
