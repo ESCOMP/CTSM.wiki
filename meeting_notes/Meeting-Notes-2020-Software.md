@@ -1,3 +1,9 @@
+# April 9, 2020
+
+- [ ] Will: Gogkhan's list for CTSM5.1/CESM2.2
+- [ ] Erik: "Badges" on main CTSM page
+- [ ] Erik: Include totvegcthresh change with Luna bug fixes?
+
 # April 2, 2020
 
 - [x] Bill: Erik, do you want to review the documentation PR any further
