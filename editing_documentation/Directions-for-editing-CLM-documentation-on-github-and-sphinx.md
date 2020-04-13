@@ -16,6 +16,24 @@ repository](https://github.com/escomp/ctsm-docs). The Sphinx-generated
 HTML pages are accessible from URL
 [https://escomp.github.io/ctsm-docs/](https://escomp.github.io/ctsm-docs/)
 
+## What do I, as a contributor, need to do to update the tech note for my new feature?
+
+As a contributor to CTSM, you don't necessarily need to know all of the
+information laid out below. If you need to update the tech note for some
+changes you have made, you should add or edit the necessary rst files in
+`doc/source/tech_note` on your CTSM branch. Then simply commit your
+changes to these rst files just as you would do for changes to Fortran
+source files, and include these rst changes in your Pull Request.
+
+You do *not* need to open a Pull Request for the built documentation:
+one of the CTSM maintainers will rebuild the documentation
+later. However, if you have made more than minor edits to the
+documentation, we prefer if you have tested the documentation build to
+make sure there are no errors in the edited rst files and that the html
+documentation appears how you intended. In addition, if you need to
+change or add any images, you will need to keep reading for instructions
+on installing and using `git lfs`.
+
 ## One-time setup needed for a given machine
 
 The following packages need to be installed on the machine where you
