@@ -23,7 +23,13 @@ information laid out below. If you need to update the tech note for some
 changes you have made, you should add or edit the necessary rst files in
 `doc/source/tech_note` on your CTSM branch. Then simply commit your
 changes to these rst files just as you would do for changes to Fortran
-source files, and include these rst changes in your Pull Request.
+source files, and include these rst changes in your Pull
+Request. Ideally these documentation changes will be on the same branch
+and the same Pull Request as the related source file changes, but they
+can also be made later, on a separate branch, and submitted to us via a
+separate Pull Request. In either case, the CTSM maintainers will review
+the documentation changes in the Pull Request and merge these changes to
+CTSM's master branch when ready.
 
 You do *not* need to open a Pull Request for the built documentation:
 one of the CTSM maintainers will rebuild the documentation
