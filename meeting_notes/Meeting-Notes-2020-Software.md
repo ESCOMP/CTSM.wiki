@@ -1,3 +1,11 @@
+# April 16, 2020
+
+- [ ] Erik: current problems with mizuRoute do seem to be ESMF issues. We possibly can get around some by keeping a sorted array in the cap.
+- [ ] Erik: I solved the Nitrogen balance error by setting up a reproducible case for Chris (rubber duck debugging). It turns out it was a bug that we already fixed on the CN branch, but not the TRENDY branch (this is a traditional development problem). I'm adding some tests to prevent this type of problem in the future (will put on TRENDY branch and cn-matrix)
+- [ ] Erik: What are the things we should do on the CN branch for sure and which can wait?
+- [ ] Erik: CESM2.2 planning, current plan is for June, CAM folks don't think that's realistic. 
+- [ ] Erik: Tag ordering, still haven't made it back to my tag...
+
 # April 9, 2020
 
 - [x] Will: Gogkhan's list for CTSM5.1/CESM2.2
