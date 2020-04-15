@@ -1,10 +1,12 @@
 # April 16, 2020
 
-- [ ] Erik: current problems with mizuRoute do seem to be ESMF issues. We possibly can get around some by keeping a sorted array in the cap.
+- [ ] Erik: current problems with mizuRoute do seem to be ESMF issues. We possibly can get around some by keeping a sorted array in the cap. Our approach right now is to use the MOSART f05 grid with only 1 or 2 processors for mizuRoute.
 - [ ] Erik: I solved the Nitrogen balance error by setting up a reproducible case for Chris (rubber duck debugging). It turns out it was a bug that we already fixed on the CN branch, but not the TRENDY branch (this is a traditional development problem). I'm adding some tests to prevent this type of problem in the future (will put on TRENDY branch and cn-matrix)
 - [ ] Erik: What are the things we should do on the CN branch for sure and which can wait?
 - [ ] Erik: CESM2.2 planning, current plan is for June, CAM folks don't think that's realistic. 
 - [ ] Erik: Tag ordering, still haven't made it back to my tag...
+- [ ] Erik: LUNA problems make me wonder about changes to our process to detect these problems sooner. Note the cost of fixing problem has been shown to be exponentially increasing with time. Early on the costs are low. But, very late (such as in this case) it's very high (and think about the cost if we decided we would've had to redo simulations). We do seem to have students that dig into parameterizations and find issues later on, so I suppose that's a good aspect of the wide community.
+- [ ] Erik: We are talking about how to send more data from files to FATES (tomorrow at 11am). One approach is to require the HLM (Host Land Model) to read in and send the data. This puts a burden on each HLM for new features in FATES. Another approach would be for FATES to have some generic file reading utilities that could be called from both within FATES and from HLM's. I'm not sure if it's acceptable for FATES to use cime share code or not?
 
 # April 9, 2020
 
