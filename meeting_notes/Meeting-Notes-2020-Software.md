@@ -1,9 +1,6 @@
 # April 23, 2020
 
-- [ ] Erik: current problems with mizuRoute do seem to be ESMF
-  issues. We possibly can get around some by keeping a sorted array in
-  the cap. Our approach right now is to use the MOSART f05 grid with
-  only 1 or 2 processors for mizuRoute.
+- [ ] Erik: we have mizuRoute roughly working with some issues. We have to run mizuRoute with a r05 mesh without ocean. I think we need to make a new grid for this (r05no?)
 - [ ] Erik: I solved the Nitrogen balance error by setting up a
   reproducible case for Chris (rubber duck debugging). It turns out it
   was a bug that we already fixed on the CN branch, but not the TRENDY
