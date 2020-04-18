@@ -20,13 +20,6 @@
   do seem to have students that dig into parameterizations and find
   issues later on, so I suppose that's a good aspect of the wide
   community.
-- [ ] Erik: We are talking about how to send more data from files to
-  FATES (tomorrow at 11am). One approach is to require the HLM (Host
-  Land Model) to read in and send the data. This puts a burden on each
-  HLM for new features in FATES. Another approach would be for FATES to
-  have some generic file reading utilities that could be called from
-  both within FATES and from HLM's. I'm not sure if it's acceptable for
-  FATES to use cime share code or not?
 
 # April 9, 2020
 
