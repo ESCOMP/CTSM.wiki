@@ -1,6 +1,8 @@
 # April 23, 2020
 
-- [ ] Erik: we have mizuRoute roughly working with some issues. We have to run mizuRoute with a r05 mesh without ocean. I think we need to make a new grid for this (r05no?)
+- [ ] Erik: we have mizuRoute roughly working with some issues. We have
+  to run mizuRoute with a r05 mesh without ocean. I think we need to
+  make a new grid for this (r05no?)
 - [ ] Erik: I solved the Nitrogen balance error by setting up a
   reproducible case for Chris (rubber duck debugging). It turns out it
   was a bug that we already fixed on the CN branch, but not the TRENDY
@@ -20,6 +22,7 @@
   do seem to have students that dig into parameterizations and find
   issues later on, so I suppose that's a good aspect of the wide
   community.
+- [ ] Bill: tool for finding outstanding todo items in a PR
 
 # April 9, 2020
 
