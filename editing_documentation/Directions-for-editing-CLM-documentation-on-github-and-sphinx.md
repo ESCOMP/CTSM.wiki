@@ -36,9 +36,12 @@ one of the CTSM maintainers will rebuild the documentation
 later. However, if you have made more than minor edits to the
 documentation, we prefer if you have tested the documentation build to
 make sure there are no errors in the edited rst files and that the html
-documentation appears how you intended. In addition, if you need to
-change or add any images, you will need to keep reading for instructions
-on installing and using `git lfs`.
+documentation appears how you intended. But you do *not* need to send us
+or point us to your rebuilt documentation: One of the CTSM maintainers
+will build the documentation themselves to review the build.
+
+If you need to change or add any images, you will need to keep reading
+for instructions on installing and using `git lfs`.
 
 ## One-time setup needed for a given machine
 
