@@ -1,20 +1,20 @@
 # April 23, 2020
 
-- [ ] Erik: we have mizuRoute roughly working with some issues. We have
+- [x] Erik: we have mizuRoute roughly working with some issues. We have
   to run mizuRoute with a r05 mesh without ocean. I think we need to
   make a new grid for this (r05no?)
-- [ ] Erik: I solved the Nitrogen balance error by setting up a
+- [x] Erik: I solved the Nitrogen balance error by setting up a
   reproducible case for Chris (rubber duck debugging). It turns out it
-  was a bug that we already fixed on the CN branch, but not the TRENDY
-  branch (this is a traditional development problem). I'm adding some
-  tests to prevent this type of problem in the future (will put on
+  was a bug that we already fixed on the CNMatrix branch, but not the
+  TRENDY branch (this is a traditional development problem). I'm adding
+  some tests to prevent this type of problem in the future (will put on
   TRENDY branch and cn-matrix)
-- [ ] Erik: What are the things we should do on the CN branch for sure
-  and which can wait?
-- [ ] Erik: CESM2.2 planning, current plan is for June, CAM folks don't
+- [x] Erik: What are the things we should do on the CNMatrix branch for
+  sure and which can wait?
+- [x] Erik: CESM2.2 planning, current plan is for June, CAM folks don't
   think that's realistic.
-- [ ] Erik: Tag ordering, still haven't made it back to my tag...
-- [ ] Erik: LUNA problems make me wonder about changes to our process to
+- [x] Erik: Tag ordering, still haven't made it back to my tag...
+- [x] Erik: LUNA problems make me wonder about changes to our process to
   detect these problems sooner. Note the cost of fixing problem has been
   shown to be exponentially increasing with time. Early on the costs are
   low. But, very late (such as in this case) it's very high (and think
@@ -22,7 +22,42 @@
   do seem to have students that dig into parameterizations and find
   issues later on, so I suppose that's a good aspect of the wide
   community.
-- [ ] Bill: tool for finding outstanding todo items in a PR
+- [x] Bill: tool for finding outstanding todo items in a PR
+- [x] Bill: tag planning: cime update, etc.
+
+## MizuRoute r05 grid
+
+Long-term we probably will need MizuRoute to handle inputs everywhere,
+doing whatever RTM and MOSART do over ocean points. But that can
+possibly be deferred - maybe until we decide if we're adopting MizuRoute
+as our default for CESM3.
+
+## MizuRoute as default?
+
+At what point should we consider whether we're going to switch to having
+MizuRoute as the default? Let's get it working first, then discuss what
+capabilities need to be added to make it viable as the CESM3 default
+(ice runoff, irrigation, etc.). It could be that we stick with MOSART as
+the default until MizuRoute has all of the features it needs plus
+additional capabilities (like reservoirs). But this needs further
+discussion.
+
+If / when we start considering the possibility of switching to
+MizuRoute, we should bring some people in the ocean group into the loop.
+
+## CN Matrix branch
+
+Dave's inclination is to bring it to master if it's passing tests. Then
+fix things like isotopes.
+
+Want to improve run sequencing of spinup, but that's not critical: we
+could have a script that facilitates this if needed.
+- We still need to do some experimentation to learn some details of what
+  spinup you need to do, etc.
+  
+Erik would like to clean up some of the namelist names. Can defer things
+like performance analysis.
+  
 
 # April 9, 2020
 
