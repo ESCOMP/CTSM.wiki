@@ -18,6 +18,15 @@
 - [ ] Erik: Finally got the release to master tag done. Yay.
 - [ ] Erik: Design for FATES Fire data and possible refactor put in issues for. Note, had
   Sam add an if statement rather than set a array to a single value (#982, #983)
+- [ ] Erik: Note CAM is adding half a TByte for new CLM grids. There are also FV3 grids
+  at 1.2TBytes (most of that is high resolution landuse-timeseries)
+- [ ] Erik: CLM_USRDAT question from Mariana. CLM_USRDAT provides a resolution
+  for an arbitrary CLM grid. Having that is useful. But, it was also setup
+  years ago for users to do their own datasets. There are better mechanisms now.
+  We could do some simplification to this system both in CTSM and cime. I also
+  wonder about moving some of the CLM specific grids out of cime with the
+  same capability that has been added in cime for config_grids for variable mesh
+   grids.
 
 # April 23, 2020
 
