@@ -2,6 +2,11 @@
 
 - [ ] Erik/Keith: Constants branch status?
 - [ ] Erik: Bug fix/arctic-fix branches status?
+- [ ] Erik: Note, we noticed a problem with cime in the version Danica was using
+  where the number of days wasn't correct. It seems to be fixed in a later version
+  of cime, so my inclination is to ignore it. But, it is useful to document bugs
+  in various versions of cime, it's just doing the documentation would take time,
+  and if it's already fixed it doesn't seem worth it.
 - [ ] Erik: MizuRoute. We had problems from assigning area to zero. Naoki is
   doing some simulations over a few days to make sure things are working. We
   also want to verify that files with longitude from -180-180 are as fine as 0 to 360.
