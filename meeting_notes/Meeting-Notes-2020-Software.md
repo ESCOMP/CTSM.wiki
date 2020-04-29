@@ -1,3 +1,19 @@
+# April 30, 20-20
+
+- [ ] Erik/Keith: Constants branch status?
+- [ ] Erik: Bug fix/arctic-fix branches status?
+- [ ] Erik: MizuRoute. We had problems from assigning area to zero. Naoki is
+  doing some simulations over a few days to make sure things are working. We
+  also want to verify that files with longitude from -180-180 are as fine as 0 to 360.
+  There is a mystery error we see from ESMF that doesn't show up for the MOSART case.
+- [ ] Erik: Will give Naoki access to cheyenne inputdata/rof/mizuRoute via ACL. Won't
+  give him svn inputdata or general cseg access. Told him about making sure to have
+  creation dates on files, never overwrite, make sure have good metadata and filenames,
+  and use NetCDF-5 or NetCDF-3 rather than NetCDF-4.
+- [ ] Erik: Finally got the release to master tag done. Yay.
+- [ ] Erik: Design for FATES Fire data and possible refactor put in issues for. Note, had
+  Sam add an if statement rather than set a array to a single value (#982, #983)
+
 # April 23, 2020
 
 - [x] Erik: we have mizuRoute roughly working with some issues. We have
