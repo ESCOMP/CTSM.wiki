@@ -38,6 +38,9 @@
   * `System testing guide
     <https://github.com/ESCOMP/CTSM/wiki/System-Testing-Guide>`_
 
+  * `Pull Request review workflow
+    <https://github.com/ESCOMP/CTSM/wiki/Pull-Request-review-workflow>`_
+
   * `Tag naming conventions
     <https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions>`_
 
