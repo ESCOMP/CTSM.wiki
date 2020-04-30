@@ -1,32 +1,38 @@
-# April 30, 20-20
+# April 30, 2020
 
-- [ ] Erik/Keith: Constants branch status?
-- [ ] Erik: Bug fix/arctic-fix branches status?
-- [ ] Erik: Note, we noticed a problem with cime in the version Danica was using
+- [x] Erik/Keith: Constants branch status?
+- [x] Erik: Bug fix/arctic-fix branches status?
+- [x] Erik: Note, we noticed a problem with cime in the version Danica was using
   where the number of days wasn't correct. It seems to be fixed in a later version
   of cime, so my inclination is to ignore it. But, it is useful to document bugs
   in various versions of cime, it's just doing the documentation would take time,
   and if it's already fixed it doesn't seem worth it.
-- [ ] Erik: MizuRoute. We had problems from assigning area to zero. Naoki is
+- [x] Erik: MizuRoute. We had problems from assigning area to zero. Naoki is
   doing some simulations over a few days to make sure things are working. We
   also want to verify that files with longitude from -180-180 are as fine as 0 to 360.
   There is a mystery error we see from ESMF that doesn't show up for the MOSART case.
-- [ ] Erik: Will give Naoki access to cheyenne inputdata/rof/mizuRoute via ACL. Won't
+- [x] Erik: Will give Naoki access to cheyenne inputdata/rof/mizuRoute via ACL. Won't
   give him svn inputdata or general cseg access. Told him about making sure to have
   creation dates on files, never overwrite, make sure have good metadata and filenames,
   and use NetCDF-5 or NetCDF-3 rather than NetCDF-4.
-- [ ] Erik: Finally got the release to master tag done. Yay.
-- [ ] Erik: Design for FATES Fire data and possible refactor put in issues for. Note, had
+- [x] Erik: Finally got the release to master tag done. Yay.
+- [x] Erik: Design for FATES Fire data and possible refactor put in issues for. Note, had
   Sam add an if statement rather than set a array to a single value (#982, #983)
-- [ ] Erik: Note CAM is adding half a TByte for new CLM grids. There are also FV3 grids
+- [x] Erik: Note CAM is adding half a TByte for new CLM grids. There are also FV3 grids
   at 1.2TBytes (most of that is high resolution landuse-timeseries)
-- [ ] Erik: CLM_USRDAT question from Mariana. CLM_USRDAT provides a resolution
-  for an arbitrary CLM grid. Having that is useful. But, it was also setup
-  years ago for users to do their own datasets. There are better mechanisms now.
-  We could do some simplification to this system both in CTSM and cime. I also
-  wonder about moving some of the CLM specific grids out of cime with the
-  same capability that has been added in cime for config_grids for variable mesh
-   grids.
+- [x] Erik: `CLM_USRDAT` question from Mariana. `CLM_USRDAT` provides a
+  resolution for an arbitrary CLM grid. Having that is useful. But, it
+  was also setup years ago for users to do their own datasets. There are
+  better mechanisms now.  We could do some simplification to this system
+  both in CTSM and cime. I also wonder about moving some of the CLM
+  specific grids out of cime with the same capability that has been
+  added in cime for `config_grids` for variable mesh grids.
+
+## CLM_USRDAT
+
+Agreement that it could be good to make things consistent with newer
+mechanisms for the sake of consistency from a user perspective. But this
+doesn't seem high priority.
 
 # April 23, 2020
 
