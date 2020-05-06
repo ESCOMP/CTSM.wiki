@@ -398,6 +398,7 @@ http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d089_2deg_GSWP3V1_hist/lnd/clm50_ct
   * Potentially changes answers by roundoff, but no changes were observed in any test in the test suite
 
 * ctsm1.0.dev093: Bring changes on release-clm5.0 branch to master
+  *
 
 (2020-05-06) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm1.0.dev093 with ctsm1.0.dev089. 
