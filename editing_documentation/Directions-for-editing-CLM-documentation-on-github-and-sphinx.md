@@ -56,7 +56,21 @@ the documentation build was also provided on CGD Linux machines (e.g.,
 sunshine.cgd.ucar.edu and thorodin.cgd.ucar.edu), but this may not work
 currently due to requirements for git-lfs and the necessary Sphinx
 theme. We will update these instructions as we add support on CGD
-machines.
+machines. **For now, at least, we recommend working on your own
+machine - e.g., your Mac desktop / laptop.**
+
+### Prerequisites / assumptions
+
+The following documentation assumes that you have the following
+available on your machine:
+
+- A recent version of git, ideally configured according to the
+  recommendations in
+  <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#one-time-git-configuration>.
+
+- A recent version of python (python3.x)
+
+- If using a Mac, the [Homebrew package manager](https://brew.sh/)
 
 ### Installing git-lfs
 
@@ -94,10 +108,16 @@ documentation](http://www.sphinx-doc.org/en/stable/install.html).
 *You may then need to update your PATH environment variable to include
 the path to the* `sphinx-build` *script.*
 
-### Optionally installing rst2pdf
+### Optionally installing components needed to build the PDF
 
-If you want to build a pdf version of the documentation, then you may
-also need rst2pdf. This can be done with:
+If you want to build the PDF (not just the html web pages), you will
+need the latexmk tool. On a Mac, this can be obtained with:
+
+```
+brew cask install mactex
+```
+
+You may also need rst2pdf. This can be installed with:
 
 ```
 pip install rst2pdf
