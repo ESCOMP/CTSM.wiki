@@ -394,6 +394,13 @@ He notes:
   fix.  This was judged to be greater than roundoff-level differences,
   but same climate.
 
+* ctsm1.0.dev091: Increase tolerance on near-zero truncation for a snow state update
+  * Potentially changes answers by roundoff, but no changes were observed in any test in the test suite
+
+* ctsm1.0.dev093: Bring changes on release-clm5.0 branch to master
+
+(2020-05-06) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm1.0.dev093 with ctsm1.0.dev089. 
 
 ### Tags that have NOT yet been satisfactorily investigated
 
