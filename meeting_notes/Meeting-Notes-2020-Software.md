@@ -2,6 +2,10 @@
 
 - [ ] Erik: mizuRoute status. It's running now with proper area. The mapping is obviously incorrect though.
 When we compare CTSM history fields for runoff versus what mizuRoute is running with -- it's obviously wrong. The new thing we are going to try is a tiny grid for the 5x5_amazon regional grid. We can run everything on a single processor, and we should be able to see what's wrong with the mapping.
+- [ ] Erik: Can we look at the PR list? Will added a new one. What do we plan with #970? Does #834 go away now?
+- [ ] Erik: FYI. Note from CSEG. Alper is doing some interesting work with run-time parameters. There may be an additional option to handling run-time parameters in CIME/CESM as a result of this. This is likely months in the future, but it's promising and likely could help us.
+- [ ] Erik: Small glitch with the TRENDY/matrix branch. I haven't been able to reproduce Danica's issue with a slightly modified case. It looks like I'm going to have to exactly reproduce her case, including using the ndep and other boundary files she is using. I was hopeful the error would just show up at that year, the problem is the specific behavior of harvesting and shifting-cultivation. It's surprising to me that other files like ndep would matter.
+- [ ] Erik: Let's talk about the general problem with the current matrix code. We can look at the TRENDY branch to see it.
 
 # April 30, 2020
 
