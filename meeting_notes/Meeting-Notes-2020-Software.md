@@ -1,3 +1,8 @@
+# May 7th, 2020
+
+- [ ] Erik: mizuRoute status. It's running now with proper area. The mapping is obviously incorrect though.
+When we compare CTSM history fields for runoff versus what mizuRoute is running with -- it's obviously wrong. The new thing we are going to try is a tiny grid for the 5x5_amazon regional grid. We can run everything on a single processor, and we should be able to see what's wrong with the mapping.
+
 # April 30, 2020
 
 - [x] Erik/Keith: Constants branch status?
