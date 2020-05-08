@@ -18,15 +18,90 @@ Solution: `foo = max(foo, 0._r8)`
 
 ## Possible sources of science bugs and maintainability problems
 
-### Block of code is copy & pasted
+### Block of code is copy & pasted, or effectively duplicated
 
-Solution: Introduce a subroutine that holds the common code
+This is one of the most common issues we encounter. It causes both
+maintainability problems and future bugs (when one block of code gets
+modified and thus becomes out of sync with the other block). Sometimes a
+block of code is copied and pasted entirely; other times this issue is
+more subtle, with logic effectively duplicated in two places even though
+the code looks somewhat different.
+
+This problem can be identified by asking yourself: If I make a change in
+place A, will I need to make a corresponding change in place B?
+
+Possible solutions:
+
+- Introduce a subroutine that holds the common code, with parameters to
+  allow for any differences in behavior between the different locations
+
+- Save the result of a calculation in a variable that can be reused in
+  multiple places
+  
+### Variable is missing from the restart file, or is on the restart file when it doesn't need to be
+
+Variables need to be written to and read from the restart file if their
+value persists from one time step to the next. This is mainly the case
+for the model's fundamental state variables. However, in order to
+minimize restart file size (reasons of disk usage, performance, and
+understandability), we try to avoid adding variables to the restart file
+unless they're truly needed.
+
+Some good rules of thumb to use are:
+
+- If a variable's value at time `t` directly depends on its value at
+  time `t-1`, often through evolution equations of the form `x = x +
+  flux*dtime`, then it likely needs to be on the restart file.
+  
+- Imagine setting a variable to 0 at the start of each time step. Would
+  this cause incorrect results? If so, it likely needs to be on the
+  restart file.
+  
+- However, if a variable can be recalculated based on other variables,
+  then it probably should *not* be on the restart file. Instead, its
+  initial value can be calculated in model initialization, after reading
+  the restarat file.
+  
+There are also some cases where a variable is needed on the restart file
+because its value is referenced (i.e., it appears on the right-hand side
+of an equation) earlier in the driver loop than where it is set. This is
+a subtle issue, and needs to be kept in mind when developing and
+reviewing code. For example, the relevant parts of the driver loop could
+look like this:
+
+```
+foo = bar*2
+
+(more code here)
+
+bar = ...
+```
+
+In reality, these lines will be in subroutines called from the main
+driver loop, so an understanding is needed of the calling order of the
+model's subroutines.
+
+An ideal solution in this case is to reorder the code so that `bar` is
+calculated before it is used. The next most ideal solution is to
+recalculate `bar` from other variables in initialization after the
+restart file is read. However, if neither of these are possible, then
+`bar` needs to be added to the restart file.
+
+We have many restart tests in the automated test suite; these catch many
+problems with variables being absent from the restart file that should
+be there. However, these tests cannot catch all problems - particularly
+if a variable's value only needs to persist between time steps in
+certain circumstances (such as if the restart is done mid-day). In
+addition, these tests cannot catch problems with variables being added
+to the restart file unnecessarily.
 
 ### Variable is used on right-hand side of an equation before it has its "final" value
 
 Example:
 
 ```
+bar = ...
+
 foo = bar + 1._r8
 
 (more code here)
