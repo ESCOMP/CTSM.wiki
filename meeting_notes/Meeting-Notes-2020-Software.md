@@ -1,6 +1,6 @@
 # May 21st, 2020
 
-- [ ] Erik: mizuRoute. The 5x5_amazon grid is now working gives correct
+- [x] Erik: mizuRoute. The 5x5_amazon grid is now working gives correct
 answers for small number of processors. I'm going
 to create a similar grid with a small amount of ocean so we can see
 how the mapping will handle removing ocean for mizuRoute. And Naoki
@@ -8,13 +8,13 @@ is creating a mesh with proper HRU's for the amazon. We are meeting
 with Mariana/Jim this afternoon to share progress and problems we are finding
 with CMEPS for PE layouts. Some mizuRoute grids are on -180 to 180 and can't
 easily change, but we've been told ESMF handles this.
-- [ ] Erik/Will: Sean's PR -- who will work on?
-- [ ] Erik: Current status of TRENDY/matrix work. Have to limit amount of GRU.
+- [x] Erik/Will: Sean's PR -- who will work on?
+- [x] Erik: Current status of TRENDY/matrix work. Have to limit amount of GRU.
 I don't quite have the limitation right and get Carbon balance error.
 Chris has isotope spinup in place. He has concerns with it. The limitation
 I put into place for GRU is time-consuming and error prone. Chris suggests he
 has a better way that sounds promising.
-- [ ] Erik: Status of LUNA bugs work tuning?
+- [x] Erik: Status of LUNA bugs work tuning?
 
 # May 7th, 2020
 
