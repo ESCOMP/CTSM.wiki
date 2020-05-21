@@ -1,3 +1,15 @@
+# May 21st, 2020
+
+- [ ] Erik: mizuRoute. The 5x5_amazon grid is now working gives correct
+answers for small number of processors. I'm going
+to create a similar grid with a small amount of ocean so we can see
+how the mapping will handle removing ocean for mizuRoute. And Naoki
+is creating a mesh with proper HRU's for the amazon. We are meeting
+with Mariana/Jim this afternoon to share progress and problems we are finding
+with CMEPS for PE layouts. Some mizuRoute grids are on -180 to 180 and can't
+easily change, but we've been told ESMF handles this.
+- Erik/Will: Sean's PR -- who will work on?
+
 # May 7th, 2020
 
 - [x] Erik: mizuRoute status. It's running now with proper area. The
