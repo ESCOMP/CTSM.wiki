@@ -9,6 +9,7 @@ with Mariana/Jim this afternoon to share progress and problems we are finding
 with CMEPS for PE layouts. Some mizuRoute grids are on -180 to 180 and can't
 easily change, but we've been told ESMF handles this.
 - Erik/Will: Sean's PR -- who will work on?
+- Erik: Current status of TRENDY/matrix work.
 
 # May 7th, 2020
 
