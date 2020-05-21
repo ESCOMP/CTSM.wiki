@@ -10,6 +10,7 @@ with CMEPS for PE layouts. Some mizuRoute grids are on -180 to 180 and can't
 easily change, but we've been told ESMF handles this.
 - [ ] Erik/Will: Sean's PR -- who will work on?
 - [ ] Erik: Current status of TRENDY/matrix work. Have to limit amount of GRU.
+I don't quite have the limitation right and get Carbon balance error.
 Chris has isotope spinup in place. He has concerns with it. The limitation
 I put into place for GRU is time-consuming and error prone. Chris suggests he
 has a better way that sounds promising.
