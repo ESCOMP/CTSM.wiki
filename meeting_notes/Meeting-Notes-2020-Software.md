@@ -1,3 +1,9 @@
+# June 4, 2020
+
+## Agenda
+
+- [ ] Bill: status of WRF integration / next steps
+
 # May 21st, 2020
 
 - [x] Erik: mizuRoute. The 5x5_amazon grid is now working gives correct
