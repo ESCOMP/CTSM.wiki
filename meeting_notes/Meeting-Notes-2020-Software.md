@@ -3,6 +3,12 @@
 ## Agenda
 
 - [ ] Bill: status of WRF integration / next steps
+- [ ] Erik: Should we convert more PR's to "draft"?
+- [ ] Erik: mizuRoute. We met with Mariana/Ufuk they think our use of a partial grid
+(just over land) should be OK. They've helped with some tools and such to use to figure out
+what's going on. Mariana pointed me to her CESM nuopc_dev branch, but I haven't been successful
+in using it. I suspect there are missing changes that haven't been committed or pushed. Mariana
+will look at my failing cases today to figure it out.
 
 # May 21st, 2020
 
