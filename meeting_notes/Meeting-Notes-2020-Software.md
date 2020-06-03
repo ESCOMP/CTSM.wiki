@@ -14,6 +14,7 @@ be able to more easily replicate what they are doing. Once, this is in place we'
 issues and have them work on it. They also thought that newer versions of cime/CMEPS should solve some of
 the problems we are seeing.
 - [ ] Erik: Note, there are two tags that I think are required for CESM2.2.0. One is for SE grids and 1979 ICs. I'm waiting for Chris and Adam on that. The other is a bit-for-bit one that just includes some miscellaneous updates that I'm thinking should be in CESM2.2.0 (see the cesm2.2.0 milestone in issues for the list). Our progress on CTSM5.1 can be outside of those two.
+- [ ]Erik: izumi update seems to require a cime update for both master and release?
 
 # May 21st, 2020
 
