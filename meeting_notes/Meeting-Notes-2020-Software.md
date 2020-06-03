@@ -8,7 +8,12 @@
 (just over land) should be OK. They've helped with some tools and such to use to figure out
 what's going on. Mariana pointed me to her CESM nuopc_dev branch, but I haven't been successful
 in using it. I suspect there are missing changes that haven't been committed or pushed. Mariana
-will look at my failing cases today to figure it out.
+will look at my failing cases today to figure it out. I've also setup a PR to add mizuRoute to the nuopc_dev
+branch of CESM which should make it easy for Mariana/Jim to replicate our mizuRoute cases. And we should
+be able to more easily replicate what they are doing. Once, this is in place we'll be able to submit
+issues and have them work on it. They also thought that newer versions of cime/CMEPS should solve some of
+the problems we are seeing.
+- [ ] Erik: Note, there are two tags that I think are required for CESM2.2.0. One is for SE grids and 1979 ICs. I'm waiting for Chris and Adam on that. The other is a bit-for-bit one that just includes some miscellaneous updates that I'm thinking should be in CESM2.2.0 (see the cesm2.2.0 milestone in issues for the list). Our progress on CTSM5.1 can be outside of those two.
 
 # May 21st, 2020
 
