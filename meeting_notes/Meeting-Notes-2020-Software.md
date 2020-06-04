@@ -2,24 +2,49 @@
 
 ## Agenda
 
-- [ ] Bill: status of WRF integration / next steps
-- [ ] Erik: Should we convert more PR's to "draft"?
-- [ ] Erik: mizuRoute. We met with Mariana/Ufuk they think our use of a partial grid
-(just over land) should be OK. They've helped with some tools and such to use to figure out
-what's going on. Mariana pointed me to her CESM nuopc_dev branch, but I haven't been successful
-in using it. I suspect there are missing changes that haven't been committed or pushed. Mariana
-will look at my failing cases today to figure it out. I've also setup a PR to add mizuRoute to the nuopc_dev
-branch of CESM which should make it easy for Mariana/Jim to replicate our mizuRoute cases. And we should
-be able to more easily replicate what they are doing. Once, this is in place we'll be able to submit
-issues and have them work on it. They also thought that newer versions of cime/CMEPS should solve some of
-the problems we are seeing.
-- [ ] Erik: Note, there are two tags that I think are required for CESM2.2.0. One is for SE grids and 1979 ICs. I'm waiting for Chris and Adam on that. The other is a bit-for-bit one that just includes some miscellaneous updates that I'm thinking should be in CESM2.2.0 (see the cesm2.2.0 milestone in issues for the list). Our progress on CTSM5.1 can be outside of those two.
-- [ ]Erik: izumi update seems to require a cime update for both master and release?
-- [ ] Erik: PIO2 problems?
-- [ ] Erik: #1010 WACCMX problem and memory leak. I'm confident in being able to fix
-the memory leak, but the simplest fixes to that are still
-having the problem, so I wonder if it's beyond the memory leak? Should we
-properly fix the memory leak completely first?
+- [x] Erik: Should we convert more PR's to "draft"?
+- [x] Erik: mizuRoute. We met with Mariana/Ufuk they think our use of a
+  partial grid (just over land) should be OK. They've helped with some
+  tools and such to use to figure out what's going on. Mariana pointed
+  me to her CESM `nuopc_dev` branch, but I haven't been successful in
+  using it. I suspect there are missing changes that haven't been
+  committed or pushed. Mariana will look at my failing cases today to
+  figure it out. I've also setup a PR to add mizuRoute to the
+  `nuopc_dev` branch of CESM which should make it easy for Mariana/Jim
+  to replicate our mizuRoute cases. And we should be able to more easily
+  replicate what they are doing. Once, this is in place we'll be able to
+  submit issues and have them work on it. They also thought that newer
+  versions of cime/CMEPS should solve some of the problems we are
+  seeing.
+- [x] Erik: Note, there are two tags that I think are required for
+  CESM2.2.0. One is for SE grids and 1979 ICs. I'm waiting for Chris and
+  Adam on that. The other is a bit-for-bit one that just includes some
+  miscellaneous updates that I'm thinking should be in CESM2.2.0 (see
+  the cesm2.2.0 milestone in issues for the list). Our progress on
+  CTSM5.1 can be outside of those two.
+- [x] Erik: izumi update seems to require a cime update for both master
+  and release?
+- [x] Erik: PIO2 problems?
+- [x] Erik: #1010 WACCMX problem and memory leak. I'm confident in being
+  able to fix the memory leak, but the simplest fixes to that are still
+  having the problem, so I wonder if it's beyond the memory leak? Should
+  we properly fix the memory leak completely first?
+- [x] Bill: status of WRF integration / next steps
+
+## Erik's Priorities
+
+MizuRoute is important so that Inne can make progress. But short term
+priorities are in this order:
+- CESM2.2 (don't want to hold up the release)
+- Perturbed parameter
+- MizuRoute
+
+## CESM2.2 release planning
+
+Let's plan to have things done by the end of next week. Then we could
+make a release branch. Let's *not* get the LUNA fixes into cesm2.2. We
+could get the fire changes in for cesm2.2, as well as biomass heat
+storage (but neither of those are critical).
 
 # May 21st, 2020
 
