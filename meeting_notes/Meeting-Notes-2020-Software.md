@@ -1,3 +1,12 @@
+# June 11, 2020
+
+## Agenda
+
+- [ ] Bill: From Wim Thiery, model output requests: (i) outputting
+  subgrid-scale variables as gridded netcdf output next to the current
+  vector-based files, (ii) outputting crop yields (grid-scale and per
+  CFT) directly by the model
+
 # June 4, 2020
 
 ## Agenda
