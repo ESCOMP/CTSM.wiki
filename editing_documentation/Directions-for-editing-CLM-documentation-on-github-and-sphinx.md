@@ -61,7 +61,7 @@ machines. **For now, at least, we recommend working on your own
 machine - e.g., your Mac desktop / laptop.** (We have also built the
 documentation on cheyenne, but have not figured out how to view the
 built documentation there. [See below for instructions on how to build
-the documentation on cheyenne.](Building-the-documentation-on-cheyenne))
+the documentation on cheyenne.](#Building-the-documentation-on-cheyenne))
 
 ### Prerequisites / assumptions
 
