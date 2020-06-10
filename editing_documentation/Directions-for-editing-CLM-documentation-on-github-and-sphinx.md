@@ -40,8 +40,9 @@ documentation appears how you intended. But you do *not* need to send us
 or point us to your rebuilt documentation: One of the CTSM maintainers
 will build the documentation themselves to review the build.
 
-If you need to change or add any images, you will need to keep reading
-for instructions on installing and using `git lfs`.
+If you need to build the documentation, and/or if you need to change or
+add any images, you will need to keep reading for instructions on
+installing and using `git lfs`.
 
 ## One-time setup needed for a given machine
 
