@@ -58,7 +58,10 @@ sunshine.cgd.ucar.edu and thorodin.cgd.ucar.edu), but this may not work
 currently due to requirements for git-lfs and the necessary Sphinx
 theme. We will update these instructions as we add support on CGD
 machines. **For now, at least, we recommend working on your own
-machine - e.g., your Mac desktop / laptop.**
+machine - e.g., your Mac desktop / laptop.** (We have also built the
+documentation on cheyenne, but have not figured out how to view the
+built documentation there. [See below for instructions on how to build
+the documentation on cheyenne.](Building-the-documentation-on-cheyenne))
 
 ### Prerequisites / assumptions
 
@@ -345,3 +348,35 @@ The pdf will appear at `~/my-ctsm-docs-pdf/latex/clmdoc.pdf`.
 * [ReST Syntax](https://wiki.typo3.org/ReST_Syntax)
 * [Sphinx (including how to get Sphinx)](http://www.sphinx-doc.org/en/stable/)
 * [reStructured syntax](http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
+
+## Building the documentation on cheyenne
+
+Although we haven't figured out a way to view the built documentation on
+cheyenne, you can test the build there, and then transfer the files to
+your local machine for viewing.
+
+To do so, first ensure that you are using the `git` and `python` modules
+on cheyenne rather than the default system versions, by doing `module
+load git` and `module load python`. (Note that the default git module
+has `git lfs` bundled with it.)
+
+Then, the first time you build the documentation, do this one-time
+setup:
+
+```
+pip install --user sphinx
+pip install --user sphinxcontrib-programoutput
+pip install --user git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
+```
+
+and add the following to your `.bashrc` or similar file if using bash:
+
+```
+export PATH=/glade/u/home/$USER/.local/bin:$PATH
+```
+
+or, if you're using tcsh, add to your `.tcshrc`:
+
+```
+setenv PATH /glade/u/home/$USER/.local/bin:$PATH
+```
