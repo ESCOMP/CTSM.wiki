@@ -6,6 +6,9 @@
   subgrid-scale variables as gridded netcdf output next to the current
   vector-based files, (ii) outputting crop yields (grid-scale and per
   CFT) directly by the model
+- [ ] Erik: cism-wrapper needs the nuopc update branch to go to master. This
+  would allow me to test with compsets with cism. Should I do that or get Kate
+  involved?
 
 # June 4, 2020
 
