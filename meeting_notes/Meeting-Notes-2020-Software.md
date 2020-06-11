@@ -10,6 +10,10 @@
   would allow me to test with compsets with cism. Should I do that or get Kate
   involved?
 - [ ] Erik: FYI: MOSART and RTM also need a new nuopc update to come to master.
+- [ ] Erik: Have we run test suite with nuopc for all tests?
+- [ ] Erik: One of the changes on Mariana's branch has to do with CNFire, and changing
+  stream data type to pointer. Bill is that one of the things you don't think
+  are required?
 
 # June 4, 2020
 
