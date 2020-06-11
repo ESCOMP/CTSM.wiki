@@ -17,7 +17,7 @@
 - [ ] Erik: FYI, release freeze delayed until Jul/2nd. I still don't have a PR on SE grid updates. So
    I think we should modify the order of tags a bit.
 - [ ] PPE tag. Need to make sure each branch is on the same version. What is the branch
-  name for Keith's branch? 
+  name for Keith's branch (hardcodep)? Does Daniel bring anything in here?
 
 # June 4, 2020
 
