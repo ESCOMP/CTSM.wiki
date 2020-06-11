@@ -2,22 +2,77 @@
 
 ## Agenda
 
-- [ ] Bill: From Wim Thiery, model output requests: (i) outputting
+- [x] Bill: From Wim Thiery, model output requests: (i) outputting
   subgrid-scale variables as gridded netcdf output next to the current
   vector-based files, (ii) outputting crop yields (grid-scale and per
   CFT) directly by the model
-- [ ] Erik: cism-wrapper needs the nuopc update branch to go to master. This
+- [x] Erik: cism-wrapper needs the nuopc update branch to go to master. This
   would allow me to test with compsets with cism. Should I do that or get Kate
   involved?
-- [ ] Erik: FYI: MOSART and RTM also need a new nuopc update to come to master.
-- [ ] Erik: Have we run test suite with nuopc for all tests?
-- [ ] Erik: One of the changes on Mariana's branch has to do with CNFire, and changing
-  stream data type to pointer. Bill is that one of the things you don't think
-  are required?
-- [ ] Erik: FYI, release freeze delayed until Jul/2nd. I still don't have a PR on SE grid updates. So
-   I think we should modify the order of tags a bit.
-- [ ] PPE tag. Need to make sure each branch is on the same version. What is the branch
-  name for Keith's branch (hardcodep)? Does Daniel bring anything in here?
+- [x] Erik: FYI: MOSART and RTM also need a new nuopc update to come to master.
+- [x] Erik: Have we run test suite with nuopc for all tests?
+- [x] Erik: One of the changes on Mariana's branch has to do with
+  CNFire, and changing stream data type to pointer. Bill is that one of
+  the things you don't think are required?
+- [x] Erik: FYI, release freeze delayed until Jul/2nd. I still don't
+   have a PR on SE grid updates. So I think we should modify the order
+   of tags a bit.
+- [x] PPE tag. Need to make sure each branch is on the same
+  version. What is the branch name for Keith's branch (hardcodep)? Does
+  Daniel bring anything in here?
+- [x] Bill: quick lilac update
+
+## PPE branch
+
+When we have some changes that are answer changing (e.g., relaxing a cap
+for LUNA): let's bring this separately to master, so that Keith's
+parameter branch can remain bfb with master.
+- Actually, it sounds like that particular change may be bfb with the
+  current default parameter set.
+
+There will likely be some changes to default parameters. We'll update
+the parameter file for ctsm5.1 physics for this sake.
+
+As much as possible, it's best if we bring things to master when they're
+ready-ish. Keith's branch is probably ready to bring to master, for
+example.
+
+## Model output requests from Wim Thiery
+
+Will: Danica has a nearly-complete script for taking vector output and
+making it in a format that's gridded. That's probably a better approach
+than having the model output gridded output with an extra dimension,
+because this will result in very large files. She could probably use
+some help with the final steps of this: converting it to a user-friendly
+script, maybe some performance work.
+- We also need to do better about letting people know about tools like
+  this - via User's Guide, emails, etc.
+  
+Outputting crop yields: Danica has scripts for this.
+- Note, though, that crop yields aren't output by default. We may want
+  to consider making that default.
+  - Erik had some good ideas for how to do this, but we haven't had time
+    to implement it
+  - Another option is to just instruct people how to set the
+    --usermods-dir option to get this extra output. We could add this to
+    the user's guide.
+  
+## Mailing lists
+
+We have a lot of mailing lists
+- ctsm-software: the small list
+- ctsm-core: started as NCAR people & friends; a science-focused list
+  for ctsm
+- ctsm-dev: auto tag emails; feels like a more "insider" list, in that
+  the emails won't really make sense to people who don't already know
+  what's going on
+- lmwg
+- bgcwg
+
+We should consider having an additional mailing list for people
+interested in using CTSM for NWP / regional applications.
+
+
 
 # June 4, 2020
 
