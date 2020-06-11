@@ -14,6 +14,8 @@
 - [ ] Erik: One of the changes on Mariana's branch has to do with CNFire, and changing
   stream data type to pointer. Bill is that one of the things you don't think
   are required?
+- [ ] Erik: FYI, release freeze delayed until Jul/2nd. I still don't have a PR on SE grid updates. So
+   I think we should modify the order of tags a bit.
 
 # June 4, 2020
 
