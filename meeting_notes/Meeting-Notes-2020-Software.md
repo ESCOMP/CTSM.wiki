@@ -9,6 +9,7 @@
 - [ ] Erik: cism-wrapper needs the nuopc update branch to go to master. This
   would allow me to test with compsets with cism. Should I do that or get Kate
   involved?
+- [ ] Erik: FYI: MOSART and RTM also need a new nuopc update to come to master.
 
 # June 4, 2020
 
