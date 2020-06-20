@@ -1,3 +1,11 @@
+# Jun 22, 2020
+
+## Agenda
+
+- [ ] Erik: Note the list of supported grids in the SE grid PR
+- [ ] Erik: Talk about having FATES have it's own landunit, and possibility
+   of running non-FATES natural veg independent of FATES.
+
 # June 11, 2020
 
 ## Agenda
