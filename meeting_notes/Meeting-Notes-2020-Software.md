@@ -2,12 +2,64 @@
 
 ## Agenda
 
-- [ ] Erik: Note the list of supported grids in the SE grid PR
-- [ ] Erik: Talk about having FATES have it's own landunit, and possibility
+- [x] Erik: Note the list of supported grids in the SE grid PR
+- [x] Erik: Talk about having FATES have it's own landunit, and possibility
    of running non-FATES natural veg independent of FATES.
-- [ ] Erik: Any takeaways from meeting we need to work on? document? etc?
-- [ ] Erik: I looked for an issue about isotopes in FATES and didn't see it.
+- [x] Erik: Any takeaways from meeting we need to work on? document? etc?
+- [x] Erik: I looked for an issue about isotopes in FATES and didn't see it.
   Should I ask Charlie to create an issue, and also create an issue on CTSM?
+- [x] Bill: Out next week, and likely for part of one or both of the
+  following two weeks
+  
+## FATES on its own landunit?
+
+Currently, if you run FATES, you can't turn on `use_cn`. But this makes
+it impossible to run with crop.
+
+Should we have FATES run on its own landunit? No objections to this, but
+some question about how much this would take. Erik will look into
+this. At the same time, will look into introducing some higher-level
+flags like is_natveg.
+
+A somewhat related idea is introducing a pasture landunit. Might want to
+consider that at the same time. Pasture is a bit of a hybrid between
+crop and natural veg. The hardest part of introducing new vegetated
+landunits may be the need to introduce higher-level flags rather than
+checking specific landunit types... so once we've done that (which would
+have other benefits), then introducing new vegetated landunits may not
+be so bad.
+
+Tied in with this, Erik thinks that some of the work along these lines
+could also enable you to run SP for natural veg but also crop. Dave:
+there could be some value in running SP-crop (with generic crop) but BGC
+for natural veg. If we had flags like, "this is a landunit with BGC
+active", rather than checking explicitly things like `istsoi` or
+`istcrop`, then we could mix and match things more easily.
+
+An issue with this mix is that it wouldn't work well for transient cases
+(in terms of what to do about belowground C & N).
+
+## Big picture next steps with FATES integration
+
+Land use / land cover change: Would this require crops? Not necessarily,
+though it would certainly be good to have.
+
+We should ask Rosie which configurations / combinations are important.
+
+## Model output follow-ups
+
+It sounds like getting correct time values for time-average fields could
+be a high priority (Bill will be in a follow-up discussion on this
+tomorrow). One possibility is that we may require instantaneous fields
+to be on separate streams from time-average fields. We're fine with
+this; the question is who will do it and when - because of competing
+priorities.
+
+## LUNA fixes
+
+The LUNA bug-fix branch is ready to go. This is important for the PPE
+branch. (Fire changes and Leah's other changes would be nice, but not
+order-one important.)
 
 # June 11, 2020
 
