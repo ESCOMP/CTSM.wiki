@@ -5,6 +5,9 @@
 - [ ] Erik: Note the list of supported grids in the SE grid PR
 - [ ] Erik: Talk about having FATES have it's own landunit, and possibility
    of running non-FATES natural veg independent of FATES.
+- [ ] Erik: Any takeaways from meeting we need to work on? document? etc?
+- [ ] Erik: I looked for an issue about isotopes in FATES and didn't see it.
+  Should I ask Charlie to create an issue, and also create an issue on CTSM?
 
 # June 11, 2020
 
