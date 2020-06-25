@@ -11,6 +11,9 @@ expected to have greater than roundoff-level differences from the
 release-clm5.0 branch in standard configurations, in more than just a
 handful of diagnostic fields.
 
+See this landing page for diagnostics noted below:
+http://www.cgd.ucar.edu/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
+
 ### Tags that have been satisfactorily investigated
 
 **The following tags have been satisfactorily investigated, and either
