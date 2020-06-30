@@ -43,14 +43,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   NO CMIP6 simulations are affected.
 
-* [Issue#545](https://github.com/ESCOMP/CTSM/issues/545): Antarctica ice shelves are being treated as wetlands rather than glaciers
-
-  This can impact science in scenario runs where the snowpack melts.
-
-  This bug has been fixed on the release branch (release-clm5.0.16) but not on main.
-
-  The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE545_CMIP6_SIMS.txt)
-
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN BUT NOT ON THE RELEASE BRANCH
 
 * [Issue#953](https://github.com/ESCOMP/CTSM/issues/953): Incorrect formula in LUNA
@@ -126,6 +118,14 @@ The following summarizes major bugs and issues found since the release of CLM5
   ALL CMIP6 simulations are affected.
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN AND THE RELEASE BRANCH
+
+* [Issue#545](https://github.com/ESCOMP/CTSM/issues/545): Antarctica ice shelves are being treated as wetlands rather than glaciers
+
+  This can impact science in scenario runs where the snowpack melts.
+
+  This bug has been fixed on main (ctsm1.0.dev093) and the release branch (release-clm5.0.16).
+
+  The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE545_CMIP6_SIMS.txt)
 
 * [Issue#624](https://github.com/ESCOMP/CTSM/issues/624): QNOEVAP history output is incorrect.
 
