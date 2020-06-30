@@ -7,6 +7,10 @@ several issues in CMEPS/CDEPS. Slack has helped to have faster communication/
 response. The regional amazon grid works correctly if you change it so that 
 mizuRoute runs after CTSM. The global case for the MOSART grid remaps incorrectly.
 Unfortunately we have a cime branch for mizuRoute again.
+- [ ] Erik: I talked with Keith O. about getting his urban changes in. And as a result
+did some updates to the upcoming tags pages. We need to plan on doing an update of 
+surface datasets. Are we going to use the new datasets for clm4_5/clm5_0 as well as 
+ctsm5.1?
 
 # Jun 22, 2020
 
