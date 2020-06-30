@@ -35,14 +35,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MAIN
 
-* [Issue#624](https://github.com/ESCOMP/CTSM/issues/624): QNOEVAP history output is incorrect.
-
-  QNOEVAP output from publicly available simulations has been removed.
-
-  This bug has been fixed on the release branch (release-clm5.0.20) but not on main.
-
-  The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE624_CMIP6_SIMS.txt)
-
 * [PR#611](https://github.com/ESCOMP/CTSM/pull/611): Reseed generic crops and increase totvegc threshold from 0 to 1
 
   A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/CTSM/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the isssue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
@@ -142,6 +134,14 @@ The following summarizes major bugs and issues found since the release of CLM5
   ALL CMIP6 simulations are affected.
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN AND THE RELEASE BRANCH
+
+* [Issue#624](https://github.com/ESCOMP/CTSM/issues/624): QNOEVAP history output is incorrect.
+
+  QNOEVAP output from publicly available simulations has been removed.
+
+  This bug has been fixed on main (ctsm1.0.dev093) and the release branch (release-clm5.0.20).
+
+  The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE624_CMIP6_SIMS.txt)
 
 * [Issue#538](https://github.com/ESCOMP/CTSM/issues/538): In transient pft simulations with use_crop=.false., %crop does not advance from 1850 values
 
