@@ -11,6 +11,7 @@ Unfortunately we have a cime branch for mizuRoute again.
 did some updates to the upcoming tags pages. We need to plan on doing an update of 
 surface datasets. Are we going to use the new datasets for clm4_5/clm5_0 as well as 
 ctsm5.1?
+- [ ] Erik: Go over PPE branch project board, make sure we have everything covered.
 
 # Jun 22, 2020
 
