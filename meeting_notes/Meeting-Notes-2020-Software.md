@@ -12,6 +12,9 @@ did some updates to the upcoming tags pages. We need to plan on doing an update 
 surface datasets. Are we going to use the new datasets for clm4_5/clm5_0 as well as 
 ctsm5.1?
 - [ ] Erik: Go over PPE branch project board, make sure we have everything covered (https://github.com/ESCOMP/CTSM/projects/30)
+- [ ] Erik: CESM2.2.0 release freeze deadline has been extended in order to do the 
+long list of tags required. CAM has a bunch. We have three. MOM has one, POP has
+a few. There are two CESM alpha tags to make for this.
 
 # Jun 22, 2020
 
