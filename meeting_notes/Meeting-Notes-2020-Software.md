@@ -1,3 +1,13 @@
+# Jul 2nd, 2020
+
+## Agenda
+
+- [ ] Erik: Center coords are required for nuopc history output. We have
+several issues in CMEPS/CDEPS. Slack has helped to have faster communication/
+response. The regional amazon grid works correctly if you change it so that 
+mizuRoute runs after CTSM. The global case for the MOSART grid remaps incorrectly.
+Unfortunately we have a cime branch for mizuRoute again.
+
 # Jun 22, 2020
 
 ## Agenda
