@@ -2,14 +2,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MASTER NOR ON THE RELEASE BRANCH
 
-* [Issue#803](https://github.com/ESCOMP/CTSM/issues/803): Assumption that building width (Wb) equals street width can be relaxed and Wb can be derived from morphology
-
-  There is an implicit assumption in the urban building energy model that building width equals street width. However, this assumption can/should be relaxed and building width can be derived from the morphology dataset.  A simulation with the new equations indicate that as expected, for froof=0.5, answers are identical (because H/Ws = H/Wb). Differences in other cases depend on the degree of departure from froof=0.5 and the presence and magnitude of space heating and air conditioning. A full assessment of differences by variable, season, density type, and region can be found in the attached file in [Issue#803](https://github.com/ESCOMP/CTSM/issues/803).
-
-  This bug has not yet been fixed.
-
-  ALL CMIP6 simulations are affected.
-
 * [Issue#675](https://github.com/ESCOMP/CTSM/issues/675): Enabling carbon isotopes changes answers for transient cases
    
    13C and 14C soil C, litter C, root C, and soil respiration (below-ground quantities) are incorrect in simulations with land cover change. Above-ground quantities are ok.
@@ -76,6 +68,14 @@ The following summarizes major bugs and issues found since the release of CLM5
   The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE545_CMIP6_SIMS.txt)
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER BUT NOT ON THE RELEASE BRANCH
+
+* [Issue#803](https://github.com/ESCOMP/CTSM/issues/803): Assumption that building width (Wb) equals street width can be relaxed and Wb can be derived from morphology
+
+  There is an implicit assumption in the urban building energy model that building width equals street width. However, this assumption can/should be relaxed and building width can be derived from the morphology dataset.  A simulation with the new equations indicate that as expected, for froof=0.5, answers are identical (because H/Ws = H/Wb). Differences in other cases depend on the degree of departure from froof=0.5 and the presence and magnitude of space heating and air conditioning. A full assessment of differences by variable, season, density type, and region can be found in the attached file in [Issue#803](https://github.com/ESCOMP/CTSM/issues/803).
+
+  This bug has been fixed on main (ctsm1.0.dev102) but not on the release branch.
+
+  ALL CMIP6 simulations are affected.
 
 * [Issue#780](https://github.com/ESCOMP/CTSM/issues/780): Possible bugs in CNFireLi2016Mod.F90
    
