@@ -15,6 +15,7 @@ ctsm5.1?
 - [ ] Erik: CESM2.2.0 release freeze deadline has been extended in order to do the 
 long list of tags required. CAM has a bunch. We have three. MOM has one, POP has
 a few. There are two CESM alpha tags to make for this.
+- [ ] Greg: Update on fates_next_api rebase progress and next steps
 
 # Jun 22, 2020
 
