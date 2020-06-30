@@ -1,6 +1,6 @@
 The following summarizes major bugs and issues found since the release of CLM5
 
-## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MASTER NOR ON THE RELEASE BRANCH
+## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MAIN NOR ON THE RELEASE BRANCH
 
 * [Issue#675](https://github.com/ESCOMP/CTSM/issues/675): Enabling carbon isotopes changes answers for transient cases
    
@@ -19,7 +19,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
    c13Veg, c14Veg, gppc13, and gppc14
 
-   This bug has been fixed on master (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files generated from historical runs have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
+   This bug has been fixed on main (ctsm1.0.dev036) and on the release branch (release-clm5.0.22), however, all current initial files generated from historical runs have incorrect C13/C14 pools/fluxes and so any simulation initialized from these files, even with the bug fix, will be incorrect.
 
   The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE675_CMIP6_SIMS.txt)
 
@@ -33,13 +33,13 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   NO CMIP6 simulations are affected.
 
-## BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MASTER
+## BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MAIN
 
 * [Issue#624](https://github.com/ESCOMP/CTSM/issues/624): QNOEVAP history output is incorrect.
 
   QNOEVAP output from publicly available simulations has been removed.
 
-  This bug has been fixed on the release branch (release-clm5.0.20) but not on master.
+  This bug has been fixed on the release branch (release-clm5.0.20) but not on main.
 
   The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE624_CMIP6_SIMS.txt)
 
@@ -47,7 +47,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   A user reported odd (blocky) spatial patterns appear in generic crop leafc for BGC simulation when initialized from BGC-Crop (see [Issue#608](https://github.com/ESCOMP/CTSM/issues/608)).  To fix this, we now allow for reseeding of generic crops and increase the totvegc threshold that triggers this from 0 to 1 gC/m2.  This is a work-around solution that addresses the isssue of dead generic crops in an accelerated-mode BGC simulation initialized from our current BGC-Crop initial files.
 
-  This bug has been fixed on the release branch (release-clm5.0.20) but not on master.
+  This bug has been fixed on the release branch (release-clm5.0.20) but not on main.
 
   NO CMIP6 simulations are affected.
 
@@ -55,7 +55,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This is due to the fact that a large negative flux is coming from xsmrpool_to_atm_patch, which occurs at harvest in a single time step.  This was fixed by dribbling the flux at crop harvest to the atmosphere over about a half year.
 
-  This bug has been fixed on the release branch (release-clm5.0.16) but not on master.
+  This bug has been fixed on the release branch (release-clm5.0.16) but not on main.
 
   NO CMIP6 simulations are affected.
 
@@ -63,11 +63,11 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   This can impact science in scenario runs where the snowpack melts.
 
-  This bug has been fixed on the release branch (release-clm5.0.16) but not on master.
+  This bug has been fixed on the release branch (release-clm5.0.16) but not on main.
 
   The following CMIP6 simulations are affected: [CMIP6 Simulations](https://github.com/ESCOMP/CTSM/wiki/ISSUE545_CMIP6_SIMS.txt)
 
-## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER BUT NOT ON THE RELEASE BRANCH
+## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN BUT NOT ON THE RELEASE BRANCH
 
 * [Issue#803](https://github.com/ESCOMP/CTSM/issues/803): Assumption that building width (Wb) equals street width can be relaxed and Wb can be derived from morphology
 
@@ -83,7 +83,7 @@ The following summarizes major bugs and issues found since the release of CLM5
    Diagnostics of the effects are available on the gitub issue page.
    Another possible bug was verified to be correct as is.
 
-   This bug has been fixed on master (ctsm1.0.dev063) but not on the release branch.
+   This bug has been fixed on main (ctsm1.0.dev063) but not on the release branch.
 
    ALL CMIP6 simulations are affected.
 
@@ -92,7 +92,7 @@ The following summarizes major bugs and issues found since the release of CLM5
   This affects (a) runs with use_subgrid_fluxes = .false. (NOT the default); (b) urban points in all runs. The impact should be fairly small in both cases, since this just changes the timing of when an explicit snow pack is initiated, rather than using an unresolved (0-layer) snow pack.
    However, no formal simulations have been done to assess the impact on climate.
 
-  This bug has been fixed on master (ctsm1.0.dev057) but not on the release branch.
+  This bug has been fixed on main (ctsm1.0.dev057) but not on the release branch.
 
   ALL CMIP6 simulations are affected (by (b) only as above).
 
@@ -100,7 +100,7 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   No formal simulations have been done to assess the impact on climate.
 
-  This bug has been fixed on master (ctsm1.0.dev057) but not on the release branch.
+  This bug has been fixed on main (ctsm1.0.dev057) but not on the release branch.
 
   ALL CMIP6 simulations are affected.
 
@@ -110,17 +110,17 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   Our assessment is that the impact is relatively small, but would affect climate; however it doesn’t appear to strongly affect transient C response.
 
-  This bug has been fixed on master (ctsm1.0.dev043) but not on the release branch.
+  This bug has been fixed on main (ctsm1.0.dev043) but not on the release branch.
 
   ALL CMIP6 simulations are affected.
 
-## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MASTER AND THE RELEASE BRANCH
+## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN AND THE RELEASE BRANCH
 
 * [Issue#538](https://github.com/ESCOMP/CTSM/issues/538): In transient pft simulations with use_crop=.false., %crop does not advance from 1850 values
 
   Configurations affected: 
   All transient pft configurations with create_crop_landunit = .true. and use_crop = .false. (which requires do_transient_crops = .false.)
 
-  This bug has been fixed on master (ctsm1.0.dev013) and on the release branch (release-clm5.0.11).
+  This bug has been fixed on main (ctsm1.0.dev013) and on the release branch (release-clm5.0.11).
 
   NO CMIP6 simulations are affected.
