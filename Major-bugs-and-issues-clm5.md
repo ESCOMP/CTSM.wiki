@@ -69,6 +69,33 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN BUT NOT ON THE RELEASE BRANCH
 
+* [Issue#953](https://github.com/ESCOMP/CTSM/issues/953): Incorrect formula in LUNA
+
+  LUNA has a term where the night-time and day-time effect is averaged. The formula as implemented uses the day-time value for both night and day.
+
+  This bug has been fixed on main (ctsm1.0.dev102) but not on the release branch.
+
+  ALL CMIP6 simulations are affected.
+
+* [Issue#958](https://github.com/ESCOMP/CTSM/issues/958): LUNA day length factor
+
+  The function, f(daylength), is a scaling factor that is based on the formulation in Bauerle et al. (2012). However, the denominator is set to 12, when 
+  it should be the maximum day length possible at a particular latitude (Bauerle et al., 2012). This may not be appropriate where some regions experience 
+  up to 24 hour day light in summer, which allows Equation 1 to be > 1, particularly around the summer solstice in June.
+
+  This bug has been fixed on main (ctsm1.0.dev102) but not on the release branch.
+
+  ALL CMIP6 simulations are affected.
+
+* [Issue#981](https://github.com/ESCOMP/CTSM/issues/981): Luna Bug #3, hard coded initial conditions
+
+  Along with #958 and #953, this seems to be a bug in the LUNA code where initial conditions at the start of the growing season for Vcmax and Jmax are 
+  hard coded to the same value, globally
+
+  This bug has been fixed on main (ctsm1.0.dev102) but not on the release branch.
+
+  ALL CMIP6 simulations are affected.
+
 * [Issue#803](https://github.com/ESCOMP/CTSM/issues/803): Assumption that building width (Wb) equals street width can be relaxed and Wb can be derived from morphology
 
   There is an implicit assumption in the urban building energy model that building width equals street width. However, this assumption can/should be relaxed and building width can be derived from the morphology dataset.  A simulation with the new equations indicate that as expected, for froof=0.5, answers are identical (because H/Ws = H/Wb). Differences in other cases depend on the degree of departure from froof=0.5 and the presence and magnitude of space heating and air conditioning. A full assessment of differences by variable, season, density type, and region can be found in the attached file in [Issue#803](https://github.com/ESCOMP/CTSM/issues/803).
