@@ -80,16 +80,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
   ALL CMIP6 simulations are affected.
 
-* [Issue#780](https://github.com/ESCOMP/CTSM/issues/780): Possible bugs in CNFireLi2016Mod.F90
-   
-   A conversion of latitude from degrees to radians is not being done in the computation of "ig" (total ignitions).
-   Diagnostics of the effects are available on the gitub issue page.
-   Another possible bug was verified to be correct as is.
-
-   This bug has been fixed on main (ctsm1.0.dev063) but not on the release branch.
-
-   ALL CMIP6 simulations are affected.
-
 * [Issue#785](https://github.com/ESCOMP/CTSM/issues/785): Threshold for explicit snow pack initiation should use frac_sno_eff, not frac_sno
 
   This affects (a) runs with use_subgrid_fluxes = .false. (NOT the default); (b) urban points in all runs. The impact should be fairly small in both cases, since this just changes the timing of when an explicit snow pack is initiated, rather than using an unresolved (0-layer) snow pack.
@@ -106,6 +96,16 @@ The following summarizes major bugs and issues found since the release of CLM5
   This bug has been fixed on main (ctsm1.0.dev057) but not on the release branch.
 
   ALL CMIP6 simulations are affected.
+
+* [Issue#780](https://github.com/ESCOMP/CTSM/issues/780): Possible bugs in CNFireLi2016Mod.F90
+   
+   A conversion of latitude from degrees to radians is not being done in the computation of "ig" (total ignitions).
+   Diagnostics of the effects are available on the gitub issue page.
+   Another possible bug was verified to be correct as is.
+
+   This bug has been fixed on main (ctsm1.0.dev063) but not on the release branch.
+
+   ALL CMIP6 simulations are affected.
 
 * [Issue#704](https://github.com/ESCOMP/CTSM/issues/704): FUN code logic to reduce or increase carbon allocation used for uptake is reversed 
 
