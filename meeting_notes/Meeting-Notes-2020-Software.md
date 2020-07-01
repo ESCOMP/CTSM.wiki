@@ -7,6 +7,7 @@ several issues in CMEPS/CDEPS. Slack has helped to have faster communication/
 response. The regional amazon grid works correctly if you change it so that 
 mizuRoute runs after CTSM. The global case for the MOSART grid remaps incorrectly.
 Unfortunately we have a cime branch for mizuRoute again.
+- [ ] Erik: nuopcdev slack page... https://app.slack.com/client/THARDLWKY/C0150BMDSVC/details/info
 - [ ] Erik: We are running into issues with filename length issues with mizuroute cases. Looks like NetCDF has hardcoded
  a 256 character limit. We are using ".mizuRoute." in the filenames should we shorten to ".mz."? What
  else can we do?
