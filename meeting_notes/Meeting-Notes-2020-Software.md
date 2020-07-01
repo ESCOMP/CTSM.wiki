@@ -16,6 +16,7 @@ ctsm5.1?
 long list of tags required. CAM has a bunch. We have three. MOM has one, POP has
 a few. There are two CESM alpha tags to make for this.
 - [ ] Greg: Update on fates_next_api rebase progress and next steps
+- [ ] Erik/Will: #1065 about the wiki
 
 # Jun 22, 2020
 
