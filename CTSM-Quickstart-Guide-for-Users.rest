@@ -15,7 +15,7 @@ execute the following commands::
 ``./manage_externals/checkout_externals`` **in order to obtain the
 correct versions of the external components.**
 
-For further documentation, quick start, diagnostics, model output and
+For further documentation, quickstart guides, diagnostics, model output and
 references, see
 
 * `CTSM5.0 release page <http://www.cesm.ucar.edu/models/cesm2.0/land/>`__
