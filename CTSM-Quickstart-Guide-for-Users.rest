@@ -10,6 +10,8 @@ execute the following commands::
 
   ./manage_externals/checkout_externals
 
+** If you want to contribute changes to the model see the "CTSM Quickstart guide for Developers" below which recommends
+using the main development branch rather than the release branch we show here **
 **If you later switch the version you have checked out by running**
 ``git checkout``, **be sure to rerun**
 ``./manage_externals/checkout_externals`` **in order to obtain the
