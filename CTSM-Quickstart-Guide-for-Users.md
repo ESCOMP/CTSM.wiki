@@ -18,7 +18,7 @@ correct versions of the external components.**
 For further documentation, quick start, diagnostics, model output and
 references, see
 
-`CTSM5.0 release <http://www.cesm.ucar.edu/models/cesm2.0/land/>`_
+*`CTSM5.0 release <http://www.cesm.ucar.edu/models/cesm2.0/land/>`_
 
 and
 
