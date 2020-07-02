@@ -2,9 +2,11 @@ Welcome to the CTSM wiki!
 
 See the sidebar for links to pages.
 
-Two particularly useful pages for getting started with git are:
+Particularly useful pages for getting started with CTSM use or development:
 
-* `Quick start to CTSM development with git
+* `Quickstart guide for CTSM users <https://github.com/ESCOMP/CTSM/wiki/CTSM-Quickstart-Guide-for-Users>`_
+
+* `Quickstart guide to CTSM development with git
   <https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git>`_
 
 * `Recommended git setup
