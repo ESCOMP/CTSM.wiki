@@ -5,7 +5,9 @@ To download and start using CTSM, pointing to the latest release code,
 execute the following commands::
 
   ``git clone -b release-clm5.0 https://github.com/ESCOMP/CTSM.git clm5.0``
+
   ``cd clm5.0``
+
   ``./manage_externals/checkout_externals``
 
 **If you later switch the version you have checked out by running**
