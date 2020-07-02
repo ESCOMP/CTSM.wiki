@@ -2,30 +2,94 @@
 
 ## Agenda
 
-- [ ] Erik/Naoki: Center coords are required for nuopc history output. We have
-several issues in CMEPS/CDEPS. Slack has helped to have faster communication/
-response. The regional amazon grid works correctly if you change it so that 
-mizuRoute runs after CTSM. The global case for the MOSART grid remaps incorrectly.
-Unfortunately we have a cime branch for mizuRoute again. We did reach out to ESMF
-to ask about the remapping problem. We are also working on a regional grid that has
-some ocean in it.
-- [ ] Erik: nuopcdev slack page... https://app.slack.com/client/THARDLWKY/C0150BMDSVC/details/info
-- [ ] Erik: We are running into issues with filename length issues with mizuroute cases. Looks like NetCDF has hardcoded
- a 256 character limit. We are using ".mizuRoute." in the filenames should we shorten to ".mz."? What
- else can we do?
-- [ ] Erik: I talked with Keith O. about getting his urban changes in. And as a result
-did some updates to the upcoming tags pages. We need to plan on doing an update of 
-surface datasets. Are we going to use the new datasets for clm4_5/clm5_0 as well as 
-ctsm5.1?
-- [ ] Erik: Go over PPE branch project board, make sure we have everything covered (https://github.com/ESCOMP/CTSM/projects/30)
-- [ ] Erik: CESM2.2.0 release freeze deadline has been extended in order to do the 
-long list of tags required. CAM has a bunch. We have three. MOM has one, POP has
-a few. There are two CESM alpha tags to make for this.
-- [ ] Greg: Update on fates_next_api rebase progress and next steps
+- [x] Erik/Naoki: Center coords are required for nuopc history
+  output. We have several issues in CMEPS/CDEPS. Slack has helped to
+  have faster communication/ response. The regional amazon grid works
+  correctly if you change it so that mizuRoute runs after CTSM. The
+  global case for the MOSART grid remaps incorrectly.  Unfortunately we
+  have a cime branch for mizuRoute again. We did reach out to ESMF to
+  ask about the remapping problem. We are also working on a regional
+  grid that has some ocean in it.
+- [x] Erik: nuopcdev slack
+  page... https://app.slack.com/client/THARDLWKY/C0150BMDSVC/details/info
+- [x] Erik: We are running into issues with filename length issues with
+  mizuroute cases. Looks like NetCDF has hardcoded a 256 character
+  limit. We are using ".mizuRoute." in the filenames should we shorten
+  to ".mz."? What else can we do?
+- [ ] Erik: I talked with Keith O. about getting his urban changes
+  in. And as a result did some updates to the upcoming tags pages. We
+  need to plan on doing an update of surface datasets. Are we going to
+  use the new datasets for `clm4_5`/`clm5_0` as well as `ctsm5.1`?
+- [x] Erik: Go over PPE branch project board, make sure we have
+  everything covered (https://github.com/ESCOMP/CTSM/projects/30)
+- [x] Erik: CESM2.2.0 release freeze deadline has been extended in order
+  to do the long list of tags required. CAM has a bunch. We have
+  three. MOM has one, POP has a few. There are two CESM alpha tags to
+  make for this.
+- [x] Greg: Update on `fates_next_api` rebase progress and next steps
 - [ ] Erik/Will: #1065 about the wiki
-- [ ] Erik: Can I have Bill and Negin look at some perl code I'm struggling with? There's
- a change I've done that I think shouldn't change results -- and yet it does. Maybe you'll
- see something I'm missing.
+- [ ] Erik: Can I have Bill and Negin look at some perl code I'm
+  struggling with? There's a change I've done that I think shouldn't
+  change results -- and yet it does. Maybe you'll see something I'm
+  missing.
+ 
+## Motivation for sharing code between FATES and big-leaf CTSM
+
+Toby Ault wants to make some contributions. This could be a good
+motivation for pulling out some things into routines that could be
+shared between FATES and big-leaf CTSM.
+
+Phenology could be a good initial target. (This would be less involved
+than photosynthesis.)
+
+Where would we want this? In CTSM? In FATES? In a 3rd repo?
+- It can't live in CTSM, because we don't want FATES to depend on any
+  CTSM code
+- Bill's feelings: if the management (gatekeepers, etc.) would be about
+  the same for this shared library as for FATES, then it would probably
+  be simplest to keep this in FATES rather than introducing a new
+  repository.
+- Ryan: Feels it would be okay to have a 3rd repo.
+- Overall, it seems like making a subdirectory in FATES for shared code
+  is probably the best way to go.
+  
+A complicated piece of this is how to write a routine that isn't
+dependent on the data structures of either FATES or CTSM. Bill notes
+that, for performance reasons, we probably want to keep the looping
+inside this shared routine. This is complicated by the fact that FATES
+loops over linked lists, whereas CTSM uses a vector with filters. We'd
+need to come up with a universal way to handle this, which could involve
+copying in/out of temporary arrays. (Though for stuff that just operates
+on a daily time step, performance may not be an issue.)
+- Bill's thought afterwards: May want to look at what we set up on the
+  AgSys branch: I think this involved some copies in/out of data
+  structures (though just on a daily time step).
+
+Plan is to talk to some FATES folks about the priority of this.
+
+## `fates_next_api` update
+
+Greg has finished the rebase. He ran the `aux_clm` tests on
+cheyenne. There were a bunch of diffs in the testing, but all within
+FATES stuff.
+
+Will try to get Charlie's changes in soon; will rebase his changes onto
+this rebased branch.
+
+They'll ask FATES users (like Jackie) to run any important cases and
+make sure things look good.
+
+Erik suggests comparing the result of the rebase with the result of the
+earlier merge attempt.
+
+No decision yet about having a new branch name or overwriting the
+old. Greg leans towards a new name. Erik suggests something like
+`fates_dev`. Ryan suggests something like `fates_main_api` (noting that
+this branch has an API that is compatible with the `main` branch in
+FATES).
+
+At some point we should delete the old `fates_next_api`, but we should
+create a tag of the end point in case we want to go back to it.
 
 # Jun 22, 2020
 
