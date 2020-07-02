@@ -23,6 +23,9 @@ long list of tags required. CAM has a bunch. We have three. MOM has one, POP has
 a few. There are two CESM alpha tags to make for this.
 - [ ] Greg: Update on fates_next_api rebase progress and next steps
 - [ ] Erik/Will: #1065 about the wiki
+- [ ] Erik: Can I have Bill and Negin look at some perl code I'm struggling with? There's
+ a change I've done that I think shouldn't change results -- and yet it does. Maybe you'll
+ see something I'm missing.
 
 # Jun 22, 2020
 
