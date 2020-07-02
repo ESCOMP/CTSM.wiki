@@ -20,9 +20,11 @@ references, see
 
 * `CTSM5.0 release page <http://www.cesm.ucar.edu/models/cesm2.0/land/>`__
 
-* `CESM Quick start guide <https://escomp.github.io/CESM/release-cesm2/>`__ (Note that same script commands used for CLM land-only)
+* `CESM Quickstart guide <https://escomp.github.io/CESM/release-cesm2/>`__ (Note that same script commands used for CLM land-only)
 
 * `CTSM User's guide and Technical Description <https://escomp.github.io/ctsm-docs/>`__
+
+* `CTSM Quickstart guide for Developers <https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git>`__
 
 
 
