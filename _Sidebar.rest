@@ -12,7 +12,7 @@
 
 * Tutorials
 
-  * `CTSM Quickstart Guide for Users <https://github.com/ESCOMP/CTSM/wiki/CTSM-Quickstart-Guide-for-Users`_
+  * `CTSM Quickstart Guide for Users <https://github.com/ESCOMP/CTSM/wiki/CTSM-Quickstart-Guide-for-Users>`_
 
   * `Git and CTSM Development Workflow <https://github.com/ESCOMP/CTSM/wiki/Tutorials>`_
   
