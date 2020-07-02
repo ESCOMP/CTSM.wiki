@@ -101,17 +101,17 @@ following. First, make a new clone of the main repository [#]_::
 
 Then create a new branch for your work [#]_::
 
-  git checkout -b MYBRANCH master
+  git checkout -b MYBRANCH main
 
 Finally, get the externals you'll need to run a case::
 
   ./manage_externals/checkout_externals
 
-**Do not commit changes directly to the master branch** (or any similar
+**Do not commit changes directly to the main branch** (or any similar
 branches that you got from ESCOMP/CTSM, such as release branches). While
 we have set up safeguards to ensure that you cannot accidentally push
 your changes back to the ESCOMP repository, you will create headaches
-for yourself if your version of master diverges from the true master
+for yourself if your version of main diverges from the true main
 branch.
 
 You can then use the standard git workflow to commit your changes::
@@ -135,10 +135,10 @@ replacing ``GITUSER`` with your GitHub username.
        etc. with your original clone.
 
 .. [#] Doing the initial clone of the main ESCOMP repository (rather
-       than of your personal fork) ensures that the master branch is set
-       up to track ESCOMP's CTSM master branch. This connection to
-       ESCOMP's master branch is typically what you want: trying to work
-       with the master branch on your fork can create confusion and
+       than of your personal fork) ensures that the main branch is set
+       up to track ESCOMP's CTSM main branch. This connection to
+       ESCOMP's main branch is typically what you want: trying to work
+       with the main branch on your fork can create confusion and
        errors.
 
        The instructions here will give you two remotes whose names have
@@ -153,13 +153,13 @@ replacing ``GITUSER`` with your GitHub username.
        organization name.
 
 .. [#] This assumes that you want to create your branch starting from
-       the latest version of the master branch. The master branch
+       the latest version of the main branch. The main branch
        contains the latest development code, and is often the best
        starting point for new developments. However, in some cases you
        may want to branch off of a different point. For example, you may
        want to branch from a particular tag (for example, if you have
        run a control simulation from that tag and now you want to run a
-       modified version). In that case, you can replace ``master`` with
+       modified version). In that case, you can replace ``main`` with
        the tag you want to start from.
 
 .. [#] You only need to do the ``git remote add`` command once per
@@ -174,22 +174,22 @@ replacing ``GITUSER`` with your GitHub username.
        run ``git push`` and ``git pull`` from this branch in the future
        without having to specify any other arguments.
 
-Merging in recent changes from master
+Merging in recent changes from main
 =====================================
 
 For long-term developments, it is often the case that you want to keep your branch
-up-to-date with the latest changes on master. This can be because you want to incorporate
+up-to-date with the latest changes on main. This can be because you want to incorporate
 bug fixes or new features. In addition, if you are planning to eventually merge your
 branch back into the main repository (via a pull request), then it's a good idea to
-periodically pull in updates from master to reduce the potential for conflicts in the
-end. For the latter case, a good time to do this merge from master is just before you
+periodically pull in updates from main to reduce the potential for conflicts in the
+end. For the latter case, a good time to do this merge from main is just before you
 start making new changes to your branch after you have stepped away from it for some time.
 
 **Before following the instructions in this section, run** ``git status`` **to make sure
 you don't have any uncommitted changes. If you do have uncommitted changes, either commit
 them or undo them before proceeding.** [#]_
 
-**Also, you generally should NOT update to the latest version of master if you have
+**Also, you generally should NOT update to the latest version of main if you have
 ongoing cases that are being run out of this directory. Existing cases can be in an
 inconsistent or invalid state after some code updates, so any cases created with your old
 code version should no longer be used with the updated version.** If you need to maintain
@@ -201,10 +201,10 @@ The first step is to get the latest changes from ESCOMP/CTSM::
   git fetch escomp
 
 Before merging these changes into your branch, it's helpful to know what tag your branch
-is up-to-date with and what the latest tag is on master. This can be done with [#]_::
+is up-to-date with and what the latest tag is on main. This can be done with [#]_::
 
   git describe
-  git describe escomp/master
+  git describe escomp/main
 
 The first command will tell you the tag your branch is up-to-date with. The output of this
 command will look like ``ctsm1.0.dev060-2-g5428b8e2``, where the first part, before the
@@ -214,21 +214,21 @@ branch that aren't in that tag), and the third part (``g5428b8e2``) gives the ID
 current commit on your branch (ignore the first ``g``, which just tells you this is a git
 repository).
 
-The second command will tell you the latest tag on master. The output of this command will
+The second command will tell you the latest tag on main. The output of this command will
 typically be shorter, like ``ctsm1.0.dev068``, which tells you that the latest tag on
-master is ``ctsm1.0.dev068``. So in this case, when you merge the latest version of master
+main is ``ctsm1.0.dev068``. So in this case, when you merge the latest version of main
 into your branch, you will get all of the changes that have been made between
 ``ctsm1.0.dev060`` and ``ctsm1.0.dev068`` [#]_.
 
-You can then merge the latest version of master into your branch with::
+You can then merge the latest version of main into your branch with::
 
-  git merge escomp/master
+  git merge escomp/main
 
 If the merge went smoothly, your editor should pop up, letting you type a commit message
 (or just use the default commit message, which describes the merge you just did). When you
 save and close your editor, the merge is complete; you can confirm this by rerunning ``git
 describe``, which should now show you as being up-to-date with the latest tag from
-``escomp/master``. **You should then rerun** ``checkout_externals`` **in case
+``escomp/main``. **You should then rerun** ``checkout_externals`` **in case
 Externals.cfg, Externals_CLM.cfg or Externals_cime.cfg changed in the merge.**
 
 However, it's also possible that there were conflicts that git couldn't resolve. Git will
@@ -239,7 +239,7 @@ gives some information on resolving conflicts, as does a `Tutorial we put togeth
 in mind, though, that conflict resolution can be challenging and error-prone; this is a
 common source of bugs in the model.** If you're not sure of what you're doing, ask for
 help. After resolving conflicts, it's a good idea to check the diffs in the conflicted
-file, both from the previous version of your branch and from master (see the tutorial link
+file, both from the previous version of your branch and from main (see the tutorial link
 above for more details).
 
 If you're not ready to deal with the conflicts right now, you can back out to the state
@@ -254,9 +254,9 @@ you were in before starting the merge with::
 .. [#] The commands in this section assume that your branch is currently checked out. That
        will typically be the case if you are following the instructions in this guide.
 
-.. [#] Occasionally, master will contain commits beyond the last tag. For CTSM, these
+.. [#] Occasionally, main will contain commits beyond the last tag. For CTSM, these
        untagged changes are typically just documentation or other minor changes. Even if
-       ``git describe`` shows that ``escomp/master`` has commits beyond the last tag, you
+       ``git describe`` shows that ``escomp/main`` has commits beyond the last tag, you
        can still follow all of the instructions here.
 
 
@@ -276,7 +276,7 @@ is needed are:
 Submitting a Pull Request
 =========================
 
-If you'd like to get your developments onto the master branch, you will
+If you'd like to get your developments onto the main branch, you will
 need to submit a GitHub Pull Request. To do this:
 
 1. Push the latest version of your branch to your fork, as described in
@@ -293,10 +293,10 @@ need to submit a GitHub Pull Request. To do this:
 
 5. In the "Open a pull request" page, confirm the forks and branches
    being used for the pull request. On the left you should see "base
-   fork: ESCOMP/CTSM" and "base: master". On the right you should see
+   fork: ESCOMP/CTSM" and "base: main". On the right you should see
    "head fork: GITUSER/CTSM" and "compare: MYBRANCH" (where GITUSER will
    be your git username, and MYBRANCH will be the branch you'd like
-   brought to master).
+   brought to main).
 
 6. Enter a short but descriptive title for this pull request
 
