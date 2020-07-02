@@ -12,6 +12,8 @@
 
 * Tutorials
 
+  * `CTSM Quickstart Guide`_
+
   * `Git and CTSM Development Workflow <https://github.com/ESCOMP/CTSM/wiki/Tutorials>`_
   
   * `CTSM, CLM, FATES <https://github.com/ESCOMP/CTSM/wiki/Model-Tutorials>`_
