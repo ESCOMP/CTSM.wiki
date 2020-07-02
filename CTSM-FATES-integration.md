@@ -56,6 +56,11 @@
 
 - [ ] Seed carbon conservation?
 
+- [ ] Shared code base for parameterizations, functions and routines between FATES and CTSM. This should likely live in the FATES repo, but would need to be accessed by CTSM for big-leaf simulations (e.g., phenology & photosynthesis code).  
+  * Avoid redundancies in code and allow for smoother development in the future
+  * Afford opportunities for multi-hypothesis testing in both FATES and big-leaf
+  * Requires SE attention on both CTSM and FATES side  
+
 - [ ] Test and decide whether HYDRO would be on in default
 
 - [ ] Isotopes
