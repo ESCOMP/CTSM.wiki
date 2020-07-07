@@ -8,6 +8,16 @@
 
 - [ ] LULCC implementation in FATES [Charlie Koven]
   * Beta version of LULCC applied in historical, transient simulations
+    -  initially uses area weighted harvest (CLM5 currently uses C mass harvested)
+    - complicated to investigate how biases may influence primary and secondary forest in FATES
+    - FATES want to know just the fraction of vegetated land unit for each column that's being harvested (which is directly provided from LUH2).
+        - Do we back out the preprocessing LUH data that's being provided on land use time series?
+        - Area harvest needs to be on land_use_timeseries file.
+    - FATES disturbance / harvest happens daily, but harvest data from CTSM provided annually.
+        - Currently FATES harvest  just happens  1x/year.
+    - FATES marks trees that are  harvested, surviving trees that are moved to degraded (secondary) land.  Additional  collateral damage happens from treefall and roadbuilding.  
+        - LUH2 assumes 30% slash, collateral damage from harvest
+
   * More work needed to investigate potential issues with forest age classes being tracked in FATES
   * Also questions about using area harvest vs. biomass harvested.
   * Current implementation uses area weights and seems to produce sensible changes in secondary forest area
