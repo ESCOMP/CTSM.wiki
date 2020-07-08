@@ -12,9 +12,7 @@ Particularly useful pages for getting started with CTSM use or development:
 * `Recommended git setup
   <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_
 
-* `CTSM User's Guide <https://escomp.github.io/ctsm-docs/versions/release-clm5.0/html/users_guide/index.html>`_
-
-* `CTSM Technical Description <https://escomp.github.io/ctsm-docs/versions/release-clm5.0/html/tech_note/index.html>`_
+* `CTSM User's Guide and Technical Description <https://escomp.github.io/ctsm-docs/versions/master/html/index.html>`_
 
 Two pages helpful for CTSM development are the community forum and the ctsm-dev email list:
 
