@@ -1,6 +1,11 @@
 * General
 
-  * `
+  * `Quickstart guide for CTSM users <https://github.com/ESCOMP/CTSM/wiki/CTSM-Quickstart-Guide-for-Users>`_
+
+  * `CTSM User's Guide and Technical Description <https://escomp.github.io/ctsm-docs/versions/master/html/index.html>`_
+
+  * `WRF-CTSM User's Guide <https://escomp.github.io/ctsm-docs/versions/master/html/lilac/specific-atm-models/wrf.html>`_
+
 * Documents
 
   * `Presentations <https://github.com/ESCOMP/CTSM/wiki/Presentations>`_
@@ -14,8 +19,6 @@
   * `Answer-changing tags <https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags>`_
 
 * Tutorials
-
-  * `Quickstart Guide for Users <https://github.com/ESCOMP/CTSM/wiki/CTSM-Quickstart-Guide-for-Users>`_
 
   * `Git and CTSM Development Workflow <https://github.com/ESCOMP/CTSM/wiki/Tutorials>`_
   
