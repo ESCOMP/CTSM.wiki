@@ -14,6 +14,9 @@
 - [ ] Erik: Mariana's recommendation is that we end mizuRoute grids with
   "mz" to designate it's for mizuRoute. So we'll have a r05mz grid for
   example that doesn't have ocean.
+- [ ] Erik: OK, with mizuRoute we found out that the wrong mapping files
+  were being used by default (we thought the default was to calculate on the
+  fly). We are now trying with both ones we create and with on the fly.
 
 # Jul 2nd, 2020
 
