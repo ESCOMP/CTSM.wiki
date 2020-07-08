@@ -2,6 +2,19 @@
 
 ## Agenda
 
+- [ ] Erik: Mariana's recommendation is that we end mizuRoute grids with
+  "mz" to designate it's for mizuRoute. So we'll have a r05mz grid for
+  example that doesn't have ocean.
+- [ ] Erik: OK, with mizuRoute we found out that the wrong mapping files
+  were being used by default (we thought the default was to calculate on the
+  fly). Naoki showed that either of these work correctly now.
+- [ ] Erik: Naoki's plan is to work on the HDMAmz grid now. We also have
+  some cleanup work to do, and PR's for CMEPS/CDEPS/cime. What other
+  work with mizuRoute needs to be done coming up?
+- [ ] Erik: The ctsm-coupling branch is off of Naoki's fork, and we need
+  to get this on the NCAR/mizuRoute main version (with a tag for CESM
+  to use it). This likely needs some
+  work with stakeholders (Martyn, Andy...) to decide on process and testing.
 - [ ] Erik: What's the plan forward for landuse change for FATES? Stream
   files or both mass/area on landuse.timeseries?
 - [ ] Erik: I talked with Keith O. about getting his urban changes
@@ -11,12 +24,7 @@
 - [ ] Erik: Resorption PR is showing unexpected differences (#1063).
 - [ ] Erik: Arctic changes should be a CTSM5.1 feature right? So we need
   to have them replicate clm5_0 answers and only change for ctsm5_1.
-- [ ] Erik: Mariana's recommendation is that we end mizuRoute grids with
-  "mz" to designate it's for mizuRoute. So we'll have a r05mz grid for
-  example that doesn't have ocean.
-- [ ] Erik: OK, with mizuRoute we found out that the wrong mapping files
-  were being used by default (we thought the default was to calculate on the
-  fly). We are now trying with both ones we create and with on the fly.
+
 
 # Jul 2nd, 2020
 
