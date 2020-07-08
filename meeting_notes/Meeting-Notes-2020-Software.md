@@ -5,16 +5,17 @@
 - [ ] Erik: Mariana's recommendation is that we end mizuRoute grids with
   "mz" to designate it's for mizuRoute. So we'll have a r05mz grid for
   example that doesn't have ocean.
-- [ ] Erik: OK, with mizuRoute we found out that the wrong mapping files
-  were being used by default (we thought the default was to calculate on the
+- [ ] Erik: Good news. OK, with mizuRoute we found out that the wrong mapping files
+  were being used by default (we thought the default was to calculate one the
   fly). Naoki showed that either of these work correctly now.
 - [ ] Erik: Naoki's plan is to work on the HDMAmz grid now. We also have
   some cleanup work to do, and PR's for CMEPS/CDEPS/cime. What other
-  work with mizuRoute needs to be done coming up?
-- [ ] Erik: The ctsm-coupling branch is off of Naoki's fork, and we need
+  work with mizuRoute in CESM needs to be done coming up?
+- [ ] Erik/Naoki: The ctsm-coupling branch is off of Naoki's fork, and we need
   to get this on the NCAR/mizuRoute main version (with a tag for CESM
-  to use it). This likely needs some
-  work with stakeholders (Martyn, Andy...) to decide on process and testing.
+  to use it). This likely needs some work with stakeholders (Martyn, Andy...) to 
+  decide on process and testing. How should we move forward on getting this
+  to happen?
 - [ ] Erik: What's the plan forward for landuse change for FATES? Stream
   files or both mass/area on landuse.timeseries?
 - [ ] Erik: I talked with Keith O. about getting his urban changes
