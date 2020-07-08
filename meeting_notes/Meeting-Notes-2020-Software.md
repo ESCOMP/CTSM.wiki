@@ -1,3 +1,20 @@
+# Jul 7th, 2020
+
+## Agenda
+
+- [ ] Erik: What's the plan forward for landuse change for FATES? Stream
+  files or both mass/area on landuse.timeseries?
+- [ ] Erik: I talked with Keith O. about getting his urban changes
+  in. And as a result did some updates to the upcoming tags pages. We
+  need to plan on doing an update of surface datasets. Are we going to
+  use the new datasets for `clm4_5`/`clm5_0` as well as `ctsm5.1`?
+- [ ] Erik: Resorption PR is showing unexpected differences (#1063).
+- [ ] Erik: Arctic changes should be a CTSM5.1 feature right? So we need
+  to have them replicate clm5_0 answers and only change for ctsm5_1.
+- [ ] Erik: Mariana's recommendation is that we end mizuRoute grids with
+  "mz" to designate it's for mizuRoute. So we'll have a r05mz grid for
+  example that doesn't have ocean.
+
 # Jul 2nd, 2020
 
 ## Agenda
@@ -16,10 +33,6 @@
   mizuroute cases. Looks like NetCDF has hardcoded a 256 character
   limit. We are using ".mizuRoute." in the filenames should we shorten
   to ".mz."? What else can we do?
-- [ ] Erik: I talked with Keith O. about getting his urban changes
-  in. And as a result did some updates to the upcoming tags pages. We
-  need to plan on doing an update of surface datasets. Are we going to
-  use the new datasets for `clm4_5`/`clm5_0` as well as `ctsm5.1`?
 - [x] Erik: Go over PPE branch project board, make sure we have
   everything covered (https://github.com/ESCOMP/CTSM/projects/30)
 - [x] Erik: CESM2.2.0 release freeze deadline has been extended in order
@@ -27,8 +40,8 @@
   three. MOM has one, POP has a few. There are two CESM alpha tags to
   make for this.
 - [x] Greg: Update on `fates_next_api` rebase progress and next steps
-- [ ] Erik/Will: #1065 about the wiki
-- [ ] Erik: Can I have Bill and Negin look at some perl code I'm
+- [x] Erik/Will: #1065 about the wiki
+- [x] Erik: Can I have Bill and Negin look at some perl code I'm
   struggling with? There's a change I've done that I think shouldn't
   change results -- and yet it does. Maybe you'll see something I'm
   missing.
