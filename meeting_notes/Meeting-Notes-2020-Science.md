@@ -1,3 +1,23 @@
+# July 9, 2020 
+
+## Agenda
+
+### Updates
+- [ ] Introductions
+   - Hannah Holland-Moritz, CU Boulder
+- [ ] CTSM 5.1 will have new surface datasets
+  - Modifications to urban, gross unrepresented land use change, changes to crop/pft distributions
+  - Suggest not maintaining backwards compatibility
+- [ ] FATES logging PR seems ready to go for beta-testing, hopefully an AMIP run this summer!
+  - Will need new forest harvest datasets down road (directly from LUH2 through streams file).
+- [ ] LILAC tag made!
+- [ ] Leah's PR and LUNA bugs (nearly) finalized.
+
+### Presentation: Geng Xia, Colorado School of Mines
+Reports on WRF runs with different land models,  inc. CLM4.5
+
+--------
+
 # January 23, 2020 - CTSM-Agriculture
 
 ## Bill Sacks: Overview of a few crop phenology datasets
@@ -79,5 +99,3 @@ extend into the atmosphere?
 - Mike Barlage: There is some question about where the urban model
   should live: inside CTSM vs. inside WRF.
 - We'll have a future meeting focused on urban
-
-
