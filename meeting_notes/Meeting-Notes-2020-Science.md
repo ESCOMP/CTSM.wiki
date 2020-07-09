@@ -5,6 +5,7 @@
 ### Updates
 - [ ] Introductions
    - Hannah Holland-Moritz, CU Boulder
+   - Others?
 - [ ] CTSM 5.1 will have new surface datasets
   - Modifications to urban, gross unrepresented land use change, changes to crop/pft distributions
   - Suggest not maintaining backwards compatibility
