@@ -57,10 +57,22 @@
     - Erik will track this down and make sure CLM4.5 answers don't change
 - [x] Erik: Arctic changes should be a CTSM5.1 feature right? So we need
   to have them replicate clm5_0 answers and only change for ctsm5_1.
+    - Yes, it's a CTSM5.1 feature
     - Will thinks this should be straight forward in CNPhenology for Arctic stress decid. pfts
 
 ## Upcoming tags
 
+PPE branch. It might be OK for the PPE branch to be hardcoded to assume CTSM5_1, but
+this will make it harder to come to main development. So we'd prefer
+having CTSM5.1 on main development and the PPE branch pointing
+to it. There is a bunch of little details that are needed for the PPE branch.                                                                                                                                                                                                           
+
+There are two tags required by CESM2.2.0 for us. I want to get this done before
+the cheyenne power down. Hopefully, can work on branches on izumi during the week, just
+can't make main development tags.
+
+There are then two tags after that for PPE development work. That would be a good point
+to be at for the PPE branch.
 
 # Jul 2nd, 2020
 
