@@ -14,7 +14,7 @@
 - [ ] LILAC tag made!
 - [ ] Leah's PR and LUNA bugs (nearly) finalized.
 
-### Presentation: Geng Xia, Colorado School of Mines
+### Presentation: Geng Xia, NREL
 Reports on WRF runs with different land models,  inc. CLM4.5
 
 --------
