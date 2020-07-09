@@ -41,11 +41,11 @@
 - [x] Erik: I talked with Keith O. about getting his urban changes
   in. And as a result did some updates to the upcoming tags pages. We
   need to plan on doing an update of surface datasets. Are we going to
-  use the new datasets for `clm4_5`/`clm5_0` as well as `ctsm5.1`?
-     These include: changes to urban (minor changes), gross land use changes (can be turned  off) and pft/crop distributions (which seems like a bug.
-Will and Dave don't think it's necessary For now let's not maintain different  surface  datasets.
+  use the new datasets for `clm4_5`/`clm5_0` as well as `ctsm5.1`? 
+    - These include: changes to urban (minor changes), gross land use changes (can be turned  off) and pft/crop distributions (which seems like a bug.
+    - Will and Dave don't think it's necessary For now let's not maintain different  surface  datasets.
 - [x] Erik: Resorption PR is showing unexpected differences (#1063).
-    Erik will track this down and make sure CLM4.5 answers don't change, 
+    - Erik will track this down and make sure CLM4.5 answers don't change, 
 - [x] Erik: Arctic changes should be a CTSM5.1 feature right? So we need
   to have them replicate clm5_0 answers and only change for ctsm5_1.
     - Will thinks this should be straight forward in CNPhenology for Arctic stress decid. pfts
