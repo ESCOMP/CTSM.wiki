@@ -26,15 +26,30 @@
   decide on process and testing. How should we move forward on getting this
   to happen?
     - Erik recommended getting everything together on NCAR/mizuRoute 
-- [ ] Erik: What's the plan forward for landuse change for FATES? Stream
+- [x] Erik: What's the plan forward for landuse change for FATES? Stream
   files or both mass/area on landuse.timeseries?
-- [ ] Erik: I talked with Keith O. about getting his urban changes
+    - Dave summarized our discussion with Charlie on FATES LULCC in FATES 
+    - Current CTSM harvest information being pre-processes from LUH2 
+    - FATES really just wants regridded information from LUH2, can we input this with streams file?
+    - With mapping files we can to this with MTC.
+    - Conservative regridding on the fly should be possible with NUOPC, meaning the host land model would be responsible for providing this data (since ELM isn't using NUOPC).
+    - Ryan agreed that using the raw LUH2 data with regridding if possible.
+      - Ryan asked if we should do something similar with lightening data.
+      - Erik noted that this is similar (via streams) but with bilinear, non-conservative, interpolation.
+    - Charlie's PR will come in as-is for now for testing. Down the road we'll generate better input data.
+    - Dave will follow up on NUOPC and look into raw LUH data (Peter's already downloaded). 
+- [x] Erik: I talked with Keith O. about getting his urban changes
   in. And as a result did some updates to the upcoming tags pages. We
   need to plan on doing an update of surface datasets. Are we going to
   use the new datasets for `clm4_5`/`clm5_0` as well as `ctsm5.1`?
-- [ ] Erik: Resorption PR is showing unexpected differences (#1063).
-- [ ] Erik: Arctic changes should be a CTSM5.1 feature right? So we need
+     These include: changes to urban (minor changes), gross land use changes (can be turned  off) and pft/crop distributions (which seems like a bug.
+Will and Dave don't think it's necessary For now let's not maintain different  surface  datasets.
+- [x] Erik: Resorption PR is showing unexpected differences (#1063).
+    Erik will track this down and make sure CLM4.5 answers don't change, 
+- [x] Erik: Arctic changes should be a CTSM5.1 feature right? So we need
   to have them replicate clm5_0 answers and only change for ctsm5_1.
+    - Will thinks this should be straight forward in CNPhenology for Arctic stress decid. pfts
+
 
 
 # Jul 2nd, 2020
