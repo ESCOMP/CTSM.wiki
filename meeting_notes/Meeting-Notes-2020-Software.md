@@ -2,20 +2,30 @@
 
 ## Agenda
 
-- [ ] Erik: Mariana's recommendation is that we end mizuRoute grids with
+- [x] Erik: Mariana's recommendation is that we end mizuRoute grids with
   "mz" to designate it's for mizuRoute. So we'll have a r05mz grid for
   example that doesn't have ocean.
-- [ ] Erik: Good news. OK, with mizuRoute we found out that the wrong mapping files
+- [x] Erik: Good news. OK, with mizuRoute we found out that the wrong mapping files
   were being used by default (we thought the default was to calculate one the
   fly). Naoki showed that either of these work correctly now.
-- [ ] Erik: Naoki's plan is to work on the HDMAmz grid now. We also have
+    - Dave asked what we need to do so that mizuRoute can couple to MOM?
+    - Erik thinks this will be handled OK if we pass fluxes to river mouth.
+    - What happens in closed basins?  
+    - Maybe Sean can help with ocean coupling, since he did this with Mozart.
+    - CESM3, shouldn't wait too long before deciding to bring mizuRoute in for CESM3, 
+      - Dave suggested that mizuRoute would need to offer new features (e.g., Lakes).  
+      - MizuRoute needs new capabilities for CESM too (e.g. passing ice to oceans, tracers[esp. isotopes]). 
+    - Dave suggested that lakes should be the first priority, as hydrologists are more interested in this capacity & CESM coupling will be a heavier lift. 
+- [x] Erik: Naoki's plan is to work on the HDMAmz grid now. We also have
   some cleanup work to do, and PR's for CMEPS/CDEPS/cime. What other
   work with mizuRoute in CESM needs to be done coming up?
-- [ ] Erik/Naoki: The ctsm-coupling branch is off of Naoki's fork, and we need
+    - Needs new mesh that's 0-180 degrees, but  requires some testing. 
+- [x] Erik/Naoki: The ctsm-coupling branch is off of Naoki's fork, and we need
   to get this on the NCAR/mizuRoute main version (with a tag for CESM
   to use it). This likely needs some work with stakeholders (Martyn, Andy...) to 
   decide on process and testing. How should we move forward on getting this
   to happen?
+    - Erik recommended getting everything together on NCAR/mizuRoute 
 - [ ] Erik: What's the plan forward for landuse change for FATES? Stream
   files or both mass/area on landuse.timeseries?
 - [ ] Erik: I talked with Keith O. about getting his urban changes
