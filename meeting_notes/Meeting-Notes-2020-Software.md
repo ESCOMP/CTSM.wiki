@@ -5,33 +5,42 @@
 - [x] Erik: Mariana's recommendation is that we end mizuRoute grids with
   "mz" to designate it's for mizuRoute. So we'll have a r05mz grid for
   example that doesn't have ocean.
+    - Everyone seems to be OK with this nomenclature. So we'll do the same
+      thing for the HDMA grid (it'll be called HDMAmz in CESM/cime).
 - [x] Erik: Good news. OK, with mizuRoute we found out that the wrong mapping files
   were being used by default (we thought the default was to calculate one the
   fly). Naoki showed that either of these work correctly now.
     - Dave asked what we need to do so that mizuRoute can couple to MOM?
     - Erik thinks this will be handled OK if we pass fluxes to river mouth.
-    - What happens in closed basins?  
-    - Maybe Sean can help with ocean coupling, since he did this with Mozart.
+      The ocean model picks up river output close to river mouths.
+    - What happens in closed basins? We probably need to do the same as what
+      goes on in MOSART.
+    - Maybe Sean can help with ocean coupling, since he did this with MOSART.
     - CESM3, shouldn't wait too long before deciding to bring mizuRoute in for CESM3, 
       - Dave suggested that mizuRoute would need to offer new features (e.g., Lakes).  
-      - MizuRoute needs new capabilities for CESM too (e.g. passing ice to oceans, tracers[esp. isotopes]). 
+      - MizuRoute needs new capabilities for CESM too (e.g. passing ice to oceans, tracers[esp. water isotopes]). 
     - Dave suggested that lakes should be the first priority, as hydrologists are more interested in this capacity & CESM coupling will be a heavier lift. 
 - [x] Erik: Naoki's plan is to work on the HDMAmz grid now. We also have
   some cleanup work to do, and PR's for CMEPS/CDEPS/cime. What other
   work with mizuRoute in CESM needs to be done coming up?
-    - Needs new mesh that's 0-180 degrees, but  requires some testing. 
+    - This mesh is on -180-180 degrees grid (rather than 0-360), but  requires some testing.
+      ESMF is supposed to handle this and tests for this. 
 - [x] Erik/Naoki: The ctsm-coupling branch is off of Naoki's fork, and we need
   to get this on the NCAR/mizuRoute main version (with a tag for CESM
   to use it). This likely needs some work with stakeholders (Martyn, Andy...) to 
   decide on process and testing. How should we move forward on getting this
   to happen?
-    - Erik recommended getting everything together on NCAR/mizuRoute 
+    - Erik recommended getting everything together on NCAR/mizuRoute  with a branch
+    - So we'll move the ctsm-coupling branch from Naoki's private fork to the NCAR
+      fork.
+    - And we'll do branch tags on the ctsm-coupling branch.
+    - We'll need to come up with a naming convention for these branch tags.
 - [x] Erik: What's the plan forward for landuse change for FATES? Stream
   files or both mass/area on landuse.timeseries?
     - Dave summarized our discussion with Charlie on FATES LULCC in FATES 
     - Current CTSM harvest information being pre-processes from LUH2 
     - FATES really just wants regridded information from LUH2, can we input this with streams file?
-    - With mapping files we can to this with MTC.
+    - With mapping files we can to this with MCT (current coupler) (just have to create them in advance)
     - Conservative regridding on the fly should be possible with NUOPC, meaning the host land model would be responsible for providing this data (since ELM isn't using NUOPC).
     - Ryan agreed that using the raw LUH2 data with regridding if possible.
       - Ryan asked if we should do something similar with lightening data.
@@ -50,6 +59,7 @@
   to have them replicate clm5_0 answers and only change for ctsm5_1.
     - Will thinks this should be straight forward in CNPhenology for Arctic stress decid. pfts
 
+## Upcoming tags
 
 
 # Jul 2nd, 2020
