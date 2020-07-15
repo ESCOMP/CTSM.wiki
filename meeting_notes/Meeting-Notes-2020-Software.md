@@ -1,3 +1,10 @@
+# Jul 16th, 2020
+
+## Agenda
+
+- [ ] Erik: Updating ending ndep year from 2005 to. 2015 changes answers at startup, so. need an extra tag in CESM2.2.0 with this one small change.
+- [ ] Erik: Any feedback on proposed branch tag names. for. mizuRoute? cesm-coupling.n001_v1.1
+
 # Jul 7th, 2020
 
 ## Agenda
