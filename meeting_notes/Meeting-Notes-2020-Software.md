@@ -4,6 +4,8 @@
 
 - [ ] Erik: Updating ending ndep year from 2005 to. 2015 changes answers at startup, so. need an extra tag in CESM2.2.0 with this one small change.
 - [ ] Erik: Any feedback on proposed branch tag names. for. mizuRoute? cesm-coupling.n001_v1.1
+- [ ] Erik: I met with Simone, Louisa, Julio, Adam H., and Francis to talk about IC files for CESM2.2.0 when coupled to CAM. They have specific files for 2013-CONUS,  1979-ARCTIC/ARCTICGRIS, and then high. resolution match ne120 2000, and low resolution match the older 1-degree 2010 file or the 2-degree 2000 file. For 2013 CONUS they will also have REFCASES for. each
+month.
 
 # Jul 7th, 2020
 
