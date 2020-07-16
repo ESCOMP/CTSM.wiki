@@ -2,10 +2,66 @@
 
 ## Agenda
 
-- [ ] Erik: Updating ending ndep year from 2005 to. 2015 changes answers at startup, so. need an extra tag in CESM2.2.0 with this one small change.
-- [ ] Erik: Any feedback on proposed branch tag names. for. mizuRoute? cesm-coupling.n001_v1.1
-- [ ] Erik: I met with Simone, Louisa, Julio, Adam H., and Francis to talk about IC files for CESM2.2.0 when coupled to CAM. They have specific files for 2013-CONUS,  1979-ARCTIC/ARCTICGRIS, and then high. resolution match ne120 2000, and low resolution match the older 1-degree 2010 file or the 2-degree 2000 file. For 2013 CONUS they will also have REFCASES for. each
-month.
+- [x] Erik: Updating ending ndep year from 2005 to. 2015 changes answers
+  at startup, so. need an extra tag in CESM2.2.0 with this one small
+  change.
+- [x] Erik: Any feedback on proposed branch tag names. for. mizuRoute?
+  cesm-coupling.n001_v1.1
+- [x] Erik: I met with Simone, Louisa, Julio, Adam H., and Francis to
+  talk about IC files for CESM2.2.0 when coupled to CAM. They have
+  specific files for 2013-CONUS, 1979-ARCTIC/ARCTICGRIS, and then
+  high. resolution match ne120 2000, and low resolution match the older
+  1-degree 2010 file or the 2-degree 2000 file. For 2013 CONUS they will
+  also have REFCASES for. each month.
+- [x] Bill: hybrid fun
+  - Aleah's issue
+  - `init_interp` plans
+  
+## Ending ndep year
+
+Updating ndep file changes answers. Suspicion is that it's due to the
+0th time step, and resulting interpolation done now from 2015 rather
+than 2005.
+
+## Removing 0th timestep
+
+We should look into whether this is possible. May require conversations
+with CAM folks.
+
+Biggest cost is confusion... but could be a bigger issue with coupling
+to regional atmosphere models via LILAC.
+
+Erik points out that it could be useful to have capability to output an
+initial history file that gives the starting condition of the run - so
+one could see the 0th time step history file as a feature rather than a
+bug. Bill suggests adding a new capability to allow this, where you
+define an initial history file that can have some instantaneous values
+of requested states.
+
+## REFCASEs and initial conditions for CESM2.2
+
+Bill asks if the REFCASEs are needed in the development code (which
+could be more work to maintain) or just release code. Erik will check.
+
+## FATES rebase
+
+This has been progressing. There are a few works-in-progress on the old
+branch (Sam's fire/lightning; Charlie's landuse integration; maybe some
+stuff from Rosie). Need to get those resolved and get those rebased
+before they can finish the rebase.
+
+They will probably rename the branch. Will make a tag of the old branch
+and delete it.
+
+## GitHub pain points?
+
+- Tracking todos in a PR - and code reviews in general
+  - Button to show all conversations
+  - Filter - like tagging / labeling / flagging a comment so you can
+    just see those
+
+- Syncing default branch between forks (allow in repository settings for
+  your fork)
 
 # Jul 7th, 2020
 
