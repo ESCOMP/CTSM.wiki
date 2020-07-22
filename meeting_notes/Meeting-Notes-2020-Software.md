@@ -8,6 +8,8 @@
 - [ ] Erik/Naoki: As part of that we'll make a tag for mizuRoute, and we figure we'll have
    a CTSM tag that includes mizuRoute as a possible component. We can test it with the
    MOSART half degree grid, the amazon 5x5 grid, and the HDMA grid.
+- [ ] Erik: FYI, FATES people are excited about the NLDAS2 grid and data. This is an example
+   of something where work on the NWP side is helping the CLM side. That's good to know about.
 
 
 # Jul 16th, 2020
