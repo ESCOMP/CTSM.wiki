@@ -1,11 +1,15 @@
 # Jul 22nd, 2020
 
-- [ ] Erik/Naoki: FYI. Trying out coupling with HDMA grid for mizuRoute
+- [ ] Erik/Naoki: Trying out coupling with HDMA grid for mizuRoute. Having trouble. Seems
+  to have trouble creating the mesh. Will likely need to bring in Mariana/Jim and ESMF folks.
+- [ ] Erik: One thing we should try for the HDMA grid is to create a mapping file offline. That
+  could isolate issues to ESMF. We can try using the mapping file if it works.
 - [ ] Naoki: For lakes will need to send precip and evaporation to mizuRoute from CTSM.
   This will be changes in CTSM (from Inne?), nuopc coupler, and mizuroute
 - [ ] Erik/Mariana: Mariana would like me to move the mizuRoute and nuopc updated branches
-   to CTSM mainline development. Figure on doing that as part of the upcoming work.
-- [ ] Erik/Naoki: As part of that we'll make a tag for mizuRoute, and we figure we'll have
+   to CTSM mainline development. Figure on doing that as part of the upcoming work. I had to update
+   CMEPS and CDEPS just to get the nuopc test to work already.
+- [ ] Erik/Naoki: As part of that we'll make a branch tag for mizuRoute, and we figure we'll have
    a CTSM tag that includes mizuRoute as a possible component. We can test it with the
    MOSART half degree grid, the amazon 5x5 grid, and the HDMA grid.
 - [ ] Erik: FYI, FATES people are excited about the NLDAS2 grid and data. This is an example
