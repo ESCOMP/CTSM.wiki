@@ -1,19 +1,50 @@
 # Jul 22nd, 2020
 
-- [ ] Erik/Naoki: Trying out coupling with HDMA grid for mizuRoute. Having trouble. Seems
-  to have trouble creating the mesh. Will likely need to bring in Mariana/Jim and ESMF folks.
-- [ ] Erik: One thing we should try for the HDMA grid is to create a mapping file offline. That
-  could isolate issues to ESMF. We can try using the mapping file if it works.
-- [ ] Naoki: For lakes will need to send precip and evaporation to mizuRoute from CTSM.
-  This will be changes in CTSM (from Inne?), nuopc coupler, and mizuroute
-- [ ] Erik/Mariana: Mariana would like me to move the mizuRoute and nuopc updated branches
-   to CTSM mainline development. Figure on doing that as part of the upcoming work. I had to update
-   CMEPS and CDEPS just to get the nuopc test to work already.
-- [ ] Erik/Naoki: As part of that we'll make a branch tag for mizuRoute, and we figure we'll have
-   a CTSM tag that includes mizuRoute as a possible component. We can test it with the
-   MOSART half degree grid, the amazon 5x5 grid, and the HDMA grid.
-- [ ] Erik: FYI, FATES people are excited about the NLDAS2 grid and data. This is an example
-   of something where work on the NWP side is helping the CLM side. That's good to know about.
+- [x] Erik/Naoki: Trying out coupling with HDMA grid for
+  mizuRoute. Having trouble. Seems to have trouble creating the
+  mesh. Will likely need to bring in Mariana/Jim and ESMF folks.
+- [x] Erik: One thing we should try for the HDMA grid is to create a
+  mapping file offline. That could isolate issues to ESMF. We can try
+  using the mapping file if it works.
+- [x] Naoki: For lakes will need to send precip and evaporation to
+  mizuRoute from CTSM.  This will be changes in CTSM (from Inne?), nuopc
+  coupler, and mizuroute
+- [x] Erik/Mariana: Mariana would like me to move the mizuRoute and
+   nuopc updated branches to CTSM mainline development. Figure on doing
+   that as part of the upcoming work. I had to update CMEPS and CDEPS
+   just to get the nuopc test to work already.
+- [x] Erik/Naoki: As part of that we'll make a branch tag for mizuRoute,
+   and we figure we'll have a CTSM tag that includes mizuRoute as a
+   possible component. We can test it with the MOSART half degree grid,
+   the amazon 5x5 grid, and the HDMA grid.
+- [x] Erik: FYI, FATES people are excited about the NLDAS2 grid and
+   data. This is an example of something where work on the NWP side is
+   helping the CLM side. That's good to know about.
+
+## Sending precip and evaporation to mizuRoute
+
+For lakes will need to send precip and evaporation to mizuRoute from
+CTSM.  This will be changes in CTSM (from Inne?), nuopc coupler, and
+mizuroute.
+
+This is *not* something that Inne is working on. Martyn & Naoki will
+work on this, but will probably need help hooking things up.
+
+It sounds like it should be fine to just send net P-E.
+
+We already have column-level P (needed for downscaling over glacier
+columns). So in the lake code, need to create a net P-E using that and
+column-level evaporation.
+
+Erik will create an issue. Would ideally like this on the month-ish
+timeframe, but maybe not critical on quite that timeframe.
+
+Dave: Need ability to have lakes track water volume. Naoki: that's in
+place.
+
+For now, we aren't going to worry about lake areas changing due to lake
+water volume changing (conceptually, lakes have vertical sides).
+
 
 
 # Jul 16th, 2020
