@@ -51,6 +51,8 @@ want to build the documentation:
 - Git-LFS (git large file support; needed to obtain or modify image files)
 - Sphinx
 - The correct version of the Sphinx theme we use
+- latexmk (needed for building the PDF and for creating the equations in
+  the html documentation)
 
 These instructions have been tested on a Mac. Previously, support for
 the documentation build was also provided on CGD Linux machines (e.g.,
@@ -112,16 +114,22 @@ documentation](http://www.sphinx-doc.org/en/stable/install.html).
 *You may then need to update your PATH environment variable to include
 the path to the* `sphinx-build` *script.*
 
-### Optionally installing components needed to build the PDF
+### Installing latexmk
 
-If you want to build the PDF (not just the html web pages), you will
-need the latexmk tool. On a Mac, this can be obtained with:
+On a mac using homebrew, this can be done with:
 
 ```
 brew cask install mactex
 ```
 
-You may also need rst2pdf. This can be installed with:
+Note that you will need to open a new terminal window for the latexmk
+tool to be added to your path (it is in `/Library/TeX/texbin/latexmk`,
+which should have been added to your path by the above `brew` command).
+
+### Optionally installing components needed to build the PDF
+
+If you want to build the PDF (not just the html web pages), you *may*
+also need rst2pdf. This can be installed with:
 
 ```
 pip install rst2pdf
