@@ -1,3 +1,24 @@
+# Jul 30th, 2020
+
+- [ ] Erik: Ran CESM regridding offline for f19 to HDMAmz grid,
+  it ran for 2 hours before finding a problem. I had to mess with
+  the processors to get enough memory for it to even work.
+- [ ] Erik/Naoki: HDMAmz grid has some "holes" in it. We
+  are working with ESMF to find and fix these. Ben has created
+  a script to find them. ESMF will make this part of their process.
+  Once we have one that's verified we'll try again. 
+- [ ] Erik/Naoki: HDMAmz grid will likely take substantial time
+  to regrid. So using mapping files will be a normal part of the
+  operation. I think Mariana said the process will make a mapping
+  file that you can use later.
+- [ ] Erik/Naoki: The HDMAmz mesh is 5.7GB and hence just reading the
+   mesh will take a lot of time and memory. The PE Layout will have
+   to be adjusted to compensate for this. We might need to use large
+   memory nodes for example.
+- [ ] Erik/Naoki: Naoki is setting up a HDMA mesh for just over the 5x5_amazon
+   We'll call this 5x5_amazon_HDMAmz. We can work on this while we are getting
+   the global grid to be verified.
+
 # Jul 22nd, 2020
 
 - [x] Erik/Naoki: Trying out coupling with HDMA grid for
