@@ -1,23 +1,88 @@
 # Jul 30th, 2020
 
-- [ ] Erik: Ran CESM regridding offline for f19 to HDMAmz grid,
+## Agenda
+
+- [x] Ryan: sparse/non-continuous grid setup
+- [x] Erik: Ran CESM regridding offline for f19 to HDMAmz grid,
   it ran for 2 hours before finding a problem. I had to mess with
   the processors to get enough memory for it to even work.
-- [ ] Erik/Naoki: HDMAmz grid has some "holes" in it. We
+- [x] Erik/Naoki: HDMAmz grid has some "holes" in it. We
   are working with ESMF to find and fix these. Ben has created
   a script to find them. ESMF will make this part of their process.
   Once we have one that's verified we'll try again. 
-- [ ] Erik/Naoki: HDMAmz grid will likely take substantial time
+- [x] Erik/Naoki: HDMAmz grid will likely take substantial time
   to regrid. So using mapping files will be a normal part of the
   operation. I think Mariana said the process will make a mapping
   file that you can use later.
-- [ ] Erik/Naoki: The HDMAmz mesh is 5.7GB and hence just reading the
+- [x] Erik/Naoki: The HDMAmz mesh is 5.7GB and hence just reading the
    mesh will take a lot of time and memory. The PE Layout will have
    to be adjusted to compensate for this. We might need to use large
    memory nodes for example.
-- [ ] Erik/Naoki: Naoki is setting up a HDMA mesh for just over the 5x5_amazon
-   We'll call this 5x5_amazon_HDMAmz. We can work on this while we are getting
-   the global grid to be verified.
+- [x] Erik/Naoki: Naoki is setting up a HDMA mesh for just over the
+   `5x5_amazon` We'll call this `5x5_amazon_HDMAmz`. We can work on this
+   while we are getting the global grid to be verified.
+- [x] Bill: land ice project
+
+## Sparse / non-continuous grid setup
+
+Ryan raises this question for the sake of FATES at individual points.
+
+Will: Similar needs for NEON.
+
+Negin: ESMF has a notion of location streams (alternative to grids and
+meshes).
+
+Ryan is running into gsmap errors when using more than 1 point.
+
+Dave suggests contacting Keith, because he's been doing this. He thinks
+there are scripts to do this.
+
+Will also points to the tools/contrib folder for two python scripts that
+Sean made for single-point runs (though that doesn't concatenate things
+together for multiple points). It sounds like Keith's workflow / scripts
+are really what Ryan should look at.
+
+Will asks if Sean is doing something similar for Fluxnet. Dave: no, this
+is harder for Fluxnet, because each site has a different set of
+years. (And it's not clear at this point how much performance benefit
+you gain from doing a bunch of points in one run vs. doing multiple runs
+like this.)
+
+More on Keith's workflow: people think that he has just masked out
+certain points, rather than making a new "grid".
+
+Note that, for typical I compsets, datm runs on the same grid as CTSM,
+and does some bilinear mapping on the fly between the forcing data and
+the land grid. But Erik says there are some restrictions (in terms of
+what the grid can look like).
+
+## mizuRoute mesh size issues
+
+mizuRoute's global grid leads to a 5.7GB mesh. This is because
+catchments can have ~ 5000 vertices for each polygon.
+
+It feels like the large mesh could be a roadblock to more general
+use. We wonder if it would be feasible to come up with a mesh with a
+reduced number of vertices in polygons.
+
+The current plan is to test out the infrastructure with 5x5 amazon.
+
+Is it possible that CESM could avoid reading the mesh if you already had
+a mapping file, given that (it sounds like) the mapping files are
+significantly smaller than the mesh description? (This might get around
+the issue of the 5.7 GB mesh.)
+
+## Initial conditions for 2010 cases
+
+Erik points out that, for CAM's 2010 F compsets, we've been using a 2000
+surface dataset (which is close enough to 2010 for their purposes), but
+a 2010 initial conditions file. That 2010 initial conditions file ends
+up being interpolated to 2000. So he proposes changing the logic so that
+it picks up an initial conditions file based on the year of the surface
+dataset rather than the simulation year - so it will end up picking up a
+year-2000 initial conditions file in this case. The exception would be a
+transient case, in which case we'd still use simulation year to choose
+the initial conditions file.
 
 # Jul 22nd, 2020
 
