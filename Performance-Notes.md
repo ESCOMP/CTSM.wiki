@@ -1,3 +1,10 @@
+# CTSM Performance/Cost
+
+Keith ran a set of simulations with ctsm1.0.dev105 in July, 2020 to obtain cost
+and performance numbers.  Results shown below.
+
+[CTSM1.0.DEV105 Cost and TOT Run Time](http://www.cgd.ucar.edu/tss/clm/performance/CLM5_Performance_073020.png)
+
 # CLM5 Performance/Cost as a function of NTASKS
 
 Keith Oleson did an analysis in April, 2018 of cost and performance of CLM5
