@@ -1,7 +1,11 @@
 # Aug 6th, 2020
 
-## AGenda
+## Agenda
 
+- [ ] Greg: Rebase of Charlie's land use PR and Sam's lightning PR 
+into fates_next_api rebase is complete.  New branch is located here: 
+https://github.com/glemieux/ctsm/tree/fates_main_api.  Testing is underway with some
+tests coming back with RUN failures in both the fates and clm_aux suites.
 - [ ] Erik/Naoki: Checking the HDMA is problematic. Gone through
 about half in 6-hours wallclock. Naoki working with ESMF folks
 to finish it. Also has to figure out how to fix it. Might just be
