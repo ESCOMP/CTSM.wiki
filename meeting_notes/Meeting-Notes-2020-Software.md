@@ -2,16 +2,24 @@
 
 ## Agenda
 
-- [ ] Greg: Rebase of Charlie's land use PR and Sam's lightning PR 
-into fates_next_api rebase is complete.  New branch is located here: 
-https://github.com/glemieux/ctsm/tree/fates_main_api.  Testing is underway with some
-tests coming back with RUN failures in both the fates and clm_aux suites.
-- [ ] Erik/Naoki: Checking the HDMA is problematic. Gone through
-about half in 6-hours wallclock. Naoki working with ESMF folks
-to finish it. Also has to figure out how to fix it. Might just be
-that some vertices are duplicated. Looks like there will be around
-a hundred problematic points. The GIS system might have an option to
-fix it?
+- [x] Greg: Rebase of Charlie's land use PR and Sam's lightning PR into
+  `fates_next_api` rebase is complete.  New branch is located here:
+  https://github.com/glemieux/ctsm/tree/fates_main_api.  Testing is
+  underway with some tests coming back with RUN failures in both the
+  fates and clm_aux suites.
+- [x] Erik/Naoki: Checking the HDMA is problematic. Gone through about
+  half in 6-hours wallclock. Naoki working with ESMF folks to finish
+  it. Also has to figure out how to fix it. Might just be that some
+  vertices are duplicated. Looks like there will be around a hundred
+  problematic points. The GIS system might have an option to fix it?
+
+## mizuRoute mesh
+
+The checker completed and found hundreds of issues (e.g., duplicate node
+points). Naoki isn't sure how to fix these issues.
+
+At least for the point they spot-checked yesterday: It looks like the
+points are truly an exact duplicate.
 
 # Jul 30th, 2020
 
