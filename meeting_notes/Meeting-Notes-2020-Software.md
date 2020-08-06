@@ -1,3 +1,14 @@
+# Aug 6th, 2020
+
+## AGenda
+
+- [ ] Erik/Naoki: Checking the HDMA is problematic. Gone through
+about half in 6-hours wallclock. Naoki working with ESMF folks
+to finish it. Also has to figure out how to fix it. Might just be
+that some vertices are duplicated. Looks like there will be around
+a hundred problematic points. The GIS system might have an option to
+fix it?
+
 # Jul 30th, 2020
 
 ## Agenda
