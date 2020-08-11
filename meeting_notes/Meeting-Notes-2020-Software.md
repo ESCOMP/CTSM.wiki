@@ -2,6 +2,9 @@
 
 ## Agenda
 
+- [ ] Erik: In CSEG we decided we needed reasonable default PE layouts for the new
+   SE/FV3 grids that were created for the CESM2.2.0 release. This will require 
+   additional CTSM, CESM, and CAM tags.
 - [ ] Erik: Initialization of previous year for LUNA (see #1060)
 - [ ] Erik: Note changing default last year for GSWP3 data will have an apparent
    change in answers (for some compsets), and requires bringing in a new cime tag.
