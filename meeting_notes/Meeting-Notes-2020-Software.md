@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] Bill/Will: Talk about component information under CESM2.2.0 release: http://www.cesm.ucar.edu/models/cesm2/land/
 - [ ] Erik: In CSEG we decided we needed reasonable default PE layouts for the new
    SE/FV3 grids that were created for the CESM2.2.0 release. This will require 
    additional CTSM, CESM, and CAM tags.
