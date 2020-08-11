@@ -1,3 +1,16 @@
+# Aug 13th, 2020
+
+## Agenda
+
+- [ ] Erik: Initialization of previous year for LUNA (see #1060)
+- [ ] Erik: GSWP3v1.1 2014 data update. Softlinks vs. xml overrides (see cime #3653)
+- [ ] Erik: Problems with default PE layouts for the new CAM grids. Some don't even
+  allow us to run, others are specific to cheyenne, and should be labeled that way,
+  with another set for any machine.
+- [ ] Erik: I want to change the waccmx_offline test in my bit-for-bit tag, is this OK?
+  I'll just be changing the start date, which should help with #1101.
+- [ ] Erik: What do we need to do in #1001 again?
+
 # Aug 6th, 2020
 
 ## Agenda
