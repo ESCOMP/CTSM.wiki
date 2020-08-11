@@ -3,6 +3,8 @@
 ## Agenda
 
 - [ ] Erik: Initialization of previous year for LUNA (see #1060)
+- [ ] Erik: Note changing default last year for GSWP3 data will have an apparent
+   change in answers (for some compsets), and requires bringing in a new cime tag.
 - [ ] Erik: GSWP3v1.1 2014 data update. Softlinks vs. xml overrides (see cime #3653)
 - [ ] Erik: Problems with default PE layouts for the new CAM grids. Some don't even
   allow us to run, others are specific to cheyenne, and should be labeled that way,
@@ -10,6 +12,12 @@
 - [ ] Erik: I want to change the waccmx_offline test in my bit-for-bit tag, is this OK?
   I'll just be changing the start date, which should help with #1101.
 - [ ] Erik: What do we need to do in #1001 again?
+- [ ] Erik: FYI plan for PPE work is to branch off of ctsm5.1.dev001 and create a branch
+  with three things on it: CN-matrix, hardcodep2, Arctic with Kattge. Those changes will
+  come in as tags to mainline development. There will be a 
+  parameter file for ctsm5.1 that Keith manages that we will bring in possibly as the starting
+  version, and then certainly as the final version.
+- [ ] Erik: We should schedule to meet with Katie.
 
 # Aug 6th, 2020
 
