@@ -1,3 +1,21 @@
+# Aug 13, 2020
+
+## Agenda
+
+### Welcome new participants
+- [ ] Yifan Cheng, postdoc  in RAL
+
+### CSL proposal & LMWG allocation, Dave
+
+### Interesting MIP results, Dave
+- [ ] snow density from LUMIP
+- [ ] coupled vs. offline model results in LMIP
+
+### CESM tutorial, Keith
+- [ ] CLM  tutorial, how much lead time do we need?
+
+
+
 # July 9, 2020 
 
 ## Agenda
