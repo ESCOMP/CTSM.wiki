@@ -3,6 +3,11 @@
 ## Agenda
 
 - [ ] Bill/Will: Talk about component information under CESM2.2.0 release: http://www.cesm.ucar.edu/models/cesm2/land/
+- [ ] Erik/Naoki: Fairly stuck. Identified all 114 polygons with problems. Not quite sure what the
+   problem is. Have a conversation on slack about it. Trying to find out from ESMF who can help.
+   Also plan to meet with Jim/Mariana sometime about not needing to read in the mesh file. The one
+   thing we are working on is the 5x5_Amazon_HDMAmz grid. Also need to bring in NUOPC updates and 
+   mizuRoute updates into components.
 - [ ] Erik: New bug in MOSART (likely RTM) with a cime update it reports problems in 
    SMS_Ly3_Mmpi-serial.1x1_numaIA.I2000Clm50BgcCropQianGs.cheyenne_intel.clm-clm50dynroots as it
    reports that the direction file is just a directory in input_data_list, and cime now
