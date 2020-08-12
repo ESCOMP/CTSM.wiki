@@ -7,8 +7,10 @@
    SMS_Ly3_Mmpi-serial.1x1_numaIA.I2000Clm50BgcCropQianGs.cheyenne_intel.clm-clm50dynroots as it
    reports that the direction file is just a directory in input_data_list, and cime now
    flags this as an error. So we could either change to a compset that has a stub ROF.
-   And/or we could correct MOSART/RTM for this.
-- [ ] Erik: Should we change all our tests from gx1v6 mask to gx1v7?
+   And/or we could correct MOSART/RTM for this. Plan to fix MOSART/RTM.
+- [ ] Erik: Should we change all our tests from gx1v6 mask to gx1v7? Single point tests to stub ROF?
+- [ ] Erik: Should I try to ensure that the cime update that allows CTSM51 in compsets is NOT in CESM2.2.0?
+   It shouldn't harm anything, but it also wouldn't work and might be confusing.
 - [ ] Erik: In CSEG we decided we needed reasonable default PE layouts for the new
    SE/FV3 grids that were created for the CESM2.2.0 release. This will require 
    additional CTSM, CESM, and CAM tags.
@@ -28,6 +30,11 @@
   parameter file for ctsm5.1 that Keith manages that we will bring in possibly as the starting
   version, and then certainly as the final version.
 - [ ] Erik: We should schedule to meet with Katie.
+- [ ] Erik: Bill and I had an interesting discussion about taking advantage of people's
+  strengths (like Bill's sometime magical ability to find problems). We should
+  keep this kind of thing in mind. But, doing it requires that we know
+  something about each other's strengths/weaknesses. Something to be 
+  thinking about.
 
 # Aug 6th, 2020
 
