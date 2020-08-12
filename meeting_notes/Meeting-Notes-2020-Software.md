@@ -3,6 +3,12 @@
 ## Agenda
 
 - [ ] Bill/Will: Talk about component information under CESM2.2.0 release: http://www.cesm.ucar.edu/models/cesm2/land/
+- [ ] Erik: New bug in MOSART (likely RTM) with a cime update it reports problems in 
+   SMS_Ly3_Mmpi-serial.1x1_numaIA.I2000Clm50BgcCropQianGs.cheyenne_intel.clm-clm50dynroots as it
+   reports that the direction file is just a directory in input_data_list, and cime now
+   flags this as an error. So we could either change to a compset that has a stub ROF.
+   And/or we could correct MOSART/RTM for this.
+- [ ] Erik: Should we change all our tests from gx1v6 mask to gx1v7?
 - [ ] Erik: In CSEG we decided we needed reasonable default PE layouts for the new
    SE/FV3 grids that were created for the CESM2.2.0 release. This will require 
    additional CTSM, CESM, and CAM tags.
