@@ -5,7 +5,8 @@
 - [ ] Bill/Will: Talk about component information under CESM2.2.0 release: http://www.cesm.ucar.edu/models/cesm2/land/
 - [ ] Erik/Naoki: FYI: Fairly stuck. Identified all 114 polygons with problems. Not quite sure what the
    problem is. Have a conversation on slack about it. Ben and Bob from ESMF will start helping next week.
-   Also plan to meet with Jim/Mariana sometime about not needing to read in the mesh file. I think this
+   Also plan to meet with Jim/Mariana sometime about not needing to read in the mesh file (or read a grid or
+   location stream in it's place. I think this
    might require us getting a change into ESMF, so that on ESMF_MeshCreate it doesn't read the vertices. We do
    need to provide some description of the grid for history files and for describing the parallel distribution. The one
    thing we are working on is the 5x5_Amazon_HDMAmz grid. Also need to bring in NUOPC updates and 
