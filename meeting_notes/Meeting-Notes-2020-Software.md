@@ -40,6 +40,23 @@
   keep this kind of thing in mind. But, doing it requires that we know
   something about each other's strengths/weaknesses. Something to be 
   thinking about.
+- [ ] Bill: Dynamic lakes
+  - In the initial development, I had been helping with the Fortran
+    source code changes and (I think) Erik had been helping on the
+    mksurfdata_map / dataset side. Should we keep this division of labor
+    for the final pieces, or should I take over all pieces at this
+    point?
+  - Dave: do you know if Inne has a new lake dataset that we should be
+    using?
+  - Proposed plan: have dynamic lakes on all landuse timeseries files
+    moving forward, but have transient lakes off by default. Sound good?
+  - We'll need to get out-of-the-box transient lake data for this
+  - I realized a possible gotcha: if the available years differ for
+    transient lakes vs. transient PFTs. (See
+    https://github.com/ESCOMP/CTSM/pull/1073#issuecomment-673216033)
+  - (For Erik) All file names in one text file vs. separate text file
+    for lake files? (Moot point if we want to allow different years for
+    lakes.)
 
 # Aug 6th, 2020
 
