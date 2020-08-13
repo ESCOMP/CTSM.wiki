@@ -61,6 +61,11 @@
   - (For Erik) All file names in one text file vs. separate text file
     for lake files? (Moot point if we want to allow different years for
     lakes.)
+- [ ] Erik: I've been doing an experiment with the fire changes on doing a rebase
+  vs. using patch. The two methods are inherently very different, I think
+  there might be times when one or the other is preferred. Doing both side by
+  side is helping me to understand each. The rebase is more predictable and maybe
+  a better standard way to do it.
 
 # Aug 6th, 2020
 
