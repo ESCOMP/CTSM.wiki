@@ -3,9 +3,11 @@
 ## Agenda
 
 - [ ] Bill/Will: Talk about component information under CESM2.2.0 release: http://www.cesm.ucar.edu/models/cesm2/land/
-- [ ] Erik/Naoki: Fairly stuck. Identified all 114 polygons with problems. Not quite sure what the
-   problem is. Have a conversation on slack about it. Trying to find out from ESMF who can help.
-   Also plan to meet with Jim/Mariana sometime about not needing to read in the mesh file. The one
+- [ ] Erik/Naoki: FYI: Fairly stuck. Identified all 114 polygons with problems. Not quite sure what the
+   problem is. Have a conversation on slack about it. Ben and Bob from ESMF will start helping next week.
+   Also plan to meet with Jim/Mariana sometime about not needing to read in the mesh file. I think this
+   might require us getting a change into ESMF, so that on ESMF_MeshCreate it doesn't read the vertices. We do
+   need to provide some description of the grid for history files and for describing the parallel distribution. The one
    thing we are working on is the 5x5_Amazon_HDMAmz grid. Also need to bring in NUOPC updates and 
    mizuRoute updates into components.
 - [ ] Erik: New bug in MOSART (likely RTM) with a cime update it reports problems in 
@@ -16,16 +18,17 @@
 - [ ] Erik: Should we change all our tests from gx1v6 mask to gx1v7? Single point tests to stub ROF?
 - [ ] Erik: Should I try to ensure that the cime update that allows CTSM51 in compsets is NOT in CESM2.2.0?
    It shouldn't harm anything, but it also wouldn't work and might be confusing.
-- [ ] Erik: In CSEG we decided we needed reasonable default PE layouts for the new
+- [ ] Erik: FYI: Problems with default PE layouts for the new CAM grids. Some don't even
+  allow us to run, others are specific to cheyenne, and should be labeled that way,
+  with another set for any machine.
+- [ ] Erik: FYI: In CSEG we decided we needed reasonable default PE layouts for the new
    SE/FV3 grids that were created for the CESM2.2.0 release. This will require 
-   additional CTSM, CESM, and CAM tags.
+   additional CTSM, CESM, and CAM tags. I'm doing the I compsets. Brian Dobbins will
+   create the PE layouts for F and B, and he'll create the CAM tag. I'll create the CESM PR.
 - [ ] Erik: Initialization of previous year for LUNA (see #1060)
 - [ ] Erik: Note changing default last year for GSWP3 data will have an apparent
    change in answers (for some compsets), and requires bringing in a new cime tag.
-- [ ] Erik: GSWP3v1.1 2014 data update. Softlinks vs. xml overrides (see cime #3653)
-- [ ] Erik: Problems with default PE layouts for the new CAM grids. Some don't even
-  allow us to run, others are specific to cheyenne, and should be labeled that way,
-  with another set for any machine.
+- [ ] Erik: FYI: GSWP3v1.1 2014 data update. Softlinks vs. xml overrides (see cime #3653)
 - [ ] Erik: I want to change the waccmx_offline test in my bit-for-bit tag, is this OK?
   I'll just be changing the start date, which should help with #1101.
 - [ ] Erik: What do we need to do in #1001 again?
