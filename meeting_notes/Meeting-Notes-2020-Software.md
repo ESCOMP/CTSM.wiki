@@ -2,49 +2,63 @@
 
 ## Agenda
 
-- [ ] Bill/Will: Talk about component information under CESM2.2.0 release: http://www.cesm.ucar.edu/models/cesm2/land/
-- [ ] Erik/Naoki: FYI: Fairly stuck. Identified all 114 polygons with problems. Not quite sure what the
-   problem is. Have a conversation on slack about it. Ben and Bob from ESMF will start helping next week.
-   Also plan to meet with Jim/Mariana sometime about not needing to read in the mesh file (or read a grid or
-   location stream in it's place. I think this
-   might require us getting a change into ESMF, so that on ESMF_MeshCreate it doesn't read the vertices. We do
-   need to provide some description of the grid for history files and for describing the parallel distribution. The one
-   thing we are working on is the 5x5_Amazon_HDMAmz grid. Also need to bring in NUOPC updates and 
+- [x] Bill/Will: Talk about component information under CESM2.2.0
+  release: http://www.cesm.ucar.edu/models/cesm2/land/
+- [x] Erik/Naoki: FYI: Fairly stuck. Identified all 114 polygons with
+   problems. Not quite sure what the problem is. Have a conversation on
+   slack about it. Ben and Bob from ESMF will start helping next week.
+   Also plan to meet with Jim/Mariana sometime about not needing to read
+   in the mesh file (or read a grid or location stream in it's place. I
+   think this might require us getting a change into ESMF, so that on
+   `ESMF_MeshCreate` it doesn't read the vertices. We do need to provide
+   some description of the grid for history files and for describing the
+   parallel distribution. The one thing we are working on is the
+   `5x5_Amazon_HDMAmz` grid. Also need to bring in NUOPC updates and
    mizuRoute updates into components.
-- [ ] Erik: New bug in MOSART (likely RTM) with a cime update it reports problems in 
-   SMS_Ly3_Mmpi-serial.1x1_numaIA.I2000Clm50BgcCropQianGs.cheyenne_intel.clm-clm50dynroots as it
-   reports that the direction file is just a directory in input_data_list, and cime now
-   flags this as an error. So we could either change to a compset that has a stub ROF.
-   And/or we could correct MOSART/RTM for this. Plan to fix MOSART/RTM.
-- [ ] Erik: Should we change all our tests from gx1v6 mask to gx1v7? Single point tests to stub ROF?
-- [ ] Erik: Should I try to ensure that the cime update that allows CTSM51 in compsets is NOT in CESM2.2.0?
-   It shouldn't harm anything, but it also wouldn't work and might be confusing.
-- [ ] Erik: FYI: Problems with default PE layouts for the new CAM grids. Some don't even
-  allow us to run, others are specific to cheyenne, and should be labeled that way,
-  with another set for any machine.
-- [ ] Erik: FYI: In CSEG we decided we needed reasonable default PE layouts for the new
-   SE/FV3 grids that were created for the CESM2.2.0 release. This will require 
-   additional CTSM, CESM, and CAM tags. I'm doing the I compsets. Brian Dobbins will
-   create the PE layouts for F and B, and he'll create the CAM tag. I'll create the CESM PR.
-- [ ] Erik: Initialization of previous year for LUNA (see #1060)
-- [ ] Erik: Note changing default last year for GSWP3 data will have an apparent
-   change in answers (for some compsets), and requires bringing in a new cime tag.
-- [ ] Erik: FYI: GSWP3v1.1 2014 data update. Softlinks vs. xml overrides (see cime #3653)
-- [ ] Erik: I want to change the waccmx_offline test in my bit-for-bit tag, is this OK?
-  I'll just be changing the start date, which should help with #1101.
-- [ ] Erik: What do we need to do in #1001 again?
-- [ ] Erik: FYI plan for PPE work is to branch off of ctsm5.1.dev001 and create a branch
-  with three things on it: CN-matrix, hardcodep2, Arctic with Kattge. Those changes will
-  come in as tags to mainline development. There will be a 
-  parameter file for ctsm5.1 that Keith manages that we will bring in possibly as the starting
-  version, and then certainly as the final version.
-- [ ] Erik: We should schedule to meet with Katie.
-- [ ] Erik: Bill and I had an interesting discussion about taking advantage of people's
-  strengths (like Bill's sometime magical ability to find problems). We should
-  keep this kind of thing in mind. But, doing it requires that we know
-  something about each other's strengths/weaknesses. Something to be 
-  thinking about.
-- [ ] Bill: Dynamic lakes
+- [x] Erik: New bug in MOSART (likely RTM) with a cime update it reports
+   problems in
+   `SMS_Ly3_Mmpi-serial.1x1_numaIA.I2000Clm50BgcCropQianGs.cheyenne_intel.clm-clm50dynroots`
+   as it reports that the direction file is just a directory in
+   `input_data_list`, and cime now flags this as an error. So we could
+   either change to a compset that has a stub ROF.  And/or we could
+   correct MOSART/RTM for this. Plan to fix MOSART/RTM.
+- [x] Erik: Should we change all our tests from gx1v6 mask to gx1v7?
+  Single point tests to stub ROF?
+- [x] Erik: Should I try to ensure that the cime update that allows
+   CTSM51 in compsets is NOT in CESM2.2.0?  It shouldn't harm anything,
+   but it also wouldn't work and might be confusing.
+- [x] Erik: FYI: Problems with default PE layouts for the new CAM
+  grids. Some don't even allow us to run, others are specific to
+  cheyenne, and should be labeled that way, with another set for any
+  machine.
+- [x] Erik: FYI: In CSEG we decided we needed reasonable default PE
+   layouts for the new SE/FV3 grids that were created for the CESM2.2.0
+   release. This will require additional CTSM, CESM, and CAM tags. I'm
+   doing the I compsets. Brian Dobbins will create the PE layouts for F
+   and B, and he'll create the CAM tag. I'll create the CESM PR.
+- [x] Erik: Initialization of previous year for LUNA (see #1060)
+- [x] Erik: Note changing default last year for GSWP3 data will have an
+   apparent change in answers (for some compsets), and requires bringing
+   in a new cime tag.
+- [x] Erik: FYI: GSWP3v1.1 2014 data update. Softlinks vs. xml overrides
+  (see cime #3653)
+- [x] Erik: I want to change the waccmx_offline test in my bit-for-bit
+  tag, is this OK?  I'll just be changing the start date, which should
+  help with #1101.
+- [x] Erik: What do we need to do in #1001 again?
+- [x] Erik: FYI plan for PPE work is to branch off of ctsm5.1.dev001 and
+  create a branch with three things on it: CN-matrix, hardcodep2, Arctic
+  with Kattge. Those changes will come in as tags to mainline
+  development. There will be a parameter file for ctsm5.1 that Keith
+  manages that we will bring in possibly as the starting version, and
+  then certainly as the final version.
+- [x] Erik: We should schedule to meet with Katie.
+- [x] Erik: Bill and I had an interesting discussion about taking
+  advantage of people's strengths (like Bill's sometime magical ability
+  to find problems). We should keep this kind of thing in mind. But,
+  doing it requires that we know something about each other's
+  strengths/weaknesses. Something to be thinking about.
+- [x] Bill: Dynamic lakes
   - In the initial development, I had been helping with the Fortran
     source code changes and (I think) Erik had been helping on the
     mksurfdata_map / dataset side. Should we keep this division of labor
@@ -61,11 +75,48 @@
   - (For Erik) All file names in one text file vs. separate text file
     for lake files? (Moot point if we want to allow different years for
     lakes.)
-- [ ] Erik: I've been doing an experiment with the fire changes on doing a rebase
-  vs. using patch. The two methods are inherently very different, I think
-  there might be times when one or the other is preferred. Doing both side by
-  side is helping me to understand each. The rebase is more predictable and maybe
-  a better standard way to do it.
+- [x] Erik: I've been doing an experiment with the fire changes on doing
+  a rebase vs. using patch. The two methods are inherently very
+  different, I think there might be times when one or the other is
+  preferred. Doing both side by side is helping me to understand
+  each. The rebase is more predictable and maybe a better standard way
+  to do it.
+- [x] Bill: remaining needs for LILAC-WRF (diagnostic outputs)... who?
+
+## mizuRoute mesh issues
+
+Erik's thought is that we could provide mapping files for common
+resolution combinations, then at runtime just read in a mapping file and
+a grid rather than a mesh. (If someone wants to use a different
+resolution combination, they'd still need to create a mapping file,
+which would take a very long time.)
+
+Naoki may also look into simplifying polygons.
+
+## MOSART & RTM issue: pointing to directories instead of files
+
+New version of cime adds some checks....
+
+Feeling is that it would be okay to switch to using SROF for single
+point moving forward, so Erik will do that rather than changing MOSART &
+RTM.
+
+## GSWP fix
+
+We'll stick with the workaround of skipping the last year for some time,
+then come back to this.
+
+## Dynamic lakes
+
+Dave: we do want to update the present-day lake dataset to what Inne has
+been using. We'll do that in a tag with other surface dataset updates.
+
+We will have transient lake area on all transient datasets moving
+forward; we'll get that from Inne, check the format, import to svn, etc.
+
+Plan for now: separate the Fortran changes from the tools changes; Bill
+will bring the Fortran changes in soon, and we'll probably defer the
+tools changes for a bit.
 
 # Aug 6th, 2020
 
