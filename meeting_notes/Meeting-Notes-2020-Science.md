@@ -4,26 +4,31 @@
 
 ### Welcome new participants
 - [ ] Yifan Cheng, postdoc  in RAL
+- [ ] Meg Fowler, PS in TSS  & AMP
+- [ ] Hannah Holland-Moritz, graduate student @ CU
 
 ### CSL proposal & LMWG allocation, Dave
+- A number of  simulations to consider, esp.  full matrix of  FATES and CESM-FATES simulations
+- Also  discussion of 'high  res'  simulations (e.g. Hill slope model & vertically resolved canopy).
 
 ### Interesting MIP results, Dave
 - [ ] snow density from LUMIP
-- [ ] coupled vs. offline model results in LMIP
+- [ ] coupled vs. offline model results in LS3MIP
 
 ### CESM tutorial, Keith
 - [ ] CLM  tutorial, how much lead time do we need?
-
-
+- In person seems preferred.  
+- We need ~ 6 month lead time to plan.
+- Will can look into  reserving the main seminar room in Summer - Fall 2021.
+- Danica noted how busy summers are, with CESM workshop and CESM tutorial in June & Aug.
+- Danica also suggested we could update current tutorial information (and upload lectures) in short term if needed?
+- Brief discussion on FATES contributions. 
 
 # July 9, 2020 
 
 ## Agenda
 
 ### Updates
-- [ ] Introductions
-   - Hannah Holland-Moritz, CU Boulder
-   - Others?
 - [ ] CTSM 5.1 will have new surface datasets
   - Modifications to urban, gross unrepresented land use change, changes to crop/pft distributions
   - Suggest not maintaining backwards compatibility
