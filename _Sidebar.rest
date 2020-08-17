@@ -104,7 +104,12 @@
   * `Performance notes
     <https://github.com/ESCOMP/CTSM/wiki/Performance-Notes>`_
 
-  * `CTSM-FATES integration notes <https://github.com/ESCOMP/CTSM/wiki/CTSM-FATES-integration>`_
+  * `CTSM-FATES integration notes
+    <https://github.com/ESCOMP/CTSM/wiki/CTSM-FATES-integration>`_
+
+  * `Overhauling memory allocation and filters
+    <https://github.com/ESCOMP/CTSM/wiki/Overhauling-memory-allocation-and-filters>`_
+
 * Editing documentation (tech note, user's guide)
 
   * `Directions for editing documentation
