@@ -1,11 +1,22 @@
+# Aug 20, 2020
+
+##  Agenda
+
+### Update on Status of CTSM_FATES:
+1. Greg's rebase PR;
+2. Rosie and Charlie's work, especially  WRT the rebase (#1);  
+3. Getting CTSM-FATES into the CTSM5.1 tag (is  this necessary  for #4) and
+4. Running coupled CESM simulations this fall, what support do we need to  get  this to happen?
+5. Timing costs of CTSM(FATES)
+
 # Aug 13, 2020
 
 ## Agenda
 
 ### Welcome new participants
-- [ ] Yifan Cheng, postdoc  in RAL
-- [ ] Meg Fowler, PS in TSS  & AMP
-- [ ] Hannah Holland-Moritz, graduate student @ CU
+- Yifan Cheng, postdoc  in RAL
+- Meg Fowler, PS in TSS  & AMP
+- Hannah Holland-Moritz, graduate student @ CU
 
 ### CSL proposal & LMWG allocation, Dave
 - A number of  simulations to consider, esp.  full matrix of  FATES and CESM-FATES simulations
@@ -19,7 +30,9 @@
 - [ ] CLM  tutorial, how much lead time do we need?
 - In person seems preferred.  
 - We need ~ 6 month lead time to plan.
-- Will can look into  reserving the main seminar room in Summer - Fall 2021.
+- Will can look into reserving the main seminar room in Summer - Fall 2021.
+  - Seminar room, Chapman and Damon all reserved for week of Sept 27 2021, but updates on remodel are TBD.
+  - Paul is unclear if Fleischmann building will be available for workshops. 
 - Danica noted how busy summers are, with CESM workshop and CESM tutorial in June & Aug.
 - Danica also suggested we could update current tutorial information (and upload lectures) in short term if needed?
 - Brief discussion on FATES contributions. 
