@@ -2,6 +2,11 @@
 
 ##  Agenda
 
+### Tutorial reservations:
+- Seminar room, Chapman and Damon all reserved for week of Sept 27 2021, but updates on remodel are TBD.
+- Paul is unclear if Fleischmann building will be available for workshops. 
+- Do we consider saving space at CG as a backup?
+
 ### Update on Status of CTSM_FATES:
 1. Greg's rebase PR;
 2. Rosie and Charlie's work, especially  WRT the rebase (#1);  
@@ -31,8 +36,6 @@
 - In person seems preferred.  
 - We need ~ 6 month lead time to plan.
 - Will can look into reserving the main seminar room in Summer - Fall 2021.
-  - Seminar room, Chapman and Damon all reserved for week of Sept 27 2021, but updates on remodel are TBD.
-  - Paul is unclear if Fleischmann building will be available for workshops. 
 - Danica noted how busy summers are, with CESM workshop and CESM tutorial in June & Aug.
 - Danica also suggested we could update current tutorial information (and upload lectures) in short term if needed?
 - Brief discussion on FATES contributions. 
