@@ -5,7 +5,7 @@
 ### Tutorial reservations:
 - Seminar room, Chapman and Damon all reserved for week of Sept 27 2021, but updates on remodel are TBD.
 - Paul is unclear if Fleischmann building will be available for workshops. 
-- Do we consider saving space at CG as a backup?
+- Do we consider saving space at CG as a backup? YES, let's just make sure we have a space.
 
 ### Update on Status of CTSM_FATES:
 1. Greg's rebase PR: 
@@ -36,6 +36,8 @@
 5. Timing costs of CTSM(FATES)
 - Charlie thought there's potential savings in the vertical leaf layers that FATES is carrying around, which uses lots of memory.
 - will look at this down the road to see where efficiencies can be made
+
+Dave encouraged everyone to go ahead a spend our computing hours, starting with the TSS account
 
 # Aug 13, 2020
 
