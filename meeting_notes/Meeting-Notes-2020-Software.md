@@ -1,31 +1,89 @@
 # Aug 20th, 2020
 
 ## Agenda
-- [ ] Greg/Erik/Bill: Validation of fates_main_api and discussion of next steps (porting to
- escomp github repo, merging into ctsm master)
-- [ ] Erik/Naoki: Ben is back, and helping. Naoki has a few things to try. Will
- try to possibly meet with Ben/Bob next week. We now have 57 problem elements, down from 114. One
- problem is likely the shared line for elements that go across the date-line. It likely
- recognizes that both elements share the same line, so one way to handle it is to shift
- one of the polygons a tiny amount. Naoki is looking into this.
-- [ ] Erik/Naoki: I've been thinking about how to eliminate needing to read in the mesh. I
- think using "Location streams" for the component is the way to go. There would be a separate
- file that just has the center coordinates for each polygon. You'd have the option to read either
- one, but location streams couldn't do the mapping. We would need to extend capability in CMEPS
- to allow this. And it would need to recognize that it couldn't compute maps for it. We plan to 
- meet with people to see if this makes sense and is the best direction. Ben got back this week.
- Bob is busy with another project and has PTO rest of this week. So possibly in the next week or two.
-- [ ] Erik/Bill: Should we use stub ROF and stub GLC in more of our tests?
-- [ ] Erik: Kate needs some work on the release branch for a simulation. How do we prioritize
-  and who works on what?
-- [ ] Erik: FYI CESM2.2.0. There is one alpha tag in test, and one more alpha tag to do. My once again
-  "last" CTSM tag is done. At this point there are only a two component tags to finish up (one cime, one CAM).
-- [ ] Erik: I may need to have a "ctsm_cime_config" directory separate from
-  "cime_config" for CTSM as a component. On the release branch I seemed to be
-  able to get this to work without that. It actually might be an advantage to
-  have a new directory though. What are people's thoughts on that? For example, I can probably
-  pretty easily change the XML variables to all start with "CTSM_" with no penalty. CLM45/CLM50
-  will still have variables with CLM_. The one I'd likely leave alone is CLM_USRDAT_NAME.
+- [x] Greg/Erik/Bill: Validation of `fates_main_api` and discussion of
+  next steps (porting to escomp github repo, merging into ctsm master)
+- [x] Erik/Naoki: Ben is back, and helping. Naoki has a few things to
+  try. Will try to possibly meet with Ben/Bob next week. We now have 57
+  problem elements, down from 114. One problem is likely the shared line
+  for elements that go across the date-line. It likely recognizes that
+  both elements share the same line, so one way to handle it is to shift
+  one of the polygons a tiny amount. Naoki is looking into this.
+- [x] Erik/Naoki: I've been thinking about how to eliminate needing to
+  read in the mesh. I think using "Location streams" for the component
+  is the way to go. There would be a separate file that just has the
+  center coordinates for each polygon. You'd have the option to read
+  either one, but location streams couldn't do the mapping. We would
+  need to extend capability in CMEPS to allow this. And it would need to
+  recognize that it couldn't compute maps for it. We plan to meet with
+  people to see if this makes sense and is the best direction. Ben got
+  back this week.  Bob is busy with another project and has PTO rest of
+  this week. So possibly in the next week or two.
+- [x] Erik/Bill: Should we use stub ROF and stub GLC in more of our
+  tests?
+- [x] Erik: Kate needs some work on the release branch for a
+  simulation. How do we prioritize and who works on what?
+- [x] Erik: FYI CESM2.2.0. There is one alpha tag in test, and one more
+  alpha tag to do. My once again "last" CTSM tag is done. At this point
+  there are only a two component tags to finish up (one cime, one CAM).
+- [x] Erik: I may need to have a `ctsm_cime_config` directory separate
+  from `cime_config` for CTSM as a component. On the release branch I
+  seemed to be able to get this to work without that. It actually might
+  be an advantage to have a new directory though. What are people's
+  thoughts on that? For example, I can probably pretty easily change the
+  XML variables to all start with `CTSM_` with no penalty. CLM45/CLM50
+  will still have variables with `CLM_`. The one I'd likely leave alone is
+  `CLM_USRDAT_NAME`.
+- [x] Bill: issue 1001 on mksurfdata_map wetlands:
+  - The biggest issue is that this doesn't do what we said we wanted,
+    which was: if using no_inlandwet, then wetlands should only be 0 or
+    100%
+    - What do we want in this case? Renormalize the existing special
+      landunits to be 100%??
+    - What is the priority of this?
+  - A secondary issue is the possibility of some edge cases right now,
+    particularly if we have glacier (or lake??) area > 0 but less than
+    0.5%.
+
+## Next steps with `fates_main_api`
+
+Regression testing looks good (except for one build-namelist issue
+related to recent lightning changes). Answer changes, but that's
+expected. FATES scientists will look at and sign off on diffs.
+
+We're fine with Greg pushing the branch to escomp himself whenever he's
+ready.
+
+We'll get the new FATES API into 5.1, but after the PPE stuff is done.
+
+Is there anything past dev 093 that FATES folks want?
+- They are interested in the hillslope hydrology, but that hasn't come
+  to master yet.
+- Some of the other things are irrelevant with FATES (LUNA bug fix,
+  bioenergy crops)
+- Would be nice to get cime updates, though
+
+Should fates next api branch update cime by itself? General feeling is
+to just update to more recent ctsm that brings in a more recent cime,
+unless there's a specific need to get a more recent cime.
+
+## Kate's needs for 2.1 release branch
+
+Dave suggests just having them do a namelist change if they need this
+within the next couple of weeks.
+
+## Need for a separate `ctsm_cime_config` directory
+
+Bill: Hesitant to have duplication that may live for a relatively long
+time. Let's plan to use "clm51" for now. Wait to do the rename until
+we're ready to do it in basically one fell swoop - within, say, a
+couple-week period. It's okay to have this duplication live for a short
+time (to give a week or two to update fully coupled and CAM
+configurations).
+
+## mksurfdata_map wetlands issue
+
+Issue #1001: feeling is, let's not worry about this for now.
 
 # Aug 13th, 2020
 
