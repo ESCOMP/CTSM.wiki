@@ -22,7 +22,9 @@
 - [ ] Erik: I may need to have a "ctsm_cime_config" directory separate from
   "cime_config" for CTSM as a component. On the release branch I seemed to be
   able to get this to work without that. It actually might be an advantage to
-  have a new directory though. What are people's thoughts on that?
+  have a new directory though. What are people's thoughts on that? For example, I can probably
+  pretty easily change the XML variables to all start with "CTSM_" with no penalty. CLM45/CLM50
+  will still have variables with CLM_. The one I'd likely leave alone is CLM_USRDAT_NAME.
 
 # Aug 13th, 2020
 
