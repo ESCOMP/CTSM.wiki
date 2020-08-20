@@ -1,3 +1,21 @@
+# Aug 20th, 2020
+
+## Agenda
+
+- [ ] Erik/Naoki: Ben is back, and helping. Naoki has a few things to try. Will
+ try to possibly meet with Ben/Bob next week. We now have 57 problem elements, down from 114. One
+ problem is likely the shared line for elements that go across the date-line. It likely
+ recognizes that both elements share the same line, so one way to handle it is to shift
+ one of the polygons a tiny amount. Naoki is looking into this.
+- [ ] Erik/Naoki: I've been thinking about how to eliminate needing to read in the mesh. I
+ think using "Location streams" for the component is the way to go. There would be a separate
+ file that just has the center coordinates for each polygon. You'd have the option to read either
+ one, but location streams couldn't do the mapping. We would need to extend capability in CMEPS
+ to allow this. And it would need to recognize that it couldn't compute maps for it. We plan to 
+ meet with people to see if this makes sense and is the best direction. Ben got back this week.
+ Bob is busy with another project and has PTO rest of this week. So possibly in the next week or two.
+- [ ] Erik/Bill: Should we use stub ROF and stub GLC in more of our tests?
+
 # Aug 13th, 2020
 
 ## Agenda
