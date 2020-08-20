@@ -19,6 +19,10 @@
   and who works on what?
 - [ ] Erik: FYI CESM2.2.0. There is one alpha tag in test, and one more alpha tag to do. My once again
   "last" CTSM tag is done. At this point there are only a two component tags to finish up (one cime, one CAM).
+- [ ] Erik: I may need to have a "ctsm_cime_config" directory separate from
+  "cime_config" for CTSM as a component. On the release branch I seemed to be
+  able to get this to work without that. It actually might be an advantage to
+  have a new directory though. What are people's thoughts on that?
 
 # Aug 13th, 2020
 
