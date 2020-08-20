@@ -1,7 +1,8 @@
 # Aug 20th, 2020
 
 ## Agenda
-
+- [ ] Greg/Erik/Bill: Validation of fates_main_api and discussion of next steps (porting to
+ escomp github repo, merging into ctsm master)
 - [ ] Erik/Naoki: Ben is back, and helping. Naoki has a few things to try. Will
  try to possibly meet with Ben/Bob next week. We now have 57 problem elements, down from 114. One
  problem is likely the shared line for elements that go across the date-line. It likely
