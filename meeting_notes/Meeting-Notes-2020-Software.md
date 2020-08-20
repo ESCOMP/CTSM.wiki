@@ -15,6 +15,10 @@
  meet with people to see if this makes sense and is the best direction. Ben got back this week.
  Bob is busy with another project and has PTO rest of this week. So possibly in the next week or two.
 - [ ] Erik/Bill: Should we use stub ROF and stub GLC in more of our tests?
+- [ ] Erik: Kate needs some work on the release branch for a simulation. How do we prioritize
+  and who works on what?
+- [ ] Erik: FYI CESM2.2.0. There is one alpha tag in test, and one more alpha tag to do. My once again
+  "last" CTSM tag is done. At this point there are only a few component tags to finish up.
 
 # Aug 13th, 2020
 
