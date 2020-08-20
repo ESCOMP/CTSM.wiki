@@ -8,11 +8,34 @@
 - Do we consider saving space at CG as a backup?
 
 ### Update on Status of CTSM_FATES:
-1. Greg's rebase PR;
+1. Greg's rebase PR: 
+- up to dev_tag093 on Greg's repo https://github.com/glemieux/ctsm/tree/fates_main_api
+- regression tests completed
+- look for users to test this (Jackie has volunteered)
+- will create branch on ctsm github soon (needs cime update)
+- eventually want to merge into CTSM5.1 tag 
+
 2. Rosie and Charlie's work, especially  WRT the rebase (#1);  
+- This is already included in the fate_main_api rebase
+- Charlie has additional PR to help understand timing costs of FATES.
+- Wait for Rosies return to get 'final' parameterization
+- Do we need to harmonize Jackie's fire parameterization and Rosie's work?
+
 3. Getting CTSM-FATES into the CTSM5.1 tag (is  this necessary  for #4) and
+- NO, run from  branch, which is close to update with CESM2.2
+- Need to resolve lightening data that FATES reading in [Erik].
+- Maybe some cime updates, but Greg thought  these  would be pretty simple
+
 4. Running coupled CESM simulations this fall, what support do we need to  get  this to happen?
+- Jackie and Charlie will do some testing from Greg's branch
+- Rosie will confirm the parameter choices we're using
+- Keith will run 2 degree offline w/ prescribed biogeography w/ competition
+- These simulations will be used to produce initial conditions for F_case to run CAM6 w/ fixed sst's. 
+- Dave suggested that maybe run several flavors of FATES, since we aren't limited by computing?  
+
 5. Timing costs of CTSM(FATES)
+- Charlie thought there's potential savings in the vertical leaf layers that FATES is carrying around, which uses lots of memory.
+- will look at this down the road to see where efficiencies can be made
 
 # Aug 13, 2020
 
