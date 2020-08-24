@@ -1,3 +1,9 @@
+# Aug 27th, 2020
+
+## Agenda
+
+- [ ] Erik: We are planning on removing the fully coupled CLM4.5 compsets: BC5L45BGC, B1850L45BGCR, B1850C5L45BGC, BRCP85L45BGCR, 
+ BRCP85C5L45BGC, BC5L45BGCR, B1850C4L45BGCRBPRP, B1850C4L45BGCBPRP, B1850L45BGCRBPRP, E1850L45TEST. Let us know if NOT OK.
 # Aug 20th, 2020
 
 ## Agenda
