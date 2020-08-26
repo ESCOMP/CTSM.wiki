@@ -4,6 +4,10 @@
 
 - [ ] Erik: We are planning on removing the fully coupled CLM4.5 compsets: BC5L45BGC, B1850L45BGCR, B1850C5L45BGC, BRCP85L45BGCR, 
  BRCP85C5L45BGC, BC5L45BGCR, B1850C4L45BGCRBPRP, B1850C4L45BGCBPRP, B1850L45BGCRBPRP, E1850L45TEST. Let us know if NOT OK.
+- [ ] Erik/Greg: Note, we noticed with Jackie that you can't out of the box read a NetCDF-4 file on cheyenne. The easy workaround
+ is to "nccopy -k 5 <in> <out>". 
+- [ ] Erik/Naoki: Ben is looking into "degenerate cells" in the HDMA mesh. We are trying some things without that.
+
 # Aug 20th, 2020
 
 ## Agenda
