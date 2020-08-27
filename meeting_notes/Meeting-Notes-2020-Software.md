@@ -12,6 +12,8 @@
 - [ ] Erik/Naoki: Ben is looking into "degenerate cells" in the HDMA
   mesh. We are trying some things without that.
 - [ ] Erik: Bill inspired me to take a second look at ctsm5_1 without a second directory, and I got it working.
+- [ ] Erik: I have one bug to fix for the CESM2.2.0 release. That will go
+  into a release tag, but also into main-line development.
 
 # Aug 20th, 2020
 
