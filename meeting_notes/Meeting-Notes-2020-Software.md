@@ -2,19 +2,40 @@
 
 ## Agenda
 
-- [ ] Erik: We are planning on removing the fully coupled CLM4.5
+- [x] Erik: We are planning on removing the fully coupled CLM4.5
   compsets: BC5L45BGC, B1850L45BGCR, B1850C5L45BGC, BRCP85L45BGCR,
   BRCP85C5L45BGC, BC5L45BGCR, B1850C4L45BGCRBPRP, B1850C4L45BGCBPRP,
   B1850L45BGCRBPRP, E1850L45TEST. Let us know if NOT OK.
-- [ ] Erik/Greg: Note, we noticed with Jackie that you can't out of the
+- [x] Erik/Greg: Note, we noticed with Jackie that you can't out of the
   box read a NetCDF-4 file on cheyenne. The easy workaround is to
-  "nccopy -k 5 <in> <out>". This was created with a subsetting script from Sean, so others might run into this.
-- [ ] Erik/Naoki: Ben is looking into "degenerate cells" in the HDMA
+  "nccopy -k 5 <in> <out>". This was created with a subsetting script
+  from Sean, so others might run into this.
+- [x] Erik/Naoki: Ben is looking into "degenerate cells" in the HDMA
   mesh. We are trying some things without that.
-- [ ] Erik: Bill inspired me to take a second look at ctsm5_1 without a second directory, and I got it working.
-- [ ] Erik: I have one bug to fix for the CESM2.2.0 release. That will go
-  into a release tag, but also into main-line development. There is still one cesm alpha tag
- and two CAM tags to go, as well as a cime tag.
+- [x] Erik: Bill inspired me to take a second look at ctsm5_1 without a
+  second directory, and I got it working.
+- [x] Erik: I have one bug to fix for the CESM2.2.0 release. That will
+  go into a release tag, but also into main-line development. There is
+  still one cesm alpha tag and two CAM tags to go, as well as a cime
+  tag.
+- [x] Bill: dynamic lakes
+  - I'm working on avoiding changes to TWS (due to #658)
+
+## Removal of fully-coupled CLM4.5 compsets
+
+This just means that there won't be an alias to make it easy to run
+fully-coupled CLM45 compsets; it will still be possible via the long
+name. It won't be tested in the fully-coupled sense.
+
+Long-term support plan for CLM45: Probably not indefinitely, but unclear
+how long.
+
+Probably reasonable NOT to have CLM45 tests with FATES (in an effort to
+reduce test turnaround time).
+
+## Bug fix for CESM2.2.0
+
+It's just an issue with the initial conditions file.
 
 # Aug 20th, 2020
 
