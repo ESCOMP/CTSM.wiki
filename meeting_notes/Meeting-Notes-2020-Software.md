@@ -13,7 +13,8 @@
   mesh. We are trying some things without that.
 - [ ] Erik: Bill inspired me to take a second look at ctsm5_1 without a second directory, and I got it working.
 - [ ] Erik: I have one bug to fix for the CESM2.2.0 release. That will go
-  into a release tag, but also into main-line development.
+  into a release tag, but also into main-line development. There is still one cesm alpha tag
+ and two CAM tags to go, as well as a cime tag.
 
 # Aug 20th, 2020
 
