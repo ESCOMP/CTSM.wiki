@@ -8,9 +8,10 @@
   B1850L45BGCRBPRP, E1850L45TEST. Let us know if NOT OK.
 - [ ] Erik/Greg: Note, we noticed with Jackie that you can't out of the
   box read a NetCDF-4 file on cheyenne. The easy workaround is to
-  "nccopy -k 5 <in> <out>".
+  "nccopy -k 5 <in> <out>". This was created with a subsetting script from Sean, so others might run into this.
 - [ ] Erik/Naoki: Ben is looking into "degenerate cells" in the HDMA
   mesh. We are trying some things without that.
+- [ ] Erik: Bill inspired me to take a second look at ctsm5_1 without a second directory, and I got it working.
 
 # Aug 20th, 2020
 
