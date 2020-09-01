@@ -3,6 +3,12 @@
 ## Agenda
 
 - [ ] Erik: Should we continue support for mkprocdata_map?
+- [ ] Bill: Switching to stub glc for now rather than CISM2%NOEVOLVE.
+  - Plan is to switch to a data glc within the next year. But this will
+    speed our testing in the meantime.
+  - Any objections?
+  - Plan to change existing noevolve compsets to use sglc, NOT adding
+    `Gs` to the compset aliases
 
 # Aug 27th, 2020
 
