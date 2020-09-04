@@ -17,7 +17,12 @@
 - JRA55 being used to initialize sea ice, ocean (and atmosphere?) components
 - CRUJRA55 used by TRENDY 
     - Use Danica's recent TRENDY simulations as the initial conditions used for the SMYLE hindcasts?
+    - _FROM TRENDY_ Ian Harris (UEA) merged the “new generation” reanalysis from JRA-55 (Japanese 55-year Reanalysis) with the CRU TS dataset.
+      1. All JRA-55 data are regridded to the CRU 0.5° grid using appropriate NCL routines based on the Spherepack package, and masked to give a land-only (excluding Antarctica) dataset.
+      2. For the four variables tmp, dswrf, shum and pre, JRA-55 is aligned to CRU TS (v4.03) tmp, cld, vap and pre (also wet) respectively over land, using the same transformations as previously. The other four variables (pres, ugrd, vgrd, dlwrf) pass through without further modification.
+      3. For years between 1958 and 2019, JRA-55 is used.
 - CLM5 with CRUJRA55 from TRENDY results are here http://webext.cgd.ucar.edu/I20TR/_build_set3G/index.html
+- Sensitivity of model initialized with different forcings (e.g., GSWP3)?
 - Nudging to observed states 
     - e.g., Modifications to get better mean sea ice thickness.  
     - Similar changes for land (soil moisture, LAI)?
