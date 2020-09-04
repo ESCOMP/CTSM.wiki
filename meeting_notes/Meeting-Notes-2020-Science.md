@@ -1,3 +1,27 @@
+# Sept 10, 2020
+
+##  Agenda
+
+### Earth System Prediction Working Group (ESPWG) simulations
+- [ ] Seasonal-to-MultiYear Large Ensemble (SMYLE)
+- 20-member, 2 year hindcasts initialized 4x/year (Nov 1, Feb 1, May 1, Aug 1)
+- Initializations spanning 1970-2019 (50 years) 
+- ESPWG is keen to get the best initial conditions out of each component model
+
+
+- [ ] LWMG interest and contributions?
+- Validation data for hindcasts?
+
+
+- [ ] CLM5 initialization
+- JRA55 being used to initialize sea ice, ocean (and atmosphere?) components
+- CRUJRA55 used by TRENDY 
+    - Use Danica's recent TRENDY simulations as the initial conditions used for the SMYLE hindcasts?
+- CLM5 with CRUJRA55 from TRENDY results are here http://webext.cgd.ucar.edu/I20TR/_build_set3G/index.html
+- Nudging to observed states 
+    - e.g., Modifications to get better mean sea ice thickness.  
+    - Similar changes for land (soil moisture, LAI)?
+
 # Aug 20, 2020
 
 ##  Agenda
