@@ -406,5 +406,9 @@ http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d089_2deg_GSWP3V1_hist/lnd/clm50_ct
 ctsm1.0.dev093 with ctsm1.0.dev089. Results are here:
 http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d093_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d093_2deg_GSWP3V1_hist-clm50_ctsm10d089_2deg_GSWP3V1_hist/setsIndex.html
 
+(2020-09-06) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm1.0.dev104 with ctsm1.0.dev093. Results are here:
+http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d104_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d104_2deg_GSWP3V1_hist-clm50_ctsm10d093_2deg_GSWP3V1_hist/setsIndex.html
+
 ### Tags that have NOT yet been satisfactorily investigated
 
