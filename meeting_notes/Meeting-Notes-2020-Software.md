@@ -16,6 +16,8 @@
 - [ ] Erik: Note, I'm keeping user_nl_clm in ctsm5.1 We could have. it
   change based on version, or move to user_nl_ctsm always. But, user_nl_clm
   is hardcoded into some cime code.
+- [ ] Erik/Bill: Note, Ryan volunteered to help us with the latest CTSM user's-guide. I'm hopeful about this, and hope
+  there might be people like this that could help with certain tasks.
 
 # Aug 27th, 2020
 
