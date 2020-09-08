@@ -2,7 +2,8 @@
 
 ## Agenda
 
-- [ ] Erik: Should we continue support for mkprocdata_map?
+- [ ] Erik: Should we continue support for mkprocdata_map? Keith used it because it was faster.
+  Adam. and Patrick don't have a robust replacement for it.
 - [ ] Bill: Switching to stub glc for now rather than CISM2%NOEVOLVE.
   - Plan is to switch to a data glc within the next year. But this will
     speed our testing in the meantime.
@@ -12,6 +13,9 @@
 - [ ] Erik: Current version of cime for fates_main_api doesn't run on
    izumi, need cime5.8.24 or after. Should we update the ctsm version
    or cime version?
+- [ ] Erik: Note, I'm keeping user_nl_clm in ctsm5.1 We could have. it
+  change based on version, or move to user_nl_ctsm always. But, user_nl_clm
+  is hardcoded into some cime code.
 
 # Aug 27th, 2020
 
