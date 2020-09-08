@@ -1,4 +1,4 @@
-# Sep 3rd, 2020
+# Sep 10th, 2020
 
 ## Agenda
 
@@ -9,6 +9,9 @@
   - Any objections?
   - Plan to change existing noevolve compsets to use sglc, NOT adding
     `Gs` to the compset aliases
+- [ ] Erik: Current version of cime for fates_main_api doesn't run on
+   izumi, need cime5.8.24 or after. Should we update the ctsm version
+   or cime version?
 
 # Aug 27th, 2020
 
