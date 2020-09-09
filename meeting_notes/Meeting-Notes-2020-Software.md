@@ -19,7 +19,9 @@
   Some, scripts assume clm2, but could be more general. Some would be harder to do, especially for ctsm5, is this OK?
 - [ ] Erik/Bill: Note, Ryan volunteered to help us with the latest CTSM user's-guide. I'm hopeful about this, and hope
   there might be people like this that could help with certain tasks.
-- [ ] Erik: 
+- [ ] Erik: CESM2.2.0 release should be two weeks away. There is an alpha/beta tag to do, then. 
+ a release tag, and two CAM release tags. I think we are done now. cesm2 release tags aren't automatically
+  going out. I'm going to leave it like that unless we start doing more of them.
 
 # Aug 27th, 2020
 
