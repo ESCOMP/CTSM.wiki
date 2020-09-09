@@ -2,7 +2,7 @@
 
 ##  Agenda
 
-### Earth System Prediction Working Group (ESPWG) simulations
+### LMWG contributions to Earth System Prediction Working Group (ESPWG) simulations
 - [ ] Seasonal-to-MultiYear Large Ensemble (SMYLE)
 - 20-member, 2 year hindcasts initialized 4x/year (Nov 1, Feb 1, May 1, Aug 1)
 - Initializations spanning 1970-2019 (50 years) 
@@ -10,6 +10,7 @@
 
 
 - [ ] LWMG interest and contributions?
+- Science questions to explore?
 - Validation data for hindcasts?
 
 
