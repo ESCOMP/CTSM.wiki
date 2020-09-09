@@ -30,6 +30,9 @@
     `Gs` to the compset aliases
 - [ ] Bill: okay for me to spend time on reworking test list?
 
+- [ ] Negin: rename PR #1143 questions and discussions. Potential timeline to avoid any conflicts. 
+
+
 # Aug 27th, 2020
 
 ## Agenda
