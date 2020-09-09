@@ -2,26 +2,33 @@
 
 ## Agenda
 
-- [ ] Erik: Should we continue support for mkprocdata_map? Keith used it because it was faster.
-  Adam. and Patrick don't have a robust replacement for it.
+- [ ] Erik: Should we continue support for mkprocdata_map? Keith used it
+  because it was faster.  Adam. and Patrick don't have a robust
+  replacement for it.
+- [ ] Erik: Current version of cime for `fates_main_api` doesn't run on
+  izumi, need cime5.8.24 or after. Should we update the ctsm version or
+  cime version?
+- [ ] Erik: Note, I'm keeping `user_nl_clm` in ctsm5.1 We could have. it
+  change based on version, or move to user_nl_ctsm always. But,
+  `user_nl_clm` is hardcoded into some cime code. I'm also allowing
+  compname to be: clm2, clm4, clm5, or ctsm5.  Some, scripts assume
+  clm2, but could be more general. Some would be harder to do,
+  especially for ctsm5, is this OK?
+- [ ] Erik/Bill: Note, Ryan Johnson volunteered to help us with the
+  latest CTSM user's-guide. I'm hopeful about this, and hope there might
+  be people like this that could help with certain tasks.
+- [ ] Erik: CESM2.2.0 release should be two weeks away. There is an
+  alpha/beta tag to do, then a release tag, and two CAM release tags. I
+  think we are done now. cesm2 release tags aren't automatically going
+  out. I'm going to leave it like that unless we start doing more of
+  them.
 - [ ] Bill: Switching to stub glc for now rather than CISM2%NOEVOLVE.
   - Plan is to switch to a data glc within the next year. But this will
     speed our testing in the meantime.
   - Any objections?
   - Plan to change existing noevolve compsets to use sglc, NOT adding
     `Gs` to the compset aliases
-- [ ] Erik: Current version of cime for fates_main_api doesn't run on
-   izumi, need cime5.8.24 or after. Should we update the ctsm version
-   or cime version?
-- [ ] Erik: Note, I'm keeping user_nl_clm in ctsm5.1 We could have. it
-  change based on version, or move to user_nl_ctsm always. But, user_nl_clm
-  is hardcoded into some cime code. I'm also allowing compname to be: clm2, clm4, clm5, or ctsm5.
-  Some, scripts assume clm2, but could be more general. Some would be harder to do, especially for ctsm5, is this OK?
-- [ ] Erik/Bill: Note, Ryan volunteered to help us with the latest CTSM user's-guide. I'm hopeful about this, and hope
-  there might be people like this that could help with certain tasks.
-- [ ] Erik: CESM2.2.0 release should be two weeks away. There is an alpha/beta tag to do, then. 
- a release tag, and two CAM release tags. I think we are done now. cesm2 release tags aren't automatically
-  going out. I'm going to leave it like that unless we start doing more of them.
+- [ ] Bill: okay for me to spend time on reworking test list?
 
 # Aug 27th, 2020
 
