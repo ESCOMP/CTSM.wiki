@@ -17,7 +17,7 @@
 - [ ] LWMG interest and contributions?
 - Science questions to explore?
 - Validation data for hindcasts?
-
+- Dave and others have questions /concerns re. drift and assessing model skill?
 
 - [ ] CLM5 initialization
 - JRA55 being used to initialize sea ice, ocean (and atmosphere?) components
@@ -32,6 +32,7 @@
 - Nudging to observed states 
     - e.g., Modifications to get better mean sea ice thickness.  
     - Similar changes for land (soil moisture, LAI)?
+- *Do we use some kind of anomaly forced spinup* so the transition to the coupled climate is less abrupt?
 
 ### CESM2 SSP1-2.6 Extensions to 2300? Charlie
 
