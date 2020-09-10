@@ -11,41 +11,79 @@
 
 ## Agenda
 
-- [ ] Erik/Naoki: Meeting with ESMF people tomorrow. Trying some of the
+- [x] Erik/Naoki: Meeting with ESMF people tomorrow. Trying some of the
   smaller grids, but having trouble.
-- [ ] Erik: Should we continue support for mkprocdata_map? Keith used it
-  because it was faster.  Adam. and Patrick don't have a robust
+- [x] Erik: Should we continue support for mkprocdata_map? Keith used it
+  because it was faster. Adam and Patrick don't have a robust
   replacement for it.
-- [ ] Erik: Current version of cime for `fates_main_api` doesn't run on
+- [x] Erik: Current version of cime for `fates_main_api` doesn't run on
   izumi, need cime5.8.24 or after. Should we update the ctsm version or
   cime version?
-- [ ] Erik: Note, I'm keeping `user_nl_clm` in ctsm5.1 We could have. it
-  change based on version, or move to user_nl_ctsm always. But,
+- [x] Erik: Note, I'm keeping `user_nl_clm` in ctsm5.1 We could have. it
+  change based on version, or move to `user_nl_ctsm` always. But,
   `user_nl_clm` is hardcoded into some cime code. I'm also allowing
   compname to be: clm2, clm4, clm5, or ctsm5.  Some, scripts assume
   clm2, but could be more general. Some would be harder to do,
   especially for ctsm5, is this OK?
-- [ ] Erik/Bill: Note, Ryan Johnson volunteered to help us with the
+- [x] Erik/Bill: Note, Ryan Johnson volunteered to help us with the
   latest CTSM user's-guide. I'm hopeful about this, and hope there might
   be people like this that could help with certain tasks.
-- [ ] Erik: CESM2.2.0 release should be two weeks away. There is an
+- [x] Erik: CESM2.2.0 release should be two weeks away. There is an
   alpha/beta tag to do, then a release tag, and two CAM release tags. I
   think we are done now. cesm2 release tags aren't automatically going
   out. I'm going to leave it like that unless we start doing more of
   them.
-- [ ] Bill: Switching to stub glc for now rather than CISM2%NOEVOLVE.
+- [x] Bill: Switching to stub glc for now rather than CISM2%NOEVOLVE.
   - Plan is to switch to a data glc within the next year. But this will
     speed our testing in the meantime.
   - Any objections?
   - Plan to change existing noevolve compsets to use sglc, NOT adding
     `Gs` to the compset aliases
-- [ ] Bill: okay for me to spend time on reworking test list?
+- [x] Bill: okay for me to spend time on reworking test list?
+- [x] Negin: rename PR #1143 questions and discussions. Potential
+  timeline to avoid any conflicts.
+- [x] Erik: Fire changes modify btran2. For backwards compatibility
+  could add a new variable or a switch. If switch -- should probably
+  have another switch besides fire_method and coordinate it with the
+  fire switch.
 
-- [ ] Negin: rename PR #1143 questions and discussions. Potential timeline to avoid any conflicts. 
-- [ ] Erik: Fire changes modify btran2. For backwards compatibility could add a new variable
-  or a switch. If switch -- should probably have another switch besides fire_method and coordinate
-  it with the fire switch.
+## Single precision on surface datasets
 
+Sean ran into a problem with single precision fields on the surface
+dataset: leads to garbage values.
+- Bill: this is a known issue with pio1. We're planning to switch to
+  pio2 relatively soon, so are leaving this issue unresolved for now.
+  
+Sean also asks why we use double precision on our restart file. We could
+consider moving at least some fields to single precision, though Erik
+remembers running into problems with having single precision variables a
+while ago.
+
+## FATES with hillslopes
+
+Sean: merged `fates_main_api` with hillslope and ran the two
+together. It ran! Jackie will look at FATES stuff.
+
+However, it died trying to write the restart. Ryan can help with that.
+
+Also, issues with `init_interp`.
+- Bill: this is known not to work with FATES
+
+## mkprocdata_map
+
+Keith is using it. We'll keep it as long as people are using it.
+
+## `clm` vs. `ctsm` in names
+
+`user_nl_ctsm` vs. `user_nl_clm`: Feeling is: let's wait to change this
+until we're ready to change everything at once (all "clm" to "ctsm").
+
+History file names: Again, let's wait to change this until we change
+everything at once.
+
+Overall feeling: let's back out the compset naming of 'CTSM', going back
+to 'CLM51', then think about how & when we want to rip the band-aid off
+(i.e., changing all names at once).
 
 # Aug 27th, 2020
 
