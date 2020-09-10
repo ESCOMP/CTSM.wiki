@@ -3,6 +3,9 @@
 ## Agenda
 
 - [ ] Erik: Note labelling suggestion in FATES for loops/if statements. Should we do the same? https://github.com/NGEET/fates/issues/691
+- [ ] Erik: I do spend time getting things to align in columns in CTSM, since this is an established
+   standard (commas in use statements for example). This does require effort, should we abandon this
+   effort for ongoing changes?
 
 # Sep 10th, 2020
 
