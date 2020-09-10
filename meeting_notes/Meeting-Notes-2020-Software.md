@@ -1,3 +1,9 @@
+# Sep 17th, 2020
+
+## Agenda
+
+- [ ] Erik: Note labelling suggestion in FATES for loops/if statements. Should we do the same? https://github.com/NGEET/fates/issues/691
+
 # Sep 10th, 2020
 
 ## Agenda
