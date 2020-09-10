@@ -1,6 +1,11 @@
 # Sept 10, 2020
 
 ##  Agenda
+### Updates and kudos
+- CESM2.2 release ~ 2 weeks away
+- Sean and Jackie have hillslope-FATES model running!  Hopefully updates to come.
+- Gordon awarded NSF Cyber-infrastructure award for NEON-NCAR collaborations to run single point CLM in cloud w/ NEON data
+- Gretchen welcomed Eugene into her family
 
 ### LMWG contributions to Earth System Prediction Working Group (ESPWG) simulations
 - [ ] Seasonal-to-MultiYear Large Ensemble (SMYLE)
@@ -27,6 +32,8 @@
 - Nudging to observed states 
     - e.g., Modifications to get better mean sea ice thickness.  
     - Similar changes for land (soil moisture, LAI)?
+
+### CESM2 SSP1-2.6 Extensions to 2300? Charlie
 
 # Aug 20, 2020
 
