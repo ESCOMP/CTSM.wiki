@@ -33,6 +33,9 @@
 - [ ] Bill: okay for me to spend time on reworking test list?
 
 - [ ] Negin: rename PR #1143 questions and discussions. Potential timeline to avoid any conflicts. 
+- [ ] Erik: Fire changes modify btran2. For backwards compatibility could add a new variable
+  or a switch. If switch -- should probably have another switch besides fire_method and coordinate
+  it with the fire switch.
 
 
 # Aug 27th, 2020
