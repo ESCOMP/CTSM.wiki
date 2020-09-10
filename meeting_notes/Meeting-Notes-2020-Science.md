@@ -32,9 +32,11 @@
 - Nudging to observed states 
     - e.g., Modifications to get better mean sea ice thickness.  
     - Similar changes for land (soil moisture, LAI)?
-- *Do we use some kind of anomaly forced spinup* so the transition to the coupled climate is less abrupt?
+- _Do we use some kind of anomaly forced spinup_ so the transition to the coupled climate is less abrupt?
 
 ### CESM2 SSP1-2.6 Extensions to 2300? Charlie
+- Will present to co-chairs next week.  Need to find out if Mike Mills and others have time to do this quickly?
+
 
 # Aug 20, 2020
 
