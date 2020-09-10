@@ -2,6 +2,8 @@
 
 ## Agenda
 
+- [ ] Greg: PR #1137 has two unexpected `aux_clm` failures.  
+  `LILACSMOKE_Vnuopc_D_Ld2` is failing MODEL_BUILD.  Thoughts?
 - [ ] Erik: Should we continue support for mkprocdata_map? Keith used it
   because it was faster.  Adam. and Patrick don't have a robust
   replacement for it.
