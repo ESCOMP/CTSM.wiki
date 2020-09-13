@@ -2,10 +2,13 @@
 
 ## Agenda
 
-- [ ] Erik: Note labelling suggestion in FATES for loops/if statements. Should we do the same? https://github.com/NGEET/fates/issues/691
-- [ ] Erik: I do spend time getting things to align in columns in CTSM, since this is an established
-   standard (commas in use statements for example). This does require effort, should we abandon this
-   effort for ongoing changes?
+- [ ] Erik: Note labelling suggestion in FATES for loops/if
+  statements. Should we do the same?
+  https://github.com/NGEET/fates/issues/691
+- [ ] Erik: I do spend time getting things to align in columns in CTSM,
+  since this is an established standard (commas in use statements for
+  example). This does require effort, should we abandon this effort for
+  ongoing changes?
 
 # Sep 10th, 2020
 
@@ -54,10 +57,10 @@ dataset: leads to garbage values.
 - Bill: this is a known issue with pio1. We're planning to switch to
   pio2 relatively soon, so are leaving this issue unresolved for now.
   
-Sean also asks why we use double precision on our restart file. We could
-consider moving at least some fields to single precision, though Erik
-remembers running into problems with having single precision variables a
-while ago.
+Sean also asks why we use double precision on our surface datasets. We
+could consider moving at least some fields to single precision, though
+Erik remembers running into problems with having single precision
+variables a while ago.
 
 ## FATES with hillslopes
 
