@@ -9,6 +9,13 @@
   since this is an established standard (commas in use statements for
   example). This does require effort, should we abandon this effort for
   ongoing changes?
+- Erik/Naoki: We have HDMA grid working for regional for just over the Amazon.
+- Erik/Naoki: CONUS and MERIT grids status?
+- Erik/Naoki: Much of the problems we are having is due to the difference between WGS84-ellipsoid and
+  spherical coordinates. When converting to ESMF_Mesh OCGIS is having to convert the coordinates. Since,
+  these are very intricate gridcells the normal tricks of expanding by a small amount aren't working 
+  reliably. One option is to have Naoki create mapping files that we use in place of ESMF regridding.
+- Erik: CESM2.1 release testdb https://csegweb.cgd.ucar.edu/testdb/cgi-bin/viewReleaseTag.cgi?tag_id=506
 
 # Sep 10th, 2020
 
