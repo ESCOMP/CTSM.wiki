@@ -24,7 +24,9 @@
   by NUOPC.
 - Erik/Naoki: We think a workable workflow would be to have a few maps created offline, and then change
   the NUOPC cap to read in a location stream rather than a mesh. So then the mesh read wouldn't take so
-  long. Right now the mesh read takes too long, and we have to use the large memory nodes.
+  long. Right now the mesh read takes too long, and we have to use the large memory nodes. We probably
+  need to bring in Mariana and the ESMF team to go over that approach. And Mariana should be brought
+  up to speed on the problems we are having.
 - Erik/Naoki: Tried running a case for an offline regridding case that worked (but has fractions > 1, and
   degenerate points) (and before we tried some new things in OCGIS, that now aren't regridding anymore). This
   case failed on a large disk write (it would have to writing out many TB of data at once).
