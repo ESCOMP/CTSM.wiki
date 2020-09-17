@@ -27,6 +27,12 @@
   and can't be shared. We think getting this to work in ESMF would be
   better long term. We will have to figure out how to convert the file
   format to one that can be read by NUOPC.
+- [ ] Erik/Naoki: Tried running a case for an offline regridding case
+  that worked (but has fractions > 1, and degenerate points) (and before
+  we tried some new things in OCGIS, that now aren't regridding
+  anymore). This case took nearly 6 hours of wallclock (90 tasks, on 30 large
+  memory nodes), just to do some of the initialization. It died with a 
+  subscript overflow in mizuRoute.
 - [ ] Erik/Naoki: We think a workable workflow would be to have a few
   maps created offline, and then change the NUOPC cap to read in a
   location stream rather than a mesh. So then the mesh read wouldn't
@@ -34,11 +40,6 @@
   use the large memory nodes. We probably need to bring in Mariana and
   the ESMF team to go over that approach. And Mariana should be brought
   up to speed on the problems we are having.
-- [ ] Erik/Naoki: Tried running a case for an offline regridding case
-  that worked (but has fractions > 1, and degenerate points) (and before
-  we tried some new things in OCGIS, that now aren't regridding
-  anymore). This case failed on a large disk write (it would have to
-  writing out many TB of data at once).
 - [ ] Erik: CESM2.1 release testdb
   https://csegweb.cgd.ucar.edu/testdb/cgi-bin/viewReleaseTag.cgi?tag_id=506
 
