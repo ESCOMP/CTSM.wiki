@@ -2,21 +2,21 @@
 
 ## Agenda
 
-- [ ] Erik: Note labelling suggestion in FATES for loops/if
+- [x] Erik: Note labelling suggestion in FATES for loops/if
   statements. Should we do the same?
   https://github.com/NGEET/fates/issues/691
-- [ ] Erik: I do spend time getting things to align in columns in CTSM,
+- [x] Erik: I do spend time getting things to align in columns in CTSM,
   since this is an established standard (commas in use statements for
   example). This does require effort, should we abandon this effort for
   ongoing changes?
-- [ ] Erik/Naoki: Good news -- we have HDMA grid working for regional
+- [x] Erik/Naoki: Good news -- we have HDMA grid working for regional
   for just over the Amazon. Took more than an hour to read for a very
   small grid. Running was quick, but the setup was really long.
-- [ ] Erik/Naoki: We have two other grids, CONUS, and higher resolution
+- [x] Erik/Naoki: We have two other grids, CONUS, and higher resolution
   (MERIT-Hydro 10x more polygons) to try.  Naoki is going to work with
   Ben about these two. We think MERIT-Hydro might have fewer vertices
   per gridcell and that might actually work better.
-- [ ] Erik/Naoki: Much of the problems we are having is due to the
+- [x] Erik/Naoki: Much of the problems we are having is due to the
   difference between WGS84-ellipsoid and spherical coordinates. When
   converting to ESMF_Mesh OCGIS is having to convert the
   coordinates. Since, these are very intricate gridcells the normal
@@ -27,21 +27,50 @@
   and can't be shared. We think getting this to work in ESMF would be
   better long term. We will have to figure out how to convert the file
   format to one that can be read by NUOPC.
-- [ ] Erik/Naoki: Tried running a case for an offline regridding case
+- [x] Erik/Naoki: Tried running a case for an offline regridding case
   that worked (but has fractions > 1, and degenerate points) (and before
   we tried some new things in OCGIS, that now aren't regridding
   anymore). This case took nearly 6 hours of wallclock (90 tasks, on 30 large
   memory nodes), just to do some of the initialization. It died with a 
   subscript overflow in mizuRoute.
-- [ ] Erik/Naoki: We think a workable workflow would be to have a few
+- [x] Erik/Naoki: We think a workable workflow would be to have a few
   maps created offline, and then change the NUOPC cap to read in a
   location stream rather than a mesh. So then the mesh read wouldn't
   take so long. Right now the mesh read takes too long, and we have to
   use the large memory nodes. We probably need to bring in Mariana and
   the ESMF team to go over that approach. And Mariana should be brought
   up to speed on the problems we are having.
-- [ ] Erik: CESM2.1 release testdb
+- [x] Erik: CESM2.1 release testdb
   https://csegweb.cgd.ucar.edu/testdb/cgi-bin/viewReleaseTag.cgi?tag_id=506
+
+## Labeling for loops (and possibly if statements)
+
+Motivation: Rosie has said that she spends a lot of time trying to
+figure out where loops and if statements begin and end, so suggests
+labeling them.
+
+Discussion: Some general agreement that it could be helpful to label
+loops when there are very long or deeply nested loops. Some editor
+support can help with this, but it can be helpful to not require this
+editor support.
+
+Conclusion: we'll try to do this where it makes sense, but not make it a
+high priority / enforced standard.
+
+## Aligning code in columns
+
+Bill feels: do it if it doesn't take too much time, but don't keep it as
+a required standard, or feel like we always need to do it. Erik agrees.
+
+## mizuRoute updates
+
+(See agenda above for a bunch of notes.)
+
+Acceptability of using pre-made maps? Probably fine as long as
+mizuRoute is not the standard way of running. But we will likely need to
+resolve some of these issues long-term: if we want mizuRoute to be the
+standard way of running, then we probably need to be able to generate
+mapping files online - but this should be discussed with Mariana.
 
 # Sep 10th, 2020
 
