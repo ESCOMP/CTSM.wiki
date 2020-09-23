@@ -35,13 +35,6 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON THE RELEASE BRANCH BUT NOT ON MAIN
 
-* [Issue#590](https://github.com/ESCOMP/CTSM/issues/590): Sporadic large CO2 uptake causing coupled CLM_CO2_TYPE=prognostic run to abort
-
-  This is due to the fact that a large negative flux is coming from xsmrpool_to_atm_patch, which occurs at harvest in a single time step.  This was fixed by dribbling the flux at crop harvest to the atmosphere over about a half year.
-
-  This bug has been fixed on the release branch (release-clm5.0.16) but not on main.
-
-  NO CMIP6 simulations are affected.
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN BUT NOT ON THE RELEASE BRANCH
 
@@ -152,5 +145,13 @@ The following summarizes major bugs and issues found since the release of CLM5
   All transient pft configurations with create_crop_landunit = .true. and use_crop = .false. (which requires do_transient_crops = .false.)
 
   This bug has been fixed on main (ctsm1.0.dev013) and on the release branch (release-clm5.0.11).
+
+  NO CMIP6 simulations are affected.
+
+* [Issue#590](https://github.com/ESCOMP/CTSM/issues/590): Sporadic large CO2 uptake causing coupled CLM_CO2_TYPE=prognostic run to abort
+
+  This is due to the fact that a large negative flux is coming from xsmrpool_to_atm_patch, which occurs at harvest in a single time step.  This was fixed by dribbling the flux at crop harvest to the atmosphere over about a half year.
+
+  This bug has been fixed on main (ctsm1.0.dev093) and on the release branch (release-clm5.0.16).
 
   NO CMIP6 simulations are affected.
