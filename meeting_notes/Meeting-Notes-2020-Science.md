@@ -1,3 +1,17 @@
+# Sept 24, 2020
+
+##  Agenda
+### Updates and kudos
+- CESM2.2 release tag made
+- CTSM5.1 tag made
+- FATES w/ nutrients and hillslope are on their way.
+
+### Isla Simpson presents on improvements on an increase in wintertime variance in  TREFHT with CLM5.
+
+### Dave, Daniel & Keith on initial CTSM5.1 parameterization and PPE plans
+
+
+
 # Sept 10, 2020
 
 ##  Agenda
