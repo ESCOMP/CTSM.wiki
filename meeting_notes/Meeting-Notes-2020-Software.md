@@ -1,12 +1,97 @@
-# Sep 23rd, 2020
+# Oct 8, 2020
 
 ## Agenda
 
-- [ ] Erik: What name should we give the PPE branch? I think it should be pushed to ESCOMP
-- [ ] Erik: Looks like the release-cesm2.2.0 tag was just made. The announcement will likely
-   be done when web-pages are done.
+- [ ] Tool chain deep dive
+
+# Oct 1, 2020
+
+# Sept 24, 2020
+
+## Agenda
+
+- [x] Erik: What name should we give the PPE branch? I think it should
+  be pushed to ESCOMP
+- [x] Erik: Looks like the release-cesm2.2.0 tag was just made. The
+   announcement will likely be done when web-pages are done.
+- [x] Sam's priorities
 - [ ] Upcoming tags
 - [ ] PPE Project
+
+## FATES & Hillslope model
+
+Seems to be working without restarts.
+
+Restart issue: the indexing of columns, etc., is changed with
+hillslopes. Ryan is making progress towards fixing this.
+
+## PPE branch
+
+Erik suggests pushing this to ESCOMP. Bill agrees; leave it there as
+long as it's still being used, then just leave tags in place.
+
+Name: ppe
+
+## Sam's priorities
+
+### OCGIS work
+
+Replacing parts of the mkmapdata toolchain with Ben Koziol's ocgis tool.
+
+Latest status: not flexible with configurations that involve more than 8
+CPUs.
+
+Main concern is making sure that this works on a range of systems with
+different memory availability - e.g., cheyenne's regular nodes (not
+large memory), izumi and/or other cgd systems.
+
+Ease of installation: Sam has gotten this installed on izumi... there
+were some initial snags but they got past them, and then were able to
+get it installed the same way on another CGD machine. (See
+https://github.com/ESCOMP/CTSM/issues/645#issuecomment-573371962)
+
+Also need to test to make sure that surface datasets created with these
+new mapping files are the same as old within roundoff.
+
+### Reduce duplication between caps
+
+https://github.com/ESCOMP/CTSM/pull/1086
+
+Ready to go
+
+### Gridcell-level balance checks for water & energy
+
+https://github.com/ESCOMP/CTSM/issues/201
+
+Sam started this a bit
+
+### Other LILAC-related things
+
+Workflow / toolchain: replacing the series of tools with (ideally) a
+single, streamlined tool.
+
+CSU SAM model... unclear whether this will be Sam or Negin primarily,
+but in any case will be a few weeks off.
+
+## CN critically negative
+
+CN critically negative when changing the time step of the model to 20
+min, for some carbon pool. Recollection is that it runs for a few days
+before dying.
+
+Based on line where it's dying: it looks like this is leafc.
+
+Unsure whether this is a crop point... could determine that (by turning
+off the crop model or adding a write statement).
+
+Could this be related to xsmr? If so, the bug fix related to xsmr could
+fix it. This came in in dev093, but is off by default.
+
+Actually, no: still ran into this error with crop off, and the xsmr fix
+is only for crop.
+
+May want to rule out bad forcing from CAM... we may want to start by
+seeing if an I compset crashes with a 20-minute time step.
 
 # Sep 17th, 2020
 
