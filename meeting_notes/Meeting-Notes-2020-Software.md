@@ -3,6 +3,8 @@
 ## Agenda
 
 - [ ] Erik: What name should we give the PPE branch? I think it should be pushed to ESCOMP
+- [ ] Erik: Looks like the release-cesm2.2.0 tag was just made. The announcement will likely
+   be done when web-pages are done.
 - [ ] Upcoming tags
 - [ ] PPE Project
 
