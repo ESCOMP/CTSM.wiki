@@ -1,10 +1,9 @@
-# Oct 8, 2020
+# Oct 1, 2020
 
 ## Agenda
 
-- [ ] Tool chain deep dive
-
-# Oct 1, 2020
+- [ ] Tool chain deep dive: go through the current tools and their data
+  flow, start thinking about what a unified tool could look like
 
 # Sept 24, 2020
 
@@ -15,8 +14,8 @@
 - [x] Erik: Looks like the release-cesm2.2.0 tag was just made. The
    announcement will likely be done when web-pages are done.
 - [x] Sam's priorities
-- [ ] Upcoming tags
-- [ ] PPE Project
+- [x] Upcoming tags
+- [x] PPE Project
 
 ## FATES & Hillslope model
 
