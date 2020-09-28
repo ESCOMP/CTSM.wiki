@@ -1,9 +1,15 @@
-# Oct 1, 2020
+# Oct 8, 2020
 
 ## Agenda
 
 - [ ] Tool chain deep dive: go through the current tools and their data
   flow, start thinking about what a unified tool could look like
+
+# Oct, 1, 2020
+
+## Agenda
+
+- [ ] Erik: My priorities for tags to bring to main-dev outside of PPE work?
 
 # Sept 24, 2020
 
