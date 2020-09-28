@@ -10,6 +10,8 @@
 ## Agenda
 
 - [ ] Erik: My priorities for tags to bring to main-dev outside of PPE work?
+- [ ] Erik: Chris got the Trendy-2019 branch working. Should we have Danica continue her simulation
+   to after where it died?
 
 # Sept 24, 2020
 
