@@ -9,6 +9,14 @@
 
 ## Agenda
 
+- [ ] Bill: Dynamic lake `mksurfdata_map` work:
+  - Looking back at the outstanding todos, a lot of them have to do with
+    mksurfdata.pl, or interfacing between mksurfdata.pl and
+    `mksurfdata_map`. I feel like this is outside the scope of what we
+    typically (or ever) ask outside collaborators to do. Inne may be
+    able to handle it, but I wonder if we should just offer to do these
+    final pieces ourselves.
+  - Who and when?
 - [ ] Erik: My priorities for tags to bring to main-dev outside of PPE work?
 - [ ] Erik: Chris got the Trendy-2019 branch working. Should we have Danica continue her simulation
    to after where it died?
@@ -19,14 +27,6 @@
   - My intuition is that it isn't very important, though if we want it
     done, it would be at least slightly faster for me to do it now,
     since my mind is in it.
-- [ ] Bill: Dynamic lake `mksurfdata_map` work:
-  - Looking back at the outstanding todos, a lot of them have to do with
-    mksurfdata.pl, or interfacing between mksurfdata.pl and
-    `mksurfdata_map`. I feel like this is outside the scope of what we
-    typically (or ever) ask outside collaborators to do. Inne may be
-    able to handle it, but I wonder if we should just offer to do these
-    final pieces ourselves.
-  - Who and when?
 - [ ] Erik: What are views on a CESM2.2.1 release versus going directly to
   CESM2.3.0? Maintaining both main-dev and release-clm5.0 is expensive as it
   is, adding the release-cesm2.2 is even more so. I already have something on it
