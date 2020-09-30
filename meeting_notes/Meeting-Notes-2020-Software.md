@@ -12,6 +12,13 @@
 - [ ] Erik: My priorities for tags to bring to main-dev outside of PPE work?
 - [ ] Erik: Chris got the Trendy-2019 branch working. Should we have Danica continue her simulation
    to after where it died?
+- [ ] Bill: https://github.com/ESCOMP/CTSM/issues/1166 follow-up
+- [ ] Bill: https://github.com/ESCOMP/CTSM/issues/1167 follow-up
+  - Probably a couple of days of work, for analysis, backwards
+    compatibility, testing
+  - My intuition is that it isn't very important, though if we want it
+    done, it would be at least slightly faster for me to do it now,
+    since my mind is in it.
 - [ ] Bill: Dynamic lake `mksurfdata_map` work:
   - Looking back at the outstanding todos, a lot of them have to do with
     mksurfdata.pl, or interfacing between mksurfdata.pl and
