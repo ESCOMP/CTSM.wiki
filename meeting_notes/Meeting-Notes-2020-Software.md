@@ -27,6 +27,13 @@
     able to handle it, but I wonder if we should just offer to do these
     final pieces ourselves.
   - Who and when?
+- [ ] Erik: What are views on a CESM2.2.1 release versus going directly to
+  CESM2.3.0? Maintaining both main-dev and release-clm5.0 is expensive as it
+  is, adding the release-cesm2.2 is even more so. I already have something on it
+  that needs to come to main-dev. If I understand Mariana's view the reason for
+  needing CESM2.2.1 is to prevent people who need CESM2.2 from having to get the
+  extra stuff that will come in CESM2.3 (such as NUOPC). If we really need to 
+  maintain three branches -- so be it -- but let's make sure we don't do so needlessly.
 
 # Sept 24, 2020
 
