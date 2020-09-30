@@ -12,6 +12,14 @@
 - [ ] Erik: My priorities for tags to bring to main-dev outside of PPE work?
 - [ ] Erik: Chris got the Trendy-2019 branch working. Should we have Danica continue her simulation
    to after where it died?
+- [ ] Bill: Dynamic lake `mksurfdata_map` work:
+  - Looking back at the outstanding todos, a lot of them have to do with
+    mksurfdata.pl, or interfacing between mksurfdata.pl and
+    `mksurfdata_map`. I feel like this is outside the scope of what we
+    typically (or ever) ask outside collaborators to do. Inne may be
+    able to handle it, but I wonder if we should just offer to do these
+    final pieces ourselves.
+  - Who and when?
 
 # Sept 24, 2020
 
