@@ -9,7 +9,7 @@
 
 ## Agenda
 
-- [ ] Bill: Dynamic lake `mksurfdata_map` work:
+- [x] Bill: Dynamic lake `mksurfdata_map` work:
   - Looking back at the outstanding todos, a lot of them have to do with
     mksurfdata.pl, or interfacing between mksurfdata.pl and
     `mksurfdata_map`. I feel like this is outside the scope of what we
@@ -17,25 +17,52 @@
     able to handle it, but I wonder if we should just offer to do these
     final pieces ourselves.
   - Who and when?
-- [ ] Erik: My priorities for tags to bring to main-dev outside of PPE work?
-- [ ] Erik: Chris got the Trendy-2019 branch working. Should we have Danica continue her simulation
-   to after where it died?
-- [ ] Bill: https://github.com/ESCOMP/CTSM/issues/1166 follow-up
-- [ ] Bill: https://github.com/ESCOMP/CTSM/issues/1167 follow-up
-  - Probably a couple of days of work, for analysis, backwards
-    compatibility, testing
-  - My intuition is that it isn't very important, though if we want it
-    done, it would be at least slightly faster for me to do it now,
-    since my mind is in it.
-- [ ] Bill: Should I fix fire issue
-  https://github.com/ESCOMP/CTSM/issues/1170 ? It will change answers.
-- [ ] Erik: What are views on a CESM2.2.1 release versus going directly to
+- [x] Erik: Chris got the Trendy-2019 branch working. Should we have
+   Danica continue her simulation to after where it died?
+- [x] Erik: What are views on a CESM2.2.1 release versus going directly to
   CESM2.3.0? Maintaining both main-dev and release-clm5.0 is expensive as it
   is, adding the release-cesm2.2 is even more so. I already have something on it
   that needs to come to main-dev. If I understand Mariana's view the reason for
   needing CESM2.2.1 is to prevent people who need CESM2.2 from having to get the
   extra stuff that will come in CESM2.3 (such as NUOPC). If we really need to 
   maintain three branches -- so be it -- but let's make sure we don't do so needlessly.
+- [x] Bill: https://github.com/ESCOMP/CTSM/issues/1166 follow-up
+- [x] Bill: https://github.com/ESCOMP/CTSM/issues/1167 follow-up
+  - Probably a couple of days of work, for analysis, backwards
+    compatibility, testing
+  - My intuition is that it isn't very important, though if we want it
+    done, it would be at least slightly faster for me to do it now,
+    since my mind is in it.
+- [x] Bill: Should I fix fire issue
+  https://github.com/ESCOMP/CTSM/issues/1170 ? It will change answers.
+- [x] Erik: My priorities for tags to bring to main-dev outside of PPE work?
+
+## Dynamic lakes
+
+Agreement that we should do these last pieces ourselves. These last
+pieces aren't too urgent.
+
+Eventually, we may have mizuRoute predict lake area changes (similar to
+glacier), but that's relatively far out.
+
+For now, we'll get the new lake areas for present day, as well as her
+transient data set, then we'll take it from there.
+
+## Trendy fix
+
+Dave: At this point, we're already working on next year's trendy. She
+should just do the run that she did for this year's trendy, not the 2019
+one.
+
+## Views on CESM2.2.1 release
+
+Erik's hope is that we don't need to put too much time into maintaining
+the 2.2 branch.
+
+One thing we could do is to avoid updating our 2.2 branch unless it's
+really causing major problems in a coupled context.
+
+Do we need to fix the dribble thing in the 2.2 branch? Probably not.
 
 # Sept 24, 2020
 
