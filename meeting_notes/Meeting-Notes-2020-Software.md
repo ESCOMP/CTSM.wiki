@@ -27,6 +27,8 @@
   - My intuition is that it isn't very important, though if we want it
     done, it would be at least slightly faster for me to do it now,
     since my mind is in it.
+- [ ] Bill: Should I fix fire issue
+  https://github.com/ESCOMP/CTSM/issues/1170 ? It will change answers.
 - [ ] Erik: What are views on a CESM2.2.1 release versus going directly to
   CESM2.3.0? Maintaining both main-dev and release-clm5.0 is expensive as it
   is, adding the release-cesm2.2 is even more so. I already have something on it
