@@ -1,3 +1,16 @@
+# Oct 15, 2020
+
+## Agenda
+
+- [ ] Erik: Should we have a clm5_1 physics check box for changes to clm5_1 while it's being built? I left
+   this off with the idea that this only matters when clm5_1 is more or less frozen with simulations that support it.
+- [ ] Erik: Adding a milestone for ctsm5.2.dev001 that will represent when clm5_1 physics is "frozen".
+- [ ] Erik: Some lessons learned about ctsm5.1.dev001 tag. Our baseline comparison testing for physics versions catches
+  a ton of issues. I skipped some testing for clm5_1 because I didn't have baselines. I should've documented my testing 
+  for clm5_1, as well as validated the refactor I did for clm5_1 with my own baselines.
+- [ ] Erik: We are going against something that Fang asked for in her set of changes. We think it's right though. How should
+  we handle this?
+
 # Oct 8, 2020
 
 ## Agenda
