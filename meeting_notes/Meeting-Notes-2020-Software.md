@@ -20,6 +20,10 @@
   look at it for example.
 - [ ] Erik: We are going against something that Fang asked for in her
   set of changes. We think it's right though. How should we handle this?
+- [ ] Erik: Should Matrix be considered another BGC mode (as in similar to
+  SP, CN, BGC, FATES, but it's own called cn-matrix maybe). See my note
+  in the cn-matrix PR (#640). Since it's a fundamental part of the model it needs
+  more comprehensive testing to make sure it's working well.
 
 # Oct 8, 2020
 
