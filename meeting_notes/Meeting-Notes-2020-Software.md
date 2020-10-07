@@ -24,6 +24,7 @@
   SP, CN, BGC, FATES, but it's own called cn-matrix maybe). See my note
   in the cn-matrix PR (#640). Since it's a fundamental part of the model it needs
   more comprehensive testing to make sure it's working well.
+- [ ] Erik: Should CRU-JRA 2019 be added to cime and ctsm? And maybe cruncep deprecated?
 
 # Oct 8, 2020
 
