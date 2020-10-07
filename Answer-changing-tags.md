@@ -10,6 +10,9 @@ Tags in **bold**, with the additional designator **[SIGNIFICANT]** are
 expected to have greater than roundoff-level differences from the
 release-clm5.0 branch in standard configurations, in more than just a
 handful of diagnostic fields.
+- (2020-10-06) We are currently only marking a tag as significant if it
+  changes answers for clm50 configurations: if it just changes answers
+  for clm51, it is *not* labeled as significant.
 
 See this landing page for diagnostics noted below:
 http://www.cgd.ucar.edu/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
@@ -404,11 +407,127 @@ http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d089_2deg_GSWP3V1_hist/lnd/clm50_ct
 
 (2020-05-06) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm1.0.dev093 with ctsm1.0.dev089. Results are here:
-http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d093_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d093_2deg_GSWP3V1_hist-clm50_ctsm10d089_2deg_GSWP3V1_hist/setsIndex.html
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d093_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d093_2deg_GSWP3V1_hist-clm50_ctsm10d089_2deg_GSWP3V1_hist/setsIndex.html>. He
+says, "My opinion is that it is not climate-changing, but I don't have a
+record of anyone else weighing in on that."
 
+* ctsm1.0.dev095: Update cime and cmeps externals; rework initialization
+  of CNFire object
+  * Just changes answers for cheyenne_gnu and nuopc cases
+  
+* ctsm1.0.dev097: Add two bioenergy crops (switchgrass and miscanthus)
+  * Just changes dimension sizes on vector output in transient CLM50
+    cases with crops
+    
+* ctsm1.0.dev099: Update cime, needed for izumi machine updates
+  * Just changes answers for izumi gnu and pgi
+
+* :bangbang: **ctsm1.0.dev102 [SIGNIFICANT]**: Some important fixes for
+  LUNA in clm50, and small urban issue in clm50
+  * Changes answers for all clm50 cases when Luna is on
+  * Also, smaller changes for urban
+  * Climate changing, but tuned to respond similar to clm5.0
+  * Investigated via diagnostics:
+    http://webext.cgd.ucar.edu/I2000/clm50_ctsm10d098_1deg_GSWP3V1_CON_FIXBUILDENERGY_2000/lnd/clm50_ctsm10d098_1deg_GSWP3V1_CON_FIXBUILDENERGY_2000.1991_2010-clm50_ctsm10d098_1deg_GSWP3V1_CON_2000.1991_2010/setsIndex.html
+    
 (2020-09-06) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm1.0.dev104 with ctsm1.0.dev093. Results are here:
-http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d104_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d104_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d093_2deg_GSWP3V1_hist.1995_2014/setsIndex.html
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d104_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d104_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d093_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+He says, "I think we expect dev104 to change climate compared to dev093
+because of the LUNA changes".
 
 ### Tags that have NOT yet been satisfactorily investigated
 
+* ctsm1.0.dev105: Bring in some new SE grids for CAM as well as initial
+  condition files for them
+  * Standard I compsets are bit-for-bit
+  * Changes answers for CAM because of new finidat files
+  * Running with nuopc changes answers because of updates to nuopc
+    drivers
+  * Dry-deposition changes answers when turned on (but doesn't effect
+    anything else), due to cime update
+    
+* :bangbang: **ctsm1.0.dev107 [SIGNIFICANT]**: Answer changes needed for
+  CESM2.2.0
+  * Very small answer changes in Hist, SSP, 2010 compsets, Clm45 and
+    some f10, 1x1 because of IC files
+  * Hist and SSP BGC compsets change answers because of the correction
+    of the end year for ndep.  You wouldn't think this would matter
+    until you get to the end of the time-sequence -- but it does for the
+    first time-step.
+  * The 2010 compset changes answers because of using the 2000 finidat
+    file rather than 2010
+  * Some finidat files interpolated to the resolution they are designed
+    for. This causes an apparent change of answers when these datasets
+    are used for other resolutions (even though it does NOT for the
+    resolution it's interpolated to)
+  
+* :bangbang: **ctsm1.0.dev109 [SIGNIFICANT]**: Allow for resorbtion in
+  transition from live to dead wood N
+  * Changes answers for Clm50 cases with Bgc or Cn
+  * Changes expected to be larger than roundoff / same climate
+  
+* :bangbang: **ctsm1.0.dev111 [SIGNIFICANT]**: Compsets don't use 2014
+  for GSWP3 forcing, LUNA prevyr changed back
+  * Changes answers for (2010 and SSP compsets) and Clm50 with LUNA on
+    (Bgc or Sp)
+  * Expected to give similar climate
+  
+* :bangbang: **ctsm5.1.dev002 [SIGNIFICANT]**: Reduce duplication
+  between caps
+  * Changes answers for all runs; expected to be larger than roundoff /
+    same climate
+  * Answer changes arise from using the same QSat approximations
+    everywhere, rather than using different formulations for QSat in
+    different places
+    
+* ctsm5.1.dev003: Add capability for dynamic lakes
+  * Changes answers for transient cases
+  * Changes are basically roundoff level; exceptions are:
+    * Big differences in the diagnostic fields `HEAT_CONTENT1`,
+      `ICE_CONTENT1`, `LIQUID_CONTENT1`
+    * Methane fields can grow to greater than roundoff-level different
+      over time, but they seem to arise from differences that are
+      originally only roundoff-level different
+    * Cases with transient glacier areas, where glaciers increase, can
+      lead to significant differences, probably where glaciers overrun
+      lakes
+
+* ctsm5.1.dev004: Improve robustness of onset and offset counters when
+  changing dt
+  * Only changes answers when the model run uses a different time step
+    than the initial conditions file
+    
+* ctsm5.1.dev005: Answer changing bug fixes for clm51: fire and
+  `organic_frac_squared`
+  * Only changes answers for CLM51
+  
+* ctsm5.1.dev006: Call correct routine to calculate btran2 for
+  CNFireLi2021
+  * Only changes answers for Clm51Bgc
+  
+* :bangbang: **ctsm5.1.dev007 [SIGNIFICANT]**: CNFire: btran2 fixes and
+  general cleanup
+  * Changes answers for all CN/BGC configurations
+  * Answer changes expected to be same climate, but not investigated
+    yet
+  * Answer changes arise from fixing some bugs in the calculation of
+    btran2. These fixes can impact fire occurrence; from some initial,
+    quick investigations, it appears that the impact should be pretty
+    small - but this needs confirmation. **So, in investigating the
+    impact of this tag, it could be good to specifically check
+    differences in fire statistics.**
+  * Specific causes of the answer changes, for standard configurations,
+    are:
+    * using updated h2osoi_vol rather than the one earlier in the time
+      step when calculating btran2
+    * only considering points in the exposed veg filter when averaging
+      btran2 from patch to column, rather than using stale values from
+      no-longer-exposed patches (which also means having fire_m = 0 if
+      there are no currently-exposed veg patches in a column) (fix for
+      ESCOMP/CTSM#1153)
+    * treating btran2 values that are slightly greater than 1 as 1,
+      rather than ignoring them completely (fix for ESCOMP/CTSM#1170)
+  * There are additional large changes in just the BTRAN2 diagnostic
+    field, due to setting this to 0 over currently-non-exposed veg
+    patches
