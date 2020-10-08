@@ -32,7 +32,22 @@
 
 - [ ] Tool chain deep dive: go through the current tools and their data
   flow, start thinking about what a unified tool could look like
-      
+   
+## OCGIS
+
+Ben agrees that using a container could make sense - though it does
+introduce a new dependency on Docker (or whatever).
+
+Negin asks: could OCGIS be bundled with ESMPy, since that is already
+available on a lot of systems.
+- The issue is that the GIS dependencies are a limitation
+- Regarding dependencies: They have talked about removing the big
+  dependency, gdal. That isn't needed for our purposes.
+  
+Sam points out that using OCGIS basically means a single line of code
+change in mkmapdata. So we could use it now and not be too tied to it if
+it isn't working out long-term.
+
 ## Tool chain deep dive
 
 ### Bill's thoughts before the meeting
@@ -70,6 +85,48 @@
   complex enough that we would want to use something like a config
   file? (Actually, this probably isn't too important to resolve
   now.)
+  
+### Key points from discussion
+
+It feels like we should have two separate tools: one to create the
+domain file, and another to create the surface dataset.
+
+#### Domain file
+
+For creating the domain file, a lot of the complication arises from how
+to specify the ocean / land masks. There are currently a few ways to do
+this, and it's not clear exactly how we want to support this moving
+forward.
+
+#### Surface dataset
+
+For creating the surface dataset: We probably want a single tool that
+both creates the necessary mapping files and runs mksurfdata_map. The
+mapping files could be stored in a temporary location so that they don't
+need to be recreated if you need to rerun it - or so that (for example)
+you can reuse the same mapping files when creating two different years
+of surface dataset for the same resolution. However, there is general
+agreement that we should probably move away from storing these mapping
+files in our xml database.
+
+There are some complications relating to how to allow the user to
+override the out-of-the-box namelist options. This mainly comes up in
+terms of pointing to custom raw datasets.
+- Currently, we try to save time in the mkmapdata step by reusing a
+  mapping file for multiple raw datasets if they use the same grid &
+  mask (or, with <https://github.com/ESCOMP/CTSM/pull/823>, just the
+  same grid).
+- If a user wants to point to their own raw data set, we could let them
+  point to their own scrip grid file that is associated with it, but
+  that wouldn't allow us to leverage the above point. Having them
+  specify an existing grid and mask could be trickier.
+
+Currently, users sometimes run mksurfdata.pl to generate a default
+namelist, but then modify it by hand. We'd probably want a process where
+the user can provide all of their desired overrides up-front, to avoid
+this extra manual intervention step. We could possibly use something
+like the mechanism for setting CTSM runtime namelists (with a `user_nl`
+file).
 
 # Oct, 1, 2020
 
