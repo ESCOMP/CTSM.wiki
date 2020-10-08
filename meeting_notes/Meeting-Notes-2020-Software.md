@@ -32,6 +32,44 @@
 
 - [ ] Tool chain deep dive: go through the current tools and their data
   flow, start thinking about what a unified tool could look like
+      
+## Tool chain deep dive
+
+### Bill's thoughts before the meeting
+
+#### What to show in a data flow diagram
+
+- NetCDF inputs and outputs from each tool
+
+- User input for each tool
+
+#### Overarching questions
+
+- How important is it that we make it possible / easy to run
+  individual pieces of the tool chain?
+  - Possible reasons this is important: If you only want to run one
+    or two pieces; if you want to intervene to make some changes or
+    set some options in between different pieces.
+  - It seems important to keep `mksurfdata_map` separately runable,
+    for example.
+  - If we want to keep the different pieces separate, then this could be
+    done by:
+    - Keeping individual tools that can each be run separately, and then
+      having a wrapper script that calls each of them.
+    - Integrating the tools into a single utility, but having options to
+      just run parts of this overall utility. In this case, you may need
+      to provide some additional file names to the tool - for example,
+      if you just want to run step (2), then you need to tell it where
+      to find the outputs from step (1).
+
+- Would it work well for the user to provide input in a single place
+  for the entire tool-chain?
+
+- Is the user input limited enough that command-line flags would be
+  sufficient, at least for the vast majority of cases? Or is it
+  complex enough that we would want to use something like a config
+  file? (Actually, this probably isn't too important to resolve
+  now.)
 
 # Oct, 1, 2020
 
