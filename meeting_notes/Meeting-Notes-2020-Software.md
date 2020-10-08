@@ -30,7 +30,7 @@
 
 ## Agenda
 
-- [ ] Tool chain deep dive: go through the current tools and their data
+- [x] Tool chain deep dive: go through the current tools and their data
   flow, start thinking about what a unified tool could look like
    
 ## OCGIS
