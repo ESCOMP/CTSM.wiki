@@ -25,6 +25,8 @@
   in the cn-matrix PR (#640). Since it's a fundamental part of the model it needs
   more comprehensive testing to make sure it's working well.
 - [ ] Erik: Should CRU-JRA 2019 be added to cime and ctsm? And maybe cruncep deprecated?
+- [ ] Erik: Should SMYLE use-cases go into CESM2.1.x tags?
+- [ ] Erik: maxpft removal in FATES? -- https://github.com/NGEET/fates/issues/427#issuecomment-706449078
 
 # Oct 8, 2020
 
