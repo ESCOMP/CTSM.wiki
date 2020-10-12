@@ -28,6 +28,50 @@
 - [ ] Erik: Should SMYLE use-cases go into CESM2.1.x tags?
 - [ ] Erik: maxpft removal in FATES? -- https://github.com/NGEET/fates/issues/427#issuecomment-706449078
 
+# Oct 12, 2020
+
+## Tool chain follow up
+
+Discussion about the piece of the tool chain that generates the surface
+dataset (after first generating the necessary mapping files).
+
+See
+https://docs.google.com/document/d/17xnuf99FMjjqxm5O3_4ALuZaf07rpO4CELHg7E0DiPA/edit#heading=h.epayp69ula4k
+
+### Associating grid descriptions with raw data
+
+We're gelling around this idea:
+- We use the functionality of PR #823: mapping is done with no masking
+- For a given raw dataset resolution, we have a single definitive file
+  describing the mesh
+- Then each raw dataset has a piece of global metadata that points to
+  the associated grid file
+  
+Then, for a user bringing in a new raw dataset, they would add this
+global metadata. It could either:
+- Point to one of our existing grids
+- Point to a new grid file of their own creation
+
+### Rerunning the tool chain
+
+One of the arguments to the tool will be a path to a directory that will
+contain the outputs - chiefly, the various mapping files. Then, if you
+rerun it and point to the same directory, it will be able to determine
+which mapping files already exist and just recreate the ones that do not
+yet exist. So if they have all been created, it would skip the creation
+of mapping files and go right on to `mksurfdata_map`.
+
+### Namelist input
+
+We had some discussion about how input should be provided. Most of us
+feel that there should be some high-level inputs (like year) to a tool
+that creates the default namelist for you. You could override this using
+either a `user_nl`-like mechanism, or there could be a separate first
+step of creating the default namelist, and then you modify this default
+namelist directly. We're leaning towards the latter.
+
+### Where this fits into the overall flow, including the LILAC build
+
 # Oct 8, 2020
 
 ## Agenda
