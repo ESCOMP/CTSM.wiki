@@ -72,6 +72,21 @@ namelist directly. We're leaning towards the latter.
 
 ### Where this fits into the overall flow, including the LILAC build
 
+When should the user run the `mksurfdata_map` tool-chain relative to the
+LILAC `build_ctsm` script? Often they would want to create the surface
+dataset before they're ready to build & run the model. But there are
+some advantages to fitting this into the `build_ctsm` process - running
+the `mksurfdata_map` piece after at least the first stages of
+`build_ctsm`. The `build_ctsm` script does things like:
+- Sets up a location for files from the inputdata repo. (Side note: need
+  to think about how to leverage `check_input_data` in the
+  `mksurfdata_map` toolchain.)
+- Specifies build options for a user-defined machine
+- etc.
+
+It could be useful to leverage some of this in the `mksurfdata_map`
+toolchain.
+
 # Oct 8, 2020
 
 ## Agenda
