@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] Tool-chain follow-up
 - [ ] Erik: Should we have a `clm5_1` physics check box for changes to
    `clm5_1` while it's being built? I left this off with the idea that
    this only matters when `clm5_1` is more or less frozen with
@@ -20,14 +21,26 @@
   look at it for example.
 - [ ] Erik: We are going against something that Fang asked for in her
   set of changes. We think it's right though. How should we handle this?
-- [ ] Erik: Should Matrix be considered another BGC mode (as in similar to
-  SP, CN, BGC, FATES, but it's own called cn-matrix maybe). See my note
-  in the cn-matrix PR (#640). Since it's a fundamental part of the model it needs
-  more comprehensive testing to make sure it's working well.
-- [ ] Erik: Should CRU-JRA 2019 be added to cime and ctsm? And maybe cruncep deprecated?
+- [ ] Erik: Should Matrix be considered another BGC mode (as in similar
+  to SP, CN, BGC, FATES, but it's own called cn-matrix maybe). See my
+  note in the cn-matrix PR (#640). Since it's a fundamental part of the
+  model it needs more comprehensive testing to make sure it's working
+  well.
+- [ ] Erik: Should CRU-JRA 2019 be added to cime and ctsm? And maybe
+  cruncep deprecated?
 - [ ] Erik: Should SMYLE use-cases go into CESM2.1.x tags?
-- [ ] Erik: maxpft removal in FATES? -- https://github.com/NGEET/fates/issues/427#issuecomment-706449078
-- [ ] Will: tracking and documenting answer changing tags e.g. CTSM5.1dev007 -- https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags
+- [ ] Erik: maxpft removal in FATES? --
+  https://github.com/NGEET/fates/issues/427#issuecomment-706449078
+- [ ] Will: tracking and documenting answer changing tags
+  e.g. CTSM5.1dev007 --
+  https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags
+- [ ] Bill: Big file / module rename: Do we want the `ctsm_` prefix on
+  files as well as modules?
+  - It is needed on modules to avoid namespace collisions
+  - I have mixed feelings about having this on files
+    - See
+      https://github.com/ESCOMP/CTSM/pull/1143#issuecomment-707891792
+    - What do people think, maybe based on looking quickly at this?
 
 # Oct 12, 2020
 
