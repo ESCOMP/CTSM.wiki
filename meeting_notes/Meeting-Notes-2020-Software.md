@@ -2,14 +2,21 @@
 
 ## Agenda
 
-- [ ] Tool-chain follow-up
-- [ ] Erik: Should we have a `clm5_1` physics check box for changes to
+- [x] Tool-chain follow-up
+- [x] Bill: Big file / module rename: Do we want the `ctsm_` prefix on
+  files as well as modules?
+  - It is needed on modules to avoid namespace collisions
+  - I have mixed feelings about having this on files
+    - See
+      https://github.com/ESCOMP/CTSM/pull/1143#issuecomment-707891792
+    - What do people think, maybe based on looking quickly at this?
+- [x] Erik: Should we have a `clm5_1` physics check box for changes to
    `clm5_1` while it's being built? I left this off with the idea that
    this only matters when `clm5_1` is more or less frozen with
    simulations that support it.
-- [ ] Erik: Adding a milestone for ctsm5.2.dev001 that will represent
+- [x] Erik: Adding a milestone for ctsm5.2.dev001 that will represent
   when `clm5_1` physics is "frozen".
-- [ ] Erik: Some lessons learned about ctsm5.1.dev001 tag. Our baseline
+- [x] Erik: Some lessons learned about ctsm5.1.dev001 tag. Our baseline
   comparison testing for physics versions catches a ton of issues. I
   skipped some testing for `clm5_1` because I didn't have baselines. I
   should've documented my testing for `clm5_1`, as well as validated the
@@ -19,28 +26,64 @@
   more careful about the introduction of a new physics option (because
   it will have a lack of baselines). We should make sure more people
   look at it for example.
-- [ ] Erik: We are going against something that Fang asked for in her
+- [x] Erik: We are going against something that Fang asked for in her
   set of changes. We think it's right though. How should we handle this?
-- [ ] Erik: Should Matrix be considered another BGC mode (as in similar
+- [x] Erik: Should Matrix be considered another BGC mode (as in similar
   to SP, CN, BGC, FATES, but it's own called cn-matrix maybe). See my
   note in the cn-matrix PR (#640). Since it's a fundamental part of the
   model it needs more comprehensive testing to make sure it's working
   well.
-- [ ] Erik: Should CRU-JRA 2019 be added to cime and ctsm? And maybe
+- [x] Erik: Should CRU-JRA 2019 be added to cime and ctsm? And maybe
   cruncep deprecated?
-- [ ] Erik: Should SMYLE use-cases go into CESM2.1.x tags?
-- [ ] Erik: maxpft removal in FATES? --
+- [x] Erik: Should SMYLE use-cases go into CESM2.1.x tags?
+- [x] Erik: maxpft removal in FATES? --
   https://github.com/NGEET/fates/issues/427#issuecomment-706449078
-- [ ] Will: tracking and documenting answer changing tags
+- [x] Will: tracking and documenting answer changing tags
   e.g. CTSM5.1dev007 --
   https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags
-- [ ] Bill: Big file / module rename: Do we want the `ctsm_` prefix on
-  files as well as modules?
-  - It is needed on modules to avoid namespace collisions
-  - I have mixed feelings about having this on files
-    - See
-      https://github.com/ESCOMP/CTSM/pull/1143#issuecomment-707891792
-    - What do people think, maybe based on looking quickly at this?
+
+## Tool-chain follow up
+
+### Domain file
+
+Mariana points out: We could do away with domain files entirely. She has
+thought about this for NUOPC. Bill points out that we could do something
+already with LILAC, because we already ask the atmosphere to send the
+land mask for consistency checking: instead, we would use this land mask
+to actually set the mask within CTSM.
+
+## Version numbering relative to physics versions
+
+We'll start a new numbering at the inception of a new physics
+version. For example, ctsm5.1.dev001 was at the inception of 5.1
+physics, and ctsm5.2.dev001 will be at the inception of 5.2 physics.
+
+We'll keep in the check box in the ChangeLog to track tags that
+significantly change answers for 5.1, even if that ends up being a lot
+of tags for now.
+
+Should we somehow denote the time when 5.1 is stabilized, which may be
+before the inception of 5.2? We could do this via a 5.1 release
+(documenting this on the web page). We can figure this out when we get
+to it.
+
+For documenting the answer-changing tags
+(https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags): we'll stick
+with testing 5.0 physics periodically, since 5.1 is still rapidly
+evolving.
+
+## Should matrix be considered another BGC mode?
+
+Feeling is: the BGC modes really give different physics / biology. The
+matrix solution doesn't fall into that category. Also, matrix can be
+combined with the other BGC modes, so there's a combinatoric issue.
+
+## CRU-JRA 2019
+
+Dave & Will agree this should be added, and cruncep should be removed or
+at least deprecated.
+
+## 
 
 # Oct 12, 2020
 
