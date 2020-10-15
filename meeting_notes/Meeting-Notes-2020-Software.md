@@ -83,8 +83,6 @@ combined with the other BGC modes, so there's a combinatoric issue.
 Dave & Will agree this should be added, and cruncep should be removed or
 at least deprecated.
 
-## 
-
 # Oct 12, 2020
 
 ## Tool chain follow up
