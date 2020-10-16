@@ -6,10 +6,11 @@
   - Coordinate & build automated workflow 
   - Create & maintain datasets
   - Standardize new  & existing analysis & visualization tools
-- [ ] That facilitates CTSM:
+- [ ] That facilitates CTSM use in:
   - Development
   - Evaluation
   - Forecasting
+  - Education & Training
   - More...
 - [ ] Slides for the discussion [can be found here](https://docs.google.com/presentation/d/15cqT5QPWn-VJMBJFmg57Y03XHzuEFLI33e472ZHRcfo/edit?usp=sharing) 
 
@@ -24,7 +25,6 @@
 - FATES w/ nutrients and hillslope are on their way.
 ### Isla Simpson presents on improvements on an increase in wintertime variance in  TREFHT with CLM5.
 ### Dave, Daniel & Keith on initial CTSM5.1 parameterization and PPE plans
-
 
 
 # Sept 10, 2020
