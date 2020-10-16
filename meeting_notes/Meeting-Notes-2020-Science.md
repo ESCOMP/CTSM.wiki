@@ -1,20 +1,33 @@
-# Sept 24, 2020
+# Oct 22, 2020
+### Welcome, updates & kudos
 
-##  Agenda
+### Landscape of single point CLM runs.  Building a more sustainable workflow?
+- [ ] If and how to: 
+  - Coordinate & build automated workflow 
+  - Create & maintain datasets
+  - Standardize new  & existing analysis & visualization tools
+- [ ] That facilitates CTSM:
+  - Development
+  - Evaluation
+  - Forecasting
+  - More...
+- [ ] Slides for the discussion [can be found here](https://docs.google.com/presentation/d/15cqT5QPWn-VJMBJFmg57Y03XHzuEFLI33e472ZHRcfo/edit?usp=sharing) 
+
+
+# Oct 8, 2020
+### Meg  Fowler presents  on land-atmosphere coupling in CESM2.
+
+# Sept 24, 2020
 ### Updates and kudos
 - CESM2.2 release tag made
 - CTSM5.1 tag made
 - FATES w/ nutrients and hillslope are on their way.
-
 ### Isla Simpson presents on improvements on an increase in wintertime variance in  TREFHT with CLM5.
-
 ### Dave, Daniel & Keith on initial CTSM5.1 parameterization and PPE plans
 
 
 
 # Sept 10, 2020
-
-##  Agenda
 ### Updates and kudos
 - CESM2.2 release ~ 2 weeks away
 - Sean and Jackie have hillslope-FATES model running!  Hopefully updates to come.
@@ -26,7 +39,6 @@
 - 20-member, 2 year hindcasts initialized 4x/year (Nov 1, Feb 1, May 1, Aug 1)
 - Initializations spanning 1970-2019 (50 years) 
 - ESPWG is keen to get the best initial conditions out of each component model
-
 
 - [ ] LWMG interest and contributions?
 - Science questions to explore?
@@ -53,9 +65,6 @@
 
 
 # Aug 20, 2020
-
-##  Agenda
-
 ### Tutorial reservations:
 - Seminar room, Chapman and Damon all reserved for week of Sept 27 2021, but updates on remodel are TBD.
 - Paul is unclear if Fleischmann building will be available for workshops. 
@@ -94,9 +103,6 @@
 Dave encouraged everyone to go ahead a spend our computing hours, starting with the TSS account
 
 # Aug 13, 2020
-
-## Agenda
-
 ### Welcome new participants
 - Yifan Cheng, postdoc  in RAL
 - Meg Fowler, PS in TSS  & AMP
@@ -120,9 +126,6 @@ Dave encouraged everyone to go ahead a spend our computing hours, starting with 
 - Brief discussion on FATES contributions. 
 
 # July 9, 2020 
-
-## Agenda
-
 ### Updates
 - [ ] CTSM 5.1 will have new surface datasets
   - Modifications to urban, gross unrepresented land use change, changes to crop/pft distributions
@@ -138,11 +141,8 @@ Reports on WRF runs with different land models,  inc. CLM4.5
 --------
 
 # January 23, 2020 - CTSM-Agriculture
-
 ## Bill Sacks: Overview of a few crop phenology datasets
-
 ### Discussion of what we might want to do in CTSM moving forward
-
 Let's consider having spatially-explicit planting date windows for each
 crop, based on Bill's dataset.
 
@@ -172,9 +172,7 @@ Dobor, L., Barcza, Z., Hlásny, T., Árendás, T., Spitkó, T., & Fodor, N. (201
 
 
 # January 22, 2020
-
 ## Mike Barlage - CTSM-WRF coupling
-
 This is a very preliminary analysis: no effort has gone into improving
 scientific performance of this coupling (we're still verifying some of
 the coupling fields).
@@ -199,7 +197,6 @@ points out that we could use the DART hindcast data assimilation product
 for the sake of initialization.
 
 ## Bill Sacks - Software of CTSM-WRF coupling
-
 (I didn't get many notes on this, since I was giving the presentation.)
 
 Ethan G: It seems possible that the redistribution of data between the
@@ -212,7 +209,6 @@ high processor counts.
   atmosphere's decomposition.
 
 ## Dave Lawrence - upcoming CTSM scientific additions to the model
-
 Ned: How to handle urban, specifically thinking about buildings that
 extend into the atmosphere?
 - Mike Barlage: There is some question about where the urban model
