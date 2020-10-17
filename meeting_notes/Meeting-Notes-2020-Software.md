@@ -3,9 +3,12 @@
 ## Agenda
 
 - [ ] More on tool-chain?
-- [ ] Greg/Erik: Tags are needed on fates_main_api for the galaxy project. What
-  should the testing requirements be for fates branch tags? What should the naming
-  convention be? And what are the documentation requirements?
+- [ ] Greg/Erik: Tags/releases for fates_main_api discussion.  The [Nordic ESM](https://github.com/NordicESMhub) team is looking to integrate CTSM-FATES into their [Galaxy project tools](https://github.com/NordicESMhub/galaxy-tools/issues/39).  Currently their toolchain downloads source tarballs from tagged/released versions of their fork of CTSM.  If we tag/release fates_main_api:  
+  - What should the testing requirements be for fates branch tags? 
+  - What should the naming convention be? 
+  - What are the documentation requirements?
+  - Alternatively, what about using the [NGEET/CTSM fork](https://github.com/NGEET/ctsm) for initial tooling integration?
+  - Relatedly, coordination with other containerization workflow efforts at NCAR?
 
 # Oct 15, 2020
 
