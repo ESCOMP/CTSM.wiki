@@ -4,7 +4,7 @@
 
 - [ ] More on tool-chain?
 - [ ] Greg/Erik: Tags/releases for fates_main_api discussion.  The [Nordic ESM](https://github.com/NordicESMhub) team is looking to integrate CTSM-FATES into their [Galaxy project tools](https://github.com/NordicESMhub/galaxy-tools/issues/39).  Currently their toolchain downloads source tarballs from tagged/released versions of their fork of CTSM.  If we tag/release fates_main_api:  
-  - What should the testing requirements be for fates branch tags? 
+  - What should the testing requirements be for fates branch tags? (the branch naming convention would be: branch_tags/fates_main_api.n02_ctsm1.0.dev105) We might also want the fates version in there as well.
   - What should the naming convention be? 
   - What are the documentation requirements?
   - Alternatively, what about using the [NGEET/CTSM fork](https://github.com/NGEET/ctsm) for initial tooling integration?
