@@ -9,6 +9,7 @@
   - What are the documentation requirements?
   - Alternatively, what about using the [NGEET/CTSM fork](https://github.com/NGEET/ctsm) for initial tooling integration?
   - Relatedly, coordination with other containerization workflow efforts at NCAR?
+- [ ] Anomaly forcing documentation
 
 # Oct 15, 2020
 
