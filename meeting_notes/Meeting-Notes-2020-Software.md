@@ -2,16 +2,57 @@
 
 ## Agenda
 
-- [ ] More on tool-chain?
-- [ ] Greg/Erik: Tags/releases for fates_main_api discussion.  The [Nordic ESM](https://github.com/NordicESMhub) team is looking to integrate CTSM-FATES into their [Galaxy project tools](https://github.com/NordicESMhub/galaxy-tools/issues/39).  Currently their toolchain downloads source tarballs from tagged/released versions of their fork of CTSM.  If we tag/release fates_main_api:  
-  - What should the testing requirements be for fates branch tags? (the branch naming convention would be: branch_tags/fates_main_api.n02_ctsm1.0.dev105) We might also want the fates version in there as well.
+- [x] More on tool-chain?
+- [x] Greg/Erik: Tags/releases for `fates_main_api` discussion.  The
+  [Nordic ESM](https://github.com/NordicESMhub) team is looking to
+  integrate CTSM-FATES into their [Galaxy project
+  tools](https://github.com/NordicESMhub/galaxy-tools/issues/39).
+  Currently their toolchain downloads source tarballs from
+  tagged/released versions of their fork of CTSM.  If we tag/release
+  `fates_main_api`:
+  - What should the testing requirements be for fates branch tags? (the
+    branch naming convention would be:
+    `branch_tags/fates_main_api.n02_ctsm1.0.dev105`) We might also want
+    the fates version in there as well.
   - What should the naming convention be? 
   - What are the documentation requirements?
-  - Alternatively, what about using the [NGEET/CTSM fork](https://github.com/NGEET/ctsm) for initial tooling integration?
-  - Relatedly, coordination with other containerization workflow efforts at NCAR?
-- [ ] Dave: Anomaly forcing documentation
-- [ ] Will: Forcing data for CESM-lab and dockerized CTSM simulations
-- [ ] Will: SMYLE user-mods-directory
+  - Alternatively, what about using the [NGEET/CTSM
+    fork](https://github.com/NGEET/ctsm) for initial tooling
+    integration?
+  - Relatedly, coordination with other containerization workflow efforts
+    at NCAR?
+- [x] Dave: Anomaly forcing documentation
+- [x] Will: Forcing data for CESM-lab and dockerized CTSM simulations
+- [x] Will: SMYLE user-mods-directory
+
+## FATES & Galaxy project
+
+Would it make sense to coordinate this with CESMLab (Brian Dobbins'
+containerization efforts)?
+
+Tagging `fates_main_api`: fine to have tags of this, but question of
+whether an alternative would be to more frequently sync `fates_main_api`
+to CTSM's main branch, allowing tags to just exist on the main branch.
+
+For now, at least, we'll have tags of `fates_main_api`... but there's
+also agreement that, as a general thing, we should try to keep things
+relatively well synced between our main branch and `fates_main_api`, so
+we don't have a divergence between those branches / development
+communities.
+
+## Anomaly forcing
+
+Documentation: in user's guide, special cases.
+
+## Forcing data for CESM-lab and dockerized CTSM simulations
+
+For training purposes, could:
+- Use Qian forcing
+- Use just a few years of data
+
+But then there's a question of how to handle this for actual production
+simulations. If we're going to use a particular cloud provider, like
+Amazon, then we could store the data via Amazon S3.
 
 # Oct 15, 2020
 
