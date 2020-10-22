@@ -11,6 +11,7 @@
   - Relatedly, coordination with other containerization workflow efforts at NCAR?
 - [ ] Anomaly forcing documentation
 - [ ] Forcing data for CESM-lab and dockerized CTSM simulations
+- [ ] SMYLE user-mods-directory
 
 # Oct 15, 2020
 
