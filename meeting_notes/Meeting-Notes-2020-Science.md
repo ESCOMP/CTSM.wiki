@@ -14,6 +14,25 @@
   - More...
 - [ ] Slides for the discussion [can be found here](https://docs.google.com/presentation/d/15cqT5QPWn-VJMBJFmg57Y03XHzuEFLI33e472ZHRcfo/edit?usp=sharing) 
 
+------
+### Notes from the discussion 
+1. **Containerization** this was mostly in the chat, but it seems like a big interest and need in the community.  I'm inclined to try to encourage people to use the CESM-lab containerized product if it fits their needs and to avoid duplication of efforts.
+
+- Perhaps a demonstration of current capabilities at a forthcoming meeting would be helpful.  Input from broader group might identify other strengths and weaknesses and needs.  This would likely be facilitaed by a bit more work setting up the infrastructure to conduct single point runs from the containerized CESM.
+
+2. **Single point inputs** from atmospheric forcing, surface datasets, and domain files it seems like many of us are using a workflow that's no longer uses the PTCLM tools or the steps outlined in the user's guide. How do we best revise this workflow, code, and documentation?
+
+- We now have a lot of sites ready to go (170 PLUMBER2) and working towards a bunch of NEON sites.  Once we have a site setup, it's setup and we can maintain that.  The tool we need is automated downloading and updating of the NEON forcing and observational data.  
+
+3. **Automated workflows** Keith's .csh script does this.  With some SE support this can be made more extensible & user friendly? Is this something that we maintain officially or w/in tool/contrib?
+
+- Probably harder to make this work more generally in cloud or other systems, so maybe that is where the focus should be.
+
+4. **Analysis** does this rely on modelEvaluation.org, ILAMB, or a set of scripts we (re)build on our own?  There seem to be some clear advantages to both outsourcing this or just keeping the analyses in-house (especially w/in CESM-lab).
+
+- This conversation could be deferred a bit, as it needs more thought and maybe not at the top of the list in terms of 'urgency'.
+
+5. **Forecasting** Mike & Quinn would like CLM participation. In previous conversations with Danica, Mike suggested that necessary input data are already formatted correctly because he can use them with CLM in PECAN. Dave noted, that the Ecological Forecasting challenge is worth considering if ecological forecasting is an ultimate goal.  They have setup all the parameters and protocol.  My reading of the protocol is that late entries will be accepted, so maybe this could be something to focus on later in year 1 of the NCAR-NEON proposal as proof of concept for a subsequent proposal.  Whether or not 'we' do it would depend on whether or not we have time.
 
 # Oct 8, 2020
 ### Meg  Fowler presents  on land-atmosphere coupling in CESM2.
