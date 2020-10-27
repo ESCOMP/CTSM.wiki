@@ -1,6 +1,6 @@
 ## Intro to the CTSM documentation
 
-**NOTE: This documentation is in development - it shows how to use the CESM Docker container to generate the documentation **
+**NOTE: This documentation is in development - it shows how to use the CESM Docker container to generate the documentation**
 
 The CTSM documentation is written using [reStructuredText markup
 language](http://www.sphinx-doc.org/en/stable/rest.html).
@@ -105,7 +105,7 @@ For far more information on running Docker containers, you can look at [Docker's
 
 ### Alternative Docker images & potential issues
 
-Since the CESM image is large (~2GB) and includes CESM functionality that might not be necessary for users who are simply updating documentation, a 'sphinx' image is also available (_docker pull escomp/sphinx_), but this is a trial image and receives less testing than the CESM image.  Please do provide feedback on any issues you encounter.  The Sphinx image is only , and is run in the same fashion as above.
+Since the CESM image is large (~2GB) and includes CESM functionality that might not be necessary for users who are simply updating documentation, a 'sphinx' image is also available (_docker pull escomp/sphinx_), but this is a trial image and receives less testing than the CESM image.  Please do provide feedback on any issues you encounter.  The Sphinx image is only 1GB, and is run in the same fashion as above.
 
 A rare issue to be aware when running either container is a 'system error' when writing to a mounted directory.  In the event this happens, simply re-running the previous command has worked every time.  This is a Docker issue.
 
