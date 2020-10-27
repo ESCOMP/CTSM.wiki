@@ -63,7 +63,9 @@ Download from [Docker](https://www.docker.com/products/docker-desktop) and follo
 
 Once Docker is successfully installed, you can obtain the CESM container via running the following command:
 
-_docker pull escomp/cesm-2.2_
+```
+docker pull escomp/cesm-2.2
+```
 
 (This should work in the Windows command-prompt, Mac shell and Linux terminals.)
 
@@ -74,7 +76,9 @@ The image, in several layers, is about 2GB in size, so it'll take a little bit t
 There are multiple ways to run the container - we'll cover two here.  To run it interactively, 
 when you want to build the documentation, you can use a command like the following (for Mac/Linux):
 
-_docker run -it --rm -v ${HOME}:/home/user_
+```
+docker run -it --rm -v ${HOME}:/home/user
+```
 
 This tells docker to _run_ the container (_docker run_), interactively with a terminal (_-it_), 
 to clean up the container after running (_--rm_), and most importantly, to map the ${HOME} directory 
@@ -85,7 +89,9 @@ accessible to the container, but often times we just want a project directory - 
 might want to map the 'docs' directory into the container from his Mac, and could do this via the following 
 -v option:
 
-_-v /Users/jsmith/docs:/home/user_
+```
+-v /Users/jsmith/docs:/home/user
+```
 
 It's _recommended_ to use a subdirectory, as this avoids issues with the container reading startup files like .bashrc in
 your home system, possibly leading to issues.  
@@ -93,19 +99,23 @@ your home system, possibly leading to issues.
 The second way of running the container is to run it as a 'background' process.  This is similar to above, but we'll add
 the '-d' flag for detached mode, and ideally (on newer versions of docker), the '--name' option as follows:
 
-_docker run -it --rm --name cesm -d -v ${HOME}:/home/user_
+```
+docker run -it --rm --name cesm -d -v ${HOME}:/home/user
+```
 
 By providing a name, we give an easier way of shutting down our docker container later if desired (eg, 'docker kill cesm').  Running the container in the background will return the user to the system shell immediately, but a 'docker ps' command will show the running container.
 To connect to a running container, you can then use the 'docker exec' command with the name, as below:
 
-_docker exec -it cesm /bin/bash -l_
+```
+docker exec -it cesm /bin/bash -l
+```
 
 For far more information on running Docker containers, you can look at [Docker's documentation](https://docs.docker.com/engine/reference/run/)
 
 
 ### Alternative Docker images & potential issues
 
-Since the CESM image is large (~2GB) and includes CESM functionality that might not be necessary for users who are simply updating documentation, a 'sphinx' image is also available (_docker pull escomp/sphinx_), but this is a trial image and receives less testing than the CESM image.  Please do provide feedback on any issues you encounter.  The Sphinx image is only 1GB, and is run in the same fashion as above.
+It isn't necessary to use the CESM image; a slightly smaller 'base' image ('docker pull escomp/base') that the CESM and other ESCOMP images are built on top of also has all the necessary tools for building the documentation.  This saves ~500MB of disk space, but otherwise should function similarly.  
 
 A rare issue to be aware when running either container is a 'system error' when writing to a mounted directory.  In the event this happens, simply re-running the previous command has worked every time.  This is a Docker issue.
 
