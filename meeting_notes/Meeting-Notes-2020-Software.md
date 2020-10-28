@@ -1,3 +1,9 @@
+# Oct 29, 2020
+
+## Agenda
+
+- [ ] Dave: User's guide
+
 # Oct 22, 2020
 
 ## Agenda
