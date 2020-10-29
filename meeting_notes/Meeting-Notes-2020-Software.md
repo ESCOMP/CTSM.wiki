@@ -11,6 +11,7 @@ tool chain process also create single point surface datasets -- or will single p
 always be a separate process? I think the main concern with PTCLM is the time and machine
 requirements to create mapping files. If the new tool chain is reasonably fast and easy
 is it the way to always create surface datasets? Do WRF users do single point tower sites?
+- [ ] Erik/Greg/Ryan: Proposal for fates tags: ctsm1.0.dev105_fates_api14.0.0.n01?
 
 # Oct 22, 2020
 
