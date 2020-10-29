@@ -2,16 +2,84 @@
 
 ## Agenda
 
-- [ ] Dave: User's guide
-- [ ] Erik: Single point discussion. I didn't understand that we resolved anything.
-The singlept script is being used for the PLUMBER project. It makes some sense because
-it's fast as it's just grabs a cell from an existing surface dataset. Do we want that
-to be the way that people do all single-point work? Should the new
-tool chain process also create single point surface datasets -- or will single point work
-always be a separate process? I think the main concern with PTCLM is the time and machine
-requirements to create mapping files. If the new tool chain is reasonably fast and easy
-is it the way to always create surface datasets? Do WRF users do single point tower sites?
-- [ ] Erik/Greg/Ryan: Proposal for fates tags: ctsm1.0.dev105_fates_api14.0.0.n01?
+- [x] Dave: User's guide
+- [x] Erik: Single point discussion. I didn't understand that we
+  resolved anything.  The singlept script is being used for the PLUMBER
+  project. It makes some sense because it's fast as it's just grabs a
+  cell from an existing surface dataset. Do we want that to be the way
+  that people do all single-point work? Should the new tool chain
+  process also create single point surface datasets -- or will single
+  point work always be a separate process? I think the main concern with
+  PTCLM is the time and machine requirements to create mapping files. If
+  the new tool chain is reasonably fast and easy is it the way to always
+  create surface datasets? Do WRF users do single point tower sites?
+- [x] Erik/Greg/Ryan: Proposal for fates tags:
+  `ctsm1.0.dev105_fates_api14.0.0.n01`?
+- [x] Bill: Documentation build
+  
+## Single point
+
+Will: Isn't sure if many people use PTCLM. Question of whether to keep
+that around or deprecate that and just have people use Sean's scripts.
+
+Also, better engineered process for running the PLUMBER sites and other
+similar workflows.
+
+Erik: PTCLM is built on the toolchain, meaning that you need to make the
+mapping files. If we improve the toolchain, do we want to build PTCLM on
+top of that, or use a separate process that doesn't use the toolchain.
+
+Will: Maybe worth considering different use cases:
+- Pulling out a grid cell from a global dataset
+- Setting up a run at a point like a flux tower site
+
+For the latter, there could be some theoretical benefit from using the
+high res datasets, but in practice, it probably doesn't matter that
+much.
+
+Dave would vote for deprecating PTCLM to avoid its maintenance cost, and
+spending that energy on other things like making it easy to run existing
+tower sites.
+
+Path forward:
+- Deprecate PTCLM
+- In the toolchain work: we will *not* implement the single point
+  override capability in the new scripts for now
+- Once we have the new toolchain, we can evaluate: does it make sense to
+  try to use this for single point (adding in the override capability),
+  or stick with Sean's scripts? This will depend on factors like: how
+  much work would this be to implement? how time consuming is the tool
+  chain? how much do we want the processes to be consistent?
+  
+We need to add something to the user's guide describing how to use
+Sean's and/or Keith's scripts.
+
+Erik suggests then moving stuff out of contrib, and adding some testing
+to it.
+
+Will: Sean's script also needs to be updated to work with python3.
+
+We'll need to come up with a different mechanism to make the smallville
+dataset for testing. Can probably do something hacky for that. We also
+have single-point urban datasets; not sure if we still need those
+(probably not really needed for testing; will check with Keith on
+whether he still uses those).
+
+## FATES tags
+
+Suggested: `ctsm1.0.dev105_fates_api14.0.0.n01`
+
+The `n01` would be incremented if you do a second tag with the same CTSM
+and FATES API version. May get rid of that (since it will be uncommon),
+instead using a letter if you have a second tag.
+
+Separate "directory" or at top level? Greg feels it would be helpful to
+have these at the top level to see where fates tags fall relative to the
+ctsm tags.
+
+No other strong opinions, so let's go with that.
+  
+## User's Guide
 
 # Oct 22, 2020
 
