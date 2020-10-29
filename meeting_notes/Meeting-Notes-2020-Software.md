@@ -3,6 +3,14 @@
 ## Agenda
 
 - [ ] Dave: User's guide
+- [ ] Erik: Single point discussion. I didn't understand that we resolved anything.
+The singlept script is being used for the PLUMBER project. It makes some sense because
+it's fast as it's just grabs a cell from an existing surface dataset. Do we want that
+to be the way that people do all single-point work? Should the new
+tool chain process also create single point surface datasets -- or will single point work
+always be a separate process? I think the main concern with PTCLM is the time and machine
+requirements to create mapping files. If the new tool chain is reasonably fast and easy
+is it the way to always create surface datasets? Do WRF users do single point tower sites?
 
 # Oct 22, 2020
 
