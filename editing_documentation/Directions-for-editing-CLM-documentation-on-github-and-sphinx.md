@@ -28,9 +28,6 @@
       * [Optionally installing components needed to build the PDF](#optionally-installing-components-needed-to-build-the-pdf)
    * [Building the documentation on cheyenne](#building-the-documentation-on-cheyenne)
 
-Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
-
-
 ## Intro to the CTSM documentation
 
 The CTSM documentation is written using [reStructuredText markup
