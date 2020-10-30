@@ -97,7 +97,7 @@ are using the preferred, Docker container-based method, then it is
 important for the ctsm-docs directory to be outside of the main ctsm
 directory, and it is best to have both your main ctsm directory and your
 ctsm-docs directory reside under a common parent directory that is
-somewhere below your home directory)**. (These are important so that the
+somewhere below your home directory**. (These are important so that the
 Docker image gets mounted somewhere outside of the ctsm clone, which is
 critical to avoid issues with the documentation build, but below your
 home directory, which can be important to avoid conflicts with your
@@ -109,7 +109,7 @@ The directions here assume use of a Docker container-based method for
 building the documentation. Other methods are documented in an [Appendix
 below](#Appendix-Non-Docker-installation-methods). We prefer the
 Docker-based method because it avoids the complexity of installing
-multiple packages on your local machine, and ensures tat all people
+multiple packages on your local machine, and ensures that all people
 building the documentation are using the same versions of Sphinx and
 other utilities.
 
@@ -139,11 +139,7 @@ Follow the instructions on the [Git LFS
 page](https://git-lfs.github.com/) for installing git-lfs on your
 platform.
 
-On a mac using homebrew, this can be done with:
-
-```
-brew install git-lfs
-```
+(On a Mac using homebrew, this can be done with `brew install git-lfs`.)
 
 **Although the actual installation only needs to be done once per
 machine, each user who wants to use it must then run the following
@@ -462,7 +458,7 @@ the path to the* `sphinx-build` *script.*
 #### Installing latexmk
 
 `latexmk` is needed both for building the PDF and for creating the
-equations in the html documentation. On a mac using homebrew, this can
+equations in the html documentation. On a Mac using homebrew, this can
 be installed with:
 
 ```
