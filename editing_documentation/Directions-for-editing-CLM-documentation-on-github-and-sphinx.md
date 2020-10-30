@@ -1,3 +1,36 @@
+## Table of contents
+
+<!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc) -->
+
+* [Intro to the CTSM documentation](#intro-to-the-ctsm-documentation)
+* [What do I, as a contributor, need to do to update the tech note for my new feature?](#what-do-i-as-a-contributor-need-to-do-to-update-the-tech-note-for-my-new-feature)
+* [Recommended directory structure for these directions](#recommended-directory-structure-for-these-directions)
+* [One-time setup needed for a given machine](#one-time-setup-needed-for-a-given-machine)
+   * [Install Docker and download the escomp/base container image](#install-docker-and-download-the-escompbase-container-image)
+   * [Install git-lfs](#install-git-lfs)
+* [Management of image files](#management-of-image-files)
+   * [Obtaining the image files](#obtaining-the-image-files)
+   * [Seeing what files are tracked by git-lfs](#seeing-what-files-are-tracked-by-git-lfs)
+   * [Adding a new image file type](#adding-a-new-image-file-type)
+* [Procedure for building the html documentation](#procedure-for-building-the-html-documentation)
+   * [Initial steps for building the documentation](#initial-steps-for-building-the-documentation)
+   * [Building a test version of the documentation for your own review](#building-a-test-version-of-the-documentation-for-your-own-review)
+   * [Previewing the built documentation](#previewing-the-built-documentation)
+   * [Updating the official html documentation](#updating-the-official-html-documentation)
+   * [Adding a new version](#adding-a-new-version)
+* [Building a pdf of the tech note](#building-a-pdf-of-the-tech-note)
+* [Resources for learning markup with reStructuredText and using Sphinx.](#resources-for-learning-markup-with-restructuredtext-and-using-sphinx)
+* [Appendix: Non-Docker installation methods](#appendix-non-docker-installation-methods)
+   * [Installing required software on your desktop/laptop (instructions for Mac)](#installing-required-software-on-your-desktoplaptop-instructions-for-mac)
+      * [Prerequisites / assumptions](#prerequisites--assumptions)
+      * [Installing Sphinx and the necessary Sphinx theme](#installing-sphinx-and-the-necessary-sphinx-theme)
+      * [Installing latexmk](#installing-latexmk)
+      * [Optionally installing components needed to build the PDF](#optionally-installing-components-needed-to-build-the-pdf)
+   * [Building the documentation on cheyenne](#building-the-documentation-on-cheyenne)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
+
+
 ## Intro to the CTSM documentation
 
 The CTSM documentation is written using [reStructuredText markup
@@ -44,7 +77,7 @@ If you need to build the documentation, and/or if you need to change or
 add any images, you will need to keep reading for instructions on
 installing and using `git lfs`.
 
-## Assumed directory structure for these directions
+## Recommended directory structure for these directions
 
 In order to give concrete examples, we assume a particular directory
 structure for these directions: We assume you have a directory in your
@@ -60,118 +93,50 @@ will have something like:
 It's fine for your `ctsm` directory to be named something more specific,
 for example, including the branch name as is recommended [elsewhere in
 this
-wiki](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git). You
-will just need to use the appropriate directory name in commands given
-below.
+wiki](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git).
 
-You can use a different directory organization if you wish, but if you
-are using the Docker container-based method, then it is best to have
-both your main CTSM clone and your ctsm-docs clone reside somewhere
-under a common parent directory (where that parent directory is
-somewhere below your home directory).
+You can use a different directory organization if you wish, but **if you
+are using the preferred, Docker container-based method, then it is
+important for the ctsm-docs directory to be outside of the main ctsm
+directory, and it is best to have both your main ctsm directory and your
+ctsm-docs directory reside under a common parent directory that is
+somewhere below your home directory)**. (These are important so that the
+Docker image gets mounted somewhere outside of the ctsm clone, which is
+critical to avoid issues with the documentation build, but below your
+home directory, which can be important to avoid conflicts with your
+personal dot files like `.bashrc`.)
 
 ## One-time setup needed for a given machine
 
-The following packages need to be installed on the machine where you
-want to build the documentation:
-- Git-LFS (git large file support; needed to obtain or modify image files)
-- Sphinx
-- The correct version of the Sphinx theme we use
-- latexmk (needed for building the PDF and for creating the equations in
-  the html documentation)
+The directions here assume use of a Docker container-based method for
+building the documentation. Other methods are documented in an [Appendix
+below](#Appendix-Non-Docker-installation-methods). We prefer the
+Docker-based method because it avoids the complexity of installing
+multiple packages on your local machine, and ensures tat all people
+building the documentation are using the same versions of Sphinx and
+other utilities.
 
-We document a few methods for installing the necessary packages for
-building the documentation. The preferred method is to use the ESCOMP
-Docker container. We also document methods for using your Mac (which can
-be adapted to work on Linux) and for building the documentation on
-NCAR's cheyenne machine.
+### Install Docker and download the `escomp/base` container image
 
-### Using the ESCOMP Docker container
+Download Docker to your personal desktop or laptop from
+[Docker](https://www.docker.com/products/docker-desktop) and follow the
+instructions. Then launch the Docker application.
 
-**This is our preferred method. It avoids the complexity of installing
-software on your local machine, and ensures that all people building the
-documentation are using the same versions of sphinx and other
-utilities.**
-
-The `escomp/base` Docker container has all the necessary software
-(Git-LFS, Sphinx, the Sphinx theme, latexmk, etc), and will work on
-Windows, Linux and Mac systems equally.  Installation, then, simply
-requires three steps; these should all be done on your personal desktop
-or laptop.
-
-1. Download and install Docker on your desktop or laptop
-
-2. Download the `escomp/base` container image (see below for other options)
-
-3. Run the container, mapping a local directory into it
-
-#### Download and install Docker
-
-Download from [Docker](https://www.docker.com/products/docker-desktop) and follow the instructions.
-
-You will then need to launch the Docker application.
-
-#### Download the escomp/base container image (recommended - but other options listed below)
-
-Once Docker is successfully installed and launched, you can obtain the
-`escomp/base` container by running the following command:
+You can then obtain the necessary Docker container by running:
 
 ```
 docker pull escomp/base
 ```
 
-(This should work in the Windows command-prompt, Mac shell and Linux terminals.)
+### Install git-lfs
 
-The image, in several layers, is about 1.5GB in size, so it'll take a
-little bit to download.
-
-**Alternative:** If you have already obtained a version of the CESM
-container (e.g., `escomp/cesm-2.2`) and are using it for other purposes,
-then you can use that container instead of `escomp/base`. The CESM
-container contains everything in the base container and more, so
-everything will work the same as in these instructions, except you will
-need to replace references to `escomp/base` with `escomp/cesm-2.2`.
-
-A rare issue to be aware when running either container is a 'system
-error' when writing to a mounted directory. In the event this happens,
-simply re-running the previous command has worked every time. This is a
-Docker issue.
-
-#### Run the container
-
-**The final step is to run the Docker container. Since this needs to be
-done every time you build the documentation (rather than being one-time
-setup), it is documented below. See the below section,** [If using
-Docker: Run the container](#If-using-Docker-Run-the-container).
-
-### Installing required software on your desktop/laptop (instructions for Mac)
-
-This section documents an alternative, in case you prefer to install all
-of the required software directly on your local system rather than using
-Docker. **It is better to use the Docker method as described above,
-partly because it is easier and partly because it ensures that everyone
-is using the same versions of sphinx, etc.**
-
-These instructions have been tested on a Mac. Previously, support for
-the documentation build was also provided on CGD Linux machines (e.g.,
-sunshine.cgd.ucar.edu and thorodin.cgd.ucar.edu), but this may not work
-currently due to requirements for git-lfs and the necessary Sphinx
-theme.
-
-#### Prerequisites / assumptions
-
-The following documentation assumes that you have the following
-available on your machine:
-
-- A recent version of git, ideally configured according to the
-  recommendations in
-  <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#one-time-git-configuration>.
-
-- A recent version of python (python3.x)
-
-- If using a Mac, the [Homebrew package manager](https://brew.sh/)
-
-#### Installing git-lfs
+Git-LFS (Large File Support) is needed if you will be adding or editing
+any image files. **If there is even a chance that you will be doing so,
+it is best to go ahead and install this now, while you are thinking
+about it. This will prevent you from accidentally committing an image
+file directly to the repository, which is something we try very hard to
+avoid.** This is also needed for building the documentation if *not*
+using the Docker-based method.
 
 Follow the instructions on the [Git LFS
 page](https://git-lfs.github.com/) for installing git-lfs on your
@@ -184,141 +149,20 @@ brew install git-lfs
 ```
 
 **Although the actual installation only needs to be done once per
-machine, each user who wants to use it must run the following command to
-set up git-lfs for your user account on this machine:**
+machine, each user who wants to use it must then run the following
+command to set up git-lfs for your user account on this machine:**
 
 ```
 git lfs install
 ```
 
-#### Installing Sphinx and the necessary Sphinx theme
-
-Sphinx and the necessary Sphinx theme are python packages that can be
-installed with `pip install`:
-
-```
-pip install sphinx
-pip install git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
-```
-
-For more details on installing Sphinx, see the [Sphinx
-documentation](http://www.sphinx-doc.org/en/stable/install.html).
-
-*You may then need to update your PATH environment variable to include
-the path to the* `sphinx-build` *script.*
-
-#### Installing latexmk
-
-On a mac using homebrew, this can be done with:
-
-```
-brew cask install mactex
-```
-
-Note that you will need to open a new terminal window for the latexmk
-tool to be added to your path (it is in `/Library/TeX/texbin/latexmk`,
-which should have been added to your path by the above `brew` command).
-
-#### Optionally installing components needed to build the PDF
-
-If you want to build the PDF (not just the html web pages), you *may*
-also need rst2pdf. This can be installed with:
-
-```
-pip install rst2pdf
-```
-
-### Building the documentation on cheyenne
-
-Finally, although we haven't figured out a way to view the built
-documentation on cheyenne, you can test the build there, and then
-transfer the files to your local machine for viewing.
-
-To do so, first ensure that you are using the `git` and `python` modules
-on cheyenne rather than the default system versions, by doing `module
-load git` and `module load python`. (Note that the default git module
-has `git lfs` bundled with it.)
-
-Then, the first time you build the documentation, do this one-time
-setup:
-
-```
-pip install --user sphinx
-pip install --user sphinxcontrib-programoutput
-pip install --user git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
-```
-
-and add the following to your `.bashrc` or similar file if using bash:
-
-```
-export PATH=/glade/u/home/$USER/.local/bin:$PATH
-```
-
-or, if you're using tcsh, add to your `.tcshrc`:
-
-```
-setenv PATH /glade/u/home/$USER/.local/bin:$PATH
-```
-
-## If using Docker: Run the container
-
-If you are using the recommended [Docker-based method described
-above](#Using-the-ESCOMP-Docker-container), then there is an additional
-step you will need to do to run the container. To run the container
-interactively, assuming the [directory structure recommended
-above](#Assumed-directory-structure-for-these-directions), use a command
-like the following (for Mac/Linux):
-
-```
-docker run -it --rm -v ${HOME}/ctsm:/home/user escomp/base
-```
-
-This tells docker to *run* the container (`docker run`), interactively
-with a terminal (`-it`), to clean up the container after running
-(`--rm`), and most importantly, to map the `${HOME}/ctsm` directory into
-the `/home/user` directory inside the container (`-v
-${HOME}:/home/user`).
-
-(It's up to the user to choose what directory to mount; mapping your
-whole home directory will make it all accessible to the container, but
-this can have issues with the container reading startup files like
-`.bashrc` in your home system, which can cause problems.)
-
-After running this command, you will see a command prompt, but now you
-will be in the Docker environment. This means:
-- You will be able to see directories and files contained in
-  `${HOME}/ctsm`, but nothing else. `${HOME}` in the Docker environment
-  refers to `${HOME}/ctsm` in your native system environment. Changed or
-  added files here will be visible in your native system, in the
-  `${HOME}/ctsm` directory. This will become important later in these
-  directions, since you will view the generated documentation from your
-  native environment.
-- Any commands you run from this environment will use the commands
-  bundled with the Docker image, *not* the commands in your native
-  system environment.
-  
-**You will want to have at least two terminals open: one containing this
-Docker prompt and one in your local environment. Then, when running any
-of the below commands that begin with** `make BUILDDIR=...`, **you
-should use the Docker command prompt. On the other hand,** `git commit`
-**commands, as well as commands to view the built documentation, should
-be run from your local environment.** (`git commit` should be run from
-your local environment so that it uses your personal git
-configuration. Viewing the built documentation requires programs like a
-web browser that are only available in your local environment.) Commands
-like `git clone` and `mkdir` can be run from either environment, but
-keep in mind the directory remapping described above (so a directory
-with path `~/my-ctsm-docs` in the Docker environment has path
-`~/ctsm/my-ctsm-docs` in your local environment, assuming the directory
-setup recommended above).
-
-When you are done using this Docker container, simply type `exit` from
-the command prompt.
-
-For far more information on running Docker containers, you can look at
-[Docker's documentation](https://docs.docker.com/engine/reference/run/).
-
 ## Management of image files
+
+**If you are adding or changing any image files, be sure you have
+installed git-lfs according to the [above instructions](#Install
+git-lfs), including running** `git lfs install`. If you are not sure
+whether you have already run `git lfs install`, it is safe to rerun that
+command to be sure.
 
 Image files are tracked using Git LFS (Large File Support). The images
 are stored somewhere on GitHub, but aren't actually part of the main repository.
@@ -383,40 +227,68 @@ commands.
 ## Procedure for building the html documentation
 
 The following procedure assumes you have a clone of CTSM that is checked
-out at the branch from which you want to build documentation, and that
-you have run `./manage_externals/checkout_externals` to update your
-externals in your checkout (this is needed to get the README files in
-`PTCLM`, which are referenced by the documentation build).
+out at the branch from which you want to build documentation.
+
+### Initial steps for building the documentation
+
+Before building the documentation, you need to do the following:
+
+First, run `./manage_externals/checkout_externals -o` to update your
+externals; this is needed both to get `PTCLM` (which has some files
+referenced by the documentation build) and to get the `doc-builder`
+external that is used to do the build. **Note the use of the** `-o`
+(`--optional`) **flag here; this is needed because** `doc-builder` **is
+an optional external.**
+
+Next, if it's not already running, launch the Docker desktop
+application.
+
+If you haven't updated the `escomp/base` image in a while, you may want
+to update to the latest version with:
+
+```
+docker pull escomp/base
+```
 
 ### Building a test version of the documentation for your own review
 
-If you are simply building a test version of the documentation for your
-own review, you can do this in a temporary folder anywhere you
-want. (But you may want to follow a procedure similar to the one
+If you are just building a test version of the documentation for your
+own review, then you don't need to do anything with the `ctsm-docs`
+GitHub repository. Instead, you can create a directory according to the
+[above recommendations for directory
+structure](#Recommended-directory-structure-for-these-directions).
+
+(However, you may want to follow a procedure similar to the one
 documented below for updating the official html documentation: That
 allows you to do an incremental build rather than building the whole
 documentation from scratch, which can take about 1/2 hour. You can just
 avoid committing and pushing when following that procedure, if all you
-want is to preview the documentation for your own review.) For example,
-to do this in a directory named `my-ctsm-docs` in your home directory,
-do the following from the `doc` directory of your CTSM clone:
+want is to preview the documentation for your own review.)
+
+If you are using the above recommendations, do the following from the
+`doc` directory of your ctsm clone:
 
 ```
-mkdir ~/my-ctsm-docs
-make BUILDDIR=~/my-ctsm-docs/ html
+mkdir ~/ctsm-repos/ctsm-docs
+./build_docs -b ~/ctsm-repos/ctsm-docs -d
 ```
+
+(where the `-d` flag instructs `build_docs` to use the `escomp/base`
+Docker container to do the build).
+
+### Previewing the built documentation
 
 You can then view your changes in a local browser window using a command
 like one of these:
 
 ```
-open ~/my-ctsm-docs/html/index.html
-firefox ~/my-ctsm-docs/html/index.html
-konqueror ~/my-ctsm-docs/html/index.html
+open ~/ctsm-repos/ctsm-docs/html/index.html
+firefox ~/ctsm-repos/ctsm-docs/html/index.html
+konqueror ~/ctsm-repos/ctsm-docs/html/index.html
 ```
 
-(Note that the version dropdown menu will not work in these local
-previews.)
+Note that the version dropdown menu will not work in these local
+previews.
 
 ### Updating the official html documentation
 
@@ -426,10 +298,11 @@ a test version for your own review. This can be helpful because this
 procedure allows for an incremental build rather than building the
 entire documentation from scratch.) First clone the ctsm-docs repository
 to somewhere outside of your main CTSM repository. Here we'll assume
-that you are cloning this to your home directory:
+that you are using the [above recommendations for directory
+structure](#Recommended-directory-structure-for-these-directions).
 
 ```
-cd ~
+cd ~/ctsm-repos
 git clone https://github.com/ESCOMP/ctsm-docs.git
 ```
 
@@ -437,16 +310,15 @@ Or, if you already have a copy of ctsm-docs, make sure it is up-to-date
 as follows:
 
 ```
-cd ~/ctsm-docs
+cd ~/ctsm-repos/ctsm-docs
 git checkout -- .
 git pull
 ```
 
-Next, `cd` to the `doc` directory of your main CTSM clone; for example,
-if CTSM is also checked out in your home directory:
+Next, `cd` to the `doc` directory of your main CTSM clone:
 
 ```
-cd ~/ctsm/doc
+cd ~/ctsm-repos/ctsm/doc
 ```
 
 Then, to perform an incremental build (only updating files that need to
@@ -456,8 +328,11 @@ building the documentation for one of the release branches, replace**
 `master` **with the appropriate version.**
 
 ```
-make BUILDDIR=~/ctsm-docs/versions/master/ html
+./build_docs -b ~/ctsm-repos/ctsm-docs/versions/master -d
 ```
+
+(where the `-d` flag instructs `build_docs` to use the `escomp/base`
+Docker container to do the build).
 
 However, if there have been significant changes to the documentation
 since the last documentation build, and you are intending to push the
@@ -467,16 +342,19 @@ doing this is that the full documentation rebuild will take about 1/2
 hour:
 
 ```
-make BUILDDIR=~/ctsm-docs/versions/master/ clean
-make BUILDDIR=~/ctsm-docs/versions/master/ html
+./build_docs -b ~/ctsm-repos/ctsm-docs/versions/master -d -c
 ```
 
-You can preview the documentation as noted above.
+(where the `-c` flag instructs `build_docs` to first run `make clean` in
+the specified directory).
+
+You can preview the documentation as noted [above](#Previewing the built
+documentation).
 
 Then commit and push the rebuilt documentation as follows:
 
 ```
-cd ~/ctsm-docs
+cd ~/ctsm-repos/ctsm-docs
 git add .
 git commit -m "YOUR MESSAGE"
 git push origin gh-pages
@@ -527,11 +405,11 @@ building a pdf of the user's guide), do the following from the `doc`
 directory of your CTSM clone:
 
 ```
-mkdir ~/my-ctsm-docs-pdf
-make BUILDDIR=~/my-ctsm-docs-pdf/ latexpdf
+mkdir ~/ctsm-repos/ctsm-docs-pdf
+./build_docs -b ~/ctsm-repos/ctsm-docs-pdf -d -t latexpdf
 ```
 
-The pdf will appear at `~/my-ctsm-docs-pdf/latex/clmdoc.pdf`.
+The pdf will appear at `~/ctsm-repos/ctsm-docs-pdf/latex/clmdoc.pdf`.
 
 ## Resources for learning markup with reStructuredText and using Sphinx.
 
@@ -540,3 +418,101 @@ The pdf will appear at `~/my-ctsm-docs-pdf/latex/clmdoc.pdf`.
 * [Sphinx (including how to get Sphinx)](http://www.sphinx-doc.org/en/stable/)
 * [reStructured syntax](http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
 
+## Appendix: Non-Docker installation methods
+
+If you choose not to use the Docker-based method described above, you
+can instead install Sphinx and some related packages locally. This
+section documents some alternatives. **We do not recommend these
+methods, because they can be more challenging to set up than the method
+described above. In addition, the instructions here are not regularly
+tested, so may no longer work. Finally, the use of one of these
+alternatives can mean that your Sphinx version differs from the one in
+use to generate the official documentation, which can potentially cause
+problems.** However, if you cannot use the Docker method for some
+reason, then you can try one of these alternatives.
+
+### Installing required software on your desktop/laptop (instructions for Mac)
+
+#### Prerequisites / assumptions
+
+The following documentation assumes that you have the following
+available on your machine:
+
+- A recent version of git, ideally configured according to the
+  recommendations in
+  <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#one-time-git-configuration>.
+
+- A recent version of python (python3.x)
+
+- If using a Mac, the [Homebrew package manager](https://brew.sh/)
+
+#### Installing Sphinx and the necessary Sphinx theme
+
+Sphinx and the necessary Sphinx theme are python packages that can be
+installed with `pip install`:
+
+```
+pip install sphinx
+pip install git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
+```
+
+For more details on installing Sphinx, see the [Sphinx
+documentation](http://www.sphinx-doc.org/en/stable/install.html).
+
+*You may then need to update your PATH environment variable to include
+the path to the* `sphinx-build` *script.*
+
+#### Installing latexmk
+
+`latexmk` is needed both for building the PDF and for creating the
+equations in the html documentation. On a mac using homebrew, this can
+be installed with:
+
+```
+brew cask install mactex
+```
+
+Note that you will need to open a new terminal window for the latexmk
+tool to be added to your path (it is in `/Library/TeX/texbin/latexmk`,
+which should have been added to your path by the above `brew` command).
+
+#### Optionally installing components needed to build the PDF
+
+If you want to build the PDF (not just the html web pages), you *may*
+also need rst2pdf. This can be installed with:
+
+```
+pip install rst2pdf
+```
+
+### Building the documentation on cheyenne
+
+Finally, although we haven't figured out a way to view the built
+documentation on cheyenne, you can test the build there, and then
+transfer the files to your local machine for viewing.
+
+To do so, first ensure that you are using the `git` and `python` modules
+on cheyenne rather than the default system versions, by doing `module
+load git` and `module load python`. (Note that the default git module
+has `git lfs` bundled with it.)
+
+Then, the first time you build the documentation, do this one-time
+setup:
+
+```
+pip install --user sphinx
+pip install --user sphinxcontrib-programoutput
+pip install --user git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
+```
+
+and add the following to your `.bashrc` or similar file if using bash:
+
+```
+export PATH=/glade/u/home/$USER/.local/bin:$PATH
+```
+
+or, if you're using tcsh, add to your `.tcshrc`:
+
+```
+setenv PATH /glade/u/home/$USER/.local/bin:$PATH
+```
