@@ -258,8 +258,9 @@ documentation from scratch, which can take about 1/2 hour. You can just
 avoid committing and pushing when following that procedure, if all you
 want is to preview the documentation for your own review.)
 
-If you are using the above recommendations, do the following from the
-`doc` directory of your ctsm clone:
+If you are using the [above recommendations for directory
+structure](#Recommended-directory-structure-for-these-directions), do
+the following from the `doc` directory of your ctsm clone:
 
 ```
 mkdir ~/ctsm-repos/ctsm-docs
