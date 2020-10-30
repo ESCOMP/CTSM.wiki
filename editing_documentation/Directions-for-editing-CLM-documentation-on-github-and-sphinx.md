@@ -156,10 +156,10 @@ git lfs install
 ## Management of image files
 
 **If you are adding or changing any image files, be sure you have
-installed git-lfs according to the [above instructions](#Install
-git-lfs), including running** `git lfs install`. If you are not sure
-whether you have already run `git lfs install`, it is safe to rerun that
-command to be sure.
+installed git-lfs according to the [above
+instructions](#Install-git-lfs), including running** `git lfs
+install`. If you are not sure whether you have already run `git lfs
+install`, it is safe to rerun that command to be sure.
 
 Image files are tracked using Git LFS (Large File Support). The images
 are stored somewhere on GitHub, but aren't actually part of the main repository.
@@ -345,8 +345,8 @@ hour:
 (where the `-c` flag instructs `build_docs` to first run `make clean` in
 the specified directory).
 
-You can preview the documentation as noted [above](#Previewing the built
-documentation).
+You can preview the documentation as noted
+[above](#Previewing-the-built-documentation).
 
 Then commit and push the rebuilt documentation as follows:
 
