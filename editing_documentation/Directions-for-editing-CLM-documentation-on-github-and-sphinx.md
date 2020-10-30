@@ -137,9 +137,8 @@ using the Docker-based method.
 
 Follow the instructions on the [Git LFS
 page](https://git-lfs.github.com/) for installing git-lfs on your
-platform.
-
-(On a Mac using homebrew, this can be done with `brew install git-lfs`.)
+platform. (On a Mac using homebrew, this can be done with `brew install
+git-lfs`.)
 
 **Although the actual installation only needs to be done once per
 machine, each user who wants to use it must then run the following
@@ -219,10 +218,10 @@ commands.
 
 ## Procedure for building the html documentation
 
+### Initial steps for building the documentation
+
 The following procedure assumes you have a clone of CTSM that is checked
 out at the branch from which you want to build documentation.
-
-### Initial steps for building the documentation
 
 Before building the documentation, you need to do the following:
 
@@ -236,8 +235,8 @@ an optional external.**
 Next, if it's not already running, launch the Docker desktop
 application.
 
-If you haven't updated the `escomp/base` image in a while, you may want
-to update to the latest version with:
+Finally, if you haven't updated the `escomp/base` image in a while, you
+may want to update to the latest version with:
 
 ```
 docker pull escomp/base
@@ -252,8 +251,9 @@ GitHub repository. Instead, you can create a directory according to the
 structure](#Recommended-directory-structure-for-these-directions).
 
 (However, you may want to follow a procedure similar to the one
-documented below for updating the official html documentation: That
-allows you to do an incremental build rather than building the whole
+[documented below for updating the official html
+documentation](#Updating-the-official-html-documentation): That allows
+you to do an incremental build rather than building the whole
 documentation from scratch, which can take about 1/2 hour. You can just
 avoid committing and pushing when following that procedure, if all you
 want is to preview the documentation for your own review.)
