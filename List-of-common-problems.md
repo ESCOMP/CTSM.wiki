@@ -159,3 +159,15 @@ on the grid cell.
 Solution: Use the filters, which only include active points
 
 ### Nested loops in the wrong order for cache-friendliness and/or vectorizability
+
+## Other things to look for in a PR review
+
+### Large binary files committed without the use of git lfs
+
+If someone commits a large binary file without git lfs enabled, it will
+actually be committed directly. Look for any such binary files when
+looking through the list of changed files. These will often appear in
+the doc directory.
+
+See the .gitattributes file at the top level of the repository for files
+typically handled by git lfs).
