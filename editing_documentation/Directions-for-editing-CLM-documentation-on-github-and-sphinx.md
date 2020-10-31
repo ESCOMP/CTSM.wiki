@@ -95,7 +95,8 @@ First, as one-time setup, you will need to install:
 - A recent version of python (python3.5 or later)
 - [Docker](https://www.docker.com/products/docker-desktop)
 - [Git LFS](https://git-lfs.github.com/), including running `git lfs
-  install` (required if you will be adding or editing any image files)
+  install` (required if you will be adding or editing any image files,
+  otherwise you can skip Git LFS for now)
   
 You should then launch Docker's desktop application, and run `docker
 pull escomp/base`.
