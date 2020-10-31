@@ -5,6 +5,7 @@
 * [Intro to the CTSM documentation](#intro-to-the-ctsm-documentation)
 * [What do I, as a contributor, need to do to update the tech note for my new feature?](#what-do-i-as-a-contributor-need-to-do-to-update-the-tech-note-for-my-new-feature)
 * [Recommended directory structure for these directions](#recommended-directory-structure-for-these-directions)
+* [Overview of the recommended build method and alternative methods](#overview-of-the-recommended-build-method-and-alternative-methods)
 * [One-time setup needed for a given machine](#one-time-setup-needed-for-a-given-machine)
    * [Prerequisites](#prerequisites)
    * [Install Docker and download the required container](#install-docker-and-download-the-required-container)
@@ -22,6 +23,7 @@
 * [Building a pdf of the tech note](#building-a-pdf-of-the-tech-note)
 * [Resources for learning markup with reStructuredText and using Sphinx.](#resources-for-learning-markup-with-restructuredtext-and-using-sphinx)
 * [Appendix: Other build methods](#appendix-other-build-methods)
+   * [Running build_docs from all of these methods](#running-build_docs-from-all-of-these-methods)
    * [Relying more heavily on the Docker container](#relying-more-heavily-on-the-docker-container)
       * [Launching the Docker image](#launching-the-docker-image)
       * [Building the documentation](#building-the-documentation)
@@ -109,7 +111,7 @@ critical to avoid issues with the documentation build, but below your
 home directory, which can be important to avoid conflicts with your
 personal dot files like `.bashrc`.)
 
-## One-time setup needed for a given machine
+## Overview of the recommended build method and alternative methods
 
 The directions here assume use of a documentation build method where you
 are working on your local desktop / laptop, and have some basic software
@@ -125,6 +127,8 @@ environment. **However, some people may prefer [the more Docker-centric
 method described in the
 Appendix](#Relying-more-heavily-on-the-Docker-container), because it has
 even fewer initial installation requirements.**
+
+## One-time setup needed for a given machine
 
 ### Prerequisites
 
@@ -437,6 +441,12 @@ The pdf will appear at `~/ctsm-repos/ctsm-docs-pdf/latex/clmdoc.pdf`.
 * [reStructured syntax](http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
 
 ## Appendix: Other build methods
+
+### Running build_docs from all of these methods
+
+With all of these alternative methods, you can still use `build_docs`
+commands similar to those given elsewhere in these instructions, **but
+without the** `-d` **argument**.
 
 ### Relying more heavily on the Docker container
 
