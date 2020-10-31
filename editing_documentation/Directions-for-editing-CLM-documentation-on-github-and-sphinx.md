@@ -4,7 +4,7 @@
 
 * [Intro to the CTSM documentation](#intro-to-the-ctsm-documentation)
 * [What do I, as a contributor, need to do to update the tech note for my new feature?](#what-do-i-as-a-contributor-need-to-do-to-update-the-tech-note-for-my-new-feature)
-* [Recommended directory structure for these directions](#recommended-directory-structure-for-these-directions)
+* [Quick start to building the documentation](#quick-start-to-building-the-documentation)
 * [Overview of the recommended build method and alternative methods](#overview-of-the-recommended-build-method-and-alternative-methods)
 * [One-time setup needed for a given machine](#one-time-setup-needed-for-a-given-machine)
    * [Prerequisites](#prerequisites)
@@ -15,6 +15,7 @@
    * [Seeing what files are tracked by git-lfs](#seeing-what-files-are-tracked-by-git-lfs)
    * [Adding a new image file type](#adding-a-new-image-file-type)
 * [Procedure for building the html documentation](#procedure-for-building-the-html-documentation)
+   * [Recommended directory structure for these directions](#recommended-directory-structure-for-these-directions)
    * [Initial steps for building the documentation](#initial-steps-for-building-the-documentation)
    * [Building a test version of the documentation for your own review](#building-a-test-version-of-the-documentation-for-your-own-review)
    * [Previewing the built documentation](#previewing-the-built-documentation)
@@ -82,34 +83,37 @@ If you need to build the documentation, and/or if you need to change or
 add any images, you will need to keep reading for instructions on
 installing and using `git lfs`.
 
-## Recommended directory structure for these directions
+## Quick start to building the documentation
 
-In order to give concrete examples, we assume a particular directory
-structure for these directions: We assume you have a directory in your
-home directory named `ctsm-repos`, and that you clone the main CTSM
-repository and the ctsm-docs repository inside that directory. So you
-will have something like:
+This wiki page gives detailed explanations of a number of workflows that
+can be used in building the documentation. This section briefly
+summarizes a single, recommended workflow, so that you can get started
+quickly.
+
+First, as one-time setup, you will need to install:
+- A recent version of git
+- A recent version of python (python3.5 or later)
+- [Git LFS](https://git-lfs.github.com/), including running `git lfs
+  install`
+- [Docker](https://www.docker.com/products/docker-desktop)
+  
+You should then launch Docker's desktop application, and run `docker
+pull escomp/base`.
+
+Then (if you haven't already done so), clone the CTSM repository in a
+subdirectory of your home directory, so that it appears in a path like
+this: `~/ctsm-repos/ctsm`. Check out the branch from which you want to
+build the documentation, then run `./manage_externals/checkout_externals
+-o`.
+
+Then build the documentation like this:
 
 ```
-~/ctsm-repos/ctsm
-~/ctsm-repos/ctsm-docs
+mkdir ~/ctsm-repos/ctsm-docs
+./build_docs -b ~/ctsm-repos/ctsm-docs -d
 ```
 
-It's fine for your `ctsm` directory to be named something more specific,
-for example, including the branch name as is recommended [elsewhere in
-this
-wiki](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git).
-
-You can use a different directory organization if you wish, but **if you
-are using the preferred, Docker container-based method, then it is
-important for the ctsm-docs directory to be outside of the main ctsm
-directory, and it is best to have both your main ctsm directory and your
-ctsm-docs directory reside under a common parent directory that is
-somewhere below your home directory**. (These are important so that the
-Docker image gets mounted somewhere outside of the ctsm clone, which is
-critical to avoid issues with the documentation build, but below your
-home directory, which can be important to avoid conflicts with your
-personal dot files like `.bashrc`.)
+and view it by opening the file `~/ctsm-repos/ctsm-docs/html/index.html`.
 
 ## Overview of the recommended build method and alternative methods
 
@@ -246,6 +250,35 @@ commands.
 
 ## Procedure for building the html documentation
 
+### Recommended directory structure for these directions
+
+In order to give concrete examples, we assume a particular directory
+structure for these directions: We assume you have a directory in your
+home directory named `ctsm-repos`, and that you clone the main CTSM
+repository and the ctsm-docs repository inside that directory. So you
+will have something like:
+
+```
+~/ctsm-repos/ctsm
+~/ctsm-repos/ctsm-docs
+```
+
+It's fine for your `ctsm` directory to be named something more specific,
+for example, including the branch name as is recommended [elsewhere in
+this
+wiki](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git).
+
+You can use a different directory organization if you wish, but **if you
+are using the preferred, Docker container-based method, then it is
+important for the ctsm-docs directory to be outside of the main ctsm
+directory, and it is best to have both your main ctsm directory and your
+ctsm-docs directory reside under a common parent directory that is
+somewhere below your home directory**. (These are important so that the
+Docker image gets mounted somewhere outside of the ctsm clone, which is
+critical to avoid issues with the documentation build, but below your
+home directory, which can be important to avoid conflicts with your
+personal dot files like `.bashrc`.)
+
 ### Initial steps for building the documentation
 
 The following procedure assumes you have a clone of CTSM that is checked
@@ -309,8 +342,8 @@ firefox ~/ctsm-repos/ctsm-docs/html/index.html
 konqueror ~/ctsm-repos/ctsm-docs/html/index.html
 ```
 
-Note that the version dropdown menu will not work in these local
-previews.
+**Note that the version dropdown menu will not work in these local
+previews.**
 
 ### Updating the official html documentation
 
