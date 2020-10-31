@@ -110,6 +110,7 @@ Then build the documentation like this:
 
 ```
 mkdir ~/ctsm-repos/ctsm-docs
+cd ~/ctsm-repos/ctsm/doc
 ./build_docs -b ~/ctsm-repos/ctsm-docs -d
 ```
 
