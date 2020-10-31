@@ -6,7 +6,8 @@
 * [What do I, as a contributor, need to do to update the tech note for my new feature?](#what-do-i-as-a-contributor-need-to-do-to-update-the-tech-note-for-my-new-feature)
 * [Recommended directory structure for these directions](#recommended-directory-structure-for-these-directions)
 * [One-time setup needed for a given machine](#one-time-setup-needed-for-a-given-machine)
-   * [Install Docker and download the escomp/base container image](#install-docker-and-download-the-escompbase-container-image)
+   * [Prerequisites](#prerequisites)
+   * [Install Docker and download the required container](#install-docker-and-download-the-required-container)
    * [Install git-lfs](#install-git-lfs)
 * [Management of image files](#management-of-image-files)
    * [Obtaining the image files](#obtaining-the-image-files)
@@ -20,7 +21,12 @@
    * [Adding a new version](#adding-a-new-version)
 * [Building a pdf of the tech note](#building-a-pdf-of-the-tech-note)
 * [Resources for learning markup with reStructuredText and using Sphinx.](#resources-for-learning-markup-with-restructuredtext-and-using-sphinx)
-* [Appendix: Non-Docker installation methods](#appendix-non-docker-installation-methods)
+* [Appendix: Other build methods](#appendix-other-build-methods)
+   * [Relying more heavily on the Docker container](#relying-more-heavily-on-the-docker-container)
+      * [Launching the Docker image](#launching-the-docker-image)
+      * [Building the documentation](#building-the-documentation)
+      * [Viewing the built documentation](#viewing-the-built-documentation)
+      * [Committing to git repositories](#committing-to-git-repositories)
    * [Installing required software on your desktop/laptop (instructions for Mac)](#installing-required-software-on-your-desktoplaptop-instructions-for-mac)
       * [Prerequisites / assumptions](#prerequisites--assumptions)
       * [Installing Sphinx and the necessary Sphinx theme](#installing-sphinx-and-the-necessary-sphinx-theme)
@@ -105,15 +111,33 @@ personal dot files like `.bashrc`.)
 
 ## One-time setup needed for a given machine
 
-The directions here assume use of a Docker container-based method for
-building the documentation. Other methods are documented in an [Appendix
-below](#Appendix-Non-Docker-installation-methods). We prefer the
-Docker-based method because it avoids the complexity of installing
-multiple packages on your local machine, and ensures that all people
-building the documentation are using the same versions of Sphinx and
-other utilities.
+The directions here assume use of a documentation build method where you
+are working on your local desktop / laptop, and have some basic software
+installed there, but use a Docker container-based method for doing the
+actual documentation build. Other methods are documented in an [Appendix
+below](#Appendix-Other-build-methods). We prefer the Docker-based method
+because it avoids the complexity of installing multiple packages on your
+local machine, and ensures that all people building the documentation
+are using the same versions of Sphinx and other utilities. The main
+method described here leverages this Docker container while still
+allowing you to remain in the comfort of your own local
+environment. **However, some people may prefer [the more Docker-centric
+method described in the
+Appendix](#Relying-more-heavily-on-the-Docker-container), because it has
+even fewer initial installation requirements.**
 
-### Install Docker and download the `escomp/base` container image
+### Prerequisites
+
+These instructions assume that you have the following available on your
+machine:
+
+- A recent version of git, ideally configured according to the
+  recommendations in
+  <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#one-time-git-configuration>.
+
+- A recent version of python (python3.5 or later)
+
+### Install Docker and download the required container
 
 Download Docker to your personal desktop or laptop from
 [Docker](https://www.docker.com/products/docker-desktop) and follow the
@@ -412,20 +436,95 @@ The pdf will appear at `~/ctsm-repos/ctsm-docs-pdf/latex/clmdoc.pdf`.
 * [Sphinx (including how to get Sphinx)](http://www.sphinx-doc.org/en/stable/)
 * [reStructured syntax](http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
 
-## Appendix: Non-Docker installation methods
+## Appendix: Other build methods
 
-If you choose not to use the Docker-based method described above, you
-can instead install Sphinx and some related packages locally. This
-section documents some alternatives. **We do not recommend these
-methods, because they can be more challenging to set up than the method
-described above. In addition, the instructions here are not regularly
-tested, so may no longer work. Finally, the use of one of these
-alternatives can mean that your Sphinx version differs from the one in
-use to generate the official documentation, which can potentially cause
-problems.** However, if you cannot use the Docker method for some
-reason, then you can try one of these alternatives.
+### Relying more heavily on the Docker container
+
+The above instructions still require you to have recent versions of
+python, git and git-lfs. Alternatively, you can use a method that relies
+more heavily on the Docker container, avoiding the need for other
+software to be installed. **This is a very reasonable alternative
+method, which some people may prefer - especially if you are already
+comfortable using Docker containers.**
+
+To start, [follow the instructions for installing Docker and downloading
+the required
+container](#Install-Docker-and-download-the-required-container). Then
+use the instructions below.
+
+#### Launching the Docker image
+
+Assuming you are using the [above recommendations for directory
+structure](#Recommended-directory-structure-for-these-directions), you
+can launch the Docker image like this:
+
+```
+docker run -i -t --rm -v ${HOME}/ctsm-repos:/home/user escomp/base
+```
+
+This tells docker to *run* the container (`docker run`), interactively
+(`-i`) with a terminal (`-t`), to clean up the container after running
+(`--rm`), and most importantly, to map the `${HOME}/ctsm-repos`
+directory into the `/home/user` directory inside the container (`-v
+${HOME}/ctsm-repos:/home/user`).
+
+After running this command, you will see a command prompt, but now you
+will be in the Docker environment. This means:
+- You will be able to see directories and files contained in
+  `${HOME}/ctsm-repos`, but nothing else. `${HOME}` in the Docker
+  environment refers to `${HOME}/ctsm-repos` in your native system
+  environment. Changed or added files here will be visible in your
+  native system, in the `${HOME}/ctsm-repos` directory. This will become
+  important later in these directions, since you will view the generated
+  documentation from your native environment.
+- Any commands you run from this environment will use the commands
+  bundled with the Docker image, *not* the commands in your native
+  system environment.
+
+When you are done using this Docker image, simply type `exit` from the
+command prompt.
+
+For far more information on running Docker containers, you can look at
+[Docker's documentation](https://docs.docker.com/engine/reference/run/).
+
+#### Building the documentation
+
+You can use `build_docs` commands like those given elsewhere in these
+instructions, **but without the** `-d` **argument** (the `-d` argument
+launches a new Docker image, but in this case, you are already inside a
+Docker image, so this is unnecessary).
+
+#### Viewing the built documentation
+
+You can view the built documentation [as described
+above](#Previewing-the-built-documentation). However, in order to find
+the `index.html` file, keep in mind the mapping between directories in
+Docker's environment and those in your native environment.
+
+#### Committing to git repositories
+
+Unless you mount the Docker image in your home directory, any local git
+configuration information is *not* visible in the Docker
+image. Therefore, if you want to make any git commits from the Docker
+terminal session, you will need to do one of the following:
+- Copy your `~/.gitconfig` file to the directory where you are mounting
+  the Docker image (e.g., `~/ctsm-repos`) before doing the `docker run`
+  command
+- Or run the `git config` command to set your name and email, as
+  described
+  [here](https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#required-settings)
 
 ### Installing required software on your desktop/laptop (instructions for Mac)
+
+If you choose not to use the Docker-based method described above, you
+can instead install Sphinx and some related packages locally. **We do
+not recommend this method, because it can be more challenging to set up
+and maintain than the method described above. In addition, the
+instructions here are not regularly tested, so may no longer
+work. Finally, the use of this method can mean that your Sphinx version
+differs from the one used to generate the official documentation, which
+can potentially cause problems.** However, if you cannot use the Docker
+method for some reason, then you can try this alternative.
 
 #### Prerequisites / assumptions
 
@@ -436,7 +535,7 @@ available on your machine:
   recommendations in
   <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#one-time-git-configuration>.
 
-- A recent version of python (python3.x)
+- A recent version of python (python3.5 or later)
 
 - If using a Mac, the [Homebrew package manager](https://brew.sh/)
 
