@@ -101,11 +101,10 @@ First, as one-time setup, you will need to install:
 You should then launch Docker's desktop application, and run `docker
 pull escomp/base`.
 
-Then (if you haven't already done so), clone the CTSM repository in a
-subdirectory of your home directory, so that it appears in a path like
-this: `~/ctsm-repos/ctsm`. Check out the branch from which you want to
-build the documentation, then run `./manage_externals/checkout_externals
--o`.
+Then (if you haven't already done so), clone the CTSM repository (this
+example assumes that it appears in a path like this:
+`~/ctsm-repos/ctsm`). Check out the branch from which you want to build
+the documentation, then run `./manage_externals/checkout_externals -o`.
 
 Then build the documentation like this:
 
@@ -268,18 +267,11 @@ will have something like:
 It's fine for your `ctsm` directory to be named something more specific,
 for example, including the branch name as is recommended [elsewhere in
 this
-wiki](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git).
-
-You can use a different directory organization if you wish, but **if you
-are using the preferred, Docker container-based method, then it is
-important for the ctsm-docs directory to be outside of the main ctsm
-directory, and it is best to have both your main ctsm directory and your
-ctsm-docs directory reside under a common parent directory that is
-somewhere below your home directory**. (These are important so that the
-Docker image gets mounted somewhere outside of the ctsm clone, which is
-critical to avoid issues with the documentation build, but below your
-home directory, which can be important to avoid conflicts with your
-personal dot files like `.bashrc`.)
+wiki](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git). It
+is also fine to use a different directory organization, but **if you are
+using the preferred, Docker container-based method, then both your main
+CTSM clone and the ctsm-docs clone must reside somewhere under your home
+directory.**
 
 ### Initial steps for building the documentation
 
@@ -499,29 +491,30 @@ use the instructions below.
 
 #### Launching the Docker image
 
-Assuming you are using the [above recommendations for directory
-structure](#Recommended-directory-structure-for-these-directions), you
-can launch the Docker image like this:
+Assuming that both your main CTSM repository and ctsm-docs repository
+are cloned somewhere within your home directory, you can launch the
+Docker image like this:
 
 ```
-docker run -i -t --rm -v ${HOME}/ctsm-repos:/home/user escomp/base
+docker run -i -t --rm -v ${HOME}:/home/user/mounted_home escomp/base
 ```
 
 This tells docker to *run* the container (`docker run`), interactively
 (`-i`) with a terminal (`-t`), to clean up the container after running
-(`--rm`), and most importantly, to map the `${HOME}/ctsm-repos`
-directory into the `/home/user` directory inside the container (`-v
-${HOME}/ctsm-repos:/home/user`).
+(`--rm`), and most importantly, to map your local `${HOME}` directory
+into the `/home/user/mounted_home` directory inside the container (`-v
+${HOME}:/home/user/mounted_home`).
 
 After running this command, you will see a command prompt, but now you
 will be in the Docker environment. This means:
-- You will be able to see directories and files contained in
-  `${HOME}/ctsm-repos`, but nothing else. `${HOME}` in the Docker
-  environment refers to `${HOME}/ctsm-repos` in your native system
+- You will be able to see directories and files contained in your local
+  `${HOME}` directory, but nothing else. `${HOME}/mounted_home` in the
+  Docker environment refers to `${HOME}` in your native system
   environment. Changed or added files here will be visible in your
-  native system, in the `${HOME}/ctsm-repos` directory. This will become
-  important later in these directions, since you will view the generated
-  documentation from your native environment.
+  native system, in the appropriate subdirectory of your `${HOME}`
+  directory. This will become important later in these directions, since
+  you will view the generated documentation from your native
+  environment.
 - Any commands you run from this environment will use the commands
   bundled with the Docker image, *not* the commands in your native
   system environment.
@@ -537,7 +530,9 @@ For far more information on running Docker containers, you can look at
 You can use `build_docs` commands like those given elsewhere in these
 instructions, **but without the** `-d` **argument** (the `-d` argument
 launches a new Docker image, but in this case, you are already inside a
-Docker image, so this is unnecessary).
+Docker image, so this is unnecessary). Keep in mind that you will need
+to specify the path to the documentation build directory according to
+the Docker file system, not your native file system.
 
 #### Viewing the built documentation
 
@@ -548,13 +543,11 @@ Docker's environment and those in your native environment.
 
 #### Committing to git repositories
 
-Unless you mount the Docker image in your home directory, any local git
-configuration information is *not* visible in the Docker
+Any local git configuration information is *not* picked up by the Docker
 image. Therefore, if you want to make any git commits from the Docker
 terminal session, you will need to do one of the following:
-- Copy your `~/.gitconfig` file to the directory where you are mounting
-  the Docker image (e.g., `~/ctsm-repos`) before doing the `docker run`
-  command
+- After doing the `docker run` command as above, copy
+  `/home/user/mounted_home/.gitconfig` to `/home/user/.gitconfig`.
 - Or run the `git config` command to set your name and email, as
   described
   [here](https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#required-settings)
