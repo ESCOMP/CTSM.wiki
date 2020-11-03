@@ -1,3 +1,9 @@
+# Nov 5, 2020
+
+## Agenda
+
+- [ ] Dave/Danica: List of variables for CLM5.  CLM4.5 list - http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
+
 # Oct 29, 2020
 
 ## Agenda
