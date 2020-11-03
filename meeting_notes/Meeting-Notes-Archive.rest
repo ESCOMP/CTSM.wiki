@@ -1,0 +1,21 @@
+  * `2019 CTSM science meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2019-Science>`_
+
+  * `2019 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2019-Software>`_
+
+  * `2018 CTSM science meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2018-Science>`_
+
+  * `2018 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2018-Software>`_
+
+  * `2017 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2017-Software>`_
+
+  * `2016 CTSM science meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2016-Science>`_
+
+  * `2016 CTSM software engineering meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2016-Software>`_
+
