@@ -7,6 +7,8 @@
   think we need some input from your side. 
 - [ ] Dave/Danica: List of variables for CLM5.  CLM4.5 list -
   http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
+  - See https://github.com/ESCOMP/CTSM/issues/941 and
+    https://github.com/ESCOMP/CTSM/issues/34
 
 # Oct 29, 2020
 
