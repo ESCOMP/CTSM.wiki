@@ -2,7 +2,11 @@
 
 ## Agenda
 
-- [ ] Dave/Danica: List of variables for CLM5.  CLM4.5 list - http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
+- [ ] Sunniva: Could we also talk about merging criteria from your
+  (NCARs) side? We are discussing how to organize our GitHub here. I
+  think we need some input from your side. 
+- [ ] Dave/Danica: List of variables for CLM5.  CLM4.5 list -
+  http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
 
 # Oct 29, 2020
 
