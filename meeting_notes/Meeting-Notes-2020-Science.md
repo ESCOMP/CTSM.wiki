@@ -2,6 +2,7 @@
 ### Updates
 * Instructions for using the [containerized CESM-Lab](https://bb.cgd.ucar.edu/cesm/threads/containerized-cesm-for-laptops-workstations-windows-mac-linux.5684/) is posted for beta-testing
 * Working group meeting, suggested Feb 23-25 from 9-12 Mountain.
+* Dave's update on Isla's work on TREFHT variance (its not zetamax)
 
 ### Danica's update about: 
 * [Quadratic bug fix](https://github.com/ESCOMP/CTSM/issues/756)Quadratic bug fix (small answer changes) and the 
