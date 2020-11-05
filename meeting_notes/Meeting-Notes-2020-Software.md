@@ -10,9 +10,12 @@
   - See https://github.com/ESCOMP/CTSM/issues/941 and
     https://github.com/ESCOMP/CTSM/issues/34
 - [ ] Will: Newsletter, including dumb questions about images https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments
-- [ ] Erik: I don't feel confident in merging CN-matrix into the PPE branch. I'm thinking the way forward right now
+- [ ] Erik: I don't feel confident in merging CN-matrix into the PPE branch. And still having trouble. 
+   I'm thinking the way forward right now
    would be to keep them separate. So I'd create a PPEcnmatrix branch that has matrix and PPE, and it would be used for
    spinup while PPE would be used for normal simulations.
+- [ ] Erik: I'd like to meet with Bill and Negin (and whoever else willing to) to talk about the CN matrix issues.
+- [ ] Erik: I put a FATES main_api tag naming convention on the wiki. Make sure it's right.
 
 
 # Oct 29, 2020
