@@ -14,6 +14,8 @@ Particularly useful pages for getting started with CTSM use or development:
 
 * `CTSM User's Guide and Technical Description <https://escomp.github.io/ctsm-docs/versions/master/html/index.html>`_
 
+* `Graphical summary of CTSM5.1 developments, both finised an in progress <https://escomp.github.io/ctsm-docs/versions/master/html/index.html>`_
+
 Two pages helpful for CTSM development are the community forum and the ctsm-dev email list:
 
 * `LMWG community for asking questions and getting help from the community
