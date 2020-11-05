@@ -9,6 +9,8 @@
   http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
   - See https://github.com/ESCOMP/CTSM/issues/941 and
     https://github.com/ESCOMP/CTSM/issues/34
+- [ ] Will: Newsletter, including dumb questions about images https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments
+
 
 # Oct 29, 2020
 
