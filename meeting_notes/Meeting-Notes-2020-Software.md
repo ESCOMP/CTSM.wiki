@@ -2,9 +2,13 @@
 
 ## Agenda
 
-- [ ] Sunniva: Could we also talk about merging criteria from your (NCARs) side? We are discussing how to organize our GitHub here. I think we need some input from your side. 
-- [ ] Will: FATES main_api & CTSM5_1 main?   Merge for CESM2.2 simulation & containerization?
-- [ ] Erik: I put a FATES main_api tag naming convention on the wiki. Make sure it's right.
+- [ ] Sunniva: Could we also talk about merging criteria from your
+  (NCARs) side? We are discussing how to organize our GitHub here. I
+  think we need some input from your side.
+- [ ] Will: FATES `main_api` & `CTSM5_1` main?  Merge for CESM2.2
+  simulation & containerization?
+- [ ] Erik: I put a FATES main_api tag naming convention on the
+  wiki. Make sure it's right.
 - [ ] Dave/Danica: List of variables for CLM5.  CLM4.5 list -
   http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
   - See https://github.com/ESCOMP/CTSM/issues/941 and
