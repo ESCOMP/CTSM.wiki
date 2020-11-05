@@ -2,34 +2,86 @@
 
 ## Agenda
 
-- [ ] Sunniva: Could we also talk about merging criteria from your
+- [x] Sunniva: Could we also talk about merging criteria from your
   (NCARs) side? We are discussing how to organize our GitHub here. I
   think we need some input from your side.
-- [ ] Will: FATES `main_api` & `CTSM5_1` main?  Merge for CESM2.2
+- [x] Will: FATES `main_api` & `CTSM5_1` main?  Merge for CESM2.2
   simulation & containerization?
-- [ ] Erik: I put a FATES main_api tag naming convention on the
+- [x] Erik: I put a FATES main_api tag naming convention on the
   wiki. Make sure it's right.
-- [ ] Dave/Danica: List of variables for CLM5.  CLM4.5 list -
+- [x] Dave/Danica: List of variables for CLM5.  CLM4.5 list -
   http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
   - See https://github.com/ESCOMP/CTSM/issues/941 and
     https://github.com/ESCOMP/CTSM/issues/34
-- [ ] Will:
+- [x] Will:
   [Newsletter](https://docs.google.com/document/d/1vWLLFCkPlahJtne6tlyzGCROLIXGWpq9vvk-WcEcISU/edit?usp=sharing),
   including dumb questions about images
   https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments
-- [ ] Erik: I don't feel confident in merging CN-matrix into the PPE
+- [x] Erik: I don't feel confident in merging CN-matrix into the PPE
    branch. And still having trouble.  I'm thinking the way forward right
    now would be to keep them separate. So I'd create a PPEcnmatrix
    branch that has matrix and PPE, and it would be used for spinup while
    PPE would be used for normal simulations. Once, I can fix the CN
    Matrix issues so answers are identical I'd then feel confident in
    merging it into the PPE branch at a later date.
-- [ ] Erik: I'd like to meet with Bill and Negin (and whoever else
+- [x] Erik: I'd like to meet with Bill and Negin (and whoever else
   willing to) to talk about the CN matrix issues.
-- [ ] Erik: I did create a SMYLE tag, I feel like it needs more testing
+- [x] Erik: I did create a SMYLE tag, I feel like it needs more testing
   though.
-- [ ] Bill: working on land ice stuff for the next few months
+- [x] Bill: working on land ice stuff for the next few months
 
+## FATES `main_api` & `CTSM5_1`
+
+Erik: In theory, we want to periodically merge back and forth to keep
+the two in sync. We haven't done it as often as we should lately.
+
+We would need `fates_main_api` to be updated to the latest version of
+master first, then we could merge it back into master. That first step
+is something Greg may be able to do in the next couple of weeks.
+
+Will: one goal is to have a version of the latest FATES included in
+Brian's containerized version.
+- Greg: it isn't absolutely necessary to have a version officially
+  included in order for someone to use it, but it would be nice.
+  
+## Long-term plan for FATES `main_api`
+
+Greg's view is that, after the v1 release, it might make sense to keep
+FATES development closer to the main (master) CTSM development branch.
+
+Ryan: One reason for having the `fates_main_api` branch is that it helps
+deal with the complexity of needing to remain compatible with both E3SM
+and CTSM. But wonders if the net value is worth it, given the time
+required to maintain this separate branch.
+
+Ryan: maybe give a shot to doing direct integration (without
+`fates_main_api`) and see if it feels easier or harder.
+
+## List of history variables for CLM5
+
+Feeling is that we'll go with the approach of doing this based on
+runtime outputs, such as via the netcdf header.
+
+To do this, we'd probably want a namelist flag that turns on all of the
+inactive fields.
+
+With this approach, we'd need to pick a particular configuration to
+document. We'd probably use our standard configuration(s) for this. In
+addition, we may want to make it easy for users to run this method
+themselves in order to get the list for their current configuration.
+
+## CN-matrix issues
+
+Erik hasn't been able to fully resolve the issue of answers changing on
+the CN-Matrix branch when cn matrix is off. Suggests using a different
+branch for the spinup (with CN Matrix) and the main case (which would
+use a branch without the CN Matrix code).
+
+Note that you *do* expect different answers with matrix on vs. off (but
+just roundoff-level). But you do *not* expect different answers when
+matrix is off (but you have the CN matrix code).
+
+Dave supports Erik's plan.
 
 # Oct 29, 2020
 
