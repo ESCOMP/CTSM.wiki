@@ -5,7 +5,7 @@
 * Dave's update on Isla's work on TREFHT variance (its not zetamax)
 
 ### Danica's update about: 
-* [Quadratic bug fix](https://github.com/ESCOMP/CTSM/issues/756)Quadratic bug fix (small answer changes) and the 
+* [Quadratic bug fix](https://github.com/ESCOMP/CTSM/issues/756) (small answer changes) and the 
 * [Snow burial fix](https://github.com/ESCOMP/CTSM/issues/516)(larger answer changes). 
 You can see [results here](https://github.com/danicalombardozzi/ctsm_py/blob/7543b0f3b413bae9974c11b467fdbc0413c3b7fa/notebooks/SnowBurial.ipynb). 
 
