@@ -10,6 +10,9 @@
   - See https://github.com/ESCOMP/CTSM/issues/941 and
     https://github.com/ESCOMP/CTSM/issues/34
 - [ ] Will: Newsletter, including dumb questions about images https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments
+- [ ] Erik: I don't feel confident in merging CN-matrix into the PPE branch. I'm thinking the way forward right now
+   would be to keep them separate. So I'd create a PPEcnmatrix branch that has matrix and PPE, and it would be used for
+   spinup while PPE would be used for normal simulations.
 
 
 # Oct 29, 2020
