@@ -2,21 +2,20 @@
 
 ## Agenda
 
-- [ ] Sunniva: Could we also talk about merging criteria from your
-  (NCARs) side? We are discussing how to organize our GitHub here. I
-  think we need some input from your side. 
+- [ ] Sunniva: Could we also talk about merging criteria from your (NCARs) side? We are discussing how to organize our GitHub here. I think we need some input from your side. 
+- [ ] Will: FATES main_api & CTSM5_1 main?   Merge for CESM2.2 simulation & containerization?
+- [ ] Erik: I put a FATES main_api tag naming convention on the wiki. Make sure it's right.
 - [ ] Dave/Danica: List of variables for CLM5.  CLM4.5 list -
   http://www.cesm.ucar.edu/models/cesm1.2/clm/models/lnd/clm/doc/UsersGuide/history_fields_table_45.xhtml
   - See https://github.com/ESCOMP/CTSM/issues/941 and
     https://github.com/ESCOMP/CTSM/issues/34
-- [ ] Will: Newsletter, including dumb questions about images https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments
+- [ ] Will: [Newsletter](https://docs.google.com/document/d/1vWLLFCkPlahJtne6tlyzGCROLIXGWpq9vvk-WcEcISU/edit?usp=sharing), including dumb questions about images https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments
 - [ ] Erik: I don't feel confident in merging CN-matrix into the PPE branch. And still having trouble. 
    I'm thinking the way forward right now
    would be to keep them separate. So I'd create a PPEcnmatrix branch that has matrix and PPE, and it would be used for
    spinup while PPE would be used for normal simulations. Once, I can fix the CN Matrix issues so answers are identical
   I'd then feel confident in merging it into the PPE branch at a later date.
 - [ ] Erik: I'd like to meet with Bill and Negin (and whoever else willing to) to talk about the CN matrix issues.
-- [ ] Erik: I put a FATES main_api tag naming convention on the wiki. Make sure it's right.
 - [ ] Erik: I did create a SMYLE tag, I feel like it needs more testing though.
 
 
