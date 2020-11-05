@@ -23,7 +23,7 @@
   * Current implementation uses area weights and seems to produce sensible changes in secondary forest area
   * Charlie has questions for  Bill and Erik if the implementation is correct.  
 
-- [ ] Rebase FATES to CESM `MAIN` [Gregory Lemieux]
+- [x] Rebase FATES to CTSM `MAIN` [Gregory Lemieux]
   * FATES needs to migrate to `MAIN`, not the released version of CTSM.
   * Need conversations about maintaining code & integration between two large and active development communities   
 
