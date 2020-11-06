@@ -20,6 +20,8 @@
    * [Building a test version of the documentation for your own review](#building-a-test-version-of-the-documentation-for-your-own-review)
    * [Previewing the built documentation](#previewing-the-built-documentation)
    * [Updating the official html documentation](#updating-the-official-html-documentation)
+   * [Dealing with errors](#dealing-with-errors)
+      * [Input/output error](#inputoutput-error)
    * [Adding a new version](#adding-a-new-version)
 * [Building a pdf of the tech note](#building-a-pdf-of-the-tech-note)
 * [Resources for learning markup with reStructuredText and using Sphinx.](#resources-for-learning-markup-with-restructuredtext-and-using-sphinx)
@@ -415,6 +417,25 @@ will be updated automatically. Note that you can also fork the ctsm-docs
 repository and push the gh-pages branch to your fork to allow others to
 preview the documentation before you overwrite the official
 documentation.
+
+### Dealing with errors
+
+#### Input/output error
+
+Some people have reported an error like this:
+
+```
+Exception occurred:
+  File "/usr/lib64/python3.6/shutil.py", line 205, in copystat
+    follow_symlinks=follow)
+OSError: [Errno 5] Input/output error
+The full traceback has been saved in /tmp/sphinx-err-hhpnw_mt.log, if you want to report the issue to the developers.
+```
+
+Rerunning the build command will restart it where it left off, and our
+experience is that that will let you complete the build - though you may
+need to rerun the build command a few times before it finally finishes
+successfully.
 
 ### Adding a new version
 
