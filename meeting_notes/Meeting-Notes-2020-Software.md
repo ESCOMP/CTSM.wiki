@@ -4,6 +4,8 @@
 
 - [ ] Erik: Mike Levy gave a presentation on python CESM diagnostics package.
   Want to make sure CTSM scientists know about it.
+- [ ] Erik: Is ctsm5.2.0 a "we tag it when it has what's required?" or a when need
+  to tag by a certain date? Or a mix of the two?
 
 
 # Nov 5, 2020
