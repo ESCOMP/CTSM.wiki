@@ -2,6 +2,9 @@
 
 ## Agenda
 
+- [ ] Erik: Mike Levy gave a presentation on python CESM diagnostics package.
+  Want to make sure CTSM scientists know about it.
+
 
 # Nov 5, 2020
 
