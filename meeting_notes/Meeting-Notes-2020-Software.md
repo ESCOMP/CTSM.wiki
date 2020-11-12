@@ -2,17 +2,54 @@
 
 ## Agenda
 
-- [ ] Erik: Mike Levy gave a presentation on python CESM diagnostics package.
-  Want to make sure CTSM scientists know about it.
-- [ ] Erik: Is ctsm5.2.0 a "we tag it when it has what's required?" or a when need
-  to tag by a certain date? Or a mix of the two?
-- [ ] Erik: I moved the current ctsm5.1.0 milestone issues/PR's to ctsm5.2.0.
-  This means ctsm5.1.0 is complete. Is my ctsm5.2.0 list correct? Is FAN required?
-  Is the FATES work required as part of ctsm5.2.0? Should we be thinking about both
-  ctsm5.2.0 AND ctsm5.3.0?
-- [ ] Erik: Suggestion to keep the -fast-maps option in the surface dataset prototype
-  just to make testing faster/easier. See my comment here. 
+- [x] Erik: Mike Levy gave a presentation on python CESM diagnostics
+  package.  Want to make sure CTSM scientists know about it.
+- [x] Erik: Is ctsm5.2.0 a "we tag it when it has what's required?" or a
+  when need to tag by a certain date? Or a mix of the two?
+- [x] Erik: I moved the current ctsm5.1.0 milestone issues/PR's to
+  ctsm5.2.0.  This means ctsm5.1.0 is complete. Is my ctsm5.2.0 list
+  correct? Is FAN required?  Is the FATES work required as part of
+  ctsm5.2.0? Should we be thinking about both ctsm5.2.0 AND ctsm5.3.0?
+- [x] Erik: Suggestion to keep the -fast-maps option in the surface
+  dataset prototype just to make testing faster/easier. See my comment
+  here.
   https://github.com/ESCOMP/CTSM/issues/644#issuecomment-725896674.
+
+## ctsm5.1 targets
+
+Idea is that we'd tag the first ctsm5.2.0 dev tag when 5.1 is "done".
+
+There are a few things we want for 5.1.
+
+Will's medium-range goal is to have a version with FATES that can be
+containerized - e.g., in a CESM2.2 version.
+
+More generally, Will suggests: a good milestone for 5.1 would be a
+CTSM-FATES version that can be run within CESM.
+
+In terms of GitHub milestones: For things we want before 5.1 is
+"finalized", what is this called? We'll use a milestone like "5.1" for
+things that we want sometime in the 5.1 dev series - i.e., before 5.1 is
+"finalized".
+
+FAN? Not absolutely required, but want to get this finished before too
+long.
+
+## Tool-chain: -fast-maps option
+
+There's an option both in mkmapdata and in mksurfdata that skips the 1km
+mapping. Erik suggests keeping this in the new tool chain to keep
+testing faster.
+
+## Tool-chain notes
+
+Negin and Sam would like to get a working version then get feedback on
+it.
+
+Suggestion of opening fairly frequent PRs that can be brought to master,
+even when things aren't yet working fully.
+
+Suggestion of putting python code in CTSM's python directory.
 
 # Nov 5, 2020
 
