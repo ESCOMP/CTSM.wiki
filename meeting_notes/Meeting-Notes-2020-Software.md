@@ -6,6 +6,9 @@
   Want to make sure CTSM scientists know about it.
 - [ ] Erik: Is ctsm5.2.0 a "we tag it when it has what's required?" or a when need
   to tag by a certain date? Or a mix of the two?
+- [ ] Erik: I moved the current ctsm5.1.0 milestone issues/PR's to ctsm5.2.0.
+  This means ctsm5.1.0 is complete. Is my ctsm5.2.0 list correct? Is FAN required?
+  Is the FATES work required as part of ctsm5.2.0?
 
 
 # Nov 5, 2020
