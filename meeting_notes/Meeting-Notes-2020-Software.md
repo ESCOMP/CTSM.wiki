@@ -8,8 +8,11 @@
   to tag by a certain date? Or a mix of the two?
 - [ ] Erik: I moved the current ctsm5.1.0 milestone issues/PR's to ctsm5.2.0.
   This means ctsm5.1.0 is complete. Is my ctsm5.2.0 list correct? Is FAN required?
-  Is the FATES work required as part of ctsm5.2.0?
-
+  Is the FATES work required as part of ctsm5.2.0? Should we be thinking about both
+  ctsm5.2.0 AND ctsm5.3.0?
+- [ ] Erik: Suggestion to keep the -fast-maps option in the surface dataset prototype
+  just to make testing faster/easier. See my comment here. 
+  https://github.com/ESCOMP/CTSM/issues/644#issuecomment-725896674.
 
 # Nov 5, 2020
 
