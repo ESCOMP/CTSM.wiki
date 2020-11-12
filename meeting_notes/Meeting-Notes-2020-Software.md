@@ -1,3 +1,11 @@
+# Nov 19, 2020
+
+## Agenda
+
+- [ ] Erik/Will: We thought that ctsm5.2 series should be defined by changes to the surface datasets.
+  Does this sound right to everyone else?
+- [ ] Erik: How should fates-sp mode be handled? And the internal logical flags for it. #1182
+
 # Nov 12, 2020
 
 ## Agenda
