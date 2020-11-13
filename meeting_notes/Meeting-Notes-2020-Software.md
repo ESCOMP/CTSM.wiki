@@ -5,6 +5,7 @@
 - [ ] Erik/Will: We thought that ctsm5.2 series should be defined by changes to the surface datasets.
   Does this sound right to everyone else?
 - [ ] Erik: How should fates-sp mode be handled? And the internal logical flags for it. #1182
+- [ ] Erik: Danica ran the matrix version of TRENDY. So we should let people know about it.
 
 # Nov 12, 2020
 
