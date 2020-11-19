@@ -1,3 +1,15 @@
+# Nov 19, 2020
+### Updates
+* CTSM [Newsletter](https://www.cesm.ucar.edu/working_groups/Land/news/2020-fall.html) 'published'.
+    * Keeping track of accomplishments & new updates?
+* Upcoming [model developments](https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments)
+  - CTSM 5.1, includes FATES-sp, Biomass heat storage, + PPE branch
+  - CTSM 5.2, includes new datasets (Shifting cultivation, mizuRoute, etc). 
+
+### FATES-sp results
+
+
+
 # Nov 5, 2020
 ### Updates
 * Instructions for using the [containerized CESM-Lab](https://bb.cgd.ucar.edu/cesm/threads/containerized-cesm-for-laptops-workstations-windows-mac-linux.5684/) is posted for beta-testing
