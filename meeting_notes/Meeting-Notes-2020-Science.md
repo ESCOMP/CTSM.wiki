@@ -4,7 +4,9 @@
     * Keeping track of accomplishments & new updates?
 * Upcoming [model developments](https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments)
   - CTSM 5.1, includes FATES-sp, Biomass heat storage, + PPE branch
-  - CTSM 5.2, includes new surface datasets (Shifting cultivation, mizuRoute, etc). 
+  - CTSM 5.2, includes new surface datasets (Shifting cultivation, new lake dataset, new urban dataset, etc).
+  a few working configurations to run with mizuRoute is independent of surface datasets, but would come in
+  around this time.
 * LMWG & BGCWG meetings, suggested Feb 23-25
 
 ### FATES-sp results
@@ -23,6 +25,8 @@
 
 ### Next steps:
 * Bring FATES nextAPI (currently at dev105, Greg) up to current CTSM dev tag & merge onto `main` (Erik).
+* Once latest FATES is on main-development, we will deprecate the use of the fates_next_api branch (fates developments
+  will go into CTSM as other tags)
 * Beta testing of coupled CESM2 (with data ocean) desired, will require new compsets from CTSM & CAM.
 * Goal to have this done by LMWG meeting in Feb.
 
