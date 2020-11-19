@@ -8,6 +8,24 @@
 * LMWG & BGCWG meetings, suggested Feb 23-25
 
 ### FATES-sp results
+* Reduced complexity modes allow testing and evaluating potential biases in the full FATES system
+  - specifically FATESsp uses three namelist switches: 
+     - use_fates_nocomp=.true. (Each PFT on it’s own patch)
+     - use_fates_fixed_biogeog=.true.  (binary mapping from HLM pfts to FATES pfts)
+     - use_fates_sp=.true. (reads in LAI streams)
+* FATES-sp has high GPP bias, especially around C4 grasses, 
+  - Also feature in big leaf CLM & highlighting the need to evaluate C4 photosynthesis in CLM & FATES. 
+* FATES-sp potentially has low ET biases, but Dave noted the fluxnet ET product may not be the gold standard.
+* Parameter sensitivity test show that clumping index, stomatal slope & Vcmax were strong controls over ET and GPP.
+* Surprisingly, dleaf was not a big lever, perhaps because of know [issues](https://github.com/NGEET/fates/issues/690)
+* Additional testing with FATES-hydro warranted, but not functional in FATESsp presently. 
+* Slides can be seen [here](https://docs.google.com/presentation/d/1sTOoJmIuucaj444POFp5JTI9wHQ4yVh4RjA-5A6f7cM/edit#slide=id.ga2c77f74b4_0_36)
+
+### Next steps:
+* Bring FATES nextAPI (currently at dev105, Greg) up to current CTSM dev tag & merge onto `main` (Erik).
+* Beta testing of coupled CESM2 (with data ocean) desired, will require new compsets from CTSM & CAM.
+* Goal to have this done by LMWG meeting in Feb.
+
 
 
 # Nov 5, 2020
