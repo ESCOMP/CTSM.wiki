@@ -13,6 +13,8 @@
   rather than saying 'none'? I realized that I may often miss things in
   the ChangeLog because in my quick skims, I could miss information
   embedded amongst the 'none' responses.
+- [ ] Erik: Have some people stay on to look at some CN-Matrix code with me.
+- [ ] Erik: Contact Chris regarding the trouble I'm having?
 
 # Nov 12, 2020
 
