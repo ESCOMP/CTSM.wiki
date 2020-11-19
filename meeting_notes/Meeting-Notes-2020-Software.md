@@ -1,21 +1,129 @@
-# Nov 19, 2020
+# Dec 3, 2020
 
 ## Agenda
 
 - [ ] Erik/Will: We thought that ctsm5.2 series should be defined by
   changes to the surface datasets.  Does this sound right to everyone
   else?
-- [ ] Erik: How should fates-sp mode be handled? And the internal
-  logical flags for it. #1182
-- [ ] Erik: Danica ran the matrix version of TRENDY. So we should let
-  people know about it.
 - [ ] Bill: For ChangeLog, should we actually remove various lines
   rather than saying 'none'? I realized that I may often miss things in
   the ChangeLog because in my quick skims, I could miss information
   embedded amongst the 'none' responses.
-- [ ] Erik: Have some people stay on to look at some CN-Matrix code with me.
-- [ ] Erik: Contact Chris regarding the trouble I'm having?
-- [ ] Dave: dlnd questions
+
+# Nov 19, 2020
+
+## Agenda
+
+- [x] Erik: How should fates-sp mode be handled? And the internal
+  logical flags for it. #1182
+- [x] Erik: Danica ran the matrix version of TRENDY. So we should let
+  people know about it.
+- [x] Erik: Have some people stay on to look at some CN-Matrix code with me.
+- [x] Erik: Contact Chris regarding the trouble I'm having?
+- [x] Dave: dlnd questions
+
+## FATES modes & control flags
+
+Charlie points out that some of the nomenclature doesn't make sense
+anymore: e.g., FATES controls some of the biogeophysics. CN is also
+weird in that it controls both soil and veg.
+
+We'll probably come up with a short-term plan for PR 1182 (maybe
+something that we know won't be kept long-term), but maybe informed by a
+longer-term plan.
+
+Ryan has suggested a `-veg-model` flag (bigleaf vs. fates), and a
+`-veg-structure` (data vs. prognostic). Charlie notes that there is also
+a static-stand-structure option; also, he's working on a fates bigleaf
+mode, so we may need a different name for the legacy veg model.
+
+What is (in)compatible?
+- If you have veg-structure prognostic, you need some sort of
+  belowground BGC (with or without nitrogen)
+- If you have fates, are there any additional constraints on
+  below-ground?
+  - Probably, with carbon-only, fates doesn't care about what's
+    happening in the soil in terms of BGC: you probably could run
+    without any BGC in the soil
+- If you have data veg, can you use prognostic belowground?
+  - Maybe this could be done with something like Will's soil testbed
+    (forcing soil with NPP)
+  - Note that the veg model doesn't conserve carbon mass in data mode,
+    which could make having a soil BGC model challenging....
+    
+In terms of namelist variables vs xml flags:
+- Bill proposes getting rid of `BLDNML_OPTS` and replacing those with
+  individual xml variables.
+- Namelist vs. xml variables is a bit subjective
+  - xml variable needed when you want to set it via the compset
+  - xml variable feels appropriate when you set multiple namelist
+    defaults based on one setting
+
+See table:
+https://docs.google.com/presentation/d/1HerZtaoO4LWFeriHzfcoUVoZeR2rOKcFwlhb7kOVWpE/edit#slide=id.p
+
+Would "other FATES modes" be xml variables or namelist flags? One
+question is whether they would imply different initial conditions.
+
+Rosie's PR includes both SP mode and fixed biogeography
+
+What about crop? That is currently a separate flag. We could keep a
+separate flag, or maybe combine it with the biogeochemistry flag, given
+that you need C & N for crop.
+
+How does this interact with the modes for NWP? There are currently two
+xml variables, `structure` (fast vs. standard) and configuration. To
+some extent that's separate from this discussion, but there may be some
+interaction if (for example) we want `fast` structure to imply something
+about the FATES modes.
+
+Back to Rosie's PR: The way she's doing things now is with some extra
+namelist flags (no xml variables). Erik raised the question of whether
+this makes the current bgc flag and the 'use_cn' more
+confusing. Suggestion of bringing in her PR essentially as-is, then move
+towards our long-term vision as a follow-up.
+
+Next steps for the long-term: Starting with the table above:
+- Determine which of these are xml variables vs. just namelist flags
+- How the xml variables map to namelist flags
+- How other namelist defaults depend on these xml variables
+- Which of these are (in)compatible
+
+Erik & Will & maybe Ryan will work together on the above
+
+Then would be the (possibly challenging) task of going through the
+Fortran code and replacing uses of `use_cn` with the appropriate new
+flag(s).
+
+Charlie: Should we be thinking about the hillslope model and the CPT
+work with different ways of coupling the model.
+- CPT probably doesn't interact with this, and is a ways off
+- Hillslope
+  - Currently controlled by what fields are on surface dataset (we
+    think)
+  - Other than incompatibility with transient landuse, it should be
+    compatible with anything on this table
+    
+Timeline for this: It's not blocking anything, but it is something we'd
+like before too long to avoid user confusion.
+
+Should we try to coordinate this with ELM to keep things consistent
+between the two? It may be worth at least having a conversation with ELM
+folks.
+
+## CN Matrix issues
+
+C balance errors. One of the problems Erik is having relates to the
+dribbling... this is related to the xsmr pool (which is handled
+differently for the matrix code).
+
+Erik has gotten the CN matrix code to give same answers with matrix
+off. Now he's having tons of balance issues with matrix on.
+
+The TRENDY branch has a version where Erik thinks matrix is working
+correctly. Since then, there have been changes to CTSM master.
+
+Suggestion of bringing Chris and Keith in to help.
 
 # Nov 12, 2020
 
