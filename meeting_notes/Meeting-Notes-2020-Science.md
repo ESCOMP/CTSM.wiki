@@ -5,9 +5,9 @@
 * Upcoming [model developments](https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments)
   - CTSM 5.1, includes FATES-sp, Biomass heat storage, + PPE branch
   - CTSM 5.2, includes new datasets (Shifting cultivation, mizuRoute, etc). 
+* LMWG & BGCWG meetings, suggested Feb 23-25
 
 ### FATES-sp results
-
 
 
 # Nov 5, 2020
