@@ -15,6 +15,7 @@
   embedded amongst the 'none' responses.
 - [ ] Erik: Have some people stay on to look at some CN-Matrix code with me.
 - [ ] Erik: Contact Chris regarding the trouble I'm having?
+- [ ] Dave: dlnd questions
 
 # Nov 12, 2020
 
@@ -32,6 +33,7 @@
   dataset prototype just to make testing faster/easier. See my comment
   here.
   https://github.com/ESCOMP/CTSM/issues/644#issuecomment-725896674.
+
 
 ## ctsm5.1 targets
 
