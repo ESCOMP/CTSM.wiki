@@ -94,7 +94,8 @@ quickly.
 
 First, as one-time setup, you will need to install:
 - A recent version of git
-- A recent version of python (python3.5 or later)
+- A recent version of python (python3.5 or later), available as
+  'python3'
 - [Docker](https://www.docker.com/products/docker-desktop)
 - [Git LFS](https://git-lfs.github.com/), including running `git lfs
   install` (required if you will be adding or editing any image files,
@@ -147,6 +148,10 @@ machine:
   <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup#one-time-git-configuration>.
 
 - A recent version of python (python3.5 or later)
+  - Note that this must be available as 'python3' (not just
+    'python'). If your python installation did not create a 'python3'
+    command, you will need to create an alias or symbolic link so that
+    python can be invoked via 'python3'.
 
 ### Install Docker and download the required container
 
