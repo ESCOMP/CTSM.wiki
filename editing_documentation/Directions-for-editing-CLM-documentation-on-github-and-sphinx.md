@@ -405,7 +405,9 @@ hour:
 the specified directory).
 
 You can preview the documentation as noted
-[above](#Previewing-the-built-documentation).
+[above](#Previewing-the-built-documentation), but now the `index.html`
+file will be in
+`~/ctsm-repos/ctsm-docs/versions/master/html/index.html`.
 
 Then commit and push the rebuilt documentation as follows:
 
