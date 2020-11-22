@@ -407,7 +407,9 @@ the specified directory).
 You can preview the documentation as noted
 [above](#Previewing-the-built-documentation), but now the `index.html`
 file will be in
-`~/ctsm-repos/ctsm-docs/versions/master/html/index.html`.
+`~/ctsm-repos/ctsm-docs/versions/master/html/index.html`. **Note that
+the version dropdown menu will not appear when you preview the
+documentation locally.**
 
 Then commit and push the rebuilt documentation as follows:
 
