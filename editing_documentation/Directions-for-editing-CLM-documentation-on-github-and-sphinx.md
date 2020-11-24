@@ -134,7 +134,10 @@ allowing you to remain in the comfort of your own local
 environment. **However, some people may prefer [the more Docker-centric
 method described in the
 Appendix](#Relying-more-heavily-on-the-Docker-container), because it has
-even fewer initial installation requirements.**
+even fewer initial installation requirements. That solution may also
+work more smoothly on a Windows system, though we have run the primary
+method successfully on Windows after ensuring that we have an executable
+named python3 installed.***
 
 ## One-time setup needed for a given machine
 
@@ -151,7 +154,10 @@ machine:
   - Note that this must be available as 'python3' (not just
     'python'). If your python installation did not create a 'python3'
     command, you will need to create an alias or symbolic link so that
-    python can be invoked via 'python3'.
+    python can be invoked via 'python3'. On Windows, one developer
+    reports success after copying
+    `C:\Users\USERNAME\AppData\Local\Programs\Python\Python39\python.exe`
+    to `python3.exe` (in the same location).
 
 ### Install Docker and download the required container
 
