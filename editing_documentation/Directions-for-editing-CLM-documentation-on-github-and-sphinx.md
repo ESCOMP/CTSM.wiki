@@ -426,6 +426,10 @@ git commit -m "YOUR MESSAGE"
 git push origin gh-pages
 ```
 
+**Note if you're using a Windows machine: You may see a lot of warnings
+like** `warning: LF will be replaced by CRLF in
+path/to/some/file`. **These seem safe to ignore in this case.**
+
 Within a few minutes, the official documentation at
 [https://escomp.github.io/ctsm-docs/](https://escomp.github.io/ctsm-docs/)
 will be updated automatically. Note that you can also fork the ctsm-docs
