@@ -1,30 +1,54 @@
+# Dec 10, 2020
+
+## Agenda
+
+- [ ] Erik/Will/Ryan: veg-modes and FATES:
+  https://docs.google.com/spreadsheets/d/1wwI_RuQ87FNk4PdrSLtlplisEMTRqDCxFeqG6Wbxt_c/edit#gid=0
+
 # Dec 3, 2020
 
 ## Agenda
 
-- [ ] Erik/Will: We thought that ctsm5.2 series should be defined by
+- [x] Erik/Will: We thought that ctsm5.2 series should be defined by
   changes to the surface datasets.  Does this sound right to everyone
   else?
-- [ ] Erik/Will/Ryan: We came up with a document to describe veg-modes
+- [x] Erik/Will/Ryan: We came up with a document to describe veg-modes
   and FATES.  Ryan is out this week, so I propose that we talk about it
   more next week.
-- [ ] Erik: Have some subtle issues I found in cn-matrix by
+- [x] Erik: Have some subtle issues I found in cn-matrix by
   painstakingly going through all of the "use_matrixcn" if statements in
   CNPhenology and making sure they matched the non-matrix version. I'd
   like to show these and make sure we agree the non-matrix version is
   correct. I need to do this with all the code, then I'll ask for help
   again from Keith/Chris. I had hoped this would solve the current
   Nitrogen balance problem, but it's still there.
-- [ ] Erik: I sent email on this as well. But, it seems like the next
+- [x] Erik: I sent email on this as well. But, it seems like the next
   priority for mizuRoute is getting irrigation demand working. Does that
   sound correct?
-- [ ] Erik: FYI. I need to make a MOSART/RTM tag for pio2.
-- [ ] Erik: I'm going to need to spend a majority of time on the Delft
+- [x] Erik: FYI. I need to make a MOSART/RTM tag for pio2.
+- [x] Erik: I'm going to need to spend a majority of time on the Delft
   project for rest of 2020.
-- [ ] Bill: For ChangeLog, should we actually remove various lines
+- [x] Bill: For ChangeLog, should we actually remove various lines
   rather than saying 'none'? I realized that I may often miss things in
   the ChangeLog because in my quick skims, I could miss information
   embedded amongst the 'none' responses.
+  
+## Defining CTSM5.2 series
+
+There are various updates that require new surface datasets, such as:
+- Gross Unrepresented Landuse
+- etc.
+
+Erik & Will's feeling is that we will make changes that don't require
+changes to the surface dataset first, and include those in 5.1. Then
+we'll make the changes that require changes to the surface dataset
+later - tentatively in 5.2 rather than 5.1.
+
+Will's rationale: PPE and the parameter changes that come from it will
+essentially become 5.1. (5.1 would also include FATES and FAN changes,
+but those don't impact the standard configuration.)
+
+We agree with this as a tentative plan (which we may revisit later).
 
 # Nov 19, 2020
 
