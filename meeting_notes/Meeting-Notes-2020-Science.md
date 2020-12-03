@@ -1,3 +1,9 @@
+# Dec 3, 2020
+### Point of interest tools, Bill
+
+### Representative Hill-slope results, Sean
+
+
 # Nov 19, 2020
 ### Updates
 * CTSM [Newsletter](https://www.cesm.ucar.edu/working_groups/Land/news/2020-fall.html) 'published'.
