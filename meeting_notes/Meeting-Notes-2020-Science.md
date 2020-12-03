@@ -1,5 +1,6 @@
 # Dec 3, 2020
 ### Point of interest tools, Bill
+* Keith provided this [documentation](https://github.com/ESCOMP/CTSM/blob/eb1328b8b7e3090d74bfd15310ba4f22b743c9bb/doc/source/users_guide/trouble-shooting/trouble-shooting.rst#use-the-point_of_interest-module)
 
 ### Representative Hill-slope results, Sean
 
