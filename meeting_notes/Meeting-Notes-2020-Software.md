@@ -9,6 +9,17 @@
   rather than saying 'none'? I realized that I may often miss things in
   the ChangeLog because in my quick skims, I could miss information
   embedded amongst the 'none' responses.
+- [ ] Erik/Will/Ryan: We came up with a document to describe veg-modes and FATES.
+   Ryan is out this week, so I propose that we talk about it more next week.
+- [ ] Erik: Have some subtle issues I found in cn-matrix by painstakingly going 
+  through all of the "use_matrixcn" if statements and making sure they matched 
+  the non-matrix version. I'd like to show these and make sure we agree the non-matrix
+  version is correct.
+- [ ] Erik: I sent email on this as well. But, it seems like the next priority for mizuRoute
+  is getting irrigation demand working. Does that sound correct?
+- [ ] Erik: I need to make a MOSART/RTM tag for pio2.
+- [ ] Erik: I'm going to need to spend a majority of time on the Delft project for rest
+  of 2020.
 
 # Nov 19, 2020
 
