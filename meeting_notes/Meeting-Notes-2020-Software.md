@@ -1,3 +1,9 @@
+# Dec 17, 2020
+
+## Agenda
+
+- [ ] Bill: GitHub discussions
+
 # Dec 10, 2020
 
 ## Agenda
