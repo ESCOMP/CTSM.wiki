@@ -81,6 +81,27 @@ once: you'll have one GitHub fork to hold all of your branches. [#]_
        can create a private repository on GitHub or elsewhere - but you
        cannot use GitHub's "fork" functionality to do this.
 
+Opening an issue prior to starting development
+==============================================
+
+We strongly encourage collaborators to open an issue in the early stages of a project in
+order to get feedback from other CTSM scientists and software engineers and to avoid
+duplicated work. You can open an issue here:
+https://github.com/ESCOMP/CTSM/issues/new/choose.
+
+Feel free to describe your plans in as much or as little detail as you'd like
+initially. Some things that can be helpful to describe are:
+
+* Relevance of the proposed science changes
+
+* Planned structure of the implementation, if known (a new module or class, new subroutine
+  in an existing module, changes to an existing subroutine, etc.)
+
+* Files you are planning to change, if known
+
+* Collaborators (if any)
+
+
 Basic development workflow
 ==========================
 
@@ -91,7 +112,7 @@ cases that you created from that clone, and can make it hard to
 reproduce what you've done later. So, as a general rule, we recommend
 having a separate clone for each branch. [#]_
 
-To create a new clone with a new branch, starting from main, do the
+To create a new clone with a new branch, starting from the master branch, do the
 following. First, make a new clone of the main repository [#]_::
 
   git clone --origin escomp https://github.com/ESCOMP/CTSM.git ctsm_MYBRANCH
@@ -99,13 +120,24 @@ following. First, make a new clone of the main repository [#]_::
 
 (where you should use some descriptive name in place of ``MYBRANCH``).
 
-Then create a new branch for your work [#]_::
+Then create a new branch for your work::
 
   git checkout -b MYBRANCH master
 
 Finally, get the externals you'll need to run a case::
 
   ./manage_externals/checkout_externals
+
+**The above** ``git checkout`` **command assumes that you want to create your branch
+starting from the latest version of the master branch. The master branch contains the
+latest development code, and is often the best starting point for new
+developments. Starting from master (as opposed to a release branch) is also important if
+you plan to get your work integrated into the main CTSM repository in the future.**
+However, in some cases you may want to branch off of a different point. For example, you
+may want to branch from a particular tag (for example, if you have run a control
+simulation from that tag and now you want to run a modified version). In that case, you
+can replace ``master`` with the tag you want to start from. If you are unsure where to
+branch from, please ask us.
 
 **Do not commit changes directly to the master branch** (or any similar
 branches that you got from ESCOMP/CTSM, such as release branches). While
@@ -151,16 +183,6 @@ replacing ``GITUSER`` with your GitHub username.
        ``origin`` and ``upstream`` if you prefer, but I prefer my
        remotes to be named explicitly with their GitHub username or
        organization name.
-
-.. [#] This assumes that you want to create your branch starting from
-       the latest version of the master branch. The master branch
-       contains the latest development code, and is often the best
-       starting point for new developments. However, in some cases you
-       may want to branch off of a different point. For example, you may
-       want to branch from a particular tag (for example, if you have
-       run a control simulation from that tag and now you want to run a
-       modified version). In that case, you can replace ``master`` with
-       the tag you want to start from.
 
 .. [#] You only need to do the ``git remote add`` command once per
        clone. The URL used here assumes that you have set up ssh keys,

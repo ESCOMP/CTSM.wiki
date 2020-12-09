@@ -2,6 +2,7 @@
 
 <!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc) -->
 
+* [General notes for collaborators](#general-notes-for-collaborators)
 * [Issue management / triage](#issue-management--triage)
    * [Check every week](#check-every-week)
       * [Review issues labeled next](#review-issues-labeled-next)
@@ -20,6 +21,23 @@
    * [blocked](#blocked)
    * [closed](#closed)
    * [tag](#tag)
+
+## General notes for collaborators
+
+Much of this wiki page is aimed at the core CTSM development
+team. However, here is some brief guidance for collaborators:
+
+We use issues in CTSM not only to track bugs, but also to track and
+discuss planned enhancements to the model. These enhancements include
+new science capabilities, improvements to existing science capabilities,
+and improvements to the model's software infrastructure. **We strongly
+encourage collaborators to open an issue in the early stages of a
+project in order to get feedback from other CTSM scientists and software
+engineers and to avoid duplicated work.**
+
+For more guidance on opening an issue like this, see [the quick start to
+CTSM development with
+git](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git.html#Opening-an-issue-prior-to-starting-development).
 
 ## Issue management / triage
 
