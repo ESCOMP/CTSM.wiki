@@ -37,7 +37,7 @@ engineers and to avoid duplicated work.**
 
 For more guidance on opening an issue like this, see [the quick start to
 CTSM development with
-git](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git.html#Opening-an-issue-prior-to-starting-development).
+git](https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git#Opening-an-issue-prior-to-starting-development).
 
 ## Issue management / triage
 
