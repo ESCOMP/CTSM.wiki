@@ -4,6 +4,49 @@
 
 - [ ] Bill: GitHub discussions
 
+## GitHub Discussions
+
+### Bill's thoughts before the meeting
+
+Advantages I see of GitHub's are:
+- Everything will be in one place, rather than having a separate site
+  for discussions vs. the model repo
+- GitHub's discussions offer some nice features like up-voting and
+  marking a question as answered, as well as a clean interface
+- Avoids having CTSM's support tied in with CESM
+
+Disadvantages of GitHub's are:
+- The separation from CESM forums may be a disadvantage as well as an
+  advantage
+  - One particular disadvantage is the separation from the
+    infrastructure (cime) support forum, which is a more appropriate
+    place for questions relating to porting and other cime-related
+    issues.
+- At least for now, it seems that watching a repo is all-or-nothing: I
+  don't think you can just watch discussions or just watch issues, but
+  instead would need to watch everything (though you can still watch
+  individual threads that you're interested in). However, it is possible
+  to filter on discussions vs. issues in your GitHub notification center
+  if you get web-based notifications <https://github.com/notifications>,
+  or via email filters if you get email-based notifications. So, for
+  example, you can filter to see all discussion items then mark them all
+  as read if you're not interested in discussions.
+
+What would / wouldn't go there?
+- I would envision that internal discussions, for example, "how should
+  we implement X", would still be done via issues. For example, I have
+  used issues for discussions around water isotope design. It's helpful
+  to have an issue so that it can be prioritized in a project, assigned,
+  marked as resolved, etc.
+- I would also envision that science discussions that are aimed towards
+  new developments would still be done via issues, so we can track these
+  planned enhancements, assign them, mark them as resolved, assign them
+  to milestones, etc.
+- So I guess that leaves these discussions mainly about user
+  support. Perhaps also a venue for preliminary discussion of ideas if
+  people are more comfortable raising these in something that isn't
+  labeled an "issue".
+
 # Dec 10, 2020
 
 ## Agenda
