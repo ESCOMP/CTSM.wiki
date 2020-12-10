@@ -8,10 +8,10 @@
 
 - [ ] LULCC implementation in FATES [Charlie Koven]
   * Beta version of LULCC applied in historical, transient simulations
-    - Initially uses area weighted harvest (CLM5 currently uses C mass harvested), see https://github.com/ESCOMP/CTSM/issues/1077
+    - Initially uses area weighted harvest (CLM5 currently uses C mass harvested)
     - Complicated to investigate how biases may influence primary and secondary forest in FATES
     - FATES want to know just the fraction of vegetated land unit for each column that's being harvested (which is directly provided from LUH2).
-        - Do we back out the preprocessing LUH data that's being provided on land use time series? [see https://github.com/ESCOMP/CTSM/issues/1077]
+        - Do we back out the preprocessing LUH data that's being provided on land use time series? See https://github.com/ESCOMP/CTSM/issues/1077
         - Area harvest needs to be on `land_use_timeseries` file.
     - FATES disturbance / harvest happens daily, but harvest data from CTSM provided annually.
         - Currently FATES harvest  just happens  1x/year.
