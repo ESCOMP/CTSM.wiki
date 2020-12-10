@@ -3,6 +3,7 @@
 ## Agenda
 
 - [ ] Bill: GitHub discussions
+- [ ] Negin/Sam: Toolchain update
 
 ## GitHub Discussions
 
@@ -51,7 +52,7 @@ What would / wouldn't go there?
 
 ## Agenda
 
-- [ ] Erik/Will/Ryan: veg-modes and FATES:
+- [x] Erik/Will/Ryan: veg-modes and FATES:
   https://docs.google.com/spreadsheets/d/1wwI_RuQ87FNk4PdrSLtlplisEMTRqDCxFeqG6Wbxt_c/edit#gid=0
 
 # Dec 3, 2020
