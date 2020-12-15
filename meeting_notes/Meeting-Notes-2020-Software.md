@@ -4,6 +4,8 @@
 
 - [ ] Bill: GitHub discussions
 - [ ] Negin/Sam: Toolchain update
+- [ ] Erik: Note this cime bug regarding coszen forcing: https://github.com/ESMCI/cime/issues/3802
+- [ ] Erik: Do we need a particular test level for FATES tags that come to main dev?
 
 ## GitHub Discussions
 
