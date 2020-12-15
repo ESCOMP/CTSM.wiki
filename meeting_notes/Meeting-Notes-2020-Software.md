@@ -6,6 +6,7 @@
 - [ ] Negin/Sam: Toolchain update
 - [ ] Erik: Note this cime bug regarding coszen forcing: https://github.com/ESMCI/cime/issues/3802
 - [ ] Erik: Do we need a particular test level for FATES tags that come to main dev?
+- [ ] Erik: Do we want BHS to be allowed for clm4_5 clm5_0? Will need fields added to their paramsfiles if so.
 
 ## GitHub Discussions
 
