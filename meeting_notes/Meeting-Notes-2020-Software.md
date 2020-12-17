@@ -4,9 +4,13 @@
 
 - [ ] Bill: GitHub discussions
 - [ ] Negin/Sam: Toolchain update
-- [ ] Erik: Note this cime bug regarding coszen forcing: https://github.com/ESMCI/cime/issues/3802
-- [ ] Erik: Do we need a particular test level for FATES tags that come to main dev?
-- [ ] Erik: Do we want BHS to be allowed for clm4_5 clm5_0? Will need fields added to their paramsfiles if so.
+- [ ] Erik: Note this cime bug regarding coszen forcing:
+  https://github.com/ESMCI/cime/issues/3802
+- [ ] Erik: Do we need a particular test level for FATES tags that come
+  to main dev?
+- [ ] Erik: Do we want BHS to be allowed for `clm4_5` `clm5_0`? Will
+  need fields added to their paramsfiles if so.
+- [ ] Bill: Slack thoughts/questions
 
 ## GitHub Discussions
 
@@ -50,6 +54,19 @@ What would / wouldn't go there?
   support. Perhaps also a venue for preliminary discussion of ideas if
   people are more comfortable raising these in something that isn't
   labeled an "issue".
+
+## Slack
+
+### Bill's thoughts before the meeting
+
+- I hope this won't be a substitute for commenting in GitHub issues,
+  because I've found it VERY helpful to have everything related to an
+  issue in one place for later reference
+
+- If people want me to be engaged in this, I will need a tutorial on how
+  to use Slack effectively, without it filling the workday with
+  constant, irrelevant interruptions.
+
 
 # Dec 10, 2020
 
