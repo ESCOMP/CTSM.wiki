@@ -2,15 +2,14 @@
 
 ## Agenda
 
-- [ ] Bill: GitHub discussions
-- [ ] Negin/Sam: Toolchain update
-- [ ] Erik: Note this cime bug regarding coszen forcing:
+- [x] Bill: GitHub discussions
+- [x] Negin/Sam: Toolchain update
+- [x] Erik: Note this cime bug regarding coszen forcing:
   https://github.com/ESMCI/cime/issues/3802
-- [ ] Erik: Do we need a particular test level for FATES tags that come
+- [x] Erik: Do we need a particular test level for FATES tags that come
   to main dev?
-- [ ] Erik: Do we want BHS to be allowed for `clm4_5` `clm5_0`? Will
+- [x] Erik: Do we want BHS to be allowed for `clm4_5` `clm5_0`? Will
   need fields added to their paramsfiles if so.
-- [ ] Bill: Slack thoughts/questions
 
 ## GitHub Discussions
 
@@ -54,19 +53,49 @@ What would / wouldn't go there?
   support. Perhaps also a venue for preliminary discussion of ideas if
   people are more comfortable raising these in something that isn't
   labeled an "issue".
+  
+### Discussion at meeting
 
-## Slack
+Keith answers a few questions a day in the CESM forums. An advantage of
+having it there is that questions can be transferred back and forth
+between CTSM and other CESM components.
 
-### Bill's thoughts before the meeting
+The counterargument to that is: as we start to get questions from WRF
+users, where will they go?
 
-- I hope this won't be a substitute for commenting in GitHub issues,
-  because I've found it VERY helpful to have everything related to an
-  issue in one place for later reference
+Fei: WRF support relies on the WRF help desk. Land-related questions
+would get directed to Fei or Mike Barlage... maybe order 10 questions a
+week.
 
-- If people want me to be engaged in this, I will need a tutorial on how
-  to use Slack effectively, without it filling the workday with
-  constant, irrelevant interruptions.
+Dave points out that this might require discussion at the CESM, WRF,
+SIMA, etc. levels. Fei suggests Wei Wang as most appropriate to weigh in
+on WRF support.
 
+## coszen forcing issue
+
+Alper found https://github.com/ESMCI/cime/issues/3802
+
+Note that this differs from https://github.com/ESMCI/cime/issues/3380
+
+## Testing of FATES changes
+
+There is a fates test list that Ryan definitely wants to maintain: they
+use that for internal FATES testing.
+
+We may want to rework the set of FATES tests included in aux_clm: less
+emphasis on testing different grids, more on testing different options.
+
+In terms of what should be tested when bringing a FATES update into
+CTSM: Bill feels: should generally run `aux_clm` testing, with the
+possible exception of when the ONLY thing that has changed is the
+version of the FATES external. We could possibly run *more* testing when
+bringing a new version of FATES in (adding the fates tests as well).
+
+## Biomass heat storage
+
+No need to allow this for `clm4_5` or `clm5_0`.
+
+Note that Sean's changes also include a change in the stocking density.
 
 # Dec 10, 2020
 
