@@ -38,6 +38,8 @@ Disadvantages of GitHub's are:
   or via email filters if you get email-based notifications. So, for
   example, you can filter to see all discussion items then mark them all
   as read if you're not interested in discussions.
+  - Update (2020-12-19) This is wrong: you can choose to watch just
+    discussions, just issues, PRs, etc., or some combination
 
 What would / wouldn't go there?
 - I would envision that internal discussions, for example, "how should
