@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] Mariana: Simplified method for specifying land mask
 - [ ] Dave: Questions for Ryan about stocking density in FATES
 - [ ] Bill: Slack thoughts/questions
 
