@@ -4,6 +4,7 @@
 
 - [ ] Mariana: Simplified method for specifying land mask
 - [ ] Dave: Questions for Ryan about stocking density in FATES
+- [ ] Dave: Initializing C13 run without C13 on IC file
 - [ ] Bill: Slack thoughts/questions
 
 ## Slack
