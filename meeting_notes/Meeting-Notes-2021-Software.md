@@ -6,6 +6,8 @@
 - [ ] Dave: Questions for Ryan about stocking density in FATES
 - [ ] Dave: Initializing C13 run without C13 on IC file
 - [ ] Bill: Slack thoughts/questions
+- [ ] Erik: Do we want FATES to work with Biomass Heat Storage? And if
+   so do we want to hook it up now or later?
 
 ## Slack
 
