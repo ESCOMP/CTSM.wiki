@@ -1,13 +1,9 @@
-# January 7, 2021
+# January 14, 2021
 
 ## Agenda
 
-- [ ] Mariana: Simplified method for specifying land mask
 - [ ] Dave: Questions for Ryan about stocking density in FATES
-- [ ] Dave: Initializing C13 run without C13 on IC file
 - [ ] Bill: Slack thoughts/questions
-- [ ] Erik: Do we want FATES to work with Biomass Heat Storage? And if
-   so do we want to hook it up now or later?
 
 ## Slack
 
@@ -21,3 +17,65 @@
   to use Slack effectively, without it filling the workday with
   constant, irrelevant interruptions.
 
+# January 7, 2021
+
+## Agenda
+
+- [x] Mariana: Simplified method for specifying land mask
+- [x] Dave: Initializing C13 run without C13 on IC file
+- [x] Erik: Do we want FATES to work with Biomass Heat Storage? And if
+   so do we want to hook it up now or later?
+
+## Mariana's reworked method for specifying land mask
+
+No longer need fatmlndfrac (domain) file. Instead, read in an ocean mesh
+and regrid on the fly in initialization.
+
+For lilac, for backwards compatibility, still reading in the
+fatmlndfrac. We could move to just using the land mask that is already
+sent through the interface from the atmosphere, thus not requiring any
+additional file to specify the mask.
+
+This leads to roundoff-level changes in latitude from the current
+baselines. And there will be some big changes in f10 cases; we'll do
+that as a separate step.
+
+In single-point cases, assume mask is 1, and no need for a domain file
+or anything else.
+
+There is some question about roundoff-differences in landmask arising
+from differences in processor count. Will look into this more.
+
+## Biomass heat storage & FATES
+
+Biomass heat storage will be on by default in CLM51 cases.
+
+For now, these two can't be turned on together. We had some discussion
+about what would be needed for them to work together.
+
+Sean is working on one final test in the test suite that's
+failing: spinup. Then Erik will rerun full testing.
+
+## FATES main api integration into CTSM master
+
+https://github.com/ESCOMP/CTSM/pull/1231 is pretty much ready. But then
+there are some other changes on CTSM master that need to be pulled in to
+`fates_main_api`. That needs to be done before we can consider
+deprecating `fates_main_api`.
+
+Erik just added one clm51 fates test. Most tests in the test suite are
+still with clm50.
+
+For now, there's no reason for fates users to use clm51. As we add more
+things, there may be a reason to switch - though, so far, a lot of the
+clm51 changes (e.g., Leah's arctic stuff & luna bug fixes) shouldn't
+impact fates.
+
+At one point Erik suggested merging up to ctsm5.1.dev012 first, since
+that's what the PPE branch is based off of. But it might be fine to just
+merge all the way up to the latest master (currently dev020) all at
+once.
+
+For merging `fates_main_api` to master, we're pretty much okay with this
+happening whenever. Greg will run full testing & write ChangeLog, then
+Erik or Bill will do the final merge to master.
