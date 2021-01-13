@@ -16,6 +16,8 @@
   I think they really mean in and below canopy, so should be labeled that way for readability. I don't
   see why they are labeled with numbers rather than something a user could understand. Should we make
   an issue to change this?
+- [ ] Erik: Why does spinup_factor_deadwood for fire subtract 1 from it for fire?
+- [ ] Erik: There's another spinup_state simplification that I could do, but didn't. Later?
 - [ ] Erik: A FATES tag came out with info on the previous tag, is this OK? Since, we don't plan on
   doing very many of these I'm thinking that's fine.
 
