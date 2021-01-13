@@ -12,6 +12,10 @@
 - [ ] Erik: There's two caveat's I put in the BHS tag:
    Setting of leaf/stem biomass should be refactored and removed from CanopyFluxes (as described in #1247)
    There's a change in CNGapMortality that could change for DV when AD mode is on (should we fix this later?)
+- [ ] Erik: One other thought on BHS there are new history variables for RAH and RAW labeled as 1 and 2
+  I think they really mean in and below canopy, so should be labeled that way for readability. I don't
+  see why they are labeled with numbers rather than something a user could understand. Should we make
+  an issue to change this?
 
 ## Slack
 
