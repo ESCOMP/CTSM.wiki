@@ -3,7 +3,15 @@
 ## Agenda
 
 - [ ] Dave: Questions for Ryan about stocking density in FATES
+ (Erik note, I've set it up so that nstem from the params file is used for all BGC
+   cases [whether BHS is on or off])
 - [ ] Bill: Slack thoughts/questions
+- [ ] Erik: Because I had to change paramsfile anyway, the clm4_5 and clm5_0
+  params file do allow you to run BHS on. We didn't need this but it wasn't going
+  to affect the time of anything.
+- [ ]Erik: There's two caveat's I put in the BHS tag:
+   Setting of leaf/stem biomass should be refactored and removed from CanopyFluxes (as described in #1247)
+   There's a change in CNGapMortality that could change for DV when AD mode is on (should we fix this later?)
 
 ## Slack
 
