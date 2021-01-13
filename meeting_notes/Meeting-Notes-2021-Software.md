@@ -20,6 +20,11 @@
 - [ ] Erik: There's another spinup_state simplification that I could do, but didn't. Later?
 - [ ] Erik: A FATES tag came out with info on the previous tag, is this OK? Since, we don't plan on
   doing very many of these I'm thinking that's fine.
+- [ ] Erik/Sean: Sean asks if dbh for prognostic crops on the params file should be the same as for grasses/generic crops.
+  It isn't actually used, but people may ask "why are they different"?
+- [ ] Erik: Tracking down the energy balance error lead Sean to find the error in BHS. I plan to have him show
+  me what he did for that. Do others want to be involved? I also want to have Keith show me how he's been doing
+  the same on the matrix branch. Likely won't do either for at least a little while. So this is partially FYI.
 
 ## Slack
 
