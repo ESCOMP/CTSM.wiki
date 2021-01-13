@@ -16,6 +16,8 @@
   I think they really mean in and below canopy, so should be labeled that way for readability. I don't
   see why they are labeled with numbers rather than something a user could understand. Should we make
   an issue to change this?
+- [ ] Erik: A FATES tag came out with info on the previous tag, is this OK? Since, we don't plan on
+  doing very many of these I'm thinking that's fine.
 
 ## Slack
 
