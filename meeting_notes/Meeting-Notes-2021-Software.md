@@ -9,7 +9,7 @@
 - [ ] Erik: Because I had to change paramsfile anyway, the clm4_5 and clm5_0
   params file do allow you to run BHS on. We didn't need this but it wasn't going
   to affect the time of anything.
-- [ ]Erik: There's two caveat's I put in the BHS tag:
+- [ ] Erik: There's two caveat's I put in the BHS tag:
    Setting of leaf/stem biomass should be refactored and removed from CanopyFluxes (as described in #1247)
    There's a change in CNGapMortality that could change for DV when AD mode is on (should we fix this later?)
 
