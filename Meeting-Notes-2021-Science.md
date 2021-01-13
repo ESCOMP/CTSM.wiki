@@ -13,3 +13,6 @@
 
 ### Isla's findings on improved wintertime temperature variability
 * Update from Fall 2020, related to snow density!
+
+### WUE diagnostics
+* Daniel introduces different flavors and how to calculate them
