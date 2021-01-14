@@ -388,8 +388,9 @@ people find certain classes of issues later.
   bit-for-bit). Therefore, it is a good candidate for being combined
   with other bit-for-bit issues in running the test suite. Note: it can
   be okay for the issue to just change a small number of diagnostic
-  fields; in this case you should confirm that only the expected fields
-  have changed via `cime/tools/cprnc/summarize_cprnc_diffs`.
+  fields; in this case, whoever runs the test suite on the combined tag
+  should confirm that only the expected fields have changed via
+  `cime/tools/cprnc/summarize_cprnc_diffs`.
 
 * `tag: support tools only`: Code changes that only affect auxiliary
   support tools, without affecting the main CTSM code or the standard
