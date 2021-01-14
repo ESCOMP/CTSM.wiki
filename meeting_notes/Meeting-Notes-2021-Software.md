@@ -25,6 +25,7 @@
 - [ ] Erik: Tracking down the energy balance error lead Sean to find the error in BHS. I plan to have him show
   me what he did for that. Do others want to be involved? I also want to have Keith show me how he's been doing
   the same on the matrix branch. Likely won't do either for at least a little while. So this is partially FYI.
+- [ ] Greg: fates_main_api update to ctsm5.1.dev020 and fixing CNFireArea change
 
 ## Slack
 
