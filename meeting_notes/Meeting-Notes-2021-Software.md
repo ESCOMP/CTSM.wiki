@@ -1,38 +1,7 @@
-# January 14, 2021
+# January 21, 2021
 
 ## Agenda
-
-- [ ] Dave: Questions for Ryan about stocking density in FATES
- (Erik note, I've set it up so that nstem from the params file is used for all BGC
-   cases [whether BHS is on or off])
 - [ ] Bill: Slack thoughts/questions
-- [ ] Greg: fates_main_api update to ctsm5.1.dev020 and fixing CNFireArea change
-- [ ] Erik: A FATES tag came out with info on the previous tag, is this OK? Since, we don't plan on
-  doing very many of these I'm thinking that's fine.
-- [ ] Erik: Should we talk about #1247 and getting BHS to work with FATES?
-- [ ] Erik: For mizuRoute lake work to balance water mizuRoute should send back the amount of
-  water it takes out. Normally that would be -P-E, but if the lake is drained it could be less
-  than that. In that case CTSM will need to know and compensate for water balance. Is the idea
-  to assume that doesn't happen and allow water imbalance? When should we meet to talk about lakes
-  in CTSM/mizuRoute?
-- [ ] Erik: Tracking down the energy balance error lead Sean to find the error in BHS. I plan to have him show
-  me what he did for that. Do others want to be involved? I also want to have Keith show me how he's been doing
-  the same on the matrix branch. Likely won't do either for at least a little while. So this is partially FYI.
-- [ ] Erik: List of little things...
-- [ ] Erik: There's two caveat's I put in the BHS tag:
-   Setting of leaf/stem biomass should be refactored and removed from CanopyFluxes and put in either BGC or SP modules.
-   There's a change in CNGapMortality that could change for DV when AD mode is on (should we fix this later?)
-- [ ] Erik: One other thought on BHS there are new history variables for RAH and RAW labeled as 1 and 2
-  I think they really mean in and below canopy, so should be labeled that way for readability. I don't
-  see why they are labeled with numbers rather than something a user could understand. Should we make
-  an issue to change this?
-- [ ] Erik: Why does spinup_factor_deadwood for fire subtract 1 from it for fire?
-- [ ] Erik: There's another spinup_state simplification that I could do, but didn't. Later?
-- [ ] Erik/Sean: Sean asks if dbh for prognostic crops on the params file should be the same as for grasses/generic crops.
-  It isn't actually used, but people may ask "why are they different"?
-- [ ] Erik: FYI. Because I had to change paramsfile anyway, the clm4_5 and clm5_0
-  params file do allow you to run BHS on. We didn't need this but it wasn't going
-  to affect the time of anything.
 
 ## Slack
 
@@ -45,6 +14,163 @@
 - If people want me to be engaged in this, I will need a tutorial on how
   to use Slack effectively, without it filling the workday with
   constant, irrelevant interruptions.
+
+# January 14, 2021
+
+## Agenda
+
+- [x] Dave: Questions for Ryan about stocking density in FATES (Erik
+ note, I've set it up so that nstem from the params file is used for all
+ BGC cases [whether BHS is on or off])
+- [x] Greg: fates_main_api update to ctsm5.1.dev020 and fixing
+      CNFireArea change
+- [x] Erik: A FATES tag came out with info on the previous tag, is this
+  OK? Since, we don't plan on doing very many of these I'm thinking
+  that's fine.
+- [x] Erik: Should we talk about #1247 and getting BHS to work with
+      FATES?
+- [x] Erik: For mizuRoute lake work to balance water mizuRoute should
+  send back the amount of water it takes out. Normally that would be
+  -P-E, but if the lake is drained it could be less than that. In that
+  case CTSM will need to know and compensate for water balance. Is the
+  idea to assume that doesn't happen and allow water imbalance? When
+  should we meet to talk about lakes in CTSM/mizuRoute?
+- [x] Erik: Tracking down the energy balance error lead Sean to find the
+  error in BHS. I plan to have him show me what he did for that. Do
+  others want to be involved? I also want to have Keith show me how he's
+  been doing the same on the matrix branch. Likely won't do either for
+  at least a little while. So this is partially FYI.
+- [x] Erik: List of little things...
+- [x] Erik: There's two caveat's I put in the BHS tag: Setting of
+   leaf/stem biomass should be refactored and removed from CanopyFluxes
+   and put in either BGC or SP modules.  There's a change in
+   CNGapMortality that could change for DV when AD mode is on (should we
+   fix this later?)
+- [x] Erik: One other thought on BHS there are new history variables for
+  RAH and RAW labeled as 1 and 2 I think they really mean in and below
+  canopy, so should be labeled that way for readability. I don't see why
+  they are labeled with numbers rather than something a user could
+  understand. Should we make an issue to change this?
+- [x] Erik: Why does spinup_factor_deadwood for fire subtract 1 from it
+      for fire?
+- [x] Erik: There's another spinup_state simplification that I could do,
+      but didn't. Later?
+- [x] Erik/Sean: Sean asks if dbh for prognostic crops on the params
+  file should be the same as for grasses/generic crops.  It isn't
+  actually used, but people may ask "why are they different"?
+- [x] Erik: FYI. Because I had to change paramsfile anyway, the clm4_5
+  and clm5_0 params file do allow you to run BHS on. We didn't need this
+  but it wasn't going to affect the time of anything.
+- [x] Bill: Issue with h2osoi_ice negative
+- [x] Bill: ozone
+
+## Stocking density
+
+Sean: need number of stems per m^2
+
+Ryan: these properties are emergent in FATES.
+
+Sean: there are some global numbers, but they differ quite a bit from
+some of the site-level values that they used when initially developing
+the code (e.g., at Niwot Ridge). It seems like there's probably some
+compensation between parameters. Can we learn anything from FATES in
+terms of how the different parameters correlate? For example,
+correlation between stocking density and diameters?
+
+There isn't a direct equation in FATES that relates these quantities,
+but you could look at FATES output to derive these relationships. Note
+that these emergent relationships are constrained by the need to hit a
+particular biomass, given some allometry equations.
+
+For FATES, they like to run a lot of simulations at sites that have
+inventory data, and try to match the inventory data.
+
+Some questions that come out of this:
+- Should we make these changes now, before doing PPE stuff? That would
+  be Sean's inclination: do it now and learn from PPE.
+  - Dave: interested in getting the PPE going soon, but could do this if
+    it's going to be quick.
+  - Sean's going to try to make this change. Will modify nstem and dbh
+    for SP mode. For BGC mode, it calculates dbh based on nstem and
+    biomass.
+- Hard-coded parameter used for leaf mass per area: Sean has converted
+  this to use slatop. Do we want to put that in there?
+  - Dave: thinks this doesn't matter for now. Suggests making the change
+    now in a separate PR.
+
+## fates_main_api update to dev020
+
+Trying to use FATES fire data modules isn't working now.
+
+Erik suggests the two of them talking.
+
+## Auto-emailer & FATES tag
+
+Let's not worry about this
+
+## Getting BHS to work with FATES
+
+Ryan submitted a PR to Sean's branch with some changes needed. It's not
+urgent. A better time to get this in could be after the latest FATES is
+on master. Will require synchronized PRs in FATES and CTSM.
+
+Erik: in #1247, we set the biomass in CanopyFluxes. Suggests a refactor
+where we pull this out, so that it is set different places in BGC and SP
+code, avoiding the conditional in CanopyFluxes.
+
+## mizuRoute water balance
+
+Erik: For mizuRoute lake work to balance water mizuRoute should send
+back the amount of water it takes out. Normally that would be -P-E, but
+if the lake is drained it could be less than that. In that case CTSM
+will need to know and compensate for water balance. Is the idea to
+assume that doesn't happen and allow water imbalance? When should we
+meet to talk about lakes in CTSM/mizuRoute?
+
+A few ways we could handle this:
+- Send back an "unmet flux" to CTSM. We've thought about doing this for
+  ice sheets, but never implemented it.
+- Do something similar to irrigation, where we have a limit based on
+  available water. Maybe the best, though Bill remembers some subtleties
+  with this.
+- Do something similar to what happens with irrigation without the volr
+  limiting: pull extra from the ocean.
+
+## Techniques for tracking down energy balance error
+
+Dave suggests devoting a CLM meeting to this: it could be valuable for a
+lot of people.
+
+## Caveats in the BHS tag
+
+Erik: There's two caveat's I put in the BHS tag: Setting of leaf/stem
+biomass should be refactored and removed from CanopyFluxes and put in
+either BGC or SP modules.  There's a change in CNGapMortality that could
+change for DV when AD mode is on (should we fix this later?)
+
+Dave: not a priority.
+
+Erik will make an issue for this.
+
+Changing name of RAH and RAW history variables.
+- Sean: this was historical; changing this on history files makes sense.
+
+## Why does spinup_factor_deadwood for fire subtract 1?
+
+Dave isn't sure. Charlie might know.
+
+## dbh for prognostic crops
+
+This isn't used, but should it be the same as for grasses/generic crops?
+
+Sean: it's off by a 0; wonders if this is a typo.
+
+Dave: is there a convention for unused parameters? Should we set this to
+a missing value? This has come up a few times.
+- We could set this to _FillValue, but we think we currently don't
+  handle this cleanly. We could relatively easily set _FillValue things
+  to NaN, so that if you try to access them the code blows up in an
+  obvious way.
 
 # January 7, 2021
 
