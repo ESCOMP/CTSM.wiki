@@ -6,11 +6,21 @@
  (Erik note, I've set it up so that nstem from the params file is used for all BGC
    cases [whether BHS is on or off])
 - [ ] Bill: Slack thoughts/questions
-- [ ] Erik: Because I had to change paramsfile anyway, the clm4_5 and clm5_0
-  params file do allow you to run BHS on. We didn't need this but it wasn't going
-  to affect the time of anything.
+- [ ] Greg: fates_main_api update to ctsm5.1.dev020 and fixing CNFireArea change
+- [ ] Erik: A FATES tag came out with info on the previous tag, is this OK? Since, we don't plan on
+  doing very many of these I'm thinking that's fine.
+- [ ] Erik: Should we talk about #1247 and getting BHS to work with FATES?
+- [ ] Erik: For mizuRoute lake work to balance water mizuRoute should send back the amount of
+  water it takes out. Normally that would be -P-E, but if the lake is drained it could be less
+  than that. In that case CTSM will need to know and compensate for water balance. Is the idea
+  to assume that doesn't happen and allow water imbalance? When should we meet to talk about lakes
+  in CTSM/mizuRoute?
+- [ ] Erik: Tracking down the energy balance error lead Sean to find the error in BHS. I plan to have him show
+  me what he did for that. Do others want to be involved? I also want to have Keith show me how he's been doing
+  the same on the matrix branch. Likely won't do either for at least a little while. So this is partially FYI.
+- [ ] Erik: List of little things...
 - [ ] Erik: There's two caveat's I put in the BHS tag:
-   Setting of leaf/stem biomass should be refactored and removed from CanopyFluxes (as described in #1247)
+   Setting of leaf/stem biomass should be refactored and removed from CanopyFluxes and put in either BGC or SP modules.
    There's a change in CNGapMortality that could change for DV when AD mode is on (should we fix this later?)
 - [ ] Erik: One other thought on BHS there are new history variables for RAH and RAW labeled as 1 and 2
   I think they really mean in and below canopy, so should be labeled that way for readability. I don't
@@ -18,14 +28,11 @@
   an issue to change this?
 - [ ] Erik: Why does spinup_factor_deadwood for fire subtract 1 from it for fire?
 - [ ] Erik: There's another spinup_state simplification that I could do, but didn't. Later?
-- [ ] Erik: A FATES tag came out with info on the previous tag, is this OK? Since, we don't plan on
-  doing very many of these I'm thinking that's fine.
 - [ ] Erik/Sean: Sean asks if dbh for prognostic crops on the params file should be the same as for grasses/generic crops.
   It isn't actually used, but people may ask "why are they different"?
-- [ ] Erik: Tracking down the energy balance error lead Sean to find the error in BHS. I plan to have him show
-  me what he did for that. Do others want to be involved? I also want to have Keith show me how he's been doing
-  the same on the matrix branch. Likely won't do either for at least a little while. So this is partially FYI.
-- [ ] Greg: fates_main_api update to ctsm5.1.dev020 and fixing CNFireArea change
+- [ ] Erik: FYI. Because I had to change paramsfile anyway, the clm4_5 and clm5_0
+  params file do allow you to run BHS on. We didn't need this but it wasn't going
+  to affect the time of anything.
 
 ## Slack
 
