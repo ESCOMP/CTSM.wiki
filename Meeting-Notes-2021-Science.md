@@ -2,7 +2,7 @@
 
 # Jan 14, 2021
 ### Updates
-* LMWG and BGCWG meetings Feb 23-25, 2021.
+* LMWG and BGCWG meetings Feb 23-25, 2021. https://www.cesm.ucar.edu/events/wg-meetings/2021/land.html
 * Biomass heat storage PR to CTSM5.1
   - Stocking density as new CLM5.1 parameter
   - FATES integration beginning
