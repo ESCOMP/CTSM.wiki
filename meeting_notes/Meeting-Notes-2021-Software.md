@@ -5,6 +5,7 @@
 - [ ] Erik: How do we move forward with changes needed for CTSM5.2 surface datasets? Is if OK
   to advance mksurfdata_map disconnected from current surface datasets? We should only make new
   datasets when CTSM5.2 is ready to go. See #1252.
+- [ ] Erik: Looks like Longlei will need some help to bring in changes to dust model.
 
 ## Slack
 
