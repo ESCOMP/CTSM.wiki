@@ -6,6 +6,7 @@
   to advance mksurfdata_map disconnected from current surface datasets? We should only make new
   datasets when CTSM5.2 is ready to go. See #1252.
 - [ ] Erik: Looks like Longlei will need some help to bring in changes to dust model.
+- [ ] Will & Sunniva: #1260 soil decomposition model options [high latitude focus]
 
 ## Slack
 
