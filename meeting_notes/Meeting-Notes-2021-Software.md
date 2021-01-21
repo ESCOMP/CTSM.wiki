@@ -1,12 +1,7 @@
-# January 21, 2021
+# January 28, 2021
 
 ## Agenda
 - [ ] Bill: Slack thoughts/questions
-- [ ] Erik: How do we move forward with changes needed for CTSM5.2 surface datasets? Is if OK
-  to advance mksurfdata_map disconnected from current surface datasets? We should only make new
-  datasets when CTSM5.2 is ready to go. See #1252.
-- [ ] Erik: Looks like Longlei will need some help to bring in changes to dust model.
-- [ ] Will & Sunniva: #1260 soil decomposition model options [high latitude focus]
 
 ## Slack
 
@@ -19,6 +14,35 @@
 - If people want me to be engaged in this, I will need a tutorial on how
   to use Slack effectively, without it filling the workday with
   constant, irrelevant interruptions.
+
+# January 21, 2021
+
+## Agenda
+- [x] Erik: How do we move forward with changes needed for CTSM5.2 surface datasets? Is if OK
+  to advance mksurfdata_map disconnected from current surface datasets? We should only make new
+  datasets when CTSM5.2 is ready to go. See #1252.
+- [x] Erik: Looks like Longlei will need some help to bring in changes to dust model.
+- [x] Will & Sunniva: #1260 soil decomposition model options [high latitude focus]
+- [x] Bill: CN Balance with CN Matrix
+
+## Surface dataset incompatibility with current code
+Current urban dataset is incompatible with code.
+
+In addition, there was an update to the lake raw dataset. This is compatible with the code, but changes answers.
+
+Bill: As a general rule, we should aim to have mksurfdata_map generate datasets that are the same as what's being used out-of-the-box, to avoid accidental answer changes if someone generates their own surface dataset.
+
+Erik will back out these changes to the raw datasets we're using, and then put those changes on a branch to come in later.
+
+For both urban and lakes, we're going to replace the old versions and switch to the new (no option to use the old).
+
+## Soil decomposition model (#1260)
+Sam Levis is going to work on implementing MIMICS. So it would be good to do this in a way that doesn't end up implementing things twice, but instead reuses code as much as possible.
+
+## CNBalance issue with CN Matrix
+This turns out to be a more general issue: pconv = pprod10 = pprod100 = 0 for crops, so deadstem gets lost with landcover change.
+
+We'll set pconv to 0 for crops.
 
 # January 14, 2021
 
