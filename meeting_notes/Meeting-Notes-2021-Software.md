@@ -2,6 +2,9 @@
 
 ## Agenda
 - [ ] Bill: Slack thoughts/questions
+- [ ] Erik/Sean: BalanceCheck talks about "urban model" stopping. There used to be
+  separate statements for urban and non-urban, is the latest correct? Or did one section
+  get lost by accident? Just want to make sure it's right.
 
 ## Slack
 
