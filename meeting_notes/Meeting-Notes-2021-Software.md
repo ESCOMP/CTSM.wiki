@@ -5,6 +5,8 @@
 - [ ] Erik/Sean: BalanceCheck talks about "urban model" stopping. There used to be
   separate statements for urban and non-urban, is the latest correct? Or did one section
   get lost by accident? Just want to make sure it's right.
+- [ ] PR #1264: fates_main_api merge into ctsm master
+- [ ] Post-1264 merge: diversification of fates testmods for `aux_clm`?
 
 ## Slack
 
