@@ -7,6 +7,11 @@
   get lost by accident? Just want to make sure it's right.
 - [ ] PR #1264: fates_main_api merge into ctsm master
 - [ ] Post-1264 merge: diversification of fates testmods for `aux_clm`?
+- [ ] Erik: Note that right now I need to approve the FATES for PR, do the merge and make the tag. Do we want
+   Ryan and Greg permission to do that? Or should we keep me doing the final part for a few
+  more tags?
+- [ ] Erik: Note, that bringing FATES tags to CTSM main-dev we will be more picky.
+  Which in the longrun is better, but might be annoying at times. :-)
 
 ## Slack
 
