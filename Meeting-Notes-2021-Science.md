@@ -1,4 +1,8 @@
 # 2021 CTSM science meeting notes
+# Jan 28, 2021
+### Brainstorming ideas for land contributions to CESM2-LENS
+Brainstorming JamBoard
+https://jamboard.google.com/d/1P1iUmSjXhR2MtqAJ_hvRG49AxqioKg6aZnjPcMSV51g/edit?usp=sharing
 
 # Jan 14, 2021
 ### Updates
