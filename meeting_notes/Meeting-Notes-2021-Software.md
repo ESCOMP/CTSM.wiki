@@ -1,17 +1,34 @@
 # January 28, 2021
 
 ## Agenda
-- [ ] Bill: Slack thoughts/questions
-- [ ] Erik/Sean: BalanceCheck talks about "urban model" stopping. There used to be
+- [x] Bill: Slack thoughts/questions
+- [x] Erik/Sean: BalanceCheck talks about "urban model" stopping. There used to be
   separate statements for urban and non-urban, is the latest correct? Or did one section
   get lost by accident? Just want to make sure it's right.
-- [ ] PR #1264: fates_main_api merge into ctsm master
-- [ ] Post-1264 merge: diversification of fates testmods for `aux_clm`?
-- [ ] Erik: Note that right now I need to approve the FATES for PR, do the merge and make the tag. Do we want
+- [x] PR #1264: fates_main_api merge into ctsm master
+- [x] Post-1264 merge: diversification of fates testmods for `aux_clm`?
+- [x] Erik: Note that right now I need to approve the FATES for PR, do the merge and make the tag. Do we want
    Ryan and Greg permission to do that? Or should we keep me doing the final part for a few
   more tags?
-- [ ] Erik: Note, that bringing FATES tags to CTSM main-dev we will be more picky.
+- [x] Erik: Note, that bringing FATES tags to CTSM main-dev we will be more picky.
   Which in the longrun is better, but might be annoying at times. :-)
+
+## FATES merge into CTSM master
+
+Greg is working through Erik's review.
+
+Should we have the aux_clm test suite diversify the FATES test mods somewhat? Part of the point would be to catch anything that changes answers for alternative FATES configurations when something in CTSM changes.
+- Bill's gut feeling: start by seeing how much we can get by diversifying the existing fates tests in the aux_clm test suite (rather than having them all test effectively the same configuration).
+
+## Who should merge to master?
+
+This question came up with respect to FATES, though could also apply to Sunniva, etc. Currently, the set of people who can actually push to master is very small, and limited to NCAR SEs.
+
+Bill: torn between a desire to keep the process efficient (which partly means avoiding unnecessary hand-offs) and wanting to keep the number of people who have push access to master very small, and limited to NCAR SEs.
+
+For now, we'll keep this final step done by NCAR SEs, but we can consider opening it up in the future.
+
+Bill notes: the bigger piece of efficiency is deciding when a PR review is needed. If we can decide that (for example) code that has been approved by Ryan or Greg doesn't need a separate review from NCAR SEs, that will have a much bigger impact on efficiency than letting them be the ones to hit the "merge" button.
 
 ## Slack
 
@@ -24,6 +41,20 @@
 - If people want me to be engaged in this, I will need a tutorial on how
   to use Slack effectively, without it filling the workday with
   constant, irrelevant interruptions.
+
+### Discussion at meeting
+
+Erik was at first concerned about efficiency, but found this really effective for working through MizuRoute problems.
+
+Negin feels like Slack and GitHub serve different purposes. Slack is better for synchronous communication.
+
+Overall feeling: Erik & Negin raise some good points about a niche where Slack can be useful, and addressed some of Bill's concerns (integration with GitHub, threading conversations, etc.). For now we're keeping this open as a possible communication mechanism as an experiment. But the intended use is for things that would otherwise typically be done via in-person discussions. In particular, there is general agreement that it's very useful to have conversations on GitHub, so we should continue to put anything that may have long-term value there.
+
+## Biomass heat storage issue
+
+Grasses are dying with BHS. Unclear why this is. It may be due to a different change Sean made with respect to the LAI that impacts sensible heat flux. It may also be an interaction with the trees in the column.
+
+Looking into it... if can't solve it, may just consider that this is a feature of the new model, and fix it in the context of getting the whole new model working well.
 
 # January 21, 2021
 
