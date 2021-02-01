@@ -8,6 +8,7 @@
 - [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it?
 - [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
    as a refactoring?
+- [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/
 
 # January 28, 2021
 
