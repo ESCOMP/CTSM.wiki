@@ -1,4 +1,4 @@
-# February 45h, 2021
+# February 4th, 2021
 
 ## Agenda
 
@@ -6,6 +6,8 @@
 - [ ] Erik: FATES tags. Greg will run normal testing and fates test lists (and the fates test list on the baseline). FATES users
   should be encouraged to only use the CTSM tags that had the full FATES testing done on them.
 - [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it?
+- [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
+   as a refactoring?
 
 # January 28, 2021
 
