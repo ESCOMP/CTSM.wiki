@@ -8,7 +8,8 @@
 - [ ] Erik: Changed labels for FATES.
 - [ ] Erik: FATES tags. Greg will run normal testing and fates test lists (and the fates test list on the baseline). FATES users
   should be encouraged to only use the CTSM tags that had the full FATES testing done on them.
-- [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it?
+- [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it? Or an easy
+  to see checkbox in the ChangeLog file?
 - [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
    as a refactoring?
 - [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/ #1269.
