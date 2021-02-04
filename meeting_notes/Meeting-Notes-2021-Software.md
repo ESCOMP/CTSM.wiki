@@ -9,7 +9,7 @@
 - [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it?
 - [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
    as a refactoring?
-- [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/
+- [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/ #1269.
 - [ ] Erik: Something we've done that was bad was to NOT put units on restart variables. Hence, new code
   that comes in doesn't usually have units on it either. I think this is bad, although it would be better
   if restart and history files shared the same long_name and units. In any case when we add new variables to
