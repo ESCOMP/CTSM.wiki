@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] Greg: Nag compiler test failures on izumi: https://github.com/ESCOMP/CTSM/pull/1264#issuecomment-772851390
 - [ ] Erik: Changed labels for FATES.
 - [ ] Erik: FATES tags. Greg will run normal testing and fates test lists (and the fates test list on the baseline). FATES users
   should be encouraged to only use the CTSM tags that had the full FATES testing done on them.
