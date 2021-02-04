@@ -16,6 +16,8 @@
   restart files should we add their units or not?
 - [ ] Erik: Water isotope issue on the PPE branch. It shows up on the last commit on PPE, but doesn't
   show up before that, or on the WUE PR on it's own either.
+- [ ] Erik: Longlei will need some help with the dust model changes, because it changes CTSM, CAM, and
+ coupler.
 
 # January 28, 2021
 
