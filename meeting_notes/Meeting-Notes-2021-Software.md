@@ -2,31 +2,39 @@
 
 ## Agenda
 
-- [ ] Greg: Nag compiler test failures on izumi: https://github.com/ESCOMP/CTSM/pull/1264#issuecomment-772851390
+- [x] Greg: Nag compiler test failures on izumi: https://github.com/ESCOMP/CTSM/pull/1264#issuecomment-772851390
  The nag compiler is aborting with a panic for a new FATES module. We've tried the updated nag compiler, and are investigating
  if earlier versions of the module work.
-- [ ] Erik: Changed labels for FATES.
-- [ ] Erik: FATES tags. Greg will run normal testing and fates test lists (and the fates test list on the baseline). FATES users
-  should be encouraged to only use the CTSM tags that had the full FATES testing done on them.
-- [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it? Or an easy
-  to see checkbox in the ChangeLog file? Techically anytime the FATES science version is updated answers
-  change when FATES is on -- when do they click the "answers change significantly in various versions"?
-  Should there be an extra box for answers change for FATES versions?
-- [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
-   as a refactoring? My thinking is not, but it is sort of a psuedo-OO setup as it has a base "class"
-  module that is then extended in specific ways for the CN and BGC particular variants (DecompCascade modules).
-  These will be extended with a MIMICS version and a MIMICS+ version.
-- [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/ 
-  https://github.com/ESCOMP/CTSM/issues/1269 The long term solution will be to get the "v2" version.
-  Do we just have a warning for 2011-2013? Do we make the default to stop at 2010?
-- [ ] Erik: Something we've done that was bad was to NOT put units on restart variables. Hence, new code
-  that comes in doesn't usually have units on it either. I think this is bad, although it would be better
-  if restart and history files shared the same long_name and units. In any case when we add new variables to
-  restart files should we add their units or not?
-- [ ] Erik: Water isotope issue on the PPE branch. It shows up on the last commit on PPE, but doesn't
-  show up before that, or on the WUE PR on it's own either.
-- [ ] Erik: Longlei will need some help with the dust model changes, because it changes CTSM, CAM, and
- coupler.
+- [x] Erik: Changed labels for FATES.
+- [x] Erik: FATES tags. Greg will run normal testing and fates test lists (and the fates test list on the baseline). FATES users should be encouraged to only use the CTSM tags that had the full FATES testing done on them.
+- [x] Erik: Should we add something to a tagname to denote that FATES testing was run on it? Or an easy to see checkbox in the ChangeLog file? Techically anytime the FATES science version is updated answers change when FATES is on -- when do they click the "answers change significantly in various versions"?  Should there be an extra box for answers change for FATES versions?
+- [x] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code as a refactoring? My thinking is not, but it is sort of a psuedo-OO setup as it has a base "class" module that is then extended in specific ways for the CN and BGC particular variants (DecompCascade modules).  These will be extended with a MIMICS version and a MIMICS+ version.
+- [x] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/ https://github.com/ESCOMP/CTSM/issues/1269 The long term solution will be to get the "v2" version.  Do we just have a warning for 2011-2013? Do we make the default to stop at 2010?
+- [x] Erik: Something we've done that was bad was to NOT put units on restart variables. Hence, new code that comes in doesn't usually have units on it either. I think this is bad, although it would be better if restart and history files shared the same long_name and units. In any case when we add new variables to restart files should we add their units or not?
+- [x] Erik: Water isotope issue on the PPE branch. It shows up on the last commit on PPE, but doesn't show up before that, or on the WUE PR on it's own either.
+- [x] Erik: Longlei will need some help with the dust model changes, because it changes CTSM, CAM, and coupler.
+ 
+## Nag internal compiler error with FATES update
+
+We'll just delete all nag non-debug tests, since this doesn't seem to have much value, and we hate to waste time on trying to track down a compiler issue.
+
+## GSWP3 issue over Antarctica
+
+Dave's feeling is that the data aren't very good over Antarctica anyway, so you shouldn't be looking closely at what's happening there. So this should just be a warning.
+
+There's no real talk of having a new version.
+
+We could eventually fix it so there at least isn't a step function over Antarctica.
+
+## Units on restart variables
+
+Let's put units on restart variables moving forward.
+
+## Dust model changes
+
+This involves moving some stuff that was in CAM into CTSM, then passing new fields through the coupler. So this requires some coordination.
+
+Let's get Keith's eyes on this in addition to Erik. But let's not get caught up in the cime and CAM work ourselves.
 
 # January 28, 2021
 
