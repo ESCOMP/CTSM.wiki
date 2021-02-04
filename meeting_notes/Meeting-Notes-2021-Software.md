@@ -11,8 +11,11 @@
 - [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it? Or an easy
   to see checkbox in the ChangeLog file?
 - [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
-   as a refactoring?
-- [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/ #1269.
+   as a refactoring? My thinking is not, but it is sort of a psuedo-OO setup as it has a base "class"
+  module that is then extended in specific ways for the CN and BGC particular variants (DecompCascade modules).
+- [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/ 
+  https://github.com/ESCOMP/CTSM/issues/1269 The long term solution will be to get the "v2" version.
+  Do we just have a warning for 2011-2013? Do we make the default to stop at 2010?
 - [ ] Erik: Something we've done that was bad was to NOT put units on restart variables. Hence, new code
   that comes in doesn't usually have units on it either. I think this is bad, although it would be better
   if restart and history files shared the same long_name and units. In any case when we add new variables to
