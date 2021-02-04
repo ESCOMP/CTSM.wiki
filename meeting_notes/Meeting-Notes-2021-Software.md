@@ -15,6 +15,7 @@
 - [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
    as a refactoring? My thinking is not, but it is sort of a psuedo-OO setup as it has a base "class"
   module that is then extended in specific ways for the CN and BGC particular variants (DecompCascade modules).
+  These will be extended with a MIMICS version and a MIMICS+ version.
 - [ ] Erik: This issue: https://bb.cgd.ucar.edu/cesm/threads/issue-when-resubmiting.5879/ 
   https://github.com/ESCOMP/CTSM/issues/1269 The long term solution will be to get the "v2" version.
   Do we just have a warning for 2011-2013? Do we make the default to stop at 2010?
