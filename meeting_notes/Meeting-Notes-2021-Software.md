@@ -14,6 +14,8 @@
   that comes in doesn't usually have units on it either. I think this is bad, although it would be better
   if restart and history files shared the same long_name and units. In any case when we add new variables to
   restart files should we add their units or not?
+- [ ] Erik: Water isotope issue on the PPE branch. It shows up on the last commit on PPE, but doesn't
+  show up before that, or on the WUE PR on it's own either.
 
 # January 28, 2021
 
