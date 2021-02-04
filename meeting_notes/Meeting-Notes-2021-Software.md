@@ -9,7 +9,9 @@
 - [ ] Erik: FATES tags. Greg will run normal testing and fates test lists (and the fates test list on the baseline). FATES users
   should be encouraged to only use the CTSM tags that had the full FATES testing done on them.
 - [ ] Erik: Should we add something to a tagname to denote that FATES testing was run on it? Or an easy
-  to see checkbox in the ChangeLog file?
+  to see checkbox in the ChangeLog file? Techically anytime the FATES science version is updated answers
+  change when FATES is on -- when do they click the "answers change significantly in various versions"?
+  Should there be an extra box for answers change for FATES versions?
 - [ ] Erik/Sam/Will: Should CENTURY vs. CN vs. MIMICS soil BGC type become Object Oriented code
    as a refactoring? My thinking is not, but it is sort of a psuedo-OO setup as it has a base "class"
   module that is then extended in specific ways for the CN and BGC particular variants (DecompCascade modules).
