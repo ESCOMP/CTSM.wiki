@@ -1,8 +1,10 @@
-# February 11th, 2021
+# February 18th, 2021
 
 ## Agenda
 
 - [ ] Dave: Recap of energy exchange discussion.
+- [ ] Erik: NEON work, I'd like to have this align with user-mods and CLM_USRDAT_NAME. So we aren't
+  adding a new solution alongside already existing ones. Who should we work with on this?
 
 # February 4th, 2021
 
