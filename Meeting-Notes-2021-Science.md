@@ -1,4 +1,16 @@
 # 2021 CTSM science meeting notes
+# Feb 11, 2021
+### Simulating [DOM fluxes in CTSM](https://github.com/ESCOMP/CTSM/issues/1216), Devaraju
+
+### Updates on PPE tag & state of CTSM5.1 simulations
+
+### Planned simulations with CTSM5.1
+* Land only big leaf & FATES reduced complexity modes
+* CESM smoke test (waiting for CESM2.2.beta02 tag)
+
+### LMWG meeting 
+
+
 # Jan 28, 2021
 ### Brainstorming ideas for land contributions to CESM2-LENS
 * Brainstorming [JamBoard](https://jamboard.google.com/d/1P1iUmSjXhR2MtqAJ_hvRG49AxqioKg6aZnjPcMSV51g/edit?usp=sharing)
