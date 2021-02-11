@@ -7,7 +7,7 @@
 ### Planned simulations with CTSM5.1
 * Land only big leaf & FATES reduced complexity modes.
   - Reduced complexity FATES needs to be integrated [PR 1182](https://github.com/ESCOMP/CTSM/pull/1182).
-  - For transient LULCC we need the raw LUH2 data brought in as streams files (#1077)[https://github.com/ESCOMP/CTSM/issues/1077].
+  - For transient LULCC we need the raw LUH2 data brought in as streams files [#1077](https://github.com/ESCOMP/CTSM/issues/1077).
 * CESM-FATES smoke test (waiting for FATES-SP + CESM2.2.beta02 tag)
 
 ### LMWG meeting 
