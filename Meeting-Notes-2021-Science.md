@@ -5,8 +5,9 @@
 ### Updates on PPE tag & state of CTSM5.1 simulations
 
 ### Planned simulations with CTSM5.1
-* Land only big leaf & FATES reduced complexity modes
-* CESM smoke test (waiting for CESM2.2.beta02 tag)
+* Land only big leaf & FATES reduced complexity modes.
+  - Is reduced complexity FATES ready? [PR 1182](https://github.com/ESCOMP/CTSM/pull/1182).
+* CESM-FATES smoke test (waiting for CESM2.2.beta02 tag)
 
 ### LMWG meeting 
 
