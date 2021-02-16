@@ -7,7 +7,8 @@
   adding a new solution alongside already existing ones. Who should we work with on this?
 - [ ] Will: Need to create F-compset for CESM2.3+ for testing of CTSM5.1 in coupled simulations:  
    - Evaluate BHS effects in coupled simulations on mean climate and diel cycles.
-   - Needed for dycore testing (by April).  
+   - Development of new dust model inputs to CAM
+   - Needed for dycore testing (by April?).  
    - Eventually for CESM-FATES simulations.
 
 # February 4th, 2021
