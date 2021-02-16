@@ -5,6 +5,10 @@
 - [ ] Dave: Recap of energy exchange discussion.
 - [ ] Erik: NEON work, I'd like to have this align with user-mods and CLM_USRDAT_NAME. So we aren't
   adding a new solution alongside already existing ones. Who should we work with on this?
+- [ ] Will: Need to create F-compset for CESM2.3+ for testing of CTSM5.1 in coupled simulations:  
+   - Evaluate BHS effects in coupled simulations on mean climate and diel cycles.
+   - Needed for dycore testing (by April).  
+   - Eventually for CESM-FATES simulations.
 
 # February 4th, 2021
 
