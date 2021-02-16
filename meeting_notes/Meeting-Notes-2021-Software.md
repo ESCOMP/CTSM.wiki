@@ -10,6 +10,8 @@
    - Development of new dust model inputs to CAM
    - Needed for dycore testing (by April?).  
    - Eventually for CESM-FATES simulations.
+- [ ] Erik: Issue #1279. How much does this effect clm5_0 BGC control simulations? Should we
+   do simulations with it to check? The fix is in ctsm5.1.dev023.
 
 # February 4th, 2021
 
