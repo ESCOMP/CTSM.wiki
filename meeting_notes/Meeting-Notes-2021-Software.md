@@ -2,19 +2,20 @@
 
 ## Agenda
 
-- [ ] Dave: PFTs on own column.
 - [ ] Dave: Recap of energy exchange discussion.
 - [ ] Erik: NEON work, when we update surface datasets will we update the NEON tower sites
   at the same time? Will that be someone else's responsibility? Jim has a few NEON sites setup
-  is that list going to grow to many many sites? How many?
+  is that list going to grow to many many sites? How many? I assume the site location info. 
+  (location size and lat/lon/area/land-frac) won't change, but surface datasets should change 
+  with each general update?
 - [ ] Erik: NEON work, I'd like to have this align with user-mods and CLM_USRDAT_NAME. So we aren't
-  adding a new solution alongside already existing ones. Who should we work with on this?
+  adding a new solution alongside already existing ones. Who should we work with on this? I'm
+  going to talk to Jim tomorrow about this.
 - [ ] Will: Need to create F-compset for CESM2.3+ for testing of CTSM5.1 in coupled simulations:  
    - Evaluate BHS effects in coupled simulations on mean climate and diel cycles.
    - Development of new dust model inputs to CAM
    - Needed for dycore testing (by April?).  
    - Eventually for CESM-FATES simulations.
-- [ ] Will: CTSM5.1 details [seen here](https://docs.google.com/drawings/d/1gQOhfjideW_oHsAASAcezaIZc4lFx_IKt-HXWXhHSlE/edit?usp=sharing)
 
 # February 4th, 2021
 
