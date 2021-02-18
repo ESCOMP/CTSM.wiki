@@ -3,6 +3,9 @@
 ## Agenda
 
 - [ ] Dave: Recap of energy exchange discussion.
+- [ ] Erik: NEON work, when we update surface datasets will we update the NEON tower sites
+  at the same time? Will that be someone else's responsibility? Jim has a few NEON sites setup
+  is that list going to grow to many many sites? How many?
 - [ ] Erik: NEON work, I'd like to have this align with user-mods and CLM_USRDAT_NAME. So we aren't
   adding a new solution alongside already existing ones. Who should we work with on this?
 - [ ] Will: Need to create F-compset for CESM2.3+ for testing of CTSM5.1 in coupled simulations:  
@@ -10,8 +13,6 @@
    - Development of new dust model inputs to CAM
    - Needed for dycore testing (by April?).  
    - Eventually for CESM-FATES simulations.
-- [ ] Erik: Issue #1279. How much does this effect clm5_0 BGC control simulations? Should we
-   do simulations with it to check? The fix is in ctsm5.1.dev023.
 
 # February 4th, 2021
 
