@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] Dave: PFTs on own column.
 - [ ] Dave: Recap of energy exchange discussion.
 - [ ] Erik: NEON work, when we update surface datasets will we update the NEON tower sites
   at the same time? Will that be someone else's responsibility? Jim has a few NEON sites setup
