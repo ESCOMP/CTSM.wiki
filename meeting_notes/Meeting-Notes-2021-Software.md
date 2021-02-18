@@ -2,21 +2,57 @@
 
 ## Agenda
 
-- [ ] Dave: Recap of energy exchange discussion.
-- [ ] Erik: NEON work, when we update surface datasets will we update the NEON tower sites
-  at the same time? Will that be someone else's responsibility? Jim has a few NEON sites setup
-  is that list going to grow to many many sites? How many? I assume the site location info. 
-  (location size and lat/lon/area/land-frac) won't change, but surface datasets should change 
-  with each general update?
-- [ ] Erik: NEON work, I'd like to have this align with user-mods and CLM_USRDAT_NAME. So we aren't
-  adding a new solution alongside already existing ones. Who should we work with on this? I'm
-  going to talk to Jim tomorrow about this.
-- [ ] Will: Need to create F-compset for CESM2.3+ for testing of CTSM5.1 in coupled simulations:  
+- [x] Dave: Recap of energy exchange discussion.
+- [x] Erik: NEON work, when we update surface datasets will we update the NEON tower sites at the same time? Will that be someone else's responsibility? Jim has a few NEON sites setup is that list going to grow to many many sites? How many? I assume the site location info. (location size and lat/lon/area/land-frac) won't change, but surface datasets should change with each general update?
+- [x] Erik: NEON work, I'd like to have this align with user-mods and CLM_USRDAT_NAME. So we aren't adding a new solution alongside already existing ones. Who should we work with on this? I'm going to talk to Jim tomorrow about this.
+- [x] Will: Need to create F-compset for CESM2.3+ for testing of CTSM5.1 in coupled simulations:  
    - Evaluate BHS effects in coupled simulations on mean climate and diel cycles.
    - Development of new dust model inputs to CAM
    - Needed for dycore testing (by April?).  
    - Eventually for CESM-FATES simulations.
-- [ ] Erik: Some code style questions. Look at issue #1284
+- [x] Erik: Some code style questions. Look at issue #1284
+
+## Single column for each PFT
+
+See https://github.com/ESCOMP/CTSM/pull/1249
+
+Thoughts there are relevant for the more general case like hillslope (multiple columns, each with multiple patches).
+
+Dave suggests: As a first implementation, maybe we just don't allow transient land cover combined with multiple vegetated columns. We're comfortable with that.
+
+Scientifically, there isn't a right answer as to whether you have one pft per column or all pfts on the same column. But it's nice to have the flexibility.
+
+## Energy exchange discussion
+
+Because of how MOM6 works - modeling water mass explicitly - it needs to track energy coming in. From the CTSM perspective, this relates to heat coming in via rivers. The other piece is tracking heat through precipitation.
+
+For the precipitation piece: CAM will think about what it would take to track the temperature / energy of precipitation. If they are able to do this, then we may need to give some thought to how we want to handle it. Right now we don't explicitly model the temperature / heat associated with a few water pools. So we would either need to explicitly model the temperature of those pools or come up with a way to work around that (though, in the long-term, the latter could end up being as much effort as doing it right).
+
+## NEON
+
+When we update surface datasets, will we also need to update NEON surface datasets? Will: probably yes, but probably by pulling from a default surface dataset. This workflow will be developed. Long-term, it would be great if that workflow is incorporated into the surface dataset creation; or maybe the NEON datasets would be created on the fly with CESMLab when you create a case?
+
+Erik thinks NEON will differ from what we have done before for single-point: For other single point cases, the onus has been on the user to update their single point data set when needed. We may want something different for NEON.
+
+Bottom line is that the plan for how to maintain these datasets hasn't received a lot of thought yet.
+
+There will be around 40 sites. Creating the surface datasets for those 40 sites should be very fast, so it would be reasonable to add it to our automatic surface dataset generation script.
+
+One next, more involved activity is allowing users to run the hillslope model for each site. But that is something beyond year 1.
+
+An argument for a more user-defined workflow is that some people may want to apply this to other, non-NEON sites.
+
+Concern with the addition of yet another method for single point. Probably want to consolidate this so there aren't so many different ways to run single point.
+
+## F compset for testing CTSM5.1
+
+CAM is creating at least one F2000 compset with CTSM5.1 (at least, that's the plan).
+
+Probably use compset long name for things that aren't going to be too frequent yet. For initial testing, we should just go ahead and run with the long name for now.
+
+## Code style questions
+
+Our #1 priority should be code readability, unless we have a strong reason to think that efficiency matters for that part of the code.
 
 # February 4th, 2021
 
