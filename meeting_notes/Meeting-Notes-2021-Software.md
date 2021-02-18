@@ -16,6 +16,7 @@
    - Development of new dust model inputs to CAM
    - Needed for dycore testing (by April?).  
    - Eventually for CESM-FATES simulations.
+- [ ] Erik: Some code style questions. Look at issue #1284
 
 # February 4th, 2021
 
