@@ -14,6 +14,7 @@
    - Development of new dust model inputs to CAM
    - Needed for dycore testing (by April?).  
    - Eventually for CESM-FATES simulations.
+- [ ] CTSM5.1 details [seen here](https://docs.google.com/drawings/d/1gQOhfjideW_oHsAASAcezaIZc4lFx_IKt-HXWXhHSlE/edit?usp=sharing)
 
 # February 4th, 2021
 
