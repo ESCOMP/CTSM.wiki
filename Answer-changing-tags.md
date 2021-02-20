@@ -466,12 +466,22 @@ because of the LUNA changes".
   transition from live to dead wood N
   * Changes answers for Clm50 cases with Bgc or Cn
   * Changes expected to be larger than roundoff / same climate
+
+(2021-02-20) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm1.0.dev109 with ctsm1.0.dev104. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d109_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d109_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d104_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+He says, "".
   
 * :bangbang: **ctsm1.0.dev111 [SIGNIFICANT]**: Compsets don't use 2014
   for GSWP3 forcing, LUNA prevyr changed back
   * Changes answers for (2010 and SSP compsets) and Clm50 with LUNA on
     (Bgc or Sp)
   * Expected to give similar climate
+
+(2021-02-20) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm1.0.dev111 with ctsm1.0.dev109. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d111_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d111_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d109_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+He says, "".
   
 * :bangbang: **ctsm5.1.dev002 [SIGNIFICANT]**: Reduce duplication
   between caps
@@ -480,6 +490,12 @@ because of the LUNA changes".
   * Answer changes arise from using the same QSat approximations
     everywhere, rather than using different formulations for QSat in
     different places
+
+
+(2021-02-20) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm5.1.dev002 with ctsm1.0.dev111. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d002_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d002_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d111_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+He says, "".
     
 * ctsm5.1.dev003: Add capability for dynamic lakes
   * Changes answers for transient cases
