@@ -470,7 +470,6 @@ because of the LUNA changes".
 (2021-02-20) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm1.0.dev109 with ctsm1.0.dev104. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d109_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d109_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d104_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
-He says, "".
   
 * :bangbang: **ctsm1.0.dev111 [SIGNIFICANT]**: Compsets don't use 2014
   for GSWP3 forcing, LUNA prevyr changed back
@@ -481,7 +480,6 @@ He says, "".
 (2021-02-20) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm1.0.dev111 with ctsm1.0.dev109. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm10d111_2deg_GSWP3V1_hist/lnd/clm50_ctsm10d111_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d109_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
-He says, "".
   
 * :bangbang: **ctsm5.1.dev002 [SIGNIFICANT]**: Reduce duplication
   between caps
@@ -491,11 +489,9 @@ He says, "".
     everywhere, rather than using different formulations for QSat in
     different places
 
-
 (2021-02-20) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev002 with ctsm1.0.dev111. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d002_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d002_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm10d111_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
-He says, "".
     
 * ctsm5.1.dev003: Add capability for dynamic lakes
   * Changes answers for transient cases
@@ -547,3 +543,7 @@ He says, "".
   * There are additional large changes in just the BTRAN2 diagnostic
     field, due to setting this to 0 over currently-non-exposed veg
     patches
+
+(2021-02-21) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm5.1.dev007 with ctsm5.1.dev002. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d007_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d007_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d002_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
