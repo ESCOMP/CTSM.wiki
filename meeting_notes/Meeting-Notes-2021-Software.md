@@ -1,3 +1,9 @@
+# March 4th, 2021
+
+## Agenda
+
+- [ ] Erik: High resolution struggles. Pat C. is working on 3-km global datasets. The landuse time-series file will be 1TByte. Since, the data that it represents is really only smoothed data from a much lower resolution this is kind of a waste of disk space. I'm not sure the answer to this, but we may need to think about a different way forward for very high resolution work than what we currently do.
+
 # February 18th, 2021
 
 ## Agenda
