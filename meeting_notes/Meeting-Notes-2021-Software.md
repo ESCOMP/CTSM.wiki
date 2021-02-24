@@ -3,7 +3,7 @@
 ## Agenda
 
 - [ ] Erik: High resolution struggles. Pat C. is working on 3-km global datasets. The landuse time-series file will be 1TByte. Since, the data that it represents is really only smoothed data from a much lower resolution this is kind of a waste of disk space. I'm not sure the answer to this, but we may need to think about a different way forward for very high resolution work than what we currently do.
-- [ ] Erik: CN-Matrix. The spinup is done by saving the starting state on restart and then it impacts the solution every nyr_forcing years on calendar change. This should be refactored to use the accumulation capability which is more general and able to work on restart and etcetera. Technically the align year for forcing also matters. We should either take that into account, or disallow an align year that has cycling that doesn't line up with the starting year.
+- [ ] Erik: CN-Matrix. The spinup is done by saving the starting state on restart and then it impacts the solution every nyr_forcing years on calendar change. This should be refactored to use the accumulation capability which is more general and able to work on restart and etcetera. As implemented now it would require adding a new "instant" option to the accumulator. Technically the align year for forcing also matters. We should either take that into account, or disallow an align year that has cycling that doesn't line up with the starting year.
 - [ ] Erik: Lateral flow issues. This will have a big impact on how processor decomposition is chosen. We might want to start thinking about this.
 
 # February 18th, 2021
