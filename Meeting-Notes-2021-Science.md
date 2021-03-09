@@ -1,4 +1,13 @@
 # 2021 CTSM science meeting notes
+# March 11, 2021
+### LMWG discussion, considerations for CESM Workshop.
+
+### Updates on PPE and CTSM5.1 tag(s).
+
+### Discussion of [CTSM5.1 simulations](https://docs.google.com/presentation/d/14SrDTxDKupln1hzbFTaENSRbzQ1vCOMDLTTExn1g-wo/edit?usp=sharing)
+
+### Web page(s): Keith.
+
 # Feb 11, 2021
 ### Simulating [DOM fluxes in CTSM](https://github.com/ESCOMP/CTSM/issues/1216), Devaraju
 
