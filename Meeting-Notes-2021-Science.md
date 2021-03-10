@@ -1,10 +1,20 @@
 # 2021 CTSM science meeting notes
 # March 11, 2021
-### LMWG discussion, considerations for CESM Workshop.
+### LMWG discussion 
+ - [ ] Congratulations to Yue and Inne, 2021 Slater Award winners
+ - [ ] Surprises, thoughts, or recollections?
+ - [ ] Considerations for CESM Workshop: Panel based discussions around themes (e.g.):
+    - natural disturbance (fire, windthrow, drought)
+    - management (managed forests, agriculture)
+    - land-hydrology connections
+    - land-atmosphere interactions
 
 ### Updates on PPE and CTSM5.1 tag(s).
 
 ### Discussion of [CTSM5.1 simulations](https://docs.google.com/presentation/d/14SrDTxDKupln1hzbFTaENSRbzQ1vCOMDLTTExn1g-wo/edit?usp=sharing)
+
+### Crowd Sourcing model diagnostics
+- do we pass the 'eye' test  Dave, for Nate and ILAMB
 
 ### Web page(s): Keith.
 
