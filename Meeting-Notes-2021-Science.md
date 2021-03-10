@@ -1,4 +1,7 @@
 # 2021 CTSM science meeting notes
+# March 25, tentative
+### [Discussion on grid cell averaging ](https://github.com/ESCOMP/CTSM/issues/1297)https://github.com/ESCOMP/CTSM/issues/1297
+
 # March 11, 2021
 ### LMWG discussion 
  - [ ] Congratulations to Yue and Inne, 2021 Slater Award winners
