@@ -13,6 +13,7 @@
     - land-atmosphere interactions
 
 ### Updates on PPE and CTSM5.1 tag(s).
+- CTSM5.1.0 tag will also rename `master` to `main`
 
 ### Discussion of [CTSM5.1 simulations](https://docs.google.com/presentation/d/14SrDTxDKupln1hzbFTaENSRbzQ1vCOMDLTTExn1g-wo/edit?usp=sharing)
 
