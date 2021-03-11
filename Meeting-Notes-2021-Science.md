@@ -7,6 +7,9 @@
  - [ ] Congratulations to Yue and Inne, 2021 Slater Award winners
  - [ ] Surprises, thoughts, or recollections?
  - [ ] Considerations for CESM Workshop: Panel based discussions around themes (e.g.):
+  - Discussion questions before meeting
+  - Series of lightening talks from (invited?) speakers:
+  - Themes: 
     - natural disturbance (fire, windthrow, drought)
     - management (managed forests, agriculture)
     - land-hydrology connections
