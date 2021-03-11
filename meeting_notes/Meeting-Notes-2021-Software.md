@@ -2,11 +2,42 @@
 
 ## Agenda
 
-- [ ] Ryan's presentation on software practices
-- [ ] Erik: When should we move from "master" to "main" for github? Should we
-  send a message to ctsm-dev talking about it? Any other list to send to? I talked
-  about this for CESM in a CSEG meeting, different components are doing it at different
-  times. CAM and MOM have already done it.
+- [x] Ryan's presentation on software practices
+- [ ] Erik: When should we move from "master" to "main" for github? Should we send a message to ctsm-dev talking about it? Any other list to send to? I talked about this for CESM in a CSEG meeting, different components are doing it at different times. CAM and MOM have already done it.
+
+## Discussion of Ryan's presentation on software practices
+
+Ryan: a big positive of CTSM is that there is a mission-driven mindset (as opposed to a bunch of independent mercenaries who just are focused on their own work).
+
+Ryan's suggestion: zoom office hours, where people can join if they have questions
+
+Dave raises the question: finding the balance of who should be attending software-oriented meetings.
+
+Some questions of workflow: We've been relying on the GitHub PR workflow. To some extent, this has had positives. But there are also problems with this asynchronous workflow, where feedback tends to happen late in the project.
+
+Sunniva points out that a lot of scientists lack some basic software development skills – a big one being git, but also Fortran as well as the CTSM code base. So there's a lot that people need to learn before they can even get to the point of opening a PR.
+
+Dave: we can consider having a session at every working group meeting talking about git / software development workflow.
+
+Sunniva and Bill (and others in Sunniva's group) both felt that the pair programming last week (for ozone) was really effective (and fun!).
+
+**General agreement that we should try more pair programming.**
+
+Question of at what stage pair programming would be most effective – given that science development often involves a year or more of experimentation.
+- Maybe the answer is to be involved at a few stages: in the initial design then a couple of other times along the way.
+- Also, to some extent we should just try some things and see what works.
+
+Also continue to build a focus on rewarding code development – e.g., through the Andrew Slater award.
+
+## How often should we bring in a new FATES tag?
+
+Whenever is useful for people using CTSM-FATES.
+
+Note: Could run just the subset of the aux_clm test suite that is FATES tests (e.g., by using query_tests, grepping for fates and dumping it to a file that can be run) – but then you need to set up your baseline directories with sym links to the old baselines.
+
+## When to switch from master to main?
+
+Maybe a good time frame for this is when we wrap up CTSM5.1 and make that switch. The main thing that needs to be done is changing anything needed in the documentation.
 
 # March 4th, 2021
 
