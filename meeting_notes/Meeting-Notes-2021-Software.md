@@ -3,6 +3,7 @@
 ## Agenda
 
 - [ ] Erik/Bill: We need to start transitioning to using the NUOPC driver
+- [ ] Erik: PRTAllometrixCNPMod.F90 issues see #1129. Is there something beyond FORTRAN 2003 that is used here?
 
 # March 11, 2021
 
