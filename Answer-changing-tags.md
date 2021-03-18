@@ -436,8 +436,6 @@ ctsm1.0.dev104 with ctsm1.0.dev093. Results are here:
 He says, "I think we expect dev104 to change climate compared to dev093
 because of the LUNA changes".
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * ctsm1.0.dev105: Bring in some new SE grids for CAM as well as initial
   condition files for them
   * Standard I compsets are bit-for-bit
@@ -547,3 +545,6 @@ ctsm5.1.dev002 with ctsm1.0.dev111. Results are here:
 (2021-02-21) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev007 with ctsm5.1.dev002. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d007_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d007_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d002_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+
+### Tags that have NOT yet been satisfactorily investigated
+
