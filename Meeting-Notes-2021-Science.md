@@ -3,7 +3,7 @@
 ### Ronny Meier introduces project on roughness lengths for deciduous vegetation
 
 
-### Bill and Danica lead a [discussion on grid cell averaging ](https://github.com/ESCOMP/CTSM/issues/1297)https://github.com/ESCOMP/CTSM/issues/1297
+### Bill and Danica lead a [discussion on grid cell averaging](https://github.com/ESCOMP/CTSM/issues/1297)https://github.com/ESCOMP/CTSM/issues/1297)
 
 # March 11, 2021
 ### LMWG discussion 
