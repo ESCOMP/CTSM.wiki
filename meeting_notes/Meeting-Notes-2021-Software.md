@@ -12,7 +12,7 @@
 ## Agenda
 
 - [x] Ryan's presentation on software practices
-- [ ] Erik: When should we move from "master" to "main" for github? Should we send a message to ctsm-dev talking about it? Any other list to send to? I talked about this for CESM in a CSEG meeting, different components are doing it at different times. CAM and MOM have already done it.
+- [x] Erik: When should we move from "master" to "main" for github? Should we send a message to ctsm-dev talking about it? Any other list to send to? I talked about this for CESM in a CSEG meeting, different components are doing it at different times. CAM and MOM have already done it.
 
 ## Discussion of Ryan's presentation on software practices
 
