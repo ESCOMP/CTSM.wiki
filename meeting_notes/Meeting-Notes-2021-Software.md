@@ -7,6 +7,7 @@
 - [ ] Erik: FYI. Matrix spinup sequence is pretty good right now and consists of the following: CLM_ACCELERATED_SPINUP="on"; CLM_ACCELERATED_SPINUP="sasu"; use_matricn=T,use_soil_matrixcn=T; normal mode
 - [ ] Erik: Should we turn reseed_dead_plants to true when spinup is done? Which steps should that be automatic for?
 - [ ] Bill: FATES running mean: does this allow for restarting in the middle of an interval? It looks to me like the implementation isn't amenable to this.
+- [ ] Bill: type labels on issues (one type; types that are green with a leading `-`)
 
 # March 11, 2021
 
