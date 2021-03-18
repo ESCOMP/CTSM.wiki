@@ -8,6 +8,7 @@
 - [ ] Erik: Should we turn reseed_dead_plants to true when spinup is done? Which steps should that be automatic for?
 - [ ] Bill: FATES running mean: does this allow for restarting in the middle of an interval? It looks to me like the implementation isn't amenable to this.
 - [ ] Bill: type labels on issues (one type; types that are green with a leading `-`)
+- [ ] Bill: is the wiki page on answer changes still worth keeping up to date? If so, I can go back through the last 20 tags and update this.
 
 # March 11, 2021
 
