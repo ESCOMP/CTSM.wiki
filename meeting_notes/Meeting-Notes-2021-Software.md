@@ -2,13 +2,38 @@
 
 ## Agenda
 
-- [ ] Erik/Bill: We need to start transitioning to using the NUOPC driver
-- [ ] Erik: PRTAllometrixCNPMod.F90 issues see #1129. Is there something beyond FORTRAN 2003 that is used here?
-- [ ] Erik: FYI. Matrix spinup sequence is pretty good right now and consists of the following: CLM_ACCELERATED_SPINUP="on"; CLM_ACCELERATED_SPINUP="sasu"; use_matricn=T,use_soil_matrixcn=T; normal mode
-- [ ] Erik: Should we turn reseed_dead_plants to true when spinup is done? Which steps should that be automatic for?
-- [ ] Bill: FATES running mean: does this allow for restarting in the middle of an interval? It looks to me like the implementation isn't amenable to this.
-- [ ] Bill: type labels on issues (one type; types that are green with a leading `-`)
-- [ ] Bill: is the wiki page on answer changes still worth keeping up to date? If so, I can go back through the last 20 tags and update this.
+- [x] Erik/Bill: We need to start transitioning to using the NUOPC driver
+- [x] Erik: PRTAllometrixCNPMod.F90 issues see #1129. Is there something beyond FORTRAN 2003 that is used here?
+- [x] Erik: FYI. Matrix spinup sequence is pretty good right now and consists of the following: CLM_ACCELERATED_SPINUP="on"; CLM_ACCELERATED_SPINUP="sasu"; use_matricn=T,use_soil_matrixcn=T; normal mode
+- [x] Erik: Should we turn reseed_dead_plants to true when spinup is done? Which steps should that be automatic for?
+- [x] Bill: FATES running mean: does this allow for restarting in the middle of an interval? It looks to me like the implementation isn't amenable to this.
+- [x] Bill: type labels on issues (one type; types that are green with a leading `-`)
+- [x] Bill: is the wiki page on answer changes still worth keeping up to date? If so, I can go back through the last 20 tags and update this.
+
+## Transitioning to using the NUOPC driver
+
+Over the next few months, we'll be migrating to using the NUOPC driver.
+
+The NEON single point workflow will only work with NUOPC.
+
+Some things still needed for NUOPC:
+- Validation
+- Maybe some remaining performance things
+- coupler aux history files
+
+## Spinup sequence
+
+When should `reseed_dead_plants` be done? Dave: Only when going in to AD spinup by default. Thinks this should *not* be done in "sasu": if they can't survive AD spinup, they should be dead.
+
+Erik suggests setting `reseed_dead_plants` to true by default for the start of AD mode. Dave thinks that is reasonable, and may already be done. But he also notes that we're not at the stage quite yet of codifying this.
+
+We're not sure whether the post-sasu step just needs to be one time step, or longer.
+
+## FATES accumulation
+
+We had some discussion about needing to support mid-period restarts.
+
+Ryan plans to make things default to the exponential approximation of a running mean like we do in CTSM, but provide an option to do a real running mean.
 
 # March 11, 2021
 
