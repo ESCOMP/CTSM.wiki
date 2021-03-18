@@ -4,6 +4,8 @@
 
 - [ ] Erik/Bill: We need to start transitioning to using the NUOPC driver
 - [ ] Erik: PRTAllometrixCNPMod.F90 issues see #1129. Is there something beyond FORTRAN 2003 that is used here?
+- [ ] Erik: FYI. Matrix spinup sequence is pretty good right now and consists of the following: CLM_ACCELERATED_SPINUP="on"; CLM_ACCELERATED_SPINUP="sasu"; use_matricn=T,use_soil_matrixcn=T; normal mode
+- [ ] Erik: Should we turn reseed_dead_plants to true when spinup is done? Which steps should that be automatic for?
 
 # March 11, 2021
 
