@@ -548,3 +548,44 @@ ctsm5.1.dev007 with ctsm5.1.dev002. Results are here:
 
 ### Tags that have NOT yet been satisfactorily investigated
 
+* :bangbang: **ctsm5.1.dev008 [SIGNIFICANT]**: Two answer changes: Clm45/50/51 with crop, and for 2000Clm51
+  * Turn dribble_crophrv_xsmrpool_2atm when crop is on for clm4_5, clm5_0, and clm5_1 physics
+  * Fix the finidat files being selected for 2000_control conditions for clm5_1
+  * Changes answers for Clm45/50/51 with crop (except with prognostic CO2) and 2000Clm51
+  
+* :bangbang: **ctsm5.1.dev011 [SIGNIFICANT]**: Change CISM2%NOEVOLVE compsets to use SGLC
+  * Changes the meaning of compset aliases that previously had neither a Gs (for stub glacier) or G (for CISM2%EVOLVE), so that they now use a stub glacier (SGLC) rather than CISM2%NOEVOLVE
+  * Larger than roundoff; potentially new climate regionally, over Greenland
+  * The ways this changes answers are described here: <https://escomp.github.io/cism-docs/cism-in-cesm/versions/master/html/clm-cism-coupling.html?highlight=sglc#stub-glc-model-cism-absent>
+  
+* :bangbang: **ctsm5.1.dev014 [SIGNIFICANT]**: Grass/crop snow burial fraction fix, and some other fixes
+  * Crop/grass snow burial changed based on height and lodging (Danica Lombardozzi) - resolves ESCOMP/CTSM#516. Updates grass and crop snow burial ('fb' in SatellitePhenologyMod.F90) from being 0.2m to change with PFT height and accounts for 20% lodging (falling over). (Large change.)
+  * In BGC code, make elai and esai depend on frac_sno (Danica Lombardozzi, Keith Oleson & Bill Sacks) - resolves ESCOMP/CTSM#1116. (Large change.)
+  * Fix to quadratic solution error bug caused by negative shaded photosynthesis (Danica Lombardozzi & Keith Oleson) - resolves ESCOMP/CTSM#756. (Small change.)
+  * The change in snow burial parameterizations results in changes to albedo and water & energy fluxes.
+  * For analysis of diffs, see https://github.com/danicalombardozzi/ctsm_py/blob/7543b0f3b413bae9974c11b467fdbc0413c3b7fa/notebooks/SnowBurial.ipynb
+
+* :bangbang: **ctsm5.1.dev019 [SIGNIFICANT]**: Fix ndep from coupler
+  * There was a bug in ndep forcing (forc_ndep_grc) when receiving ndep from CAM (ndep_from_cpl true). This first appeared in ctsm5.1.dev002. NDEP forcings have been garbage since then when receiving ndep from CAM.
+  * Bit-for-bit for I compsets, but significant changes, with potentially new climate, for coupled configurations where CTSM receives NDEP from CAM
+  
+* ctsm5.1.dev020: Potential roundoff changes in preparation for bio-mass heat storage option
+  * Only a few tests changed answers from baseline
+  * Earlier commit tested the new terms versus the old and showed they were order e-11 for absolute difference and e-14 relative difference.
+
+* ctsm5.1.dev021: Add option for biomass heat storage (BHS) to clm5_1 physics
+  * Climate changing for clm5_1; bit-for-bit for earlier physics versions
+  
+* ctsm5.1.dev022: Merge fates_main_api into ctsm master
+  * Larger than roundoff changes for FATES configurations; bit-for-bit for non-FATES configurations
+  
+* :bangbang: **ctsm5.1.dev023 [SIGNIFICANT]**: Calculate leaf biomass for non-woody PFTS, and a few other small answer changes
+  * Replace hard code constant 0.25 for leaf mass per area with calculation based on parameter slatop (specific leaf area, top of canopy). Also move num_iter into loop over patches; currently it sits outside a loop, so p index is incorrect.
+  * Also do some small answer changes in terms of new parameter files, and some other existing issues that have mild answer changes.
+  * Answer changes: clm5_1 for all, clm50 for non-crop (Sp and Bgc), clm4_5 two diagnostics
+  * Magnitude of change: clm51--BGC climate, others similar climate
+
+* :bangbang: **ctsm5.1.dev028 [SIGNIFICANT]**: Change limitation of top layer evaporation/sublimation
+  * Sublimation from top soil layer and evaporation/sublimation from top snow layer needs to be limited to ensure moisture states do not become negative. The original formulation did not always work, so we added a new limitation to SoilFluxesMod.
+  * Also removes a limitation in SoilHydrologyMod that seemed not to conserve energy and should no longer be necessary with the reworked limitation in SoilFluxesMod.
+  * Changes expected to be greater than roundoff but same climate
