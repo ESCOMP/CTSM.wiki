@@ -562,6 +562,10 @@ ctsm5.1.dev008 with ctsm5.1.dev007. Results are here:
   * Larger than roundoff; potentially new climate regionally, over Greenland
   * The ways this changes answers are described here: <https://escomp.github.io/cism-docs/cism-in-cesm/versions/master/html/clm-cism-coupling.html?highlight=sglc#stub-glc-model-cism-absent>
   
+(2021-03-23) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm5.1.dev011 with ctsm5.1.dev008. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d011_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d011_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d008_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+
 * :bangbang: **ctsm5.1.dev014 [SIGNIFICANT]**: Grass/crop snow burial fraction fix, and some other fixes
   * Crop/grass snow burial changed based on height and lodging (Danica Lombardozzi) - resolves ESCOMP/CTSM#516. Updates grass and crop snow burial ('fb' in SatellitePhenologyMod.F90) from being 0.2m to change with PFT height and accounts for 20% lodging (falling over). (Large change.)
   * In BGC code, make elai and esai depend on frac_sno (Danica Lombardozzi, Keith Oleson & Bill Sacks) - resolves ESCOMP/CTSM#1116. (Large change.)
