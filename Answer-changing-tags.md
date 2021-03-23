@@ -553,6 +553,10 @@ ctsm5.1.dev007 with ctsm5.1.dev002. Results are here:
   * Fix the finidat files being selected for 2000_control conditions for clm5_1
   * Changes answers for Clm45/50/51 with crop (except with prognostic CO2) and 2000Clm51
   
+(2021-03-23) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm5.1.dev008 with ctsm5.1.dev007. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d008_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d008_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d007_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+
 * :bangbang: **ctsm5.1.dev011 [SIGNIFICANT]**: Change CISM2%NOEVOLVE compsets to use SGLC
   * Changes the meaning of compset aliases that previously had neither a Gs (for stub glacier) or G (for CISM2%EVOLVE), so that they now use a stub glacier (SGLC) rather than CISM2%NOEVOLVE
   * Larger than roundoff; potentially new climate regionally, over Greenland
