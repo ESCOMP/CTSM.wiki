@@ -573,6 +573,10 @@ ctsm5.1.dev011 with ctsm5.1.dev008. Results are here:
   * The change in snow burial parameterizations results in changes to albedo and water & energy fluxes.
   * For analysis of diffs, see https://github.com/danicalombardozzi/ctsm_py/blob/7543b0f3b413bae9974c11b467fdbc0413c3b7fa/notebooks/SnowBurial.ipynb
 
+(2021-03-23) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm5.1.dev014 with ctsm5.1.dev011. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d014_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d014_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d011_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+
 * :bangbang: **ctsm5.1.dev019 [SIGNIFICANT]**: Fix ndep from coupler
   * There was a bug in ndep forcing (forc_ndep_grc) when receiving ndep from CAM (ndep_from_cpl true). This first appeared in ctsm5.1.dev002. NDEP forcings have been garbage since then when receiving ndep from CAM.
   * Bit-for-bit for I compsets, but significant changes, with potentially new climate, for coupled configurations where CTSM receives NDEP from CAM
