@@ -597,7 +597,15 @@ ctsm5.1.dev014 with ctsm5.1.dev011. Results are here:
   * Answer changes: clm5_1 for all, clm50 for non-crop (Sp and Bgc), clm4_5 two diagnostics
   * Magnitude of change: clm51--BGC climate, others similar climate
 
+(2021-03-24) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm5.1.dev023 with ctsm5.1.dev014. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d023_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d023_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d014_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+
 * :bangbang: **ctsm5.1.dev028 [SIGNIFICANT]**: Change limitation of top layer evaporation/sublimation
   * Sublimation from top soil layer and evaporation/sublimation from top snow layer needs to be limited to ensure moisture states do not become negative. The original formulation did not always work, so we added a new limitation to SoilFluxesMod.
   * Also removes a limitation in SoilHydrologyMod that seemed not to conserve energy and should no longer be necessary with the reworked limitation in SoilFluxesMod.
   * Changes expected to be greater than roundoff but same climate
+
+(2021-03-24) Keith Oleson ran the LMWG diagnostics, comparing
+ctsm5.1.dev028 with ctsm5.1.dev023. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d028_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d028_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d023_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
