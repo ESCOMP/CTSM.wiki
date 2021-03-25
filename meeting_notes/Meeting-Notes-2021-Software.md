@@ -1,3 +1,9 @@
+# April 1st, 2021
+
+## Agenda
+
+- [ ] Erik: Idea from SEA Tutorial -- work on one "pain point" in the SE process at a time.
+
 # March 18th, 2021
 
 ## Agenda
