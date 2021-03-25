@@ -3,6 +3,7 @@
 ## Agenda
 
 - [ ] Erik: Idea from SEA Tutorial -- work on one "pain point" in the SE process at a time.
+- [ ] Erik: Highly recommend the SEA Tutorial on Improving Scientific Software. We should consider watching the recording together.
 
 # March 18th, 2021
 
