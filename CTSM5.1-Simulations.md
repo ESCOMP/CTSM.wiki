@@ -35,6 +35,9 @@
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.2005-01-01-00000.nc
 * F2000 + CAM6/CTSM5.1BGC-Crop
+   > --compset 2000_CAM60_CLM51%BGC-Crop_CICE%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
+
+   > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.2005-01-01-00000.nc
 * F2000 + CAM6/CTSM-FATESsp
 * F2000 + CAM6/CTSM-FATESnoComp
 * FHIST + CTSM5.1SP
