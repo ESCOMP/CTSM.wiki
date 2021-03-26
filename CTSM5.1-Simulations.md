@@ -11,7 +11,7 @@
 
 **Configurations (Forcing + Model):**
 
-* _GSWP3V1 + CLM5.0SP_
+* GSWP3V1 + CLM5.0SP
    > --compset HIST_DATM%GSWP3v1_CLM50%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
    > finidat = clmi.I1850Clm50Sp.0181-01-01.0.9x1.25_gx1v7_simyr1850_c200806.nc
