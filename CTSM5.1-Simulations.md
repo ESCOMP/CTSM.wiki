@@ -28,7 +28,19 @@
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM-FATESsp
+
+   > --compset HIST_DATM%GSWP3v1_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+
+   > finidat = 
+
+   > FATES SP namelist switch?
 * GSWP3V1 + CTSM-FATESnoComp
+
+   > --compset HIST_DATM%GSWP3v1_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+
+   > finidat = 
+
+   > FATES noComp namelist switch?
 * CRUJRA + CLM5.0SP
    > NO CRUJRA Support Yet
 * CRUJRA + CLM5.0BGC-Crop
