@@ -56,5 +56,6 @@
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.2005-01-01-00000.nc
 * PLUMBER2 Towers + CLM5.0SP
+   > COMPLETE - Output at /glade/p/cgd/tss/people/oleson/PLUMBER2
 * PLUMBER2 Towers + CTSM5.1SP
 * PLUMBER2 Towers + CTSM-FATESsp
