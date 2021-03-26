@@ -13,6 +13,7 @@ Configurations (Forcing + Model):
 * GSWP3V1 + CLM5.0BGC-Crop
 * GSWP3V1 + CTSM5.1SP
 * GSWP3V1 + CTSM5.1BGC-Crop
+   > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM-FATESsp
 * GSWP3V1 + CTSM-FATESnoComp
 * CRUJRA + CLM5.0SP
