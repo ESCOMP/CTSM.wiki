@@ -5,6 +5,7 @@
 * Code base: cesm2_3_alpha02c with PPE.n08_ctsm5.1.dev023
 * Resolution: f19_g17 (f19_f19_mg17 for coupled cases)
 * Historical configuration (except for F2000 simulations)
+* No carbon isotopes
 * CLM History Output: Standard h0, plus h1 for BGC containing pft-level output for 'TLAI','GPP','BTRANMN','Vcmx25Z'
 * CLM Parameter File: ctsm51_params.c210217_kwo.c210222.nc (used in PPE project)
 
