@@ -13,15 +13,15 @@
 * GSWP3V1 + CLM5.0SP
    > --compset HIST_DATM%GSWP3v1_CLM50%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
-   > finidat = 
+   > finidat = clmi.I1850Clm50Sp.0181-01-01.0.9x1.25_gx1v7_simyr1850_c200806.nc
 * GSWP3V1 + CLM5.0BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM50%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
-   > finidat = 
+   > finidat = clmi.I1850Clm50BgcCrop.1366-01-01.0.9x1.25_gx1v6_simyr1850_c190312.nc?? (This still comes out of the box incorrectly)
 * GSWP3V1 + CTSM5.1SP
    > --compset HIST_DATM%GSWP3v1_CLM51%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
-   > finidat = 
+   > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM5.1BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM51%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
