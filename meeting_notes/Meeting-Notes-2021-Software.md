@@ -2,14 +2,16 @@
 
 ## Agenda
 
-- [ ] Erik: Idea from SEA Tutorial -- work on one "pain point" in the SE process at a time.
-- [ ] Erik: Highly recommend the SEA Tutorial on Improving Scientific Software. We should consider watching the recording together.
-  They gave out some resources as well that we might benefit from. I should likely go through it first.
-- [ ] Erik: Another idea they had was to have checklists for on boarding and off boarding of people that contribute to the project.
-  We have lots of people outside NCAR that contribute that we need to spinup.
-- [ ] Erik: Another idea they had that I think maybe we have been able to accomplish is separating code into "fast changing" and "slow changing". People have to meet a higher bar to contribute to the later. But, also trying to separate code into parts for different domain experts. So software engineers work on parts having to do with parallelism and scientists work on the parts that directly have to do with their science for example. If the code is mixed it's hard for anyone to accomplish anything. Overall I think that's something we've been able to do.
-- [ ] Bill: Following up about the isotope email
-- [ ] Erik: Thoughts on GPU's for CTSM? Negin will be attending a workshop, will be good for us to hear about it.
+- [x] Erik: Idea from SEA Tutorial -- work on one "pain point" in the SE process at a time.
+- [x] Erik: Highly recommend the SEA Tutorial on Improving Scientific Software. We should consider watching the recording together. They gave out some resources as well that we might benefit from. I should likely go through it first.
+- [x] Erik: Another idea they had was to have checklists for on boarding and off boarding of people that contribute to the project. We have lots of people outside NCAR that contribute that we need to spinup.
+- [x] Erik: Another idea they had that I think maybe we have been able to accomplish is separating code into "fast changing" and "slow changing". People have to meet a higher bar to contribute to the later. But, also trying to separate code into parts for different domain experts. So software engineers work on parts having to do with parallelism and scientists work on the parts that directly have to do with their science for example. If the code is mixed it's hard for anyone to accomplish anything. Overall I think that's something we've been able to do.
+- [x] Bill: Following up about the isotope email
+- [x] Erik: Thoughts on GPU's for CTSM? Negin will be attending a workshop, will be good for us to hear about it.
+
+## GPUs for CTSM?
+
+GPUs make most sense when you have small kernels of code that are responsible for a large portion of the computational cost of the model, ideally without much conditional logic. Uncertain how well this would work for CTSM.
 
 # March 18th, 2021
 
