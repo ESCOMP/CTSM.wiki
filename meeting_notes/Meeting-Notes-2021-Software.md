@@ -4,7 +4,9 @@
 
 - [ ] Erik: Idea from SEA Tutorial -- work on one "pain point" in the SE process at a time.
 - [ ] Erik: Highly recommend the SEA Tutorial on Improving Scientific Software. We should consider watching the recording together.
+  They gave out some resources as well that we might benefit from. I should likely go through it first.
 - [ ] Bill: Following up about the isotope email
+- [ ] Erik: Thoughts on GPU's for CTSM? Negin will be attending a workshop, will be good for us to hear about it.
 
 # March 18th, 2021
 
