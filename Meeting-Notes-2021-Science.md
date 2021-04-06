@@ -1,8 +1,26 @@
 # 2021 CTSM science meeting notes
-# March 25
-### Ronny Meier introduces project on roughness lengths for deciduous vegetation
 
+# April 8
 ### Bill and Danica lead a [discussion on grid cell averaging](https://github.com/ESCOMP/CTSM/issues/1297)
+
+### Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
+- This will be a bottom-up effort.
+  - Funding  / people / time spring to mind as issues
+  - Maybe NCAR-NEON activity will be a good place to start!
+ 
+- CAM Diagnostics - Brian Mederios 
+  - https://github.com/NCAR/CAM_diagnostics
+  - Working on replacing csh script using NCL scripts (dates to 2001) & improving modularity using Python
+  - Makes use of YAML files for configuration
+  - Part of broader effort - focused on atmosphere, can extend to larger scale
+  - Hopefully be helpful to other components
+  - Make our focus on the calculations
+  - Link to PDF of presentation: https://www.dropbox.com/s/no9ob9yca85l1er/diagnostics_esds.pdf?dl=0
+- POP-tools
+  - https://github.com/NCAR/pop-tools/
+
+# March 25
+### Ronny Meier introduces project on roughness lengths for deciduous vegetation [#1316]((https://github.com/ESCOMP/CTSM/issues/1316)
 
 # March 11, 2021
 ### LMWG discussion 
