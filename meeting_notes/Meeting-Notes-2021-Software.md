@@ -2,7 +2,7 @@
 
 ## Agenda
 
--  [  ] Erik: Move talking. about. Better Scientific Software two weeks down. Hopefully, recordings are done by then.
+- [x] Erik: Move talking. about. Better Scientific Software two weeks down. Hopefully, recordings are done by then.
 
 # April 1st, 2021
 
