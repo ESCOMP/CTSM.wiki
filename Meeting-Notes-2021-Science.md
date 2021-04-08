@@ -3,6 +3,48 @@
 # April 8
 ### Bill and Danica lead a [discussion on grid cell averaging](https://github.com/ESCOMP/CTSM/issues/1297)
 
+#### Background
+- Sparked by discussion regarding history fields related to ozone code.
+- **Bill can provide a link to his presentation here!**
+- How does grid cell averaging (from subgrid, e.g., column or patch level, especially when a variable is not calculated on some land units)?
+  - extensive vs. intensive quantities (gC/m2 vs. K)
+- How do users generate regional or global averages, especially with some fraction of a grid cells has land units w/ no values.
+  - Should be weighted by fraction of grid cell that a quantity is calculated over 
+    - This is further complicated by LULCC, since fields are updated annually.
+  - We don't currently provide the metadata to do this correctly or which fields should be used for each variable of interest.  
+  - Maybe use `pct_nat_veg`, `pct_crop` & other land units, but additional metadata are needed on history files for this to be done correctly.
+
+#### How this is done in the code.
+  - LOTS of different ways...
+  - `l2g_scale_type` provides a way to do this for veg, crop, urban, ice, etc. 
+    - _Bill seems to like this_ since it clarifies metadata associated with each variable.
+    - Daniel asked if this could have `veg_intensive` and `veg_extensive` definitions to handle *most* of the history fields.
+  - `set_*`, can be set to spval or 0. depending on if a quantity is included in averages or not. 
+    - _Bill doesn't seem to like this_
+    - Erik also think this this should not be used 
+  - most history fields are typically set to `spval`, so they are not included in gridcell averages unless they are defined elsewhere.
+  - Other variables are later set to zeros later in the code, which doesn't lend  itself well to documentation in metadata.
+  - Peter asked how we maintain backwards compatibility in old history files and how we do our analyses?
+    - Bill thought this seemed more like a bug, if averaging was done incorrectly. 
+  - Katie asked what other modeling group do?
+    - Dave noted this would be a great topic for the land model summit, if it ever happens.
+
+#### Questions to consider moving forward
+##### Is there an agreement on a path forward?
+- We need to add metadata to document how the field was averaged, as well as provide the landuse fractions so users can do what’s needed with it.
+- `l2g_scale_type` seems like a good way to do this, especially for new history fields.
+- Crops & urban seem like particular use cases that may deserve additional consideration.
+
+##### How do we get there, at what priority?
+- It's somewhat daunting given the 1400 fields we can write out on history files.
+- Issue seems greater w/ biogeophysics (BGC seems OK?).
+- Write out `l2g_scale_type` metadata on history files.
+  - Bill's still concerned this may be misleading based on `set_*` = `spval`, although we're we're explicitly setting `l2g_scale_type` this may be OK?
+- Dave suggested picking a small set of variable to do this correctly.
+- Possibly extend this to more commonly used variables used in analyses.
+- Also need to build in the tools so that analyses are done correctly (ESDS & CTSM_py activities).
+
+
 ### Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
 - This will be a bottom-up effort.
   - Funding  / people / time spring to mind as issues
