@@ -546,8 +546,6 @@ ctsm5.1.dev002 with ctsm1.0.dev111. Results are here:
 ctsm5.1.dev007 with ctsm5.1.dev002. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d007_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d007_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d002_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * :bangbang: **ctsm5.1.dev008 [SIGNIFICANT]**: Two answer changes: Clm45/50/51 with crop, and for 2000Clm51
   * Turn dribble_crophrv_xsmrpool_2atm when crop is on for clm4_5, clm5_0, and clm5_1 physics
   * Fix the finidat files being selected for 2000_control conditions for clm5_1
@@ -609,3 +607,10 @@ ctsm5.1.dev023 with ctsm5.1.dev014. Results are here:
 (2021-03-24) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev028 with ctsm5.1.dev023. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d028_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d028_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d023_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+
+### Tags that have NOT yet been satisfactorily investigated
+
+* :bangbang: **ctsm5.1.dev032 [SIGNIFICANT]**: Fix bugs in co2 from atmosphere
+  * There was a bug in co2 from atmosphere; for the default mct driver, this only impacted results if co2 was spatially-varying.
+  * This bug was introduced in ctsm5.1.dev002
+  * This appears not to impact I compsets, but could impact coupled configurations where CTSM receives spatially-varying CO2 from CAM. In this case, the bug resulted in all CTSM grid cells on a given processor being given the co2 value from the last grid cell on that processor.
