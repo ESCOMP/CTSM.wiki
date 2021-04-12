@@ -130,9 +130,9 @@ The following summarizes major bugs and issues found since the release of CLM5
 * [Issue#1327](https://github.com/ESCOMP/CTSM/issues/1327): When using co2 from atmosphere with mct, it looks like values are taken just from the last 
   gridcell on each proc
 
-  This bug was introduced in ctsm5.1.dev002 and so does not affect the release branch.
+  This bug was introduced in ctsm5.1.dev002 and so does not affect the release branch.  Only affects cases with co2_type='prognostic'.
 
-  From an examination of the lnd_import routine in mct, it looks like, when co2 is received from atmosphere (either prognostic or diagnostic), there is a bug that causes CTSM to use the co2 values from the last grid cell on a processor for all grid cells owned by that processor. The logic is also 
+  From an examination of the lnd_import routine in mct, it looks like, when co2 is received from atmosphere (prognostic), there is a bug that causes CTSM to use the co2 values from the last grid cell on a processor for all grid cells owned by that processor. The logic is also 
 incorrect in the nuopc cap, in a different way.
 
   This bug has been fixed on main (ctsm5.1.dev032).
