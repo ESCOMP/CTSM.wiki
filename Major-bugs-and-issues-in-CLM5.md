@@ -2,6 +2,13 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE NOT BEEN COMPLETELY FIXED ON MAIN NOR ON THE RELEASE BRANCH
 
+* [Issue#1332](https://github.com/ESCOMP/CTSM/issues/1332): Additional atm2lnd terms that have units of Pa need to be downscaled.
+
+  There are a number of variables that have units of Pa and are derived through a multiplication by the gridcell-level pbot value. In columns where we downscale atmospheric quantities to the column level, pbot gets adjusted for each column. Some of these other variables are also downscaled, but not all. Potentially impacted quantities are co2, ch4 and variables that depend on pbot.
+  This affects any configuration with CISM – where we downscale to vegetated columns as well as glacier columns over Greenland. It may also impact any configuration with multiple glacier elevation classes (which is typically the case over Greenland and Antarctica).
+
+  This bug has not yet been fixed.
+
 * [Issue#675](https://github.com/ESCOMP/CTSM/issues/675): Enabling carbon isotopes changes answers for transient cases
    
    13C and 14C soil C, litter C, root C, and soil respiration (below-ground quantities) are incorrect in simulations with land cover change. Above-ground quantities are ok.
