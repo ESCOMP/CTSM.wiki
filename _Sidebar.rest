@@ -16,7 +16,7 @@
 
 * Bugs/Issues
 
-  * `Major bugs/issues in CLM5 <https://github.com/ESCOMP/CTSM/wiki/Major-bugs-and-issues-CLM5>`_
+  * `Major bugs/issues in CLM5 <https://github.com/ESCOMP/CTSM/wiki/Major-bugs-and-issues-in-CLM5>`_
 
   * `Answer-changing tags <https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags>`_
 
