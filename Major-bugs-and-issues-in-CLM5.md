@@ -119,6 +119,14 @@ The following summarizes major bugs and issues found since the release of CLM5
 
 ## BUGS THAT HAVE BEEN COMPLETELY FIXED ON MAIN AND THE RELEASE BRANCH
 
+* [Issue#1233](https://github.com/ESCOMP/CTSM/issues/1233): Ndep forcing incorrect when receiving ndep from CAM.
+
+  This bug was introduced in ctsm5.1.dev002 and so does not affect the release branch.
+
+  Any configurations that get ndep from coupler are affected (ndep_from_cpl true). This is only an issue in the mct cap.
+
+  This bug has been fixed on main (ctsm5.1.dev019).
+
 * [Issue#1327](https://github.com/ESCOMP/CTSM/issues/1327): When using co2 from atmosphere with mct, it looks like values are taken just from the last 
   gridcell on each proc
 
