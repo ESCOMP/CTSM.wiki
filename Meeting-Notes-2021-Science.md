@@ -5,7 +5,7 @@
 
 #### Background
 - Sparked by discussion regarding history fields related to ozone code.
-- **Bill can provide a link to his presentation here!**
+- **[Presentation link](https://drive.google.com/file/d/15AZOUGg5WzEbzsaJzeJ7-62J4PVesndc/view?usp=sharing)**
 - How does grid cell averaging (from subgrid, e.g., column or patch level, especially when a variable is not calculated on some land units)?
   - extensive vs. intensive quantities (gC/m2 vs. K)
 - How do users generate regional or global averages, especially with some fraction of a grid cells has land units w/ no values.
