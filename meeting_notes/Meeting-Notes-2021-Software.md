@@ -1,3 +1,9 @@
+# April 15th, 2021
+
+## Agenda
+
+- [ ] Greg/Erik: Automatic testing of fates test list when tags made on cheyenne?
+
 # April. 8th,  2021
 
 ## Agenda
