@@ -3,6 +3,7 @@
 ## Agenda
 
 - [ ] Greg/Erik: Automatic testing of fates test list when tags made on cheyenne?
+- [ ] Greg/Erik: FATES tag about snow
 
 # April. 8th,  2021
 
