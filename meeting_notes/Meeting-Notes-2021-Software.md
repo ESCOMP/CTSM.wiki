@@ -4,6 +4,8 @@
 
 - [ ] Greg/Erik: Automatic testing of fates test list when tags made on cheyenne?
 - [ ] Greg/Erik: FATES tag about snow
+- [ ] Erik: FYI: mizuRoute tests are restarting correrctly now!
+- [ ] Erik: Upcoming tags, does NEON have priority above others? Also our next CTSM tags go into CESM2.3.alpha04 now right?
 
 # April. 8th,  2021
 
