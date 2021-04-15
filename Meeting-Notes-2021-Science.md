@@ -1,9 +1,27 @@
 # 2021 CTSM science meeting notes
 
+# April 15
+### CESM Workshop, Virtually 14 - 17 June 2021
+- LMWG 3.5 hours Tues. morning
+- [ ] Overview presentation (is this expected, helpful)?
+- Topical discussions centered on: 
+  - Disturbance and Management
+    - **Fire** - Charlie Koven - probabilistic vs prognostic method of handling fire and impacts
+    - **Agriculture**
+  - Interactions and Feedbacks
+    - **Hillslope Hydrology**
+    - **Mizuroute**?
+    - **FATES-SP** - priorities and progress, results?
+    - **NEON simulations**
+- Series of <5 minute lightning talks (~6 talks per topic)
+- [ ] Coordination committee
+- [ ] Invited talks only? welcome poster presentations (some of which may be elevated to main session)
+
+### Energy closure issue, Martyn Clark
+
+ 
 # April 8
 ### Bill and Danica lead a [discussion on grid cell averaging](https://github.com/ESCOMP/CTSM/issues/1297)
-
-#### Link to presentation
 
 **[Link to slides from this discussion](https://drive.google.com/file/d/15AZOUGg5WzEbzsaJzeJ7-62J4PVesndc/view?usp=sharing)**
 
