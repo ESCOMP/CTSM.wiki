@@ -2,12 +2,43 @@
 
 ## Agenda
 
-- [ ] Greg/Erik: Automatic testing of fates test list when tags made on cheyenne?
-- [ ] Greg/Erik: FATES tag about snow
-- [ ] Erik: FYI: mizuRoute tests are restarting correrctly now! Will call it's test list mizuroute.
+- [x] Greg/Erik: Automatic testing of fates test list when tags made on cheyenne?
+- [x] Greg/Erik: FATES tag about snow
+- [x] Erik: FYI: mizuRoute tests are restarting correrctly now! Will call it's test list mizuroute.
   Why did we get away from the "aux_" prefix?
-- [ ] Erik: Upcoming tags, does NEON have priority above others? Also our next CTSM tags go into CESM2.3.alpha04 now right?
-- [ ] Bill: better name for l2g_scale_type?
+- [x] Erik: Upcoming tags, does NEON have priority above others? Also our next CTSM tags go into CESM2.3.alpha04 now right?
+- [x] Bill: l2g_scale_type follow-ups
+  - Better name?
+  - Named constants
+  - Will make a project
+  - Priority?
+- [x] ERI issue?
+
+## Automatic testing of fates test list when tags are made on cheyenne?
+
+Three purposes:
+- Better coverage of FATES in our testing: may be handled by adding to the aux_clm test suite
+- Having baselines available
+- Catching things earlier
+
+Question about how this will work in terms of workflow... thinking about how we moved away from post-tag testing in the past.
+
+But it sounds like this would have value in this case: we would expect these tests to pass almost all the time (so not necessary for the person making a CTSM tag to check the results), but it's useful for the sake of baselines.
+
+And actually, they would do something a little different from just testing on the latest CTSM tag: they would probably want to plug in the latest FATES tag to the context of the latest CTSM tag.
+
+Some things they could leverage:
+- cime nightly aux_baseline testing run by Chris Fischer
+- auto-emailer cron job that looks for new tags
+- Jim Edwards may have some similar things
+
+Overall feeling: this seems worthwhile to move forward with.
+
+## l2g_scale_type
+
+Rename: landunit_mask
+
+Agreement about moving to named constants
 
 # April. 8th,  2021
 
