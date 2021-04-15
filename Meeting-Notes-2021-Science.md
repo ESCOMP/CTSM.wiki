@@ -1,9 +1,27 @@
 # 2021 CTSM science meeting notes
 
+# April 22
+### Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
+- This will be a bottom-up effort.
+  - Funding  / people / time spring to mind as issues
+  - Maybe NCAR-NEON activity will be a good place to start!
+ 
+- CAM Diagnostics - Brian Mederios 
+  - https://github.com/NCAR/CAM_diagnostics
+  - Working on replacing csh script using NCL scripts (dates to 2001) & improving modularity using Python
+  - Makes use of YAML files for configuration
+  - Part of broader effort - focused on atmosphere, can extend to larger scale
+  - Hopefully be helpful to other components
+  - Make our focus on the calculations
+  - Link to PDF of presentation: https://www.dropbox.com/s/no9ob9yca85l1er/diagnostics_esds.pdf?dl=0
+- POP-tools
+  - https://github.com/NCAR/pop-tools/
+
+
 # April 15
 ### CESM Workshop, Virtually 14 - 17 June 2021
 - LMWG 3.5 hours Tues. morning
-- [ ] Overview presentation (is this expected, helpful)?
+- [x] Overview presentation (this is expected, helpful)?
 - Topical discussions centered on: 
   - Disturbance and Management
     - **Fire** - Charlie Koven - probabilistic vs prognostic method of handling fire and impacts
@@ -14,8 +32,11 @@
     - **FATES-SP** - priorities and progress, results?
     - **NEON simulations**
 - Series of <5 minute lightning talks (~6 talks per topic)
-- [ ] Coordination committee
-- [ ] Invited talks only? welcome poster presentations (some of which may be elevated to main session)
+- [x] Coordination committee
+  - Jackie, Rosie, Peter, Charlie, Negin, Sanjiv, Adrianna, Stefanie
+- [x] Invited talks only? welcome poster presentations (some of which may be elevated to main session)
+  - moderated discussion with guiding questions
+  - single slide introduction to posters?
 
 ### Energy closure issue, Martyn Clark
 
@@ -66,21 +87,6 @@
 - Also need to build in the tools so that analyses are done correctly (ESDS & CTSM_py activities).
 
 
-### Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
-- This will be a bottom-up effort.
-  - Funding  / people / time spring to mind as issues
-  - Maybe NCAR-NEON activity will be a good place to start!
- 
-- CAM Diagnostics - Brian Mederios 
-  - https://github.com/NCAR/CAM_diagnostics
-  - Working on replacing csh script using NCL scripts (dates to 2001) & improving modularity using Python
-  - Makes use of YAML files for configuration
-  - Part of broader effort - focused on atmosphere, can extend to larger scale
-  - Hopefully be helpful to other components
-  - Make our focus on the calculations
-  - Link to PDF of presentation: https://www.dropbox.com/s/no9ob9yca85l1er/diagnostics_esds.pdf?dl=0
-- POP-tools
-  - https://github.com/NCAR/pop-tools/
 
 # March 25
 ### Ronny Meier introduces project on roughness lengths for deciduous vegetation [#1316]((https://github.com/ESCOMP/CTSM/issues/1316)
