@@ -7,6 +7,7 @@
 - [ ] Erik: FYI: mizuRoute tests are restarting correrctly now! Will call it's test list mizuroute.
   Why did we get away from the "aux_" prefix?
 - [ ] Erik: Upcoming tags, does NEON have priority above others? Also our next CTSM tags go into CESM2.3.alpha04 now right?
+- [ ] Bill: better name for l2g_scale_type?
 
 # April. 8th,  2021
 
