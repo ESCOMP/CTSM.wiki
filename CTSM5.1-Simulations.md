@@ -43,12 +43,20 @@
    > FATES noComp namelist switch?
 * CRUJRA + CLM5.0SP
    > NO CRUJRA Support Yet
+
+   > New spinup needed
 * CRUJRA + CLM5.0BGC-Crop
    > NO CRUJRA Support Yet
+
+   > New spinup needed
 * CRUJRA + CTSM5.1SP
    > NO CRUJRA Support Yet
+
+   > New spinup needed
 * CRUJRA + CTSM5.1BGC-Crop
    > NO CRUJRA Support Yet
+
+   > New spinup needed
 * F2000 + CAM6/CTSM5.1SP
    > --compset 2000_CAM60_CLM51%SP_CICE%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
 
