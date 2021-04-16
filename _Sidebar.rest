@@ -12,7 +12,7 @@
 
   * `Planning Documents and Reports <https://github.com/ESCOMP/CTSM/wiki/Planning-documents-and-reports>`_
 
-  * `CTSM5.1 Simulations <https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-Simulations>`_
+  * `CLM5/CTSM5.1 Simulations <https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-Simulations>`_
 
 * Bugs/Issues
 
