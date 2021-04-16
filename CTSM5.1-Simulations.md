@@ -2,7 +2,7 @@
 
 **Common simulation attributes:**
 
-* Code base: cesm2_3_alpha02c with PPE.n08_ctsm5.1.dev023
+* Code base: cesm2_3_alpha02c with PPE.n08_ctsm5.1.dev030
 * Resolution: f19_g17 (f19_f19_mg17 for coupled cases)
 * Historical configuration (except for F2000 simulations)
 * No carbon isotopes?
