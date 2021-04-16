@@ -18,7 +18,7 @@
 * GSWP3V1 + CLM5.0BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM50%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
-   > finidat = clmi.I1850Clm50BgcCrop.1366-01-01.0.9x1.25_gx1v6_simyr1850_c190312.nc?? (This still comes out of the box incorrectly - Issue #1193)
+   > finidat = clmi.I1850Clm50BgcCrop.1366-01-01.0.9x1.25_gx1v6_simyr1850_c190312.nc?? (This still comes out of the box incorrectly (clmi.I2000Clm50BgcCrop.2011-01-01.1.9x2.5_gx1v7_gl4_simyr2000_c190312.nc) - Issue #1193)
 * GSWP3V1 + CTSM5.1SP
    > --compset HIST_DATM%GSWP3v1_CLM51%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
