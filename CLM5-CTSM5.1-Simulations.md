@@ -14,22 +14,42 @@
 * GSWP3V1 + CLM5.0SP
    > --compset HIST_DATM%GSWP3v1_CLM50%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
+   > 1850-2014
+
+   > Fixed GSWP3V1 (QBOT)
+
    > finidat = clmi.I1850Clm50Sp.0181-01-01.0.9x1.25_gx1v7_simyr1850_c200806.nc
 * GSWP3V1 + CLM5.0BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM50%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+
+   > 1850-2014
+
+   > Fixed GSWP3V1 (QBOT)
 
    > finidat = clmi.I1850Clm50BgcCrop.1366-01-01.0.9x1.25_gx1v6_simyr1850_c190312.nc?? (This still comes out of the box incorrectly (clmi.I2000Clm50BgcCrop.2011-01-01.1.9x2.5_gx1v7_gl4_simyr2000_c190312.nc) - Issue #1193)
 * GSWP3V1 + CTSM5.1SP
    > --compset HIST_DATM%GSWP3v1_CLM51%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
+   > 1850-2014
+
+   > Fixed GSWP3V1 (QBOT)
+
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM5.1BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM51%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+
+   > 1850-2014
+
+   > Fixed GSWP3V1 (QBOT)
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM-FATESsp
 
    > --compset HIST_DATM%GSWP3v1_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+
+   > 1850-2014
+
+   > Fixed GSWP3V1 (QBOT)
 
    > finidat = 
 
@@ -38,23 +58,36 @@
 
    > --compset HIST_DATM%GSWP3v1_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
+   > 1850-2014
+
+   > Fixed GSWP3V1 (QBOT)
+
    > finidat = 
 
    > FATES noComp namelist switch?
 * CRUJRA + CLM5.0SP
    > NO CRUJRA Support Yet
 
+   > 1850-2014
+
    > New spinup needed
 * CRUJRA + CLM5.0BGC-Crop
    > NO CRUJRA Support Yet
 
+   > 1850-2014
+
    > New spinup needed
+
 * CRUJRA + CTSM5.1SP
    > NO CRUJRA Support Yet
+
+   > 1850-2014
 
    > New spinup needed
 * CRUJRA + CTSM5.1BGC-Crop
    > NO CRUJRA Support Yet
+
+   > 1850-2014
 
    > New spinup needed
 * F2000 + CAM6/CTSM5.1SP
