@@ -93,13 +93,19 @@
 * F2000 + CAM6/CTSM5.1SP
    > --compset 2000_CAM60_CLM51%SP_CICE%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
 
+   > 2000
+
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.2005-01-01-00000.nc
 * F2000 + CAM6/CTSM5.1BGC-Crop
    > --compset 2000_CAM60_CLM51%BGC-Crop_CICE%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
 
+   > 2000
+
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.2005-01-01-00000.nc
 * F2000 + CAM6/CTSM-FATESsp
    > --compset 2000_CAM60_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
+
+   > 2000
 
    > finidat = 
 
@@ -107,15 +113,21 @@
 * F2000 + CAM6/CTSM-FATESnoComp
    > --compset 2000_CAM60_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
+   > 2000
+
    > finidat = 
 
    > FATES noComp namelist switch?
 * FHIST + CTSM5.1SP
    > --compset HIST_CAM60_CLM50%SP_CICE%PRES_DOCN%DOM_MOSART_CISM2%NOEVOLVE_SWAV_SIAC_SESP
 
+   > 1979-2014
+
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.1989-01-01-00000.nc
 * FHIST + CTSM5.1BGC-Crop
    > --compset HIST_CAM60_CLM50%BGC-Crop_CICE%PRES_DOCN%DOM_MOSART_CISM2%NOEVOLVE_SWAV_SIAC_SESP
+
+   > 1979-2014
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.1989-01-01-00000.nc
 * PLUMBER2 Towers + CLM5.0SP
