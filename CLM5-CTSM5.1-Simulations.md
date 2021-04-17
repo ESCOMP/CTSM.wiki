@@ -34,6 +34,8 @@
 
    > Fixed GSWP3V1 (QBOT)
 
+   > Restarts at years 1979 and 2000 for F2000 and FHIST simulations
+
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM5.1BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM51%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
@@ -41,6 +43,8 @@
    > 1850-2014
 
    > Fixed GSWP3V1 (QBOT)
+
+   > Restarts at years 1979 and 2000 for F2000 and FHIST simulations
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM-FATESsp
@@ -96,12 +100,14 @@
    > 2000
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.2005-01-01-00000.nc
+               OR From Year 2000 of New GSWP3V1 + CTSM5.1SP Historical
 * F2000 + CAM6/CTSM5.1BGC-Crop
    > --compset 2000_CAM60_CLM51%BGC-Crop_CICE%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
 
    > 2000
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.2005-01-01-00000.nc
+               OR From Year 2000 of New GSWP3V1 + CTSM5.1BGC-Crop Historical
 * F2000 + CAM6/CTSM-FATESsp
    > --compset 2000_CAM60_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
@@ -124,12 +130,14 @@
    > 1979-2014
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.1989-01-01-00000.nc
+               OR From Year 1979 of New GSWP3V1 + CTSM5.1SP Historical
 * FHIST + CTSM5.1BGC-Crop
    > --compset HIST_CAM60_CLM50%BGC-Crop_CICE%PRES_DOCN%DOM_MOSART_CISM2%NOEVOLVE_SWAV_SIAC_SESP
 
    > 1979-2014
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.1989-01-01-00000.nc
+               OR From Year 1979 of New GSWP3V1 + CTSM5.1BGC-Crop Historical
 * PLUMBER2 Towers + CLM5.0SP
    > COMPLETE - Output at /glade/p/cgd/tss/people/oleson/PLUMBER2
 * PLUMBER2 Towers + CTSM5.1SP
