@@ -2,7 +2,10 @@
 
 ## Agenda
 
-- [ ] Will/Erik: Can we remove soilCN modules, testing, etc? This relates to #1340.
+- [ ] Will/Erik: Can we remove soil CN modules, testing, etc (the CN versions as opposed to the BGC versions which are CENTURY based)? This relates to #1340.
+- [ ] Erik: Note I had a PR with a checklist item in a resolved conversation so it was
+hard to find without Bill's script gh-pr-query. Should we provide more support for that tool?
+- [ ] Erik/Bill: Should all tags have a PR?
 
 
 # April 15th, 2021
