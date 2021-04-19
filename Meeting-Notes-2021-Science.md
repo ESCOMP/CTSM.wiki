@@ -6,7 +6,7 @@
   - Funding  / people / time spring to mind as issues
   - Maybe NCAR-NEON activity will be a good place to start!
  
-- CAM Diagnostics - Brian Mederios 
+- CAM Diagnostics - Brian Mederios, Jesse Nusbaumer and Cecile Hannay
   - https://github.com/NCAR/CAM_diagnostics
   - Working on replacing csh script using NCL scripts (dates to 2001) & improving modularity using Python
   - Makes use of YAML files for configuration
@@ -15,8 +15,21 @@
   - Make our focus on the calculations
   - Link to PDF of presentation: https://www.dropbox.com/s/no9ob9yca85l1er/diagnostics_esds.pdf?dl=0
 - POP-tools
+  - *Tools to support analysis of POP2-CESM model solutions with xarray*
   - https://github.com/NCAR/pop-tools/
+  - Work is a broad effort by various members of the OMWG and CISL.
+- POP HiRes Analysis 
+  - *Building a set of tools for analyzing BGC output in a high-resolution POP run*
+  - https://github.com/marbl-ecosys/HiRes-CESM-analysis 
+  - Effort is led by Mike Levy, Keith Lindsay, Anderson Banihirwe, and Matt Long. 
 
+### LMWG opportunities
+- CTSM-py https://github.com/NCAR/ctsm_python_gallery, 
+  - A place to put sample workflows and tools that use CTSM model output
+- PPE-tools - Daniel Kennedy, Katie Dagon (under development) 
+  - Tools to support scripting and analysis of the CLM5 perturbed parameter ensemble (PPE)
+- NCAR-NEON
+- LMWG diagnostics
 
 # April 15
 ### CESM Workshop, Virtually 14 - 17 June 2021
