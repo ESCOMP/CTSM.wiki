@@ -2,14 +2,15 @@
 
 **Common simulation attributes:**
 
-* Code base for CLM SP and BGC-Crop cases: cesm2_3_alpha02c with PPE.n08_ctsm5.1.dev030
-* Code base for CLM FATES cases: ??
+* Code base for CLM/CTSM SP and BGC-Crop cases: cesm2_3_alpha02c with PPE.n08_ctsm5.1.dev030
+* Code base for CLM/CTSM FATES cases: ??
 * Resolution: f09_g17 (f09_f09_mg17 for coupled cases)
 * Use CNMatrix method for BGC-Crop spinups
 * Historical configuration (except for any spinups required and F2000 cases)
 * Carbon isotopes ON for BGC-Crop cases
-* CLM History Output: CMIP6 output streams (extra output for F2000 cases [boundary layer, diurnal cycles, etc.]) 
-* CLM Parameter File: ctsm51_params.c210217_kwo.c210222.nc (used in PPE project)
+* History Output: CMIP6 output streams (extra output for F2000 cases [boundary layer, diurnal cycles, etc.]) 
+* CTSM5.1 Parameter File: ctsm51_params.c210217_kwo.c210222.nc (used in PPE project)
+* CLM5.0 Parameter File: clm50_params.c210217.nc
 * Economy
 
 **Configurations (Forcing + Model):**
