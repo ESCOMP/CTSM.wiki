@@ -5,11 +5,11 @@
 * Code base for CLM SP and BGC-Crop cases: cesm2_3_alpha02c with PPE.n08_ctsm5.1.dev030
 * Code base for CLM FATES cases: ??
 * Resolution: f09_g17 (f09_f09_mg17 for coupled cases)
+* Use CNMatrix method for BGC-Crop spinups
 * Historical configuration (except for any spinups required and F2000 cases)
-* Carbon isotopes ON
+* Carbon isotopes ON for BGC-Crop cases
 * CLM History Output: CMIP6 output streams (extra output for F2000 cases [boundary layer, diurnal cycles, etc.]) 
 * CLM Parameter File: ctsm51_params.c210217_kwo.c210222.nc (used in PPE project)
-* Use CNMatrix method for BGC-Crop spinups
 
 **Configurations (Forcing + Model):**
 
@@ -40,11 +40,11 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
-
    > New spinup required
 
    > finidat = 
+
+   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 * GSWP3V1 + CTSM5.1BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM51%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
@@ -52,12 +52,12 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
-
    > New spinup required
 
    > finidat = 
-* GSWP3V1 + CTSM-FATESsp
+
+   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
+* GSWP3V1 + CTSM5.1-FATESsp
 
    > --compset HIST_DATM%GSWP3v1_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
@@ -65,10 +65,10 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > finidat = 
+   > finidat = ?
 
    > FATES SP namelist switch?
-* GSWP3V1 + CTSM-FATESnoComp
+* GSWP3V1 + CTSM5.1-FATESnoComp
 
    > --compset HIST_DATM%GSWP3v1_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
@@ -76,7 +76,7 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > finidat = 
+   > finidat = ?
 
    > FATES noComp namelist switch?
 * CRUJRA + CLM5.0SP
