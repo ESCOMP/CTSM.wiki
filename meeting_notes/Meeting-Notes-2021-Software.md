@@ -1,3 +1,10 @@
+# April 22th, 2021
+
+## Agenda
+
+- [x] Will/Erik: Can we remove soilCN modules, testing, etc?
+
+
 # April 15th, 2021
 
 ## Agenda
