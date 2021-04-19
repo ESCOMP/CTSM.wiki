@@ -2,7 +2,7 @@
 
 ## Agenda
 
-- [] Will/Erik: Can we remove soilCN modules, testing, etc? This relates to #1340.
+- [ ] Will/Erik: Can we remove soilCN modules, testing, etc? This relates to #1340.
 
 
 # April 15th, 2021
