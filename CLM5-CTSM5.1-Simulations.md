@@ -99,6 +99,7 @@
 
 * CRUJRA + CTSM5.1SP
    > POSTPONED
+
    > NO CRUJRA Support Yet
 
    > 1850-2014
@@ -106,6 +107,7 @@
    > New spinup needed
 * CRUJRA + CTSM5.1BGC-Crop
    > POSTPONED
+
    > NO CRUJRA Support Yet
 
    > 1850-2014
