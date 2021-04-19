@@ -10,7 +10,7 @@
 * Carbon isotopes ON for BGC-Crop cases
 * History Output: CMIP6 output streams (extra output for F2000 cases [boundary layer, diurnal cycles, etc.]) 
 * CTSM5.1 Parameter File: ctsm51_params.c210217_kwo.c210222.nc (used in PPE project)
-* CLM5.0 Parameter File: clm50_params.c210217.nc
+* CLM5.0 Parameter File: clm50_params.c210217.nc (default in ctsm5.1.dev030)
 * Economy
 
 **Configurations (Forcing + Model):**
