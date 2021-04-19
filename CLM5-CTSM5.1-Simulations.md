@@ -20,7 +20,7 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > New spinup required
+   > New spinup required (clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin)
 
    > finidat = 
 * GSWP3V1 + CLM5.0BGC-Crop
