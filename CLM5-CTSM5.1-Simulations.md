@@ -34,7 +34,7 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > Restarts at years 1979 and 2000 for F2000 and FHIST simulations
+   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM5.1BGC-Crop
@@ -44,7 +44,7 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > Restarts at years 1979 and 2000 for F2000 and FHIST simulations
+   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 
    > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_1850pAD.clm2.r.2041-01-01-00000.nc
 * GSWP3V1 + CTSM-FATESsp
