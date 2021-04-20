@@ -8,6 +8,7 @@ hard to find without Bill's script gh-pr-query. Should we provide more support f
 - [ ] Erik/Bill: Should all tags have a PR?
 - [ ] Erik: Accumulation variables happen even when they aren't needed. I think this is probably OK as it would take work to do it
 in a reasonable manner. The straightforward way would be to add logic embedded into the base classes that do the accumulation -- but this would be a mess.
+- [ ] Erik/Greg: Wondering if there could be a project page for the single-point work?
 
 
 # April 15th, 2021
