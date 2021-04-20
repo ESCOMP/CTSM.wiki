@@ -25,6 +25,8 @@
    > New spinup required (clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin)
 
    > finidat = 
+
+   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 * GSWP3V1 + CLM5.0BGC-Crop
    > --compset HIST_DATM%GSWP3v1_CLM50%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
@@ -157,8 +159,7 @@
 
    > 1979-2014
 
-   > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.1989-01-01-00000.nc
-               OR From Year 1979 of New GSWP3V1 + CTSM5.1SP Historical
+   > finidat = From Year 1979 of New GSWP3V1 + CTSM5.1SP Historical
 * FHIST + CTSM5.1BGC-Crop
    > POSTPONED
 
@@ -166,8 +167,7 @@
 
    > 1979-2014
 
-   > finidat = clm51_PPEn02ctsm51d021_2deg_GSWP3V1_leafbiomassesai_PPE3_hist.clm2.r.1989-01-01-00000.nc
-               OR From Year 1979 of New GSWP3V1 + CTSM5.1BGC-Crop Historical
+   > finidat = From Year 1979 of New GSWP3V1 + CTSM5.1BGC-Crop Historical
 * PLUMBER2 Towers + CLM5.0SP
    > COMPLETE - Output at /glade/p/cgd/tss/people/oleson/PLUMBER2
 * PLUMBER2 Towers + CTSM5.1SP
