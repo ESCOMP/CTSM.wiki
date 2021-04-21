@@ -3,11 +3,11 @@
 ## Agenda
 
 - [ ] Will/Erik: Can we remove soil CN modules, testing, etc (the CN versions as opposed to the BGC versions which are CENTURY based)? This relates to #1340.
-- [ ] Erik: Note I had a PR with a checklist item in a resolved conversation so it was
-hard to find without Bill's script gh-pr-query. Should we provide more support for that tool?
+- [ ] Erik: Note I had a PR with a checklist item in a resolved conversation so it was hard to find without Bill's script gh-pr-query. Should we provide more support for that tool?
+  - Bill: I'm curious: I have trouble finding checklist items even in non-resolved conversations; do you have a way to find those without this tool?
 - [ ] Erik/Bill: Should all tags have a PR?
-- [ ] Erik: Accumulation variables happen even when they aren't needed. I think this is probably OK as it would take work to do it
-in a reasonable manner. The straightforward way would be to add logic embedded into the base classes that do the accumulation -- but this would be a mess.
+  - Bill: I don't mind doing this if others would find it more useful than bothersome (getting the extra notifications); I'd propose simply copying the ChangeLog entry into the PR comment immediately before merging.
+- [ ] Erik: Accumulation variables happen even when they aren't needed. I think this is probably OK as it would take work to do it in a reasonable manner. The straightforward way would be to add logic embedded into the base classes that do the accumulation -- but this would be a mess.
 - [ ] Erik/Greg: Wondering if there could be a project page for the single-point work?
 
 
