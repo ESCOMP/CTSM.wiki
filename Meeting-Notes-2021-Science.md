@@ -1,11 +1,14 @@
 # 2021 CTSM science meeting notes
 
 # April 22
-### Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
+## Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
+### [Slides are here](https://drive.google.com/file/d/1BGOuGiOVgH-dlkxRczgWheCd_pS1QJ8W/view?usp=sharing)
+
 - This will be a bottom-up effort.
   - Funding  / people / time spring to mind as issues
   - Maybe NCAR-NEON activity will be a good place to start!
- 
+
+### Example projects for reference 
 - CAM Diagnostics - Brian Mederios, Jesse Nusbaumer and Cecile Hannay
   - https://github.com/NCAR/CAM_diagnostics
   - Working on replacing csh script using NCL scripts (dates to 2001) & improving modularity using Python
@@ -29,7 +32,7 @@
 - PPE-tools - Daniel Kennedy, Katie Dagon (under development) 
   - Tools to support scripting and analysis of the CLM5 perturbed parameter ensemble (PPE)
 - NCAR-NEON
-- LMWG diagnostics
+- LMWG diagnostics?
 
 # April 15
 ### CESM Workshop, Virtually 14 - 17 June 2021
