@@ -22,9 +22,9 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > New spinup required (clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin)
+   > New spinup required (clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin, 120 years)
 
-   > finidat = 
+   > finidat = clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin.clm2.r.0121-01-01-00000.nc
 
    > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 * GSWP3V1 + CLM5.0BGC-Crop
@@ -44,9 +44,9 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > New spinup required
+   > New spinup required (ctsm51sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin, 120 years)
 
-   > finidat = 
+   > finidat = ctsm51sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin.clm2.r.0121-01-01-00000.nc
 
    > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 * GSWP3V1 + CTSM5.1BGC-Crop
@@ -56,7 +56,7 @@
 
    > Fixed GSWP3V1 (QBOT)
 
-   > New spinup required
+   > New spinup required (ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850AD w/RESEED -> ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850SASU -> ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850pSASU)
 
    > finidat = 
 
