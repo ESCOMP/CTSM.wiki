@@ -59,8 +59,6 @@
    > New spinup required (ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850AD w/RESEED -> ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850SASU -> ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850pSASU)
 
    > finidat = 
-
-   > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 * GSWP3V1 + CTSM5.1-FATESsp
 
    > --compset HIST_DATM%GSWP3v1_CLM51%FATES_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
