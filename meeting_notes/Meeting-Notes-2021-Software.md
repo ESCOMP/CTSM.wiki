@@ -1,15 +1,41 @@
+# April 29, 2021
+
+## Agenda
+
+- [ ] Erik/Greg: Wondering if there could be a project page for the single-point work? (https://github.com/ESCOMP/CTSM/projects/34)
+
 # April 22th, 2021
 
 ## Agenda
 
-- [ ] Will/Erik: Can we remove soil CN modules, testing, etc (the CN versions as opposed to the BGC versions which are CENTURY based)? This relates to #1340.
-- [ ] Erik: Note I had a PR with a checklist item in a resolved conversation so it was hard to find without Bill's script gh-pr-query. Should we provide more support for that tool?
+- [x] Will/Erik: Can we remove soil CN modules, testing, etc (the CN versions as opposed to the BGC versions which are CENTURY based)? This relates to #1340.
+- [x] Erik: Note I had a PR with a checklist item in a resolved conversation so it was hard to find without Bill's script gh-pr-query. Should we provide more support for that tool?
   - Bill: I'm curious: I have trouble finding checklist items even in non-resolved conversations; do you have a way to find those without this tool?
-- [ ] Erik/Bill: Should all tags have a PR?
+- [x] Erik/Bill: Should all tags have a PR?
   - Bill: I don't mind doing this if others would find it more useful than bothersome (getting the extra notifications); I'd propose simply copying the ChangeLog entry into the PR comment immediately before merging.
-- [ ] Erik: Accumulation variables happen even when they aren't needed. I think this is probably OK as it would take work to do it in a reasonable manner. The straightforward way would be to add logic embedded into the base classes that do the accumulation -- but this would be a mess.
-- [ ] Erik/Greg: Wondering if there could be a project page for the single-point work?
+- [x] Erik: Accumulation variables happen even when they aren't needed. I think this is probably OK as it would take work to do it in a reasonable manner. The straightforward way would be to add logic embedded into the base classes that do the accumulation -- but this would be a mess.
 
+## Removing soil CN modules
+
+Will: The old CN modules (from CLM4) aren't as good scientifically – for example, CN not vertically resolved. His impression is that few, if any, people are using these. Maintaining this is a maintenance issue, and makes the parameter file more confusing.
+
+General feeling: probably fine to remove it.
+
+## Sam's priorities
+
+- Wrap up interpolation issues with Bill
+- Try to wrap up outstanding mapping PRs (now that the ESMF group has provided some fixes)
+- WRF-CTSM sensitivity (NWP vs. SP): main thing is making sure the SP run we did is correct
+- BGC spinup?
+- If time, work on coupling to a different atmosphere model like COSMO?
+
+## Should all tags have a PR?
+
+Maybe not necessary.
+
+## Accumulation variables
+
+One thought is: for accumulation variables specific to some science parameterization, have the accumulation variable stored in the science module that needs it (rather than in some central place like TemperatureType).
 
 # April 15th, 2021
 
