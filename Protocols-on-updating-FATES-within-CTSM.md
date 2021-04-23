@@ -8,9 +8,10 @@ The FATES code is an external to CTSM and an optional configuration. The version
 
 **NOTE REGARDING MANAGE_EXTERNALS:** The philosophy of the manage_externals tool is to provide an easy way to checkout all of the externals needed that go along with a CTSM tag, and to checkout specific versions that a given tag was tested with. It's expected that your real version control work will be done using git. With that philosophy manage_externals tries to stay out of your way and not do too much. It does exactly what you ask it to do, and then stops, and that means pointing to a known frozen version. So it might not do what you *want* it to do, and in that case you should do what you are actually trying to do in git rather than with manage_externals. In general when you run manage_externals, you want to have "clean" directories in your clone, where any changes you have made have been committed. And you want the externals that are pointed to in Externals_CLM.cfg for manage_externals to be the repository and tag or branch to be in agreement with what the FATES git clone is pointing to. You don't want manage_externals to needlessly clobber over your work.
 
-What we will show here are steps that keep the FATES version that manage_externals is pointing to in sync with what is in your fates clone under "src/fates". You don't HAVE to do this, but it makes it easier when it's time to actually run manage_externals. Note, that typically you don't really need to run manage_externals, except the first time you create a clone, and if you are updating to a newer CTSM tag that contains externals updates. If you aren't updating tags or externals, for a given clone, you don't really need to keep manage_externals up to date, with what you are doing in your FATES clone.
-
 # FATES user
+
+What we will show here treats FATES differently from other externals in CTSM, because in this case FATES users are very likely to mostly do all of their work within FATES. You could use manage_extnerals to point to the FATES branch you are working on, but in general this workflow is easier and more intuitive to most FATES users.
+
 
 ## Updating FATES for your own use
 
@@ -20,6 +21,7 @@ When a FATES user wants to point to a different version of FATES than CTSM is po
 
 1. `./manage_externals/checkout_externals -S # Just to check that your externals are updated`
 (Should show that externals listed are correct without a "s", "M" or "e" prefix in front of them, nor does it call the externals "dirty".)
+(If externals are NOT correct run manage_externals/checkout_externals to get the correct versions of everything)
 1. `cd src/fates`
 1. `git checkout <fates_tag>`
 
@@ -34,12 +36,9 @@ These next steps are what you do to create a new FATES branch from your fork, to
 1. `Create branch from origin remote (NGEET) branch or tag:
 i.e. git checkout -b <newbranch> origin/master`
 1. `Send the new branch to your fork
-i.e. git push -u $GITUSER <newbranch>  # Note, assumes step 3 above`
+i.e. git push -u $GITUSER <newbranch>  # Note, assumes step 2 above`
 1. `cd ../..`
 1. `./manage_externals/checkout_externals -S` # Run status on manage-externals and it will show that fates is modified (i.e. M src/fates)
-1. NOTE: You won't be able to run manage externals in this configuration unless you edit the Externals_CLM.cfg file to point to your branch
-or if you delete your src/fates clone and allow manage_externals to check it out again, and then do the same steps to checkout the branch
-from your fork. i.e \rm -rf src/fates; ./manage_externals/checkout_externals; cd src/fates; git checkout -b <newbranch> $GITUSER/<newbranch>
 
 Then make changes and commit to your clone as normal.
 
@@ -47,6 +46,22 @@ To push commits on your clone to your fork.
 
 1. `cd src/fates`
 1. `git push -u $GITUSER <newbranch>`
+
+## To update to a newer CTSM version when you've done the above to change your fates version
+
+1. `Make sure everything you have in your fates branch is checked in
+i.e. git status # make sure the branch is up to date and there are no modified files or files to be committed`
+1. `git fetch --all`
+1. `git checkout <ctsm-tag>
+1. `Check if externals were updated:
+i.e. manage_externals/checkout_externals -S` You will only need to proceed if externals outside of FATES were updated
+If FATES was updated you'll need to check if your branch is compatible with the new version of FATES that CTSM is using.
+If not you'll need to either update your branch or go back to a previous version of CTSM.
+1.  `\rm -rf src/fates`
+1. `./manage_externals/checkout_externals` 
+1. `cd src/fates`
+1. `git remote add $GITUSER https://github.com/$GITUSER/fates.git  # Add a remote for your fork, this needs to be done again since fates was changed`
+1. `git checkout -b <yourbranch> $GITUSER/<yourbranch>`
 
 # CTSM/FATES Developer
 
