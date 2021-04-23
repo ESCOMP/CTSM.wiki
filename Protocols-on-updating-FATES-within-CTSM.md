@@ -1,6 +1,6 @@
-* [[Introduction|Introduction]]
-* [[FATES User|fates-user]]
-* [[CTSM/FATES Developer|ctsm-fates-developer]]
+* [#introduction]]
+* [#fates-user]]
+* [#ctsmfates-developer]
 
 # [Introduction]:
 
@@ -10,7 +10,7 @@ The FATES code is an external to CTSM and an optional configuration. The version
 
 What we will show here are steps that keep the FATES version that manage_externals is pointing to in sync with what is in your fates clone under "src/fates". You don't HAVE to do this, but it makes it easier when it's time to actually run manage_externals. Note, that typically you don't really need to run manage_externals, except the first time you create a clone, and if you are updating to a newer CTSM tag that contains externals updates. If you aren't updating tags or externals, for a given clone, you don't really need to keep manage_externals up to date, with what you are doing in your FATES clone.
 
-# FATES user[fates-user]
+# FATES user
 
 ## Updating FATES for your own use
 
@@ -48,7 +48,7 @@ To push commits on your clone to your fork.
 1. `cd src/fates`
 1. `git push -u $GITUSER <newbranch>`
 
-# CTSM/FATES Developer [ctsm-fates-developer]
+# CTSM/FATES Developer
 
 When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen. For most of this the same process for creating CTSM tags is done, mostly below are outlined the additional steps that need to happen.
 
