@@ -1,6 +1,6 @@
-* [[Introduction|#introduction]]
-* [[FATES User|#fates-user]]
-* [[CTSM/FATES Developer|#ctsmfates-developer]]
+* [Introduction](#introduction)
+* [FATES User](#fates-user)
+* [CTSM/FATES Developer](#ctsmfates-developer)
 
 # [Introduction]:
 
@@ -62,7 +62,7 @@ If not you'll need to either update your branch or go back to a previous version
 1. `cd src/fates`
 1. `git checkout -b <yourbranch> $GITUSER/<yourbranch>`
 NOTE: In some cases you might have to delete your src/fates version (with \rm -rf src/fates) in order to make manage_externals
-happy. In that case do the above steps and then repeat the [[steps above|#]] to point to your branch.
+happy. In that case do the above steps and then repeat the [steps above](#updating-fates-for-your-own-use) to point to your branch.
 
 # CTSM/FATES Developer
 
