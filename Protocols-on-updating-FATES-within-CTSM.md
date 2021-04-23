@@ -1,6 +1,6 @@
-* [#introduction]]
-* [#fates-user]]
-* [#ctsmfates-developer]
+* [Introduction|#introduction]]
+* [FATES User|#fates-user]]
+* [CTSM/FATES Developer|#ctsmfates-developer]
 
 # [Introduction]:
 
