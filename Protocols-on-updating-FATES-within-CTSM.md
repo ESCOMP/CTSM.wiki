@@ -1,6 +1,6 @@
 * [Introduction](#introduction)
 * [FATES User](#fates-user)
-* [CTSM/FATES Developer](#ctsm-fates-developer)
+* [CTSM/FATES Developer](#ctsm/fates-developer)
 
 # Introduction:
 
@@ -50,12 +50,35 @@ To push commits on your clone to your fork.
 
 # CTSM/FATES Developer 
 
-When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen.
+When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen. For most of this the same process for creating CTSM tags is done, mostly below are outlined the additional steps that need to happen.
 
-1. 
-1. A CTSM developer runs the standard testing for the FATES update on cheyenne and hobart using both the "aux_clm" and "fates" test lists. Any changes needed for testing go into a new tag in the NCAR fates-release fork.
-1. The changes are presented as Pull Request to CTSM, and approved by a CTSM developer who updates the CTSM ChangeLog and creates a CTSM tag for the update.
-1. If there are changes in the NCAR fates-release fork, those changes should be integrated into NGEET/fates as below. 
+# FATES Updates that don't include API changes
 
+1. `Run the fates test list baselines on cheyenne and izumi for the baseline CTSM version.
+1. Create a branch for CTSM that includes the FATES update
+1. Externals_CLM.cfg file should be updated to point to the new FATES version and committed on the branch.
+(NOTE: If the FATES tag is not made because it needs to be coordinated with the CTSM testing see the section below)
+1. A CTSM/FATES developer runs the standard testing for the FATES update on cheyenne and izumi using both the "aux_clm" and "fates" test lists. 
+1. The changes are presented as a Pull Request to CTSM and approved as a normal CTSM tag.
 
+# FATES Updates that include API changes
+
+In this case the FATES tag isn't complete, because it has to be coordinated with the CTSM PR and tag. Most of the above steps still apply, but there are some changes or additional steps that are added.
+
+1. Create a branch in FATES that includes the updates
+1. Create a branch in CTSM that points to the FATES branch
+1. Create a PR in FATES for the update
+1. Create a PR in CTSM for the update
+1. Externals_CLM.cfg should be updated to point to the branch version of FATES and testing done with that branch.
+1. Get approvals for the FATES PR and figure out what the tag name will be for it (make sure no one else is going to put another tag
+on FATES main-dev at the same time)
+1. Get the CTSM PR scheduled for next in line
+1. As in the above section (step 1.) create the baselines for the fates test lists for the previous CTSM tag
+1. As in the above section (step 4.) run the standard testing for CTSM including the fates test list
+1. Once, the testing is complete and satisfactory -- create the new FATES tag
+1. Fetch the changes from FATES origin for the new tag.
+1. Make sure the version of FATES you actually ran with (in src/fates) and the new tag are identical.
+1. Update the Externals_CLM.cfg to point to the new tag, commit and push that change to your branch in the PR.
+1. `manage_externals/checkout_externals -S   # To make sure it's pointing to the right FATES version`
+1. Complete the CTSM as a normal CTSM tag
 
