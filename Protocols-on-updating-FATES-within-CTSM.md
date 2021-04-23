@@ -1,6 +1,6 @@
 * [Introduction](#introduction)
 * [FATES User](#fates-user)
-* [CTSM/FATES Developer](#ctsm-developer)
+* [CTSM/FATES Developer](#ctsm-fates-developer)
 
 # Introduction:
 
@@ -14,19 +14,25 @@ What we will show here are steps that keep the FATES version that manage_externa
 
 ## Updating FATES for your own use
 
+In general we are keeping the version of FATES that CTSM points to close to the latest on FATES main-development. But, sometimes you will need to point to a different version or to a branch on your own fork.
+
 When a FATES user wants to point to a different version of FATES than CTSM is pointing to. The following steps are taken. The first list are the steps you do to update your CTSM clone to point to a different NGEET FATES version.
 
-1.`./manage_externals/checkout_externals -S # Just to check that your externals are updated`
-1.`cd src/fates`
-1.`git remote add $GITUSER https://github.com/$GITUSER/fates.git  # Add a remote for your fork`
+1. `./manage_externals/checkout_externals -S # Just to check that your externals are updated`
+(Should show that externals listed are correct without a "s", "M" or "e" prefix in front of them, nor does it call the externals "dirty".)
+1. `cd src/fates`
+1. `git checkout <fates_tag>`
+
+(Optionally you could edit the Externals_CLM.cfg file so that manage-externals will know about the update. We show the above since it's simpler and useful for most FATES developers doing work on just FATES.)
 
 ## Creating a branch on your fork
 
 These next steps are what you do to create a new FATES branch from your fork, to checkin changes that you are working on. It does assume you did all of the previous steps. This includes the step of creating a new branch, if you already have a branch on your fork, you can skip that step. To create a branch to work on...
 
 1. `cd src/fates`
-1. `Create branch from NGEET_fates branch or tag:
-i.e. git checkout -b <newbranch> NGEET_fates/master`
+1. `git remote add $GITUSER https://github.com/$GITUSER/fates.git  # Add a remote for your fork`
+1. `Create branch from origin remote (NGEET) branch or tag:
+i.e. git checkout -b <newbranch> origin/master`
 1. `Send the new branch to your fork
 i.e. git push -u $GITUSER <newbranch>  # Note, assumes step 3 above`
 1. `cd ../..`
@@ -40,18 +46,16 @@ Then make changes and commit to your clone as normal.
 To push commits on your clone to your fork.
 
 1. `cd src/fates`
-2. `git push -u $GITUSER <newbranch>`
+1. `git push -u $GITUSER <newbranch>`
 
 # CTSM/FATES Developer 
 
-## Creating a CTSM tag with an updated version of FATES in it.
-
 When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen.
 
-2. The PR is approved by the FATES/CTSM gatekeeper. And a new tag is created in the NCAR fates-release fork, 
-3. A CTSM developer runs the standard testing for the FATES update on cheyenne and hobart using both the "aux_clm" and "fates" test lists. Any changes needed for testing go into a new tag in the NCAR fates-release fork.
-4. The changes are presented as Pull Request to CTSM, and approved by a CTSM developer who updates the CTSM ChangeLog and creates a CTSM tag for the update.
-5. If there are changes in the NCAR fates-release fork, those changes should be integrated into NGEET/fates as below. 
+1. 
+1. A CTSM developer runs the standard testing for the FATES update on cheyenne and hobart using both the "aux_clm" and "fates" test lists. Any changes needed for testing go into a new tag in the NCAR fates-release fork.
+1. The changes are presented as Pull Request to CTSM, and approved by a CTSM developer who updates the CTSM ChangeLog and creates a CTSM tag for the update.
+1. If there are changes in the NCAR fates-release fork, those changes should be integrated into NGEET/fates as below. 
 
 
 
