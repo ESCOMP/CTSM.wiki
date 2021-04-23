@@ -1,6 +1,6 @@
-* [Introduction|#introduction]]
-* [FATES User|#fates-user]]
-* [CTSM/FATES Developer|#ctsmfates-developer]]
+* [[Introduction|#introduction]]
+* [[FATES User|#fates-user]]
+* [[CTSM/FATES Developer|#ctsmfates-developer]]
 
 # [Introduction]:
 
@@ -20,7 +20,7 @@ When a FATES user wants to point to a different version of FATES than CTSM is po
 
 1. `./manage_externals/checkout_externals -S # Just to check that your externals are updated`
 (Should show that externals listed are correct without a "s", "M" or "e" prefix in front of them, nor does it call the externals "dirty".)
-(If externals are NOT correct run manage_externals/checkout_externals to get the correct versions of everything)
+(If externals are NOT correct run `manage_externals/checkout_externals` to get the correct versions of everything)
 1. `cd src/fates`
 1. `git checkout <fates_tag>`
 
@@ -48,19 +48,21 @@ To push commits on your clone to your fork.
 
 ## To update to a newer CTSM version when you've done the above to change your fates version
 
+1. `cd src/fates`
 1. Make sure everything you have in your fates branch is checked in
 i.e. `git status # make sure the branch is up to date and there are no modified files or files to be committed`
+1. `cd ../..`
 1. `git fetch --all`
 1. `git checkout <ctsm-tag>`
 1. Check if externals were updated:
 i.e. `manage_externals/checkout_externals -S` You will only need to proceed if externals outside of FATES were updated
 If FATES was updated you'll need to check if your branch is compatible with the new version of FATES that CTSM is using.
 If not you'll need to either update your branch or go back to a previous version of CTSM.
-1.  `\rm -rf src/fates`
 1. `./manage_externals/checkout_externals` 
 1. `cd src/fates`
-1. `git remote add $GITUSER https://github.com/$GITUSER/fates.git  # Add a remote for your fork, this needs to be done again since fates was changed`
 1. `git checkout -b <yourbranch> $GITUSER/<yourbranch>`
+NOTE: In some cases you might have to delete your src/fates version (with \rm -rf src/fates) in order to make manage_externals
+happy. In that case do the above steps and then repeat the [[steps above|#]] to point to your branch.
 
 # CTSM/FATES Developer
 
