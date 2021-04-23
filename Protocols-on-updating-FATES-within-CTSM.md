@@ -31,7 +31,7 @@ When a FATES user wants to point to a different version of FATES than CTSM is po
 These next steps are what you do to create a new FATES branch from your fork, to checkin changes that you are working on. It does assume you did all of the previous steps. This includes the step of creating a new branch, if you already have a branch on your fork, you can skip that step. To create a branch to work on...
 
 1. `cd src/fates`
-1. `git remote add $GITUSER https://github.com/$GITUSER/fates.git  # Add a remote for your fork`
+1. `git remote add $GITUSER git@github.com:$GITUSER/fates.git  # Add a remote for your fork`
 1. Create branch from origin remote (NGEET) branch or tag:
 i.e. `git checkout -b <newbranch> origin/master`
 1. Send the new branch to your fork
