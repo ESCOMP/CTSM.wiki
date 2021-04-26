@@ -16,8 +16,8 @@
   - Part5 https://youtu.be/yv4s01_VXWA Scientific Software Design. Design principles for HPC Scientific software. Separation of concerns.
   - Part6 https://youtu.be/23DKQx1FRRg Software Testing Part II. Balancing test suite. (Should just SE's watch?)
   - Part7 https://youtu.be/bbtBf_5w67Q Refactoring Scientific Software.
-  - Part8 https://youtu.be/8P638BH6PPs Improving Reproducibility through better Software Practices. Why this is critical in scientific software. The credibility of your science depends on the credibility of your code and software practices. Work on your pain points.
-  - Part9 https://youtu.be/2zZeRdUqrIE Summary
+  - Part8 https://youtu.be/8P638BH6PPs Improving Reproducibility through better Software Practices. Why this is critical in scientific software. The credibility of your science depends on the credibility of your code and software practices. 
+  - Part9 https://youtu.be/2zZeRdUqrIE Summary. Work on your pain points.
 
   All talks: https://sea.ucar.edu/conference/2021/agenda
 
