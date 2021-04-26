@@ -6,15 +6,16 @@
 - [ ] Erik: Short term tool chain work vs. the long term project. Let's coordinate...
 - [ ] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
 - [ ] Erik: The SEA conference recordings are now available.
-  Part1 https://youtu.be/msWtgEw2VhY
-  Part2 https://youtu.be/7bOblsb-6OA
-  Part3 https://youtu.be/7VpYJIsr8bc
-  Part4 https://youtu.be/Rt7qF_lOCNE
-  Part5 https://youtu.be/yv4s01_VXWA
-  Part6 https://youtu.be/23DKQx1FRRg
-  Part7 https://youtu.be/bbtBf_5w67Q
-  Part8 https://youtu.be/8P638BH6PPs
-  Part9 https://youtu.be/2zZeRdUqrIE
+  - Part1 https://youtu.be/msWtgEw2VhY
+  - Part2 https://youtu.be/7bOblsb-6OA
+  - Part3 https://youtu.be/7VpYJIsr8bc
+  - Part4 https://youtu.be/Rt7qF_lOCNE
+  - Part5 https://youtu.be/yv4s01_VXWA
+  - Part6 https://youtu.be/23DKQx1FRRg
+  - Part7 https://youtu.be/bbtBf_5w67Q
+  - Part8 https://youtu.be/8P638BH6PPs
+  - Part9 https://youtu.be/2zZeRdUqrIE
+  All talks: https://sea.ucar.edu/conference/2021/agenda
 
 # April 22th, 2021
 
