@@ -8,6 +8,7 @@
 - [ ] Erik: The SEA conference recordings are now available.
   Here are the Better Scientific Software Tutorial talks. Note if you start watching the first it will normally queue the next part in
   the series if you have autoplay on.
+  Slides for all are here: https://bssw-tutorial.github.io/events/2021-03-25-iss.html
   - Part1 https://youtu.be/msWtgEw2VhY Introduction "Better Software to increase scientific productivity" (ALL)
     Science through computing is only as credible as the software the produces it. Challenges and best practices for scientific software.
   - Part2 https://youtu.be/7bOblsb-6OA Agile Methodologies for Software Development. There are other methodologies, but Agile is the closest to what we actually do, and makes the most sense for long term scientific projects. We would benefit from implementing some of the lessons learned in Agile methodologies (There are multiple versions that go under the "Agile" umbrella). (ALL)
