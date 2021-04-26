@@ -7,7 +7,7 @@
 - [ ] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
 - [ ] Erik: The SEA conference recordings are now available.
   Here are the Better Scientific Software Tutorial talks. Note if you start watching the first it will normally queue the next part in
-  the series if you have autoplay on. Each part is about 20 minutes...
+  the series if you have autoplay on. Each part is about 15-20 minutes, last one only 8 minutes.
   Slides for all are here: https://bssw-tutorial.github.io/events/2021-03-25-iss.html
   - Part1 https://youtu.be/msWtgEw2VhY Introduction "Better Software to increase scientific productivity" (ALL)
     Science through computing is only as credible as the software the produces it. Challenges and best practices for scientific software.
