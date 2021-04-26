@@ -3,6 +3,7 @@
 ## Agenda
 
 - [ ] Erik/Greg: Wondering if there could be a project page for the single-point work? (https://github.com/ESCOMP/CTSM/projects/34)
+- [ ] Erik: Short term tool chain work vs. the long term project. Let's coordinate...
 - [ ] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
 - [ ] Erik: The SEA conference recordings are now available.
 
