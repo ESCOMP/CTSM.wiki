@@ -3,6 +3,8 @@
 ## Agenda
 
 - [ ] Erik/Greg: Wondering if there could be a project page for the single-point work? (https://github.com/ESCOMP/CTSM/projects/34)
+- [ ] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
+- [ ] Erik: The SEA conference recordings are now available.
 
 # April 22th, 2021
 
