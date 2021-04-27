@@ -5,6 +5,7 @@
 - [ ] Erik/Greg: Wondering if there could be a project page for the single-point work? (https://github.com/ESCOMP/CTSM/projects/34)
 - [ ] Erik: Short term tool chain work vs. the long term project. Let's coordinate...
 - [ ] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
+- [ ] Will: Validation of CESM/CMEPS/CDEPS/nupoc configuration, compared to default 2.2 cases (mct-data-model), discussed at co-chairs.  Who's doing this?  What do we need to communicate to model users?
 - [ ] Erik: The SEA conference recordings are now available.
   Here are the Better Scientific Software Tutorial talks. Note if you start watching the first it will normally queue the next part in
   the series if you have autoplay on. Each part is about 15-20 minutes, last one only 8 minutes.
