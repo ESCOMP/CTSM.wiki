@@ -1,6 +1,7 @@
 # 2021 CTSM science meeting notes
 # May 6
-### Spending on 93300641, are there community projects we should saving this for, or consider donating hours to CESM testing
+## Announcements
+- Spending on 93300641, are there community projects we should saving this for, or consider donating hours to CESM testing
 
 # April 22
 ## Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
