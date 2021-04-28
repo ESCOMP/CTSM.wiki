@@ -15,7 +15,7 @@
 
 **Configurations (Forcing + Model):**
 
-* GSWP3V1 + CLM5.0SP
+* GSWP3V1 + CLM5.0SP (clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist; COMPLETE)
    > --compset HIST_DATM%GSWP3v1_CLM50%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
    > 1850-2014
@@ -27,7 +27,7 @@
    > finidat = clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin.clm2.r.0121-01-01-00000.nc
 
    > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
-* GSWP3V1 + CLM5.0BGC-Crop
+* GSWP3V1 + CLM5.0BGC-Crop (clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist; IN PROGRESS)
    > --compset HIST_DATM%GSWP3v1_CLM50%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
    > 1850-2014
@@ -36,10 +36,10 @@
 
    > New spinup required (clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850AD w/RESEED -> clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850SASU -> clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850pSASU)
 
-   > finidat = 
+   > finidat = clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850pSASU.clm2.r.0081-01-01-00000.nc
 
    > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
-* GSWP3V1 + CTSM5.1SP
+* GSWP3V1 + CTSM5.1SP (ctsm51sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist; COMPLETE)
    > --compset HIST_DATM%GSWP3v1_CLM51%SP_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
    > 1850-2014
@@ -123,13 +123,13 @@
 
    > 2000
 
-   > finidat = From Year 2000 of GSWP3V1 + CLM5.0SP Historical
+   > finidat = From Year 2000 of GSWP3V1 + CLM5.0SP Historical (clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist.clm2.r.2000-01-01-00000.nc)
 * F2000 + CAM6/CTSM5.1SP
    > --compset 2000_CAM60_CLM51%SP_CICE%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
 
    > 2000
 
-   > finidat = From Year 2000 of GSWP3V1 + CTSM5.1SP Historical
+   > finidat = From Year 2000 of GSWP3V1 + CTSM5.1SP Historical (ctsn51sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist.clm2.r.2000-01-01-00000.nc)
 * F2000 + CAM6/CTSM5.1BGC-Crop
    > --compset 2000_CAM60_CLM51%BGC-Crop_CICE%PRES_DOCN%DOM_MOSART_SGLC_SWAV_SIAC_SESP
 
