@@ -6,6 +6,7 @@
 - [ ] Erik: Short term tool chain work vs. the long term project. Let's coordinate...
 - [ ] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
 - [ ] Will: Validation of CESM/CMEPS/CDEPS/nupoc configuration (to be used in CESM2.3), compared to default CESM2.2 cases (mct-data-model), discussed at co-chairs.  Who's doing this?  What do we need to communicate to model users?
+- [ ] Erik: half degree lake problem. Was there a reason to use the OCHIDEE landmask? Is using 10th degree ocean ok here?
 - [ ] Erik: Standards for input files that AMWG has. I suggest we adopt something similar. https://www.cesm.ucar.edu/working_groups/Atmosphere/required-meta-data-amwgcam-datasets.html
 - [ ] Erik: drydep design going on. Currently land unit types are independently being read inside of CAM (with different datasets
  than the CTSM subunit structure). This needs to be handled in a different manner with NUOPC. Will likely need to send land data to CAM.
