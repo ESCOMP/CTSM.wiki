@@ -85,12 +85,13 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 1. Create a branch in CTSM that points to the FATES branch
 1. Create a PR in FATES for the update
 1. Create a PR in CTSM for the update
-1. Externals_CLM.cfg should be updated to point to the branch version of FATES and testing done with that branch.
+1. Externals_CLM.cfg should be updated to point to the branch version (or latest hash on that branch) of FATES and testing done with that branch.
 1. Get approvals for the FATES PR and figure out what the tag name will be for it (make sure no one else is going to put another tag
 on FATES main-dev at the same time)
 1. Get the CTSM PR scheduled for next in line
 1. As in the above section (step 1.) create the baselines for the fates test lists for the previous CTSM tag
-1. As in the above section (step 4.) run the standard testing for CTSM including the fates test list
+1. As in the above section (step 4.) run the standard testing for CTSM
+1. Also run the fates test list
 1. Once, the testing is complete and satisfactory -- create the new FATES tag
 1. Fetch the changes from FATES origin for the new tag.
 1. Make sure the version of FATES you actually ran with (in src/fates) and the new tag are identical.
