@@ -10,6 +10,8 @@
 - [ ] Erik: Standards for input files that AMWG has. I suggest we adopt something similar. https://www.cesm.ucar.edu/working_groups/Atmosphere/required-meta-data-amwgcam-datasets.html
 - [ ] Erik: drydep design going on. Currently land unit types are independently being read inside of CAM (with different datasets
  than the CTSM subunit structure). This needs to be handled in a different manner with NUOPC. Will likely need to send land data to CAM.
+- [ ] Negin: I am wondering if there could be a neon folder (for example under python) in CTSM repository, which includes the sites and scripts for running over all the sites, etc. It has some advantages and disadvantages... I am not sure what would be the best way forward... 
+- [ ] Negin: Taking subset_data.py out of tools/contrib... what needs to be done, should we pursue this?
 - [ ] Erik: The SEA conference recordings are now available.
   Here are the Better Scientific Software Tutorial talks. Note if you start watching the first it will normally queue the next part in
   the series if you have autoplay on. Each part is about 15-20 minutes, last one only 8 minutes.
@@ -26,6 +28,9 @@
   - Part9 https://youtu.be/2zZeRdUqrIE Summary. Work on your pain points. (ALL)
 
   All talks: https://sea.ucar.edu/conference/2021/agenda
+
+
+
 
 # April 22th, 2021
 
