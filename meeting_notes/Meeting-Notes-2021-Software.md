@@ -2,18 +2,17 @@
 
 ## Agenda
 
-- [ ] Erik/Greg: Wondering if there could be a project page for the single-point work? (https://github.com/ESCOMP/CTSM/projects/34)
-- [ ] Erik: Short term tool chain work vs. the long term project. Let's coordinate...
-- [ ] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
-- [ ] Will: Validation of CESM/CMEPS/CDEPS/nupoc configuration (to be used in CESM2.3), compared to default CESM2.2 cases (mct-data-model), discussed at co-chairs.  Who's doing this?  What do we need to communicate to model users?
-- [ ] Erik: half degree lake problem. Was there a reason to use the OCHIDEE landmask? Is using 10th degree ocean ok here?
-- [ ] Erik: Standards for input files that AMWG has. I suggest we adopt something similar. https://www.cesm.ucar.edu/working_groups/Atmosphere/required-meta-data-amwgcam-datasets.html
-- [ ] Erik: drydep design going on. Currently land unit types are independently being read inside of CAM (with different datasets
- than the CTSM subunit structure). This needs to be handled in a different manner with NUOPC. Will likely need to send land data to CAM.
-- [ ] Negin: I am wondering if there could be a neon folder (for example under python) in CTSM repository, which includes the sites and scripts for running over all the sites, etc. It has some advantages and disadvantages... I am not sure what would be the best way forward... 
-- [ ] Negin: Taking subset_data.py out of tools/contrib... what needs to be done, should we pursue this?
-- [ ] Negin: Does CIME have any python infrastructure for submitting jobs on Cheyenne, Casper, etc.?
-- [ ] Erik: The SEA conference recordings are now available.
+- [x] Erik/Greg: Wondering if there could be a project page for the single-point work? (https://github.com/ESCOMP/CTSM/projects/34)
+- [x] Erik: Short term tool chain work vs. the long term project. Let's coordinate...
+- [x] Erik: Updated CTSM-FATES wiki page. Should Erik keep doing last bit for FATES tags? Does Greg want to this on his own?
+- [x] Will: Validation of CESM/CMEPS/CDEPS/nupoc configuration (to be used in CESM2.3), compared to default CESM2.2 cases (mct-data-model), discussed at co-chairs.  Who's doing this?  What do we need to communicate to model users?
+- [x] Erik: half degree lake problem. Was there a reason to use the OCHIDEE landmask? Is using 10th degree ocean ok here?
+- [x] Erik: Standards for input files that AMWG has. I suggest we adopt something similar. https://www.cesm.ucar.edu/working_groups/Atmosphere/required-meta-data-amwgcam-datasets.html
+- [x] Erik: drydep design going on. Currently land unit types are independently being read inside of CAM (with different datasets than the CTSM subunit structure). This needs to be handled in a different manner with NUOPC. Will likely need to send land data to CAM.
+- [x] Negin: I am wondering if there could be a neon folder (for example under python) in CTSM repository, which includes the sites and scripts for running over all the sites, etc. It has some advantages and disadvantages... I am not sure what would be the best way forward... 
+- [x] Negin: Taking subset_data.py out of tools/contrib... what needs to be done, should we pursue this?
+- [x] Negin: Does CIME have any python infrastructure for submitting jobs on Cheyenne, Casper, etc.?
+- [x] Erik: The SEA conference recordings are now available.
   Here are the Better Scientific Software Tutorial talks. Note if you start watching the first it will normally queue the next part in
   the series if you have autoplay on. Each part is about 15-20 minutes, last one only 8 minutes.
   Slides for all are here: https://bssw-tutorial.github.io/events/2021-03-25-iss.html
@@ -30,8 +29,57 @@
 
   All talks: https://sea.ucar.edu/conference/2021/agenda
 
+## Single point project?
 
+The NEON work is a piece of the single point work, though not all of it. Note that some of the NEON work will be more generally applicable.
 
+Erik, Negin & Jim have been putting in some capabilities that, while targeted to NEON, are generally applicable to any single point run.
+
+In terms of making a separate single-point project: feeling is that's unnecessary. Let's stick with the existing NEON project. Can add separate issues for things needed for single-point FATES as needed, and can add those to the NEON project board if applicable.
+
+## Tool chain work
+
+Negin & Sam are focused on fixing a few remaining things. mkmapdata.py  is working.
+
+One issue is related to job submission. Bill, Negin and Erik have all written some job submission stuff. We should ideally settle on one set of infrastructure to handle this. There is some overlap with what cime does, though cime may have too much machinery (and being tied to a case) for what we need here.
+
+## Validation of CMEPS
+
+Keith is going to do a climate-length run of this to validate CMEPS against MCT.
+
+## Half-degree landmask
+
+Erik: Sam's recollection was that we used a landmask that was needed for the specific runs for which that grid was created (TRENDY). But it sounds like that reason is no longer important.
+
+Dave raises the question of whether the CRU data are available over lakes, but his sense is that they do.
+
+## CAM drydep design discussions
+
+Currently land unit types are independently being read inside of CAM. Erik suggests that we instead have CTSM pass the vegetation fractions.
+
+Dave suggests getting Keith involved in this discussion.
+
+## Organizing neon-related python tools
+
+Thought is:
+- Top-level scripts under tools/neon
+- Python modules under python/ctsm/neon
+
+Some rationale:
+- Keep python/ctsm focused on a python module/library
+- Top-level scripts should be in a location that doesn't have the language in its name
+
+## Moving subset_data.py out of tools/contrib
+
+We probably do want this moved out of tools/contrib.
+
+To move this out of tools/contrib, we should have some kind of testing done with it.
+
+We could have tools/subset_data, with the internals then moved into python/ctsm.
+
+## SEA conference recordings
+
+Let's aim for the meeting two weeks from now to talk about this.
 
 # April 22th, 2021
 
