@@ -75,7 +75,7 @@ When new FATES tags have gone into NGEET and we want to bring those changes into
 1. Externals_CLM.cfg file should be updated to point to the new FATES version and committed on the branch.
 (NOTE: If the FATES tag is not made because it needs to be coordinated with the CTSM testing see the section below)
 1. A CTSM/FATES developer runs the standard testing for the FATES update on cheyenne and izumi using both the "aux_clm" and "fates" test lists. 
-1. The changes are presented as a Pull Request to CTSM and approved as a normal CTSM tag (see [CTSM checklist|https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags])
+1. The changes are presented as a Pull Request to CTSM and approved as a normal CTSM tag \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
 
 # FATES Updates that include API changes
 
