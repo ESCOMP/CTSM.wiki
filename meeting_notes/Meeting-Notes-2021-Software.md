@@ -12,6 +12,7 @@
  than the CTSM subunit structure). This needs to be handled in a different manner with NUOPC. Will likely need to send land data to CAM.
 - [ ] Negin: I am wondering if there could be a neon folder (for example under python) in CTSM repository, which includes the sites and scripts for running over all the sites, etc. It has some advantages and disadvantages... I am not sure what would be the best way forward... 
 - [ ] Negin: Taking subset_data.py out of tools/contrib... what needs to be done, should we pursue this?
+- [ ] Negin: Does CIME have any python infrastructure for submitting jobs on Cheyenne, Casper, etc.?
 - [ ] Erik: The SEA conference recordings are now available.
   Here are the Better Scientific Software Tutorial talks. Note if you start watching the first it will normally queue the next part in
   the series if you have autoplay on. Each part is about 15-20 minutes, last one only 8 minutes.
