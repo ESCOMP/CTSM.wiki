@@ -60,7 +60,7 @@
 
    > New spinup required (ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850AD w/RESEED -> ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850SASU -> ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850pSASU)
 
-   > finidat = 
+   > finidat = ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850pSASU.clm2.r.0081-01-01-00000.nc
 
    > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
 * GSWP3V1 + CTSM5.1-FATESsp
