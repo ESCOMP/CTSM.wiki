@@ -1,3 +1,11 @@
+# May 6, 2021
+
+## Agenda
+- [ ] Ryan/Will: FATES, nutrients & CH4 [in E3SM](https://github.com/rgknox/E3SM/compare/rgknox/lnd/fates-nutrient-bcs-api15...rgknox:rgknox/lnd/fates-nutrient-bcs-api15-ch4)
+  - Short term, do we already require CH4 in BGC runs?
+  - Medium term, similar PR in CTSM?
+  - Long term, decouple CH4 from nutrient code?
+
 # April 29, 2021
 
 ## Agenda
