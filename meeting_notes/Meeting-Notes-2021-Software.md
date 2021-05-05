@@ -22,6 +22,8 @@
   - Medium term, similar PR in CTSM?
   - Long term, decouple CH4 from nutrient code?
 
+- [ ] Negin: For the purpose of CESM-Lab: Are the Neon PRs going into cesm2.2 or cesm2.3? or Do we like to have a separate version of CESM-Lab for Neon? 
+
 # April 29, 2021
 
 ## Agenda
