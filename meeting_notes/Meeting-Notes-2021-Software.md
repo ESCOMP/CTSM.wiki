@@ -1,3 +1,19 @@
+# May 13th, 2021
+
+# Review Better Scientific Software Tutorial Video
+
+  Here are the Better Scientific Software Tutorial talks I recommend everyone watch. The entire series is below. Note if you start watching the first it will normally queue the next part in he series if you have autoplay on.
+  - Part1 https://youtu.be/msWtgEw2VhY Introduction "Better Software to increase scientific productivity"
+    Science through computing is only as credible as the software the produces it. Challenges and best practices for scientific software.
+  - Part2 https://youtu.be/7bOblsb-6OA Agile Methodologies for Software Development. There are other methodologies, but Agile is the closest to what we actually do, and makes the most sense for long term scientific projects. We would benefit from implementing some of the lessons learned in Agile methodologies (There are multiple versions that go under the "Agile" umbrella).
+  - Part5 https://youtu.be/yv4s01_VXWA Scientific Software Design. Design principles for HPC Scientific software. Separation of concerns.
+  - Part8 https://youtu.be/8P638BH6PPs Improving Reproducibility through better Software Practices. Why this is critical in scientific software. The credibility of your science depends on the credibility of your code and software practices.
+  - Part9 https://youtu.be/2zZeRdUqrIE Summary. Work on your pain points.
+
+## Other Agenda
+
+
+
 # May 6, 2021
 
 ## Agenda
