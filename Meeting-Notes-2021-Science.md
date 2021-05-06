@@ -1,30 +1,26 @@
 # 2021 CTSM science meeting notes
 # May 6
 ## Announcements
-- Computing resources, are there community projects we should saving this for, or consider donating hours to CESM testing?
-8.4 million on LMWG Prod (93300041) 10/31
-2.4 million on LMWG Dev (93300641) 10/31
-2.7 million on TSS (08010000) 9/30
+#### Computing resources, are there community projects we should saving this for, or consider donating hours to CESM testing?
+- 8.4 million on LMWG Prod (93300041) 10/31
+- 2.4 million on LMWG Dev (93300641) 10/31
+- 2.7 million on TSS (08010000) 9/30
 
-- Obligations and Requests
-1M  PPE for 1-at at time
-1M+ PPE for latin hypercube
-Trendy (try running 0.5 degree?) & other MIP requests
-Meg & climate process team
-Claire & Abby, CAM-CLM perturbed simulations
-Jackie, tropical FATES & Fire
-400k Sanjiv for high res. 
-1.5M Peter for
-500k Andy Newman, CTSM high resolution calibration on NNA project.
-500k Andy Wood, CTSM and S2S predictions (if needed)
-500k+ Polly Boutte, regional FATES simulations
-Andy Fox & Xuli, Global DA on LAI
-Danica, Crops & clouds AMIP runs  
-Rosie, FATES calibration efforts 2.5 M on CSL allocation
-
-
-
-
+#### Obligations and Requests
+- 1M  PPE for 1-at at time
+- 1M+ PPE for latin hypercube
+- Trendy (try running 0.5 degree?) & other MIP requests
+- Meg & climate process team
+- Claire & Abby, CAM-CLM perturbed simulations
+- Jackie, tropical FATES & Fire
+- 400k Sanjiv for high res. 
+- 1.5M Peter for
+- 500k Andy Newman, CTSM high resolution calibration on NNA project.
+- 500k Andy Wood, CTSM and S2S predictions (if needed)
+- Polly Boutte, regional FATES simulations
+- Andy Fox & Xuli, Global DA on LAI
+- Danica, Crops & clouds AMIP runs  
+- Rosie, FATES calibration efforts (2.5 M on CSL allocation)
 
 # April 22
 ## Katie leads a [discussion on ESDS goals](https://ncar.github.io/esds/) which likely will include development of new python-based diagnostics packages for CESM component models.
