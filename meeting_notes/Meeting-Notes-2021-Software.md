@@ -17,12 +17,37 @@ https://github.com/ESCOMP/CTSM/pull/1371
 # May 6, 2021
 
 ## Agenda
-- [ ] Ryan/Will: FATES, nutrients & CH4 [in E3SM](https://github.com/rgknox/E3SM/compare/rgknox/lnd/fates-nutrient-bcs-api15...rgknox:rgknox/lnd/fates-nutrient-bcs-api15-ch4)
+- [x] Ryan/Will: FATES, nutrients & CH4 [in E3SM](https://github.com/rgknox/E3SM/compare/rgknox/lnd/fates-nutrient-bcs-api15...rgknox:rgknox/lnd/fates-nutrient-bcs-api15-ch4)
   - Short term, do we already require CH4 in BGC runs?
   - Medium term, similar PR in CTSM?
   - Long term, decouple CH4 from nutrient code?
 
-- [ ] Negin: For the purpose of CESM-Lab: Are the Neon PRs going into cesm2.2 or cesm2.3? or Do we like to have a separate version of CESM-Lab for Neon? 
+- [x] Negin: For the purpose of CESM-Lab: Are the Neon PRs going into cesm2.2 or cesm2.3? or Do we like to have a separate version of CESM-Lab for Neon? 
+
+## FATES, nutrients & CH4 in E3SM
+
+For nitrification / denitrification, you need ch4 turned on. We need some changes so that this is done correctly with FATES. Ryan has some changes just about ready.
+
+There are a couple of pieces of this:
+- FATES needs to provide the necessary fields to allow the ch4 model to run (this wasn't as bad as Ryan originally feared)
+- Nitrification / denitrification don't work correctly in the model if ch4 model is off, because the methane model is responsible for soil oxygen calculations. E3SM silently allowed this; Erik thinks CTSM has an error check to prevent running this way.
+
+Long term, Will wonders if we should take soil oxygen concentrations out of the methane code – but that would be a big project.
+
+Erik points out that there are namelist items for turning nitrif_denitrif on/off as well as methane on/off. This was for the sake of supporting CN mode. But since we're deprecating CN mode, should those be hard-coded to on?
+- Will: probably, but need to think about how MIMICS would interact with that. Probably MIMICS would use the same ch4 & nitrif_denitrif schemes.
+
+Ryan asks if there is any liability with having ch4 on in a coupled run? No, because we don't pass ch4 to the atmosphere.
+
+## CESM-Lab and NEON support
+
+NEON support will be in CESM2.3, not CESM2.2.
+
+Erik asks if we should have additional testing for CESM-Lab. Negin doesn't think that's needed.
+
+## hcru dataset
+
+Erik will use v3 of the 0.1 deg ocean mask, which puts the Caspian Sea on land.
 
 # April 29, 2021
 
