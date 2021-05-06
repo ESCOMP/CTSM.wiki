@@ -27,7 +27,7 @@
    > finidat = clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin.clm2.r.0121-01-01-00000.nc
 
    > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
-* GSWP3V1 + CLM5.0BGC-Crop (clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist; IN PROGRESS)
+* GSWP3V1 + CLM5.0BGC-Crop (clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist; COMPLETE)
    > --compset HIST_DATM%GSWP3v1_CLM50%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
    > 1850-2014
@@ -51,7 +51,7 @@
    > finidat = ctsm51sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_1850spin.clm2.r.0121-01-01-00000.nc
 
    > Restarts at years 2000 and 1979 for F2000 and FHIST simulations
-* GSWP3V1 + CTSM5.1BGC-Crop
+* GSWP3V1 + CTSM5.1BGC-Crop (ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist; COMPLETE)
    > --compset HIST_DATM%GSWP3v1_CLM51%BGC-Crop_SICE_SOCN_MOSART_SGLC_SWAV_SIAC_SESP
 
    > 1850-2014
