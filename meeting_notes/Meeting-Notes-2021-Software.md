@@ -1,3 +1,14 @@
+Feel free to reorder items in the list. Put them in priority order rather than when entered.
+We always need a good chunk of time for prioritization and looking at issues
+
+# May 20th, 2021
+
+Feel free to reorder items in the list. Put them in priority order rather than when entered.
+We always need a good chunk of time for prioritization and looking at issues
+
+- [ ] All: Look at issues
+- [ ] All: Go through upcoming tags and prioritization
+
 # May 13th, 2021
 
 # Review Better Scientific Software Tutorial Video
