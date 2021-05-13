@@ -11,7 +11,9 @@ We always need a good chunk of time for prioritization and looking at issues
 
 # May 13th, 2021
 
-# Review Better Scientific Software Tutorial Video
+## Review Better Scientific Software Tutorial Video
+
+### Erik's outline
 
   Here are the Better Scientific Software Tutorial talks I recommend everyone watch. The entire series is below on the April 29th meeting notes. Note if you start watching the first it will normally queue the next part in he series if you have autoplay on. Watching all of these will take about an hour and a half.
   - Part1 https://youtu.be/msWtgEw2VhY (18 minutes) Introduction "Better Software to increase scientific productivity"
@@ -21,9 +23,97 @@ We always need a good chunk of time for prioritization and looking at issues
   - Part8 https://youtu.be/8P638BH6PPs (20 minutes) Improving Reproducibility through better Software Practices. Why this is critical in scientific software. The credibility of your science depends on the credibility of your code and software practices.
   - Part9 https://youtu.be/2zZeRdUqrIE (8 minutes) Summary. Work on your pain points.
 
+### Discussion
+
+#### Onboarding
+
+Bill really likes the idea of having an onboarding checklist / guidance. This would include both workflow things (familiarity with our git process, testing, etc.) and aspects of the code that we feel are important to understand before an SE can be independent (getting familiarity with adding things to namelists, filters, adding history fields, etc.). Idea would be to have some process for bringing new developers up to speed, and having a sense when they have learned the essentials to be fairly independent.
+- Scientists could also benefit from this, though they may not need to go through all of it.
+
+Greg: in a previous position, they developed an onboarding process. Part of that was identifying some tasks that would be good for new people to take on.
+
+What about onboarding of users? That's important, too, though probably needs a different set of guidance.
+
+Part of the issue is that, while we have a lot of documentation for new developers, it can be hard to navigate it all. So part of this could be better organizing our documentation, and/or having a page that points to various guides.
+
+Different categories:
+- Software Engineer
+- Scientific Model Developer
+- Scientific Model User (User would include papers and UNIX guide, mailing lists meetings, etc.)
+
+Greg: I'm assuming CESM-Lab will be a helpful onboarding tool as well.  Containerization of ctsm/fates has been helpful in shortenting the time to first run for new post docs
+
+Ryan: we have this walk-through that is based off of the CTSM tutorial workshop, I hope this has helped and facilitated on-boarding new users: https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019
+
+#### Editors
+
+Some suggestion of having some guidance on editors, including pointing out various modern editor features that can help with productivity.
+
+Could mention different editors (https://andreyorst.gitlab.io/posts/2020-04-29-text-editors/ is a helpful rundown), and possibly have example setups of editors. See also https://fortran-lang.org/learn/os_setup/text_editors
+
+#### Testing
+
+##### Continuous testing
+
+We'd like to have more continuous testing. However, it is challenging to make this work with our workflow that so heavily relies on baseline tests. This requires further discussion.
+
+##### Unit testing
+
+Unit testing and test driven development can be very useful. But writing maintainable unit tests can be very hard. So Bill isn't sure if it's worth trying to get scientists trained and experienced enough to do this.
+
+##### Code coverage
+
+Negin suggests code coverage tools.
+- Erik: at the tutorial: They talked about using GNU gcov.
+- Negin: see https://drive.google.com/file/d/1U-CVIpaDjbEqPiEjn2964-7X1SWDxQ8r/view
+
+Bill's thought afterwards: Stefan Muszala spent a lot of time trying to get code coverage statistics for our test suite a while ago. The end result was much more confusing than helpful and we gave up on it. This isn't to say we shouldn't try again, but I'm wary of this becoming another time sink based on this experience.
+
+##### Scientific reasonableness testing
+
+Sunniva points out that it would be useful to provide some training / guidance to scientists on the kinds of things that are worth manually checking. For example, if you decrease a certain parameter, then you expect X output variable to go up.
+- And Dave points out: you need to do it again at the end of the process, as the code is getting finalized.
+
+Dave also suggests leveraging the diagnostics package and putting some tooling around that to screen for large changes in certain variables.
+
+Dave: the other thing that scientific developers don't do is: They tend to just test in the configuration they're interested in. So having them run a few compsets in different configurations (e.g., with a short test list).
+
+Adrianna: Also in FATES it would be nice to set up some parameter checks for “realistic, won’t crash the model” bounds. This could be run before the job even gets submitted.
+- Erik: For CTSM the PPE project will likely help some of those.
+
+##### Functional unit testing
+
+Idea of being able to run parameterizations interactively.
+
+Ryan points out that FATES does this: https://github.com/NGEET/fates/tree/master/functional_unit_testing/
+
+### User stories
+
+Adrianna has found it very helpful to convert her tasks to user stories. She notes that user stories are higher level than tasks – but may have tasks under them. (Adrianna uses https://clickup.com/)
+
+### Meeting efficiency
+
+One question is whether we should include reviewing FATES issues in the CTSM-software meetings.
+- Ryan supports this
+- Erik suggests: I think we cover this by creating ctsm issues for fates issues we want to discuss and have ctsm input on.
+
+Dave suggests (and others agree): make sure we have plenty of time for prioritization of upcoming tags: let's leave more time for that.
+
+We sometimes go on too long on a given topic. Possible solution: Dave will tell us to stop when we've go on too long, since he's good at that. We want to make sure we leave enough time for going through PR / issue priority (at least about 1/2 hour).
+
+Also, consider covering weekly agenda items by priority instead of just the order they were added?
+
+Should we try something like scrum – or more generally, a short daily check-in / stand-up meeting? We see that there could be some value in that. But that is most useful when people are all working on the same big task.
+- Greg: one of the big values of scrum is giving the opportunity to share roadblocks, particularly when your problem involves interfacing with other groups.
+- Erik proposes trying this with a 15-minute Monday morning meeting. Mainly SEs, but scientists can join if they want to.
+
+### Issue triage / backlog
+
+Possible idea of: a couple of times a year, setting aside a week or two to all go through the issue backlog: dealing with ones that can easily be dealt with, closing others.
+
 ## Other Agenda
 
-https://github.com/ESCOMP/CTSM/pull/1371
+- [x] https://github.com/ESCOMP/CTSM/pull/1371
 
 # May 6, 2021
 
