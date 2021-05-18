@@ -1,4 +1,14 @@
 # 2021 CTSM science meeting notes
+# May 20
+## Announcements
+ - CESM Workshop.  Registration still open for attendence.
+
+## Updates: FATES-SP, Rosie
+
+## Updates: Hillslope model, Sean
+
+
+
 # May 6
 ## Announcements
 #### Computing resources, are there community projects we should saving this for, or consider donating hours to CESM testing?
