@@ -6,6 +6,9 @@ We always need a good chunk of time for prioritization and looking at issues
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+- [ ] Erik: We tried a go about doing a tag together with Ryan and Negin. Was it helpful?
+- [ ] Erik: We tried a round of a standup meeting with Bill, Naoki and I. We did keep it short
+and Bill and I worked on something together afterwards.
 - [ ] All: Look at issues
 - [ ] All: Go through upcoming tags and prioritization
 
