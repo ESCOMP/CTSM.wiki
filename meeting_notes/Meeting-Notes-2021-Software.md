@@ -9,6 +9,9 @@ We always need a good chunk of time for prioritization and looking at issues
 - [ ] Erik: We tried a go about doing a tag together with Ryan and Negin. Was it helpful?
 - [ ] Erik: We tried a round of a standup meeting with Bill, Naoki and I. We did keep it short
 and Bill and I worked on something together afterwards.
+- [ ] Erik/Ryan: Plan to meet on Friday to go over his PR about FATES running Ch4 which starts
+introducing things that will be needed for running FATES with crops also. Anyone else want to
+participate.
 - [ ] All: Look at issues
 - [ ] All: Go through upcoming tags and prioritization
 
