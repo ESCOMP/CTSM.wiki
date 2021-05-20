@@ -4,7 +4,17 @@
  - CESM Workshop.  Registration still open for attendence.
 
 ## Updates: FATES-SP, Rosie
-
+ - FATES-SP mostly working with PR to FATES-main pending
+ - CLM5-SP != CLM-FATES-SP: Fast gas exchange has diverged since 2012. (LUNA, Medlyn, acclimation, etc).
+ - Unwinding these changes makes the models look more similar, but FATES also requires consideration of:
+    - Crops
+    - SAI bug
+    - leaf layers & direct vs diffuse light
+  - Long term, this raises questions about how we maintain the duplication / redundancies of photosynthesis code in CTSM and FATES.
+    - How does the whole system work when you 'roll forward' the CTSM and FATES codes, 
+    - Especially when Big-Leaf is used for crops and FATES is used for natural vegetation?
+    - Are we close enough to having an efficient FATES code that can replace the big leaf radiation scheme? This may require a big-leaf implementation in FATES. 
+ 
 ## Updates: Hillslope model, Sean
 
 
