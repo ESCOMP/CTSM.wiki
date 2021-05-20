@@ -3,7 +3,7 @@
 ## Announcements
  - CESM Workshop.  Registration still open for attendence.
 
-## Updates: FATES-SP, Rosie
+## Updates: [FATES-SP, Rosie](https://docs.google.com/presentation/d/1liOyKR5WoAOnJtXj9ph4NegHz3PM89MX9IM7f1aAWx8/edit#slide=id.p)
  - FATES-SP mostly working with PR to FATES-main pending
  - CLM5-SP != CLM-FATES-SP: Fast gas exchange has diverged since 2012. (LUNA, Medlyn, acclimation, etc).
  - Unwinding these changes makes the models look more similar, but FATES also requires consideration of:
@@ -16,7 +16,13 @@
     - Are we close enough to having an efficient FATES code that can replace the big leaf radiation scheme? This may require a big-leaf implementation in FATES. 
  
 ## Updates: Hillslope model, Sean
-
+  - Previously implemented:
+    - Slope and aspect affects on radiation has been implemented.
+    - Soil thickness can also vary based on slope position, aspect, etc.
+    - Elevation-based temperature downscaling 
+  - New elevation-based temperature downscaling 
+  - Remapping from 16 column hillslope simulation to high resolution shows spatial structure within each grid.
+  - Now trying to maintain large scale relationships using irregular grids / mesh
 
 
 # May 6
