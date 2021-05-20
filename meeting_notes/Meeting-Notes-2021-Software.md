@@ -6,16 +6,23 @@ We always need a good chunk of time for prioritization and looking at issues
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
-- [ ] Erik: We tried a go about doing a tag together with Ryan and Negin. Was it helpful?
-- [ ] Erik: We tried a round of a standup meeting with Bill, Naoki and I. We did keep it short
+- [x] Erik: We tried a go about doing a tag together with Ryan and Negin. Was it helpful?
+- [x] Erik: We tried a round of a standup meeting with Bill, Naoki and I. We did keep it short
 and Bill and I worked on something together afterwards.
-- [ ] Erik/Ryan: Plan to meet on Friday to go over his PR about FATES running Ch4 which starts
+- [x] Erik/Ryan: Plan to meet on Friday to go over his PR about FATES running Ch4 which starts
 introducing things that will be needed for running FATES with crops also. Anyone else want to
 participate.
-- [ ] Erik: I'd like to look at improving our process on some regularity. How about we 
+- [x] Erik: I'd like to look at improving our process on some regularity. How about we 
 schedule a time every 3 months or so? In this meeting? Separately?
-- [ ] All: Look at issues
-- [ ] All: Go through upcoming tags and prioritization
+- [x] Bill: For Sam's PR: should he update surface datasets to keep things consistent?
+- [x] All: Look at issues
+- [x] All: Go through upcoming tags and prioritization
+
+## Should Sam update all surface datasets for his PR?
+
+Mixed feelings on this. But it sounds like it will be a while before we're ready for other surface dataset updates, so it might make sense to have Sam go ahead and create new datasets now so we have baselines for other changes.
+
+Though actually, we could wait a little bit to see what happens with the workflow project, in case other answer changes to the surface dataset might be imminent.
 
 # May 13th, 2021
 
