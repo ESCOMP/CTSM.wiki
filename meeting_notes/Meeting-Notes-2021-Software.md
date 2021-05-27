@@ -3,11 +3,40 @@ We always need a good chunk of time for prioritization and looking at issues
 
 # May 27th, 2021
 
-- [ ] Erik: I think we should move the Monday "standing meeting" to Tuesday at 9:30?
-- [ ] Erik: Should I delete Ryan/Greg's branches after I merge their PR? I do that for mine...
-- [ ] Erik: Bright spot -- our process caught a problem
-- [ ] All: Look at issues
-- [ ] All: Go through upcoming tags and prioritization
+- [x] Erik: I think we should move the Monday "standing meeting" to Tuesday at 9:30?
+- [x] Erik: Should I delete Ryan/Greg's branches after I merge their PR? I do that for mine...
+- [x] Erik: Bright spot -- our process caught a problem
+- [x] Sam's priorities
+- [x] All: Look at issues
+- [x] All: Go through upcoming tags and prioritization
+
+## Sam's priorities for remaining LILAC funding
+
+It would be helpful to have Sam work with Negin on the python toolchain work.
+
+It would also help Negin to have Sam available to consult on some WRF-CTSM things.
+
+It could be good for Sam to reserve his final hours on this project for this sort of consulting-type work.
+
+## OCGIS or alternative?
+
+We need to figure out *some* path forward.
+
+Bill: can see three paths forward (there may be others):
+1. Use OCGIS, at least for now
+2. Come up with some way(s) to bypass the need for any super-high-resolution (e.g., higher than about 3' resolution)
+3. Develop our own tools, maybe based on ideas from how WRF does the remapping?
+
+Sam had issues with OCGIS historically: every time a few months went by, something would be broken.
+
+How close is OCGIS to working?
+- Sam: the last he heard, the new metadata (area variables) we need should be included. Sam hasn't tested the new version yet, so it might require a little help with getting the final piece working. But it probably isn't a huge amount of work to get things finally working
+
+Negin wonders if xESMF would provide the capabilities we need.
+
+Path forward:
+- Negin will reach out to see if xESMF would be an option (both to xESMF developer and getting Rocky's thoughts)
+- If not, we will try to integrate OCGIS for now; long-term plan still TBD based on OCGIS long-term support outlook
 
 # May 20th, 2021
 
