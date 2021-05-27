@@ -4,6 +4,8 @@ We always need a good chunk of time for prioritization and looking at issues
 # May 27th, 2021
 
 - [ ] Erik: I think we should move the Monday "standing meeting" to Tuesday at 9:30?
+- [ ] Erik: Should I delete Ryan/Greg's branches after I merge their PR? I do that for mine...
+- [ ] Erik: Bright spot -- our process caught a problem
 - [ ] All: Look at issues
 - [ ] All: Go through upcoming tags and prioritization
 
