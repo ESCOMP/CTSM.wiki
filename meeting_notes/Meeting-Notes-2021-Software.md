@@ -1,6 +1,12 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# May 27th, 2021
+
+- [ ] Erik: I think we should move the Monday "standing meeting" to Tuesday at 9:30?
+- [x] All: Look at issues
+- [x] All: Go through upcoming tags and prioritization
+
 # May 20th, 2021
 
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
