@@ -833,8 +833,7 @@ a test suite:
   (``--count-performance-fails``). With the ``-s`` / ``--suite-name`` argument,
   ``cs.status.fails`` also aggregates across all test IDs, as for ``cs.status``.
 
-These versions of ``cs.status`` also accept the ``-c`` / ``--count-fails`` argument
-described in `Checking the results of a test suite`_.
+Both versions also include expected failure integration, as described in `Expected test failures`_. These versions of ``cs.status`` also accept the ``-c`` / ``--count-fails`` argument described in `Checking the results of a test suite`_.
 
 ==============
  General tips
