@@ -623,7 +623,7 @@ well-tested version of your branch.
 If you're comparing against a version of master and have access to the
 main development machine(s) for the given component, then baselines may
 already exist. (e.g., on cheyenne, baselines go in
-``$CESMDATAROOT/cesm_baselines`` by default). Otherwise, you'll need to
+``/glade/p/cgd/tss/ctsm_baselines`` by default). Otherwise, you'll need to
 generate your own baselines.
 
 Baseline comparisons step 2: Generate baselines, if needed
@@ -779,6 +779,8 @@ Major benefits of using this wrapper script are:
 * Extra error-checking is done, such as making you explicitly state whether you want to
   compare against and/or generate baselines.
 
+* Useful information is output to both the screen and a file in the test directory (``SRCROOT_GIT_STATUS``) giving a variety of git information about your current directory.
+
 The primary purpose of this script is to assist with running full test suites, such as the
 ``aux_clm`` and ``clm_short`` test suites (via the ``-s`` / ``--suite-name``
 argument). However, it can also be used to run individual tests (via the ``-t`` /
@@ -797,7 +799,7 @@ For example, to run the ``aux_clm`` test suite, replace ``SUITE_NAME`` with ``au
 options). This automatically detects the machine and launches the appropriate components
 of the given test suite on that machine. A symbolic link will be created in the current
 directory pointing to the testroot directory that contains all of the test directories in
-the test suite.
+the test suite. (The path to this directory is also output to the screen.)
 
 Note that the ``-c`` / ``--compare`` and ``-g`` / ``--generate`` arguments are required,
 unless you specify ``--skip-compare`` and/or ``--skip-generate``.
@@ -808,6 +810,8 @@ baselines and don't have write access to the default baseline location on this m
 This can also be used to run tests listed in a text file (via the ``-f`` / ``--testfile``
 argument), or tests listed individually on the command line (via the ``-t`` /
 ``--testname`` argument).
+
+After running the ``run_sys_tests`` command, you will see output describing a variety of git information about your current directory, ending with the ``manage_externals`` status. Then ``run_sys_tests`` will exit. This is normal, correct operation: Depending on the machine, ``run_sys_tests`` will either submit the ``create_test`` jobs to the batch queue or will run them in the background.
 
 Run ``./run_sys_tests -h`` for more details.
 
@@ -863,25 +867,33 @@ The following tests should be run:
 
 * ``run_sys_tests -s aux_clm -c PREVIOUS_TAG -g NEW_TAG`` on izumi
 
-These take a few hours to run. You may have to wait 6 hours or so for cheyenne's intel
-test suite to complete.
+These take a few hours to run, and the cheyenne test suite costs a few thousand core-hours.
 
 If you don't have permissions to create a new directory in the baseline directory space on
-a machine (``$CESMDATAROOT/cesm_baselines`` on cheyenne and ``/fs/cgd/csm/ccsm_baselines``
+a machine (``/glade/p/cgd/tss/ctsm_baselines`` on cheyenne and ``/fs/cgd/csm/ccsm_baselines``
 on izumi), you can:
 
-1. Make your own ``cesm_baselines`` directory in a space you control (I recommend using
+1. Make your own ``ctsm_baselines`` directory in a space you control (I recommend using
    your scratch directory)
 
 2. Make a symbolic link to the previous tag's baselines in the above directory (e.g.,
-   ``ln -s $CESMDATAROOT/cesm_baselines/ctsm1.0.dev010
-   /glade/scratch/$USER/cesm_baselines/ctsm1.0.dev010``)
+   ``ln -s /glade/p/cgd/tss/ctsm_baselines/ctsm1.0.dev010
+   /glade/scratch/$USER/ctsm_baselines/ctsm1.0.dev010``)
 
-3. When running ``run_sys_tests``, point to your ``cesm_baselines`` directory via the
+3. When running ``run_sys_tests``, point to your ``ctsm_baselines`` directory via the
    ``--baseline-root`` argument.
 
 4. When system testing is done, ask someone with permission to copy the generated
    baselines to the official baseline location.
+
+If you don't need to do baseline generation yet, then use the ``--skip-generate`` option instead of ``-g``.
+
+Checking test results
+=====================
+
+When you run ``run_sys_tests``, the test directories will be placed in a top-level directory in your scratch space with a name that begins with ``tests_``. The path to this top-level directory will be output to the screen when you run ``run_sys_tests``, and a symbolic link will be placed in the directory from which you invoked this command.
+
+To check the test results, run the ``./cs.status.fails`` script in the top-level test directory. This will show you just the failed tests. For more information, see `Parsing test suite results`_ and `Checking the results of a test suite`_.
 
 Expected test failures
 ======================
@@ -889,7 +901,7 @@ Expected test failures
 Although we do our best to keep all of the system tests passing, there are typically a few
 that are expected to fail at any given time. So, before you spend time looking into a
 failure from a test suite, you should check to see if it is in the list of expected
-failures. **If you are using the** ``cs.status.fails`` **script created by**
+failures. **If you are using the** ``cs.status`` **or** ``cs.status.fails`` **scripts created by**
 ``run_sys_tests``, **then expected failures are noted for you in the test
 results. Otherwise, read the rest of this section to learn how to find expected failures
 manually.**
