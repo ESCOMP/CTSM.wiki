@@ -3,10 +3,10 @@ We always need a good chunk of time for prioritization and looking at issues
 
 # Jun 10th, 2021
 
-- [ ] Erik: Can we keep the PPE branch up to date with main-dev? That will help with issues that
+- [x] Erik: Can we keep the PPE branch up to date with main-dev? That will help with issues that
 crop up on the branch.
-- [ ] All: Look at issues
-- [ ] All: Go through upcoming tags and prioritization
+- [x] All: Look at issues
+- [x] All: Go through upcoming tags and prioritization
 
 # May 27th, 2021
 
