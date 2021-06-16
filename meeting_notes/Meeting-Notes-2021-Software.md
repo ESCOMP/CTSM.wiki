@@ -1,6 +1,11 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# Jun 23rd, 2021
+
+- [ ] Erik: Question from CESM Diagnostics discussion from Matvey "Can there be links added for diagnostic tools on the CTSM GitHub? The same way there are links to setups and tutorials in the description and on CESM2 page or CLM wiki? Especially the tools that are useful for the unsupported runs?"
+- [ ] All: Look at issues
+- [ ] All: Go through upcoming tags and prioritization
 # Jun 10th, 2021
 
 - [x] Erik: Can we keep the PPE branch up to date with main-dev? That will help with issues that
