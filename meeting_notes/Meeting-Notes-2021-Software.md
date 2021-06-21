@@ -4,6 +4,7 @@ We always need a good chunk of time for prioritization and looking at issues
 # Jun 23rd, 2021
 
 - [ ] Erik: Question from CESM Diagnostics discussion from Matvey "Can there be links added for diagnostic tools on the CTSM GitHub? The same way there are links to setups and tutorials in the description and on CESM2 page or CLM wiki? Especially the tools that are useful for the unsupported runs?"
+- [ ] Ryan: When to use aliases, both formal aliases and variables acting as aliases?  Case study: https://github.com/NGEET/fates/pull/738/files#diff-e5e2459b995e00503077bce86074962e2acc4780ca00f248242b153527655c42R866
 - [ ] All: Look at issues
 - [ ] All: Go through upcoming tags and prioritization
 # Jun 10th, 2021
