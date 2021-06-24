@@ -3,12 +3,44 @@ We always need a good chunk of time for prioritization and looking at issues
 
 # Jun 23rd, 2021
 
-- [ ] Sunniva: news from Norwegian group
-- [ ] Erik: Question from CESM Diagnostics discussion from Matvey "Can there be links added for diagnostic tools on the CTSM GitHub? The same way there are links to setups and tutorials in the description and on CESM2 page or CLM wiki? Especially the tools that are useful for the unsupported runs?"
-- [ ] Ryan: When to use aliases? (both formal aliases and variables acting as aliases)  Case study: https://github.com/NGEET/fates/pull/738/files#diff-e5e2459b995e00503077bce86074962e2acc4780ca00f248242b153527655c42R866
-- [ ] Fates SP mode ERS failing exact restart comparison (https://github.com/ESCOMP/CTSM/pull/1182#issuecomment-867350137)
-- [ ] All: Look at issues
-- [ ] All: Go through upcoming tags and prioritization
+- [x] Sunniva: news from Norwegian group
+- [x] Erik: Question from CESM Diagnostics discussion from Matvey "Can there be links added for diagnostic tools on the CTSM GitHub? The same way there are links to setups and tutorials in the description and on CESM2 page or CLM wiki? Especially the tools that are useful for the unsupported runs?"
+- [x] Ryan: When to use aliases? (both formal aliases and variables acting as aliases)  Case study: https://github.com/NGEET/fates/pull/738/files#diff-e5e2459b995e00503077bce86074962e2acc4780ca00f248242b153527655c42R866
+- [x] Fates SP mode ERS failing exact restart comparison (https://github.com/ESCOMP/CTSM/pull/1182#issuecomment-867350137)
+- [x] All: Look at issues
+- [x] All: Go through upcoming tags and prioritization
+
+## Onboarding thoughts
+
+How can we improve our onboarding process?
+
+Negin suggests more step-by-step guide on joining different GitHub repositories, Slack channels, etc.
+
+Sunniva likes the good-first-issue tag.
+
+## Running diagnostics
+
+Can point to the postprocessing documentation. But porting that to other machines is non-trivial. Keith always runs the diagnostics within the context of the postprocessing. For a while, he was maintaining the ability to run them outside that context, but that became difficult.
+
+So for now, unfortunately, we can't really support this outside of standard uses on cheyenne.
+
+We can try to work with Matvey to find some solution that works for him.
+
+ILAMB *can* be run on other systems. This can be run outside of the postprocessing.
+
+Are there any thoughts / plans about replacement for the LMWG diagnostics package? Not really. It may be that what Negin is building up for NEON can be expanded and merged with what's happening with AMWG. Daniel is also interested. But so far there's no funding to do the needed work.
+
+## Aliasing thoughts
+
+Some key takeaways:
+- Use associates to do renames
+- Don't change the name (to facilitate grepping the code)
+  - This generally applies to subroutines argument names as well
+
+We generally feel that associates are helpful to shorten mathematical equations and make them more understandable.
+
+Can shorten names like `EDPftvarcon_inst` that are used in many places throughout the code.
+
 # Jun 10th, 2021
 
 - [x] Erik: Can we keep the PPE branch up to date with main-dev? That will help with issues that
