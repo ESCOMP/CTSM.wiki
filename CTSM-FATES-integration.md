@@ -37,7 +37,11 @@
   - use case with physiology that works to explore differences in CTSM5.1 vs. FATES
   - Then Adrianna can build on this by activating competition modes of the model.  
 
-
+### Next steps:
+- Make strategic goals / 3 year plan for FATES development and integration with CTSM / CESM.
+- What does success for Adrianna / NCAR in 3 years?
+- We'll meet monthly, alternate PPE time slots + CLM meetings as needed.
+- down the road we'll communicate this in the newsletter. 
 
 
 ## **v0 integration:** _Goal Sept 1, 2020_
