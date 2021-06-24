@@ -1,5 +1,45 @@
 # Goals Notes and milestones for  CTSM-FATES integration
 
+## June 2021 conversation
+
+### What does the CTSM-FATES integration look like?
+- With Adrianna coming on board NCAR can play a bigger role.
+- How do we bring in the different threads (especially development that have been largely external to NCAR) into CTSM?
+- Gordon suggested that improved communication and coordination seems important (without being overwhelmed by meetings).
+- Charlie echoed concerns related to perceived development (outside of NCAR) and governance.
+- Rosie suggested developers that could use a hierarchical global calibration system could be the 'glue' that provides a common structure for us to work under.
+- Peter suggested we have different use cases for different users & applications (e.g. paleo, C4MIP, etc). 
+- Dave noted that there's a split between what the land model needs to support (ecology / land only vs. climate / CESM applications).
+
+### How do we bridge this intermediate stage for global simulations with a FATES model that's under development?
+- Rosie suggested that FATES-Hydro in SP mode would be a good first use for global simulations
+- Need to build capabilities for: 
+  - global parameterization for pfts (starting with FATES-SP)
+  - transient land use
+  - memory optimization & efficiency 
+  - standardization of history file output
+
+### CESM3
+- Bringing in new features for CESM3 will take resources
+  - do we bring this into FATES too? 
+- Long term goal will be abandon the big-leaf model so we're just supporting FATES
+  - This would require a simplified (2 stream radiative transfer model) for FATES (similar to big leaf model).
+- **FATES-SP version will be the first step** for doing this, so future model development can build off this.
+- Gordon suggested FATES for boreal (or polar) could be a good use case for NCAR to contribute to.
+  - Rosie noted that we're ultimately trying to build a global model...
+  - Jackie noted that there are communities that would use regional applications of the model (e.g. tropical, boreal, CONUS with biogeography) would can help build the user base of the model.
+  - Adrianna emphasized that the regional applications ultimately will serve the global development (with closer goal posts).
+  - Charlie asked, why not release a global version (even if it's not very good), to serve as motivation for future work.
+
+- Can we have a **version release of the model** with a frozen set of physics of CTSM-FATES that can be vetted & supported, in advance of CESM3.
+  - maybe start with I2000 case (since LULCC won't be possible)
+  - a paper could focus on CO2 fertilization or biophysical effects of land cover change- questions that SP simulations are good at making.
+  - use case with physiology that works to explore differences in CTSM5.1 vs. FATES
+  - Then Adrianna can build on this by activating competition modes of the model.  
+
+
+
+
 ## **v0 integration:** _Goal Sept 1, 2020_
 
 - [x] Reduced complexity FATES [Rosie Fisher]
@@ -14,8 +54,8 @@
         - Do we back out the preprocessing LUH data that's being provided on land use time series? See https://github.com/ESCOMP/CTSM/issues/1077
         - Area harvest needs to be on `land_use_timeseries` file.
     - FATES disturbance / harvest happens daily, but harvest data from CTSM provided annually.
-        - Currently FATES harvest  just happens  1x/year.
-    - FATES marks trees that are  harvested, surviving trees that are moved to degraded (secondary) land.  Additional  collateral damage happens from treefall and roadbuilding.  
+        - Currently FATES harvest just happens 1x/year.
+    - FATES marks trees that are harvested, surviving trees that are moved to degraded (secondary) land. Additional collateral damage happens from treefall and roadbuilding.  
         - LUH2 assumes 30% slash, collateral damage from harvest
 
   * More work needed to investigate potential issues with forest age classes being tracked in FATES
