@@ -1,6 +1,12 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# July 1, 2021
+
+## Agenda
+
+- [x] PR 1414
+
 # Jun 23rd, 2021
 
 - [x] Sunniva: news from Norwegian group
