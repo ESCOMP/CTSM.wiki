@@ -5,7 +5,7 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [] Dave: Crops in FATES-SP https://github.com/NGEET/fates/issues/760
+- [ ] Dave: Crops in FATES-SP https://github.com/NGEET/fates/issues/760
 
 # July 1, 2021
 
