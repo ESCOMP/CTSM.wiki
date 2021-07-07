@@ -1,6 +1,12 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# July 8, 2021
+
+## Agenda
+
+- [] Dave: Crops in FATES-SP https://github.com/NGEET/fates/issues/760
+
 # July 1, 2021
 
 ## Agenda
