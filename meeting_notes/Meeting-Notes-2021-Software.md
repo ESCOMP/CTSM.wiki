@@ -5,7 +5,31 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Dave: Crops in FATES-SP https://github.com/NGEET/fates/issues/760
+- [x] Dave: Crops in FATES-SP https://github.com/NGEET/fates/issues/760
+- [x] Bill: GetGlobalWrite
+
+## Crops in FATES-SP
+https://github.com/NGEET/fates/issues/760
+
+Can we have FATES handle crops in SP mode similarly to what's done in non-FATES – i.e., treating crops as grasses, but with a different subgrid structure – one crop per column? This way crops can use the same physics as natural veg in SP mode.
+
+We may need to use Ryan's new column-level logical flag in more places.
+
+Need to check some other subgrid setup (e.g., initSubgridMod, subgridMod) and set up of filters, as well as any new idiosyncracies that are coming in with the FATES-SP PR.
+
+Need to double check that there are no assumptions in FATES that there is only one column that it's operating on, particularly in terms of subgrid weights.
+
+## GetGlobalWrite
+
+Rename: WritePointContext
+
+Places to make sure we use this output:
+- BalanceCheckMod
+- CNBalanceCheck
+- CNPrecisionControl
+- Urban radiation
+
+Could look at all endrun calls... but there are a lot, so maybe defer this.
 
 # July 1, 2021
 
