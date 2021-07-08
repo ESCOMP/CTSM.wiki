@@ -1,7 +1,21 @@
 # 2021 CTSM science meeting notes
+# July 14
+## CTSM tutorial 
+- in person
+- suggested winter / spring 2022
+
+## MIP and other support
+- TRENDY: Data just posted Daniel, will figure out what needs to happen here?
+- SMYLE: Steve wants to run near term forecast with CESM2, with components initialized through May 2021.  Sean's started this process and we need to coordinate next steps.
+- ISIMIP and RECCAP simulations that Wim and Dev have volunteered to help with are using input data from GFDL. I'm assuming they're doing these simulations on their own machines and should generate their own input data, but maybe Sean's script can help with this?  Hopefully this is one we can provide with minimal support...
+
+
+# July 1
+## Joe Hamman presents on his work at [CarbonPlan](https://carbonplan.org/) 
+
 # May 20
 ## Announcements
- - CESM Workshop.  Registration still open for attendence.
+ - CESM Workshop.  Registration still open for attendance.
 
 ## Updates: [FATES-SP, Rosie](https://docs.google.com/presentation/d/1liOyKR5WoAOnJtXj9ph4NegHz3PM89MX9IM7f1aAWx8/edit#slide=id.p)
  - FATES-SP mostly working with PR to FATES-main pending
