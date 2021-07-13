@@ -1,14 +1,15 @@
 # 2021 CTSM science meeting notes
 # July 14
-## CTSM tutorial 
-- in person
-- suggested winter / spring 2022
+## Announcements
+- CTSM tutorial 
+  - in person, suggested May/June 2022
+- MIP and other support
+  - TRENDY: Data just posted Daniel, will figure out what needs to happen here?
+  - SMYLE: Steve wants to run near term forecast with CESM2, with components initialized through May 2021.  Sean's started this process and we need to coordinate next steps.
+  - ISIMIP and RECCAP simulations that Wim and Dev have volunteered to help with are using input data from GFDL. I'm assuming they're doing these simulations on their own machines and should generate their own input data, but maybe Sean's script can help with this?  Hopefully this is one we can provide with minimal support...
 
-## MIP and other support
-- TRENDY: Data just posted Daniel, will figure out what needs to happen here?
-- SMYLE: Steve wants to run near term forecast with CESM2, with components initialized through May 2021.  Sean's started this process and we need to coordinate next steps.
-- ISIMIP and RECCAP simulations that Wim and Dev have volunteered to help with are using input data from GFDL. I'm assuming they're doing these simulations on their own machines and should generate their own input data, but maybe Sean's script can help with this?  Hopefully this is one we can provide with minimal support...
-
+## CESM2-LE results
+- Will presents preliminary results on 21st century changes in snow, runoff, and growing season length
 
 # July 1
 ## Joe Hamman presents on his work at [CarbonPlan](https://carbonplan.org/) 
