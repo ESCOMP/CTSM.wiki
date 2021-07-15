@@ -1,6 +1,20 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# July 15, 2021
+
+## Versioning inputdata
+
+Negin asks about possible changes to inputdata file naming. She has two related proposals:
+1. Changing date stamp on the file to a version number (v1, v2, etc.)
+2. Putting the version number only on a directory rather than every file within it
+
+Bill and Erik feel (2) could be feasible in some situations. Specifically, if everything in a directory is updated all at once, then it makes sense to put the date on the directory rather than every file within the directory. The possible issue is if you think you may need to update one or a subset of files within that directory and it isn't worth recreating the entire directory.
+
+(1) would require a broader CSEG discussion. It seems like there are pros and cons of each....
+
+So one way to decide what to do is: If you find a problem with a given dataset, will it be okay to just update the whole directory? If so, can version the directory; if not (because the files are big, for example), it may be better to version the individual files and not the directory.
+
 # July 8, 2021
 
 ## Agenda
