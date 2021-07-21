@@ -1,6 +1,10 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# July 22nd, 2021
+
+[ ] Erik -- Military time for local history option? Should there be more checking to ensure the interval is contained within the averaging window?
+
 # July 15, 2021
 
 ## Versioning inputdata
