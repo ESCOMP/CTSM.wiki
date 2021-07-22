@@ -3,7 +3,27 @@ We always need a good chunk of time for prioritization and looking at issues
 
 # July 22nd, 2021
 
-[ ] Erik -- Military time for local history option? Should there be more checking to ensure the interval is contained within the averaging window?
+## Agenda
+
+- [x] Erik -- Military time for local history option? Should there be more checking to ensure the interval is contained within the averaging window?
+
+## Local time history option
+
+Currently set up as Lxxxxx where xxxxx is a 5-digit number giving seconds in day.
+
+Erik wonders if it would be better to do this in military time instead of seconds.
+
+We do see some advantage to specifying this in military time – but it could be good to keep it consistent with other ways of specifying time and with how this is implemented in CAM. Since feelings aren't strong, and we aren't sure how much this will be used, let's keep it as is for now.
+
+Should there be more checking to ensure the interval is contained within the averaging window? Probably not necessary.
+
+## Depth to bedrock in NEON data
+
+For CLM5, we limited bedrock depth to 8.5m for spinup reasons. Should think about whether to apply that limiting to NEON data.
+
+## 3rd-party library dependencies in our python tools
+
+We had a long discussion on the topic of 3rd-party library dependencies in our python tools. The basic conclusion is that we'll try to compromise: If a 3rd-party library adds significant value, we'll use it (with approval from the ctsm-software group), but if there is only minor benefit over what's available in the python standard library, then prefer to stick with the standard library and avoid 3rd party dependencies.
 
 # July 15, 2021
 
