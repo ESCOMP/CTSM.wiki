@@ -1,6 +1,12 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# July 29th, 2021
+
+## Agenda:
+
+- [ ] Erik -- Shift time of standup meeting to something Negin can come to.
+
 # July 22nd, 2021
 
 ## Agenda
