@@ -6,6 +6,8 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agenda:
 
 - [ ] Erik -- Shift time of standup meeting to something Negin can come to.
+- [ ] Erik -- NEON changed the format of one of their files that breaks our code. How do we prevent them
+  from doing that?
 
 # July 22nd, 2021
 
