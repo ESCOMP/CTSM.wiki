@@ -171,6 +171,8 @@ You can then obtain the necessary Docker container by running:
 docker pull escomp/base
 ```
 
+Note: For some versions of Docker on a Mac, Docker's CPU usage can remain at 100% even after the documentation build process exits. This seems to be connected with the issue reported in <https://github.com/docker/for-mac/issues/5164>. The issue probably arises because the `build_docs` script mounts your entire home directory in the docker container. You can work around this issue by quitting Docker when you are done building the docs, or by unchecking the option, "Use gRPC FUSE for file sharing" in Docker's preferences. However, note that unchecking that option might have some negative consequences, so you may want to re-enable it when you are done building the documentation if you use Docker for other purposes as well.
+
 ### Install git-lfs
 
 Git-LFS (Large File Support) is needed if you will be adding or editing
