@@ -9,6 +9,10 @@ We always need a good chunk of time for prioritization and looking at issues
 - [ ] Erik -- NEON changed the format of one of their files that breaks our code. How do we prevent them
   from doing that?
 - [ ] Erik/Greg -- Running on LBL's cluster. Load balancing (probably just have the SE's talk this one over).
+- [ ] Erik -- Jim has some trouble with some fire datasets for NEON that isn't obvious to me.
+- [ ] Erik -- Methane/nitrif-denitrif and FATES. Methane was added as an option for FATES recently by Ryan. But, we 
+are discussing how nitrif-dentrif requires Methane, doesn't that mean FATES requires methane? Is FATES without soil decomp?
+Can Methane be turned on without soil BGC?
 - [ ] Erik/Bill -- Jim would like to do a tag that fixes some problems in the latest tag for NEON. Obviously, this
 means without testing on cheyenne.
 
