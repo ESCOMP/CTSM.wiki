@@ -5,16 +5,47 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda:
 
-- [ ] Erik -- Shift time of standup meeting to something Negin can come to.
-- [ ] Erik -- NEON changed the format of one of their files that breaks our code. How do we prevent them
-  from doing that?
-- [ ] Erik/Greg -- Running on LBL's cluster. Load balancing (probably just have the SE's talk this one over).
+- [x] Erik -- Shift time of standup meeting to something Negin can come to.
+- [x] Erik -- NEON changed the format of one of their files that breaks our code. How do we prevent them from doing that?
+- [x] Erik/Greg -- Running on LBL's cluster. Load balancing (probably just have the SE's talk this one over).
 - [ ] Erik -- Jim has some trouble with some fire datasets for NEON that isn't obvious to me.
-- [ ] Erik -- Methane/nitrif-denitrif and FATES. Methane was added as an option for FATES recently by Ryan. But, we 
-are discussing how nitrif-dentrif requires Methane, doesn't that mean FATES requires methane? Is FATES without soil decomp?
-Can Methane be turned on without soil BGC?
-- [ ] Erik/Bill -- Jim would like to do a tag that fixes some problems in the latest tag for NEON. Obviously, this
-means without testing on cheyenne.
+- [x] Erik -- Methane/nitrif-denitrif and FATES. Methane was added as an option for FATES recently by Ryan. But, we are discussing how nitrif-dentrif requires Methane, doesn't that mean FATES requires methane? Is FATES without soil decomp? Can Methane be turned on without soil BGC?
+- [x] Erik/Bill -- Jim would like to do a tag that fixes some problems in the latest tag for NEON. Obviously, this means without testing on cheyenne.
+
+## Standup meetings
+
+Feeling is that these have generally been useful. Will move time to right after the CSEG meeting (Tuesday at 3 pm).
+
+## NEON changed the format of one of their files
+
+NEON changed the format of listing.csv, which breaks our code.
+
+It turns out that Will asked for this change, and told them not to worry about backwards compatibility.
+
+Moving forward, we will ask them to maintain backwards compatibility, but right now things are in flux.
+
+## Other issues with running NEON
+
+Besides the listing.csv issue, there are a couple of other issues that are preventing NEON cases from running right now (one that Jim and Erik are talking about? and a zbedrock issue that impacts some sites)... working through them.
+
+Will plan to do a tag fixing these issues.
+
+## Methane/nitrif-denitrif and FATES
+
+Methane was added as an option for FATES recently by Ryan. But, we are discussing how nitrif-dentrif requires Methane, doesn't that mean FATES requires methane? Is FATES without soil decomp? Can Methane be turned on without soil BGC?
+
+Ryan: FATES works with carbon-only mode BGC active.
+
+Since we always want nitrif-denitrif on, we should always turn the methane model on, with or without FATES.
+
+Will asks: if you are running carbon-only with FATES, why do you care about nitrif-denitrif?
+- Ryan: we don't, really. But the coupling needs to be set up for nutrients (for E3SM for now), so would like to have this active and tested in the coupling with CTSM, too (otherwise would need to do it later).
+
+Bottom line is that we'll remove the switch for methane. (For FATES, it shouldn't matter one way or the other.)
+
+Ryan: one other possibility is that you could separate the portion of the code that is needed for nitrif-denitrif from the rest of the methane model. Then you could just run that. But feeling is that that isn't worth the time.
+
+## 
 
 # July 22nd, 2021
 
