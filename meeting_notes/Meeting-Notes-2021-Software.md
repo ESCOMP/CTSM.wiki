@@ -8,6 +8,7 @@ We always need a good chunk of time for prioritization and looking at issues
 - [ ] Erik -- Shift time of standup meeting to something Negin can come to.
 - [ ] Erik -- NEON changed the format of one of their files that breaks our code. How do we prevent them
   from doing that?
+- [ ] Erik/Greg -- Running on LBL's cluster. Load balancing (probably just have the SE's talk this one over).
 
 # July 22nd, 2021
 
