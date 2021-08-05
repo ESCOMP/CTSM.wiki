@@ -1,6 +1,13 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# August 5th, 2021
+
+## Agenda:
+
+- [ ] Erik -- Can PPE branch be updated without disrupting the science that's already happening with it?
+- [ ] Erik -- Keith can you give me some guidance on the Medlyn branch?
+
 # July 29th, 2021
 
 ## Agenda:
