@@ -5,8 +5,24 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda:
 
-- [ ] Erik -- Can PPE branch be updated without disrupting the science that's already happening with it?
-- [ ] Erik -- Keith can you give me some guidance on the Medlyn branch?
+- [x] Erik -- Can PPE branch be updated without disrupting the science that's already happening with it?
+- [x] Erik -- Keith can you give me some guidance on the Medlyn branch?
+
+## PPE updates
+
+Keith: Probably needs to redo a control anyway given that there is new science since the last control.
+
+At this point, the purposes the PPE branch are serving are:
+- It has the CN matrix changes
+- It's serving as a stable branch for Daniel's work
+
+Maybe the easiest thing for Keith would be to make a one-off branch off of master that adds:
+- CN matrix
+- LUNA daylength change
+
+## Medlyn branch
+
+Plan is for Daniel to incorporate these changes, if he agrees with them.
 
 # July 29th, 2021
 
@@ -15,7 +31,7 @@ We always need a good chunk of time for prioritization and looking at issues
 - [x] Erik -- Shift time of standup meeting to something Negin can come to.
 - [x] Erik -- NEON changed the format of one of their files that breaks our code. How do we prevent them from doing that?
 - [x] Erik/Greg -- Running on LBL's cluster. Load balancing (probably just have the SE's talk this one over).
-- [ ] Erik -- Jim has some trouble with some fire datasets for NEON that isn't obvious to me.
+- [x] Erik -- Jim has some trouble with some fire datasets for NEON that isn't obvious to me.
 - [x] Erik -- Methane/nitrif-denitrif and FATES. Methane was added as an option for FATES recently by Ryan. But, we are discussing how nitrif-dentrif requires Methane, doesn't that mean FATES requires methane? Is FATES without soil decomp? Can Methane be turned on without soil BGC?
 - [x] Erik/Bill -- Jim would like to do a tag that fixes some problems in the latest tag for NEON. Obviously, this means without testing on cheyenne.
 
