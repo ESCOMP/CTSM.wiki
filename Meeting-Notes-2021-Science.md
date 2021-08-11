@@ -1,4 +1,16 @@
 # 2021 CTSM science meeting notes
+# Aug 12
+## Announcements
+- Welcome
+  - Katya Jay, postdoc coming to CU Boulder
+  - Dan Muccio, graduate student at Michigan
+  - Others
+- CTSM tutorial 
+  - May 23-27, 2022
+
+## NEON collaboration and developing single point capabilities in CTSM 
+
+
 # July 14
 ## Announcements
 - CTSM tutorial 
