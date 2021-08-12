@@ -5,19 +5,62 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Bill: Should we remove the statement in the ChangeLog that you need to check the PFS test? I do this because we said we would, but I don't find it at all useful: I feel like we'd really need to dig more into timing data to be able to make a useful comparison.
-- [ ] Erik: Created tools/site_and_regional subdirectory and tools/tests for them as well as changing README files.
- I marked the old scripts as deprecated. Needs some more work to add unit testing and a description of the workflow
- using the subset_data and modify_singlept_site scripts and then we can remove the old scripts and tests for them.
-- [ ] Erik: I marked as fixed in ctsm5.1.dev052 fixed two NEON issues (#1429 and #1446). Negin agrees with the second
- but disagree's that the first is completely resolved, so that should be reopened. 
- Also note it looks to me like there are a couple of outstanding NEON issues, just making sure you are aware.
-- [ ] Erik/Will: Will proposes having MIMIC history variables with MIMICS as a prefix. See my note in #1318. https://github.com/ESCOMP/CTSM/pull/1318#discussion_r687289582
-- [ ] Erik/Will/Sam: We met with Keith Lindsay about the Newton-Krylov spinup methodology he implemented for POP tracers.
- It looks like in principle it's doing something similar to what's being done in CN-Matrix, but in offline python code.
- The diff for CN-Matrix is 25k lines, while Keith has put in a similar size for his python solver repository. To support it for us might be a few hundred lines of YAML code and some specialized pre-conditioner python code.
-- [ ] Erik: Note, I'm going to create surface datasets for TRENDY-2021 with latest ctsm-dev version (ctsm5.1.dev052) rather than
-  the release branch, since now the best mksurfdata_map version is on the release branch.
+- [x] Bill: Should we remove the statement in the ChangeLog that you need to check the PFS test? I do this because we said we would, but I don't find it at all useful: I feel like we'd really need to dig more into timing data to be able to make a useful comparison.
+- [x] Erik: Created tools/site_and_regional subdirectory and tools/tests for them as well as changing README files. I marked the old scripts as deprecated. Needs some more work to add unit testing and a description of the workflow using the subset_data and modify_singlept_site scripts and then we can remove the old scripts and tests for them.
+- [x] Erik: I marked as fixed in ctsm5.1.dev052 fixed two NEON issues (#1429 and #1446). Negin agrees with the second but disagree's that the first is completely resolved, so that should be reopened. Also note it looks to me like there are a couple of outstanding NEON issues, just making sure you are aware.
+- [x] Erik/Will: Will proposes having MIMIC history variables with MIMICS as a prefix. See my note in #1318. https://github.com/ESCOMP/CTSM/pull/1318#discussion_r687289582
+- [x] Erik/Will/Sam: We met with Keith Lindsay about the Newton-Krylov spinup methodology he implemented for POP tracers. It looks like in principle it's doing something similar to what's being done in CN-Matrix, but in offline python code. The diff for CN-Matrix is 25k lines, while Keith has put in a similar size for his python solver repository. To support it for us might be a few hundred lines of YAML code and some specialized pre-conditioner python code.
+- [x] Erik: Note, I'm going to create surface datasets for TRENDY-2021 with latest ctsm-dev version (ctsm5.1.dev052) rather than the release branch, since now the best mksurfdata_map version is on the release branch.
+
+## Checking performance with each tag
+
+The ChangeLog suggests checking performance changes for every tag, but this can turn into a rabbit hole and not be too useful (you really have to dive into the detailed timings for this to be useful).
+
+We won't require checking performance with every tag; we'll just check it if we think performance is likely to have changed.
+
+## site_and_regional subdirectory under tools
+
+Erik: Created tools/site_and_regional subdirectory and tools/tests for them as well as changing README files. I marked the old scripts as deprecated. Needs some more work to add unit testing and a description of the workflow using the subset_data and modify_singlept_site scripts and then we can remove the old scripts and tests for them.
+
+Moved PTCLM there and made what's likely to be the last tag of that before it goes away.
+
+## Thoughts on generic single point functionality
+
+Negin points out: It can be challenging to have a totally generic functionality, because different use cases require overwriting different fields, and you have different data available, etc.
+
+Note that this also relates somewhat to the work Sam is doing to overwrite fields for the simpler models project; plan is to reuse code for those two purposes.
+
+## Parameter naming
+
+For MIMICS, plan is to add a mimics prefix (or something like that) to each variable.
+
+(Something like this will be even more important when we eventually move all parameters to an on-the-fly generated netcdf param file.)
+
+## Newton-Krylov spinup methodology
+
+Erik/Will/Sam: We met with Keith Lindsay about the Newton-Krylov spinup methodology he implemented for POP tracers. (This is something that he developed himself.) It looks like in principle it's doing something similar to what's being done in CN-Matrix, but in offline python code. The diff for CN-Matrix is 25k lines, while Keith has put in a similar size for his python solver repository. To support it for us might be a few hundred lines of YAML code and some specialized pre-conditioner python code.
+
+Will is considering this for MIMICS. Keith made it sound like the Newton-Krylov code can handle soil BGC spinup pretty easily. Will feels like this is a potentially promising way to handle spinup.
+
+We would lose the traceability piece of the matrix code, though none of us knows how to use that anyway.
+
+Another advantage of the Newton-Krylov approach is that there is in-house expertise, which isn't as much the case for the matrix code.
+
+Plan is to test the Newton-Krylov with the BGC code. Can compare answers, look at speeds, etc.
+
+For MIMICS, this is appealing because we can get the spinup method working for our current BGC code, then use that same spinup method for MIMICS - separating the concerns of implementing MIMICS and doing the spinup.
+
+The way Keith does this is: runs ocean for some amount of time, then spits out restart file (for final state) and history files (with time averages). Then the Newton-Krylov solver looks at the states and tendencies, then analytically solves to try to get equilibrium.
+
+You then do this for a few iterations. May need to pass vegetation states, not just soil pools.
+
+One other argument for this is that it may work more easily with FATES (Matrix would have been really challenging with FATES).
+
+One possible downside with this method is that you need to maintain the state transitions (i.e., what fluxes flow into what states) separately in yaml & Fortran; but the benefits likely outweigh this. (This ties in with the preconditioner, I think, but don't really understand this....)
+
+We should probably get a presentation and discussion from Keith L at a CLM-science meeting so we can all understand this better.
+
+Ryan's sense is that FATES isn't amenable to matrix methods, because there are so many nonlinear terms. That's what Yiqi has said about MIMICS, too, though Keith L has given Will the impression that this method can work for MIMICS.
 
 # August 5th, 2021
 
