@@ -6,6 +6,11 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agenda
 
 - [ ] Bill: Should we remove the statement in the ChangeLog that you need to check the PFS test? I do this because we said we would, but I don't find it at all useful: I feel like we'd really need to dig more into timing data to be able to make a useful comparison.
+- [ ] Erik: Created tools/site_and_regional subdirectory and tools/tests for them as well as changing README files.
+ I marked the old scripts as deprecated. Needs some more work to add unit testing and a description of the workflow
+ using the subset_data and modify_singlept_site scripts and then we can remove the old scripts and tests for them.
+- [ ] Erik: Want to make sure Negin agree's that ctsm5.1.dev052 fixed two NEON issues (#1429 and #1446).
+
 
 # August 5th, 2021
 
