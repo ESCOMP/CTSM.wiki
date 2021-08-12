@@ -11,6 +11,10 @@ We always need a good chunk of time for prioritization and looking at issues
  using the subset_data and modify_singlept_site scripts and then we can remove the old scripts and tests for them.
 - [ ] Erik: Want to make sure Negin agree's that ctsm5.1.dev052 fixed two NEON issues (#1429 and #1446).
 - [ ] Erik/Will: Will proposes having MIMIC history variables with MIMICS as a prefix. See my note in #1318. https://github.com/ESCOMP/CTSM/pull/1318#discussion_r687289582
+- [ ] Erik/Will/Sam: We met with Keith Lindsay about the Newton-Krylov spinup methodology he implemented for POP tracers.
+ It looks like in principle it's doing something similar to what's being done in CN-Matrix, but in offline python code.
+ On the order of a few k lines rather than 25k lines. To support it for us might be a few hundred lines of YAML code and
+ some specialized pre-conditioner python code.
 
 
 # August 5th, 2021
