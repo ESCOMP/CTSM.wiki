@@ -6,6 +6,7 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agenda
 
 - [ ] Erik/Negin: Adopt "black" for our python process? https://black.readthedocs.io/en/stable/index.html
+- [ ] Erik/Negin: Also google standard: https://google.github.io/styleguide/pyguide.html
 
 # August 12, 2021
 
