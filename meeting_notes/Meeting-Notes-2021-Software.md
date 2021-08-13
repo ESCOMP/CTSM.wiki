@@ -1,6 +1,12 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# August 19th, 2021
+
+## Agenda
+
+- [ ] Erik/Negin: Adopt "black" for our python process? https://black.readthedocs.io/en/stable/index.html
+
 # August 12, 2021
 
 ## Agenda
