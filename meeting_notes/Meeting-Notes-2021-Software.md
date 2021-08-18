@@ -6,6 +6,7 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agenda
 
 - [ ] Erik/Negin: Adopt "black" for our python process? https://black.readthedocs.io/en/stable/index.html
+  - Bill: I have no objections to this in principle, though since I don't feel that the problems it solves are significant, I'm concerned about the need to be careful about how this is integrated into the workflow for it to do more good than harm – specifically in terms of doing big reformats that can result in merge conflicts. If someone can propose an easy way (that won't take much of anyone's time to set up) to integrate this robustly into the development workflow, then I'm open to it. It may also be worth coordinating with Jason Boutte at LBL(?) who has proposed something similar for CIME, so that this is done consistently across these projects.
 - [ ] Erik/Negin: Also google standard: https://google.github.io/styleguide/pyguide.html
 - [ ] Erik: Tools to create calling tree? Came up in CESM tutorial...
 
