@@ -14,6 +14,7 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agenda
 
 - [ ] Erik: Tools to create calling tree? Came up in CESM tutorial...
+- [ ] Erik: What involvement should Peter have for new raw datasets coming in? Is he the scientific lead on this? When do we have him present to us? Should he be involved in the tools project with Negin and Sam?
 
 # August 12, 2021
 
