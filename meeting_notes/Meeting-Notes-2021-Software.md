@@ -13,8 +13,28 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Erik: Tools to create calling tree? Came up in CESM tutorial...
-- [ ] Erik: What involvement should Peter have for new raw datasets coming in? Is he the scientific lead on this? When do we have him present to us? Should he be involved in the tools project with Negin and Sam?
+- [x] Erik: Tools to create calling tree? Came up in CESM tutorial...
+- [x] Erik: What involvement should Peter have for new raw datasets coming in? Is he the scientific lead on this? When do we have him present to us? Should he be involved in the tools project with Negin and Sam?
+
+## Tools to create calling tree?
+
+We're not aware of tools, at least for Fortran.
+
+Dave: if we had a tool that allowed you to dynamically jump between things that would be great.
+
+Bill showed some aspects of this using Fortran language server (available in any editor) but not the full hierarchy for Fortran (as you can get in other languages like python).
+
+## New raw datasets
+
+There are a number of projects that are pushing towards 3km resolution, so we need to think about how to get a collection of raw datasets that can support that.
+
+We'll have some more discussions on new raw datasets in general – who's involved, who (if anyone) will lead this....
+
+For some work, Peter has put all of the raw datasets at the same resolution... we'd need to talk about that approach vs. what we currently do.
+
+For CLASP, we'll need to come up with a characteristic length scale – which is essentially how connected different surface types are.
+
+We had some discussion about supporting high resolution datasets in our surface dataset generation toolchain. At first this felt concerning. But actually, if we're talking about a relatively small number of resolutions, and on our own systems, then we can continue to limp along with the regridding toolchain we have. And even in terms of community support, as long as the number of grids isn't too great, we could treat this creation of surface datasets as a support we provide: that might be easier than trying to maintain OCGIS robustly for all users.
 
 # August 12, 2021
 
