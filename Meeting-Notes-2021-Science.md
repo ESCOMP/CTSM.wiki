@@ -5,6 +5,7 @@
 
 ## CLM / CTSM Accomplishments 
 Examples of fields where CESM, since its inception, had a profound impact on, changing the course of that particular field, leading to breakthrough science with major / broad impacts including on society. Ideally, CESM should be the first to recognize the importance of these efforts, leading them, and showing its breakthrough impacts.  
+- _For each such topic, a slide is requested stating the importance of the work and its impacts. If you can provide such a topic and its slide, please send them my way by 31 August._
 
 # Aug 12
 ## Announcements
