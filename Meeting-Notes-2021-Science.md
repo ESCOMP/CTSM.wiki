@@ -1,4 +1,11 @@
 # 2021 CTSM science meeting notes
+# Aug 26
+
+## CTSM website
+
+## CLM / CTSM Accomplishments 
+Examples of fields where CESM, since its inception, had a profound impact on, changing the course of that particular field, leading to breakthrough science with major / broad impacts including on society. Ideally, CESM should be the first to recognize the importance of these efforts, leading them, and showing its breakthrough impacts.  
+
 # Aug 12
 ## Announcements
 - Welcome
