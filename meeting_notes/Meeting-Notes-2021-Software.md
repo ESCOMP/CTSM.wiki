@@ -7,8 +7,12 @@ We always need a good chunk of time for prioritization and looking at issues
 
 - [ ] Erik/Negin: Adopt "black" for our python process? https://black.readthedocs.io/en/stable/index.html
   - Bill: I have no objections to this in principle, though since I don't feel that the problems it solves are significant, I'm concerned about the need to be careful about how this is integrated into the workflow for it to do more good than harm – specifically in terms of doing big reformats that can result in merge conflicts. If someone can propose an easy way (that won't take much of anyone's time to set up) to integrate this robustly into the development workflow, then I'm open to it. It may also be worth coordinating with Jason Boutte at LBL(?) who has proposed something similar for CIME, so that this is done consistently across these projects.
+ - Erik: I'd like to propose that we setup a github action that just verifies checked in code is validated by black. This could be similar to the action we have to make sure [ ] are addressed in a PR. It will take us running our python code through black by hand beforehand.
 - [ ] Erik/Negin: Also google standard: https://google.github.io/styleguide/pyguide.html
 - [ ] Erik: Prepare for possible reversion by putting things that might be reverted in single commits (or a small number). And it's good to easily identify them. That's another advantage of having simple issues to provide that identification. If you create an issue for something that ends up being reverted the documentation for it will all be in one place, and it will be easy to find the commit hashes involved. This is also why I'd say it's best to not "--squash" merges so that you get this kind of finer resolution of commits.
+- [ ] Erik: Half degree issues
+- [ ] Erik: Half degree PE layout.
+- [ ] Erik: For our Dynamic lakes test I need to allow methane to be off, but use_nitrif_denitrif on for BGC mode. I wanted to only allow use_nitrif_denitrif/methane to be switched for FATES. Doing so would require putting together another test. What I'm doing now is that this is marked as a warning and the model dies in preview_namelist, but you can allow it with an ignore-warnings flag.
 
 # August 19th, 2021
 
