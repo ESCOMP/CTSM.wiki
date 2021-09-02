@@ -5,14 +5,54 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Erik: I noticed we should run pylint on buildnml/buildlib
-- [ ] Erik: I uncovered issue #1372, when MCT is removed it would be good to resolve this.
+- [x] Erik: I noticed we should run pylint on buildnml/buildlib
+- [x] Erik: I uncovered issue #1372, when MCT is removed it would be good to resolve this.
    In looking at it I became concerned about NUOPC validation, but maybe I shouldn't worry...
-- [ ] Erik: check_input_data gives a message about any file that's purposely set to " " (like finidat).
+- [x] Erik: check_input_data gives a message about any file that's purposely set to " " (like finidat).
    Maybe we should remove those from ctsm.input_data_list?
-- [ ] Dave: Lots of new output variables in latest tag, how should we manage the variable list html?
-- [ ] Dave: Peter has time to start working on LULCC in FATES.  Perhaps devote some of this meeting to LULCC in FATES technical discussion next week?
-- [ ] Dave: I was contacted about a possible NASA proposal to implement carbon riverine transport into MOSART ... but wondering if I should push them to mizuRoute.  Quick discussion about mizuRoute.
+- [x] Dave: Lots of new output variables in latest tag, how should we manage the variable list html?
+- [x] Dave: Peter has time to start working on LULCC in FATES.  Perhaps devote some of this meeting to LULCC in FATES technical discussion next week?
+- [x] Dave: I was contacted about a possible NASA proposal to implement carbon riverine transport into MOSART ... but wondering if I should push them to mizuRoute.  Quick discussion about mizuRoute.
+
+## Running pylint on buildnml / buildlib
+
+We should do this.
+
+Bill's thought: would like to move the implementation into python/ctsm, then this will happen automatically.
+
+## check_input_data warning for blank files
+
+Feeling is: remove these blank files from the input data list, to avoid this warning that could be confusing.
+
+## HTML documentation of available output variables
+
+We should keep https://escomp.github.io/ctsm-docs/versions/master/html/users_guide/setting-up-and-running-a-case/master_list_file.html up to date.
+
+In addition, Dave suggests that we add some version of the file to the clm50 documentation... doesn't need to be absolutely correct.
+
+Also would like to have a version of this page for a FATES case. So have a second test that turns this on for a FATES case. Long-term we might want to just have a single page (especially once FATES history variables are namespaced with a FATES prefix), but for now a FATES case won't turn on a bunch of BGC variables, so we really do need two versions for the time being.
+
+Also, add cautionary note at the top saying: not all variables are relevant / present for all cases.
+
+If it's easy, also add what case was run at the top of this file... but that might turn into a rabbit hole, in which case we won't worry about it.
+
+## Peter working on LULCC in FATES
+
+We'll plan to talk more about this soon.
+
+A starting point would be having Peter pass in the information FATES would need, which includes some of the raw information (rather than the processed information that we currently have).
+
+## MOSART vs. mizuRoute....
+
+We're stuck in an in-between state: we don't have in-house expertise in MOSART, but mizuRoute isn't fully operational yet.
+
+What are the barriers with adopting mizuRoute at this point?
+- Jim Edwards recently fixed an issue with pio
+- For mizuRoute's standard (complex) grids, there are issues creating the mapping files with ESMF. Naoki has a script to do this, but there isn't a simple process to do this for new land grids.
+- Special cases, such as irrigation, ice runoff
+- See also https://github.com/NCAR/mizuRoute/issues?q=is%3Aopen+is%3Aissue+label%3Acesm-coupling
+
+We'll probably try to push down the mizuRoute path.
 
 # August 26th, 2021
 
