@@ -1,6 +1,16 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# September 2nd, 2021
+
+## Agenda
+
+- [ ] Erik: I noticed we should run pylint on buildnml/buildlib
+- [ ] Erik: I uncovered issue #1372, when MCT is removed it would be good to resolve this.
+   In looking at it I became concerned about NUOPC validation, but maybe I shouldn't worry...
+- [ ] Erik: check_input_data gives a message about any file that's purposely set to " " (like finidat).
+   Maybe we should remove those from ctsm.input_data_list?
+
 # August 26th, 2021
 
 ## Agenda
