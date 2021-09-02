@@ -12,6 +12,7 @@ We always need a good chunk of time for prioritization and looking at issues
    Maybe we should remove those from ctsm.input_data_list?
 - [ ] Dave: Lots of new output variables in latest tag, how should we manage the variable list html?
 - [ ] Dave: Peter has time to start working on LULCC in FATES.  Perhaps devote some of this meeting to LULCC in FATES technical discussion next week?
+- [ ] Dave: I was contacted about a possible NASA proposal to implement carbon riverine transport into MOSART ... but wondering if I should push them to mizuRoute.  Quick discussion about mizuRoute.
 
 # August 26th, 2021
 
