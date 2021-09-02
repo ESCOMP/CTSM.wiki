@@ -10,6 +10,8 @@ We always need a good chunk of time for prioritization and looking at issues
    In looking at it I became concerned about NUOPC validation, but maybe I shouldn't worry...
 - [ ] Erik: check_input_data gives a message about any file that's purposely set to " " (like finidat).
    Maybe we should remove those from ctsm.input_data_list?
+- [ ] Dave: Lots of new output variables in latest tag, how should we manage the variable list html?
+- [ ] Dave: Peter has time to start working on LULCC in FATES.  Perhaps devote some of this meeting to LULCC in FATES technical discussion next week?
 
 # August 26th, 2021
 
