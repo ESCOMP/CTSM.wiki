@@ -1,4 +1,9 @@
 # 2021 CTSM science meeting notes
+-----
+
+# Sept 9
+## Update on FATES-Spitfire results from Jackie Shuman
+
 # Aug 31 – CTSM SSG meeting
 ## Update from Dave Lawrence
 ### Status update
