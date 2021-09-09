@@ -5,8 +5,9 @@ We always need a good chunk of time for prioritization and looking at issues
 
 - [ ] Dave/Peter: Talk about LULCC in FATES
 - [ ] Erik: Propose most PR's be drafts. Only have open PR's on top five or so that have a card in Upcoming Tags and are the ones at the top. If someone is working on more than on PR, only the next one should be open.
-- [ ] Erik: mizuRoute would like to do it's development with the 360x720cru grid. I stopped making those files by default should we reconsider this?
-- [ ] Erik: Adrianna is doing some work on the single point effort. It seems like we should coordinate this with Negin and the NEON effort.
+- [ ] Erik: mizuRoute would like to do it's development with the 360x720cru grid. I stopped making those files by default should we reconsider this? Should I make some now for that use? When running with mizuRoute do we want to always run CTSM on a regular grid and mizuRoute on HRU's, or would we want to run CTSM on HRU's as well? If the later we'd have to use Naoki's mapping to create the mapping files for mksurfdata_map.
+- [ ] Erik: Adrianna is doing some work on the single point effort, which is great. It just seems like we should coordinate this with Negin and the NEON effort. Maybe another meeting?
+- [ ] Erik: Who are the people interested in SLIM? I think it's Isla, Marysa, Wenwen, Dave and Gordon? I have a meeting on Friday for the kick off...
 
 # September 2nd, 2021
 
