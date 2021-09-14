@@ -136,14 +136,14 @@
    > 2000
 
    > finidat = From Year 2000 of GSWP3V1 + CTSM5.1SP Historical (ctsn51sp_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist.clm2.r.2000-01-01-00000.nc)
-* FHIST + CAM6/CLM5.0SP
+* FHIST + CAM6/CLM5.0SP (cam6clm50sp_cesm23a02cPPEn08ctsm51d030_1deg_hist; COMPLETE)
 
    > --compset HIST_CAM60_CLM50%SP_CICE%PRES_DOCN%DOM_MOSART_CISM2%NOEVOLVE_SWAV
 
    > 1979-2014
 
    > finidat = From Meg's f.e21.FHIST.f09_f09_mg17.CESM2-NoDrySoilLayer.001 (f.e20.FHIST.f09_f09.cesm2_1.001_v2.clm2.r.1979-01-01-00000.nc)
-* FHIST + CAM6/CTSM5.1SP
+* FHIST + CAM6/CTSM5.1SP (cam6ctsm51sp_cesm23a02cPPEn08ctsm51d030_1deg_hist; COMPLETE)
 
    > --compset HIST_CAM60_CTSM51%SP_CICE%PRES_DOCN%DOM_MOSART_CISM2%NOEVOLVE_SWAV
 
