@@ -137,7 +137,7 @@ Appendix](#Relying-more-heavily-on-the-Docker-container), because it has
 even fewer initial installation requirements. That solution may also
 work more smoothly on a Windows system, though we have run the primary
 method successfully on Windows after ensuring that we have an executable
-named python3 installed.***
+named python3 installed.**
 
 ## One-time setup needed for a given machine
 
