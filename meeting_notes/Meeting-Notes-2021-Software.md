@@ -5,6 +5,7 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 - [ ] Dave/Peter: Talk about LULCC in FATES
+- [ ] Erik: 360x720cru mask -- I was going to use the tx0.1v3 ocean mask, but it wasn't available. MOM is actually running a 0.66 degree grid, which is maybe more appropriate?
 
 # September 9th, 2021
 
