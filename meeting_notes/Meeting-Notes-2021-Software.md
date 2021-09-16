@@ -4,8 +4,44 @@ We always need a good chunk of time for prioritization and looking at issues
 # September 16, 2021
 
 ## Agenda
-- [ ] Dave/Peter: Talk about LULCC in FATES
-- [ ] Erik: 360x720cru mask -- I was going to use the tx0.1v3 ocean mask, but it wasn't available. MOM is actually running a 0.66 degree grid, which is maybe more appropriate?
+- [x] Dave/Peter: Talk about LULCC in FATES
+- [x] Erik: 360x720cru mask -- I was going to use the tx0.1v3 ocean mask, but it wasn't available. MOM is actually running a 0.66 degree grid, which is maybe more appropriate?
+- [x] PPE tests
+
+## 360x720cru mask
+
+Probably doesn't matter hugely. Anything that works should be fine.
+
+Erik got things working with the tx0.1v3 mask, so will probably go with that.
+
+## PPE tests
+
+Want to run a parallel SP perturbed parameter experiment.
+
+First step is figuring out which parameters apply to SP. Doing that by simply running a set of short runs and seeing which ones are bit-for-bit.
+
+Next phase: ramping up to PPE with tower sites.
+- Ideally, we'd have a flexible system that could run over different sets of sites: NEON, PLUMBER, etc. (or a subset of one of those). One challenge of non-NEON sites is that there is more variability between sites.
+- Note that PLUMBER would be somewhat similar to NEON, in that we have met data from the tower sites.
+
+Dave: there is an initial prestaging of data; that's already been done for the PLUMBER sites and Ameriflux sites; similarly, we have already preprocessed the forcing data. So then the question is whether it's worth having a similar process for running these different classes of sites.
+
+Will: it could be useful to have a set of usermods directories for these other sites, like we do for NEON. This points to the correct surface dataset, etc.
+
+Keith: one difference between PLUMBER runs and NEON runs is that they wanted the output in local time. So they start the model at a time that starts at local midnight; his script figures out what time that is. That would need to be implemented in the NEON scripts. Erik: that could be done in the usermods directory.
+
+Negin: distinction between running for tower sites vs. running for any arbitrary single point. Do we want a separate capability for running for any arbitrary single point (like what Adrianna is working on)? That will be discussed in an upcoming meeting.
+
+Adrianna: Ideally we'd share as much code as possible between those two use cases.
+- Dave: some examples of things that would be in common are: handling spinup; higher temporal frequency output
+
+In terms of non-uniformity: Erik suggests this can be done in the usermods directory.
+
+Strategies for running multiple sites in a single job: either multi-driver (the new version of multi-instance), or sparse grid.
+- There are some performance considerations, but feeling is that that isn't the big bottleneck.
+- A bigger issue is file management.
+- But any of these tricks would be hard with the non-uniform PLUMBER sites.
+- Overall feeling is that this probably isn't worth dealing with for now.
 
 # September 9th, 2021
 
