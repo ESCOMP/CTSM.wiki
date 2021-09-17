@@ -70,7 +70,7 @@ In your terminal window, type::
 
    mkdir ~/Desktop/Simulations
 
-* There are two options for running the container in step 4. Choose either Step 4a, which uses the command line (recommended), or Step 4b, which uses the GUI interface within the Docker App.
+*There are two options for running the container in step 4. Choose either Step 4a, which uses the command line (recommended), or Step 4b, which uses the GUI interface within the Docker App.*
 
  
 
