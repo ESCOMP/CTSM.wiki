@@ -14,6 +14,8 @@
 
   * `CLM5/CTSM5.1 Simulations <https://github.com/ESCOMP/CTSM/wiki/CLM5-CTSM5.1-Simulations>`_
 
+  * `Getting started with the CESM-Lab container <https://github.com/ESCOMP/CTSM/wiki/CESM-Lab>`_
+
 * Bugs/Issues
 
   * `Major bugs/issues in CLM5 <https://github.com/ESCOMP/CTSM/wiki/Major-bugs-and-issues-in-CLM5>`_
