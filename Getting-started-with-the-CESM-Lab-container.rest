@@ -1,5 +1,10 @@
 .. sectnum::
 
+The following instructions describe how to download docker, get the CESM-Lab container, and run the CESM-Lab for NEON tower sites.
+
+If you prefer to see a slide deck with more images, see this `Docker Tutorial
+<https://docs.google.com/presentation/d/1iFAwUMJxUMsMuCg4VB40T8s3itVX8j--4uL46XzEin4/edit?usp=sharing>`_.
+
 .. contents::
 
 .. _container-basics:
@@ -67,15 +72,15 @@ Set up a directory for your simulations
 In your terminal window, type::
 
    mkdir ~/Desktop/Simulations
-
-*There are two options for running the container in step 4. Choose either Step 4a, which uses the command line (recommended), or Step 4b, which uses the GUI interface within the Docker App.*
-
  
 ============
 Running CESM-Lab on the command line
 ============
+There are two options for running the container.
 
-*This runs the container using an interactive session. Descriptions are included below the command line to help understand what it’s doing.*
+The example below walks through the command line option (recommended), but this `Docker Tutorial <https://docs.google.com/presentation/d/1iFAwUMJxUMsMuCg4VB40T8s3itVX8j--4uL46XzEin4/edit?usp=sharing>`__ *also walks trough using the GUI interface within the Docker App.
+
+**This runs the container using an interactive session.** *Descriptions are included below the command line to help understand what it’s doing.*
 
 In your terminal window, type:: 
 
@@ -122,6 +127,26 @@ Accessing the NEON Tower Simulation Tutorial
 
 *Follow the tutorial instructions to run a NEON tower site simulation & explore the data*
 
-**Note:** *If you want to access the container again in the future and do not end your session, you can open a web browser and point to the container (Step 6). If you end your session (Step 8 or rebooting your computer), you can restart the container from Step 5
+**Note:** 
+
+* *If you want to access the container again in the future and do not end your session, you can open a web browser and point to the container (Step 6).* 
+
+* *If you end your session (Step 8) or restart your computer, you can restart the container from Step 5*
+
+
+.. _ending-your-session:
+
+============
+Ending your session
+============
+**When you are ready to close your session**
+
+Identify active sessions by typing the following into terminal::
+
+   docker ps 
+
+Once the container ID has been identified, kill the job by typing the following into terminal::
+
+   docker kill <session ID> 
 
 
