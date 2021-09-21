@@ -78,7 +78,7 @@ Running CESM-Lab on the command line
 ============
 There are two options for running the container.
 
-The example below walks through the command line option (recommended), but this `Docker Tutorial <https://docs.google.com/presentation/d/1iFAwUMJxUMsMuCg4VB40T8s3itVX8j--4uL46XzEin4/edit?usp=sharing>`__ *also walks trough using the GUI interface within the Docker App.
+The example below walks through the command line option (recommended), but this `Docker Tutorial <https://docs.google.com/presentation/d/1iFAwUMJxUMsMuCg4VB40T8s3itVX8j--4uL46XzEin4/edit?usp=sharing>`__ also walks trough using the GUI interface within the Docker App.
 
 **This runs the container using an interactive session.** *Descriptions are included below the command line to help understand what it’s doing.*
 
