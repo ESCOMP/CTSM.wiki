@@ -141,7 +141,7 @@ Ending your session
 ============
 **When you are ready to close your session**
 
-Identify active sessions by typing the following into terminal. (**Note,** you may need to open a new terminal to do this)::
+Identify active sessions by typing the following into terminal. (**Note,** you may need to open a new terminal window to do this)::
 
    docker ps 
 
