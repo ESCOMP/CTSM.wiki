@@ -23,6 +23,11 @@
   - Considering how to grouping / combining patches onto columns (although abandon pastures != logged secondary forest).
   - FATES legacy has constraints on the number of patches that each column can hold (currently 14).
 
+#### Dave suggested that CTSM take the pain of implementing this first, and letting ELM take/learn our lessons.
+- Ryan and others will coordinate on the FATES side.
+- Charlie noted that Michael Keller wants this badly for NGEE-Tropics
+
+
 ## June 2021 conversation
 
 ### What does the CTSM-FATES integration look like?
