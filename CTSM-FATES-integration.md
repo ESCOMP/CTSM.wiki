@@ -13,6 +13,7 @@
 - Continued previous conversation re. use of stream, vs. modified surface datasets or land use timeseries
   - Erik noted flexibility provided with streams for interpolation and maintainability are advantageous see [#1077](https://github.com/ESCOMP/CTSM/issues/1077)
   - This may not be best for ELM, since they aren't using nuopc, which would mean using something similar to the land use timeseries at different resolutions. Erik hopes that although it would be different MCT does support streams, but slightly differently.
+  - Erik also adds the idea that we could implement this for MCT as well as NUOPC for CTSM as the former could be copied directly for ELM. The main thing we need to do is to make sure how we do it in NUOPC should still work for MCT (for example make sure we aren't doing 3D interpolation for example). Even if we don't do a full implementation in MCT for CTSM if we can do the pseudocode for it -- we should be able to show it could be adopted by ELM.
   - Jennifer said she'd look into this for ELM. Maybe Jennifer, Erik, Ryan, and Peter should meet to discuss?
 
 #### Peter's initial focus will be on [passing this information](https://github.com/ESCOMP/CTSM/issues/1077#issuecomment-656354814) from LUH2 into FATES
