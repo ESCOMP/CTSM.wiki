@@ -20,7 +20,8 @@
 - Ryan suggested parallel efforts would be helpful on the FATES side addressing [FATES #450](https://github.com/NGEET/fates/issues/450)
   - Determine how to handle primary and secondary forests as separate columns or patches.  
   - How to handle pastures?
-  - Considering how to grouping / combining patches onto columns.
+  - Considering how to grouping / combining patches onto columns (although abandon pastures != logged secondary forest).
+  - FATES legacy has constraints on the number of patches that each column can hold (currently 14).
 
 ## June 2021 conversation
 
