@@ -9,6 +9,7 @@ We always need a good chunk of time for prioritization and looking at issues
 - [ ] Erik: Plan for move to NUOPC. We should give some guidance to users in wiki, README files, and ctsm-dev. And also
   go over some of this in a CLM science meeting. I think Mariana's PR should go before the update, and then the NEON UI
   afterwards. We also want to have cesm2_3_beta06 to happen before we do the update in CTSM.
+- [ ] Erik: There's some work we need to get into NUOPC for the Hillslope model. See: https://github.com/ESCOMP/CMEPS/pull/230, https://github.com/ESCOMP/CESM_share/pull/9 and then this issue: https://github.com/ESCOMP/CDEPS/issues/120
 
 # September 16, 2021
 
