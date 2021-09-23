@@ -1,8 +1,18 @@
 # 2021 CTSM science meeting notes
 -----
 
+# Sept 23
+## [CTSM Wins!](https://docs.google.com/presentation/d/1YyKqPZrtjHJmKpp5sH5wYfjpOigj_p3qfJw2SlDuqbI/edit?usp=sharing)
+Updates on projects, accomplishments, and newly funded projects
+
+## Andy Wood presents on [Water Forecasting](https://drive.google.com/file/d/1NHlmlwHrVJvSwF3EUbKFXqV9nbpdF94i/view?usp=sharing) 
+
+
+
 # Sept 9
 ## Update on FATES-Spitfire results from Jackie Shuman
+
+
 
 # Aug 31 – CTSM SSG meeting
 ## Update from Dave Lawrence
