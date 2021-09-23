@@ -1,6 +1,12 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# September 23, 2021
+
+## Agenda
+
+- [ ] Erik/Adrianna: Adrianna suggests making Tutorial video of small tasks. Possibly split existing video up.
+
 # September 16, 2021
 
 ## Agenda
