@@ -1,5 +1,27 @@
 # Goals Notes and milestones for  CTSM-FATES integration
 
+## Sept 2021 conversation on LULCC
+### See the [FATES project board](https://github.com/NGEET/fates/projects/2) for additional details / updates
+### Notes:
+- Peter shared complexity of land use transition matrix with LUH2 dataset in CTSM
+- Charlie emphasized need to use **area weighted harvest** (not mass weighted as currently used in CTSM5)
+- Peter and Dave asked what versions of FATES we want this working with
+  - Charlie wanted to keep it generalizable so that patches keep land use labels.
+- Dave wanted to keep this discussion focused on LULCC, but not the crop model in the HLM.
+- Dave confirmed that we need to integrate into current logging scheme implemented in FATES.
+- Jennifer echoed desire to coordinate & work together with ELM and CTSM efforts.
+- Continued previous conversation re. use of stream, vs. modified surface datasets or land use timeseries
+  - Erik noted flexibility provided with streams for interpolation and maintainability are advantageous see [#1077](https://github.com/ESCOMP/CTSM/issues/1077)
+  - This may not be best for ELM, since they aren't using nuopc, which would mean using something similar to the land use timeseries at different resolutions.
+  - Jennifer said she'd look into this for ELM
+
+#### Peter's initial focus will be on [passing this information](https://github.com/ESCOMP/CTSM/issues/1077#issuecomment-656354814) from LUH2 into FATES
+- Subsequent efforts on the FATES side will have to be on deciding on what to do with this information in FATES 
+- Ryan suggested parallel efforts would be helpful on the FATES side addressing [FATES #450](https://github.com/NGEET/fates/issues/450)
+  - Determine how to handle primary and secondary forests as separate columns or patches.  
+  - How to handle pastures?
+  - Considering how to grouping / combining patches onto columns.
+
 ## June 2021 conversation
 
 ### What does the CTSM-FATES integration look like?
