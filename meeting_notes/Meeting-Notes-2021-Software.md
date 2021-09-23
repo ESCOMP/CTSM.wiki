@@ -6,6 +6,8 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agenda
 
 - [ ] Erik/Adrianna: Adrianna suggests making Tutorial video of small tasks. Possibly split existing video up.
+- [ ] Erik: Plan for move to NUOPC. We should give some guidance to users in wiki, README files, and ctsm-dev. And also
+  go over some of this in a CLM science meeting.
 
 # September 16, 2021
 
