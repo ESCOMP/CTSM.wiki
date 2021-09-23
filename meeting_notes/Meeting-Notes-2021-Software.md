@@ -5,11 +5,43 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Erik/Adrianna: Adrianna suggests making Tutorial video of small tasks. Possibly split existing video up.
-- [ ] Erik: Plan for move to NUOPC. We should give some guidance to users in wiki, README files, and ctsm-dev. And also
-  go over some of this in a CLM science meeting. I think Mariana's PR should go before the update, and then the NEON UI
-  afterwards. We also want to have cesm2_3_beta06 to happen before we do the update in CTSM.
-- [ ] Erik: There's some work we need to get into NUOPC for the Hillslope model. See: https://github.com/ESCOMP/CMEPS/pull/230, https://github.com/ESCOMP/CESM_share/pull/9 and then this issue: https://github.com/ESCOMP/CDEPS/issues/120
+- [x] Erik/Adrianna: Adrianna suggests making Tutorial video of small tasks. Possibly split existing video up.
+- [x] Erik: Plan for move to NUOPC. We should give some guidance to users in wiki, README files, and ctsm-dev. And also go over some of this in a CLM science meeting. I think Mariana's PR should go before the update, and then the NEON UI afterwards. We also want to have cesm2_3_beta06 to happen before we do the update in CTSM.
+- [x] Erik: There's some work we need to get into NUOPC for the Hillslope model. See: https://github.com/ESCOMP/CMEPS/pull/230, https://github.com/ESCOMP/CESM_share/pull/9 and then this issue: https://github.com/ESCOMP/CDEPS/issues/120
+
+## datm reading calendar attributes
+
+Will discovered that datm is now reading calendar attributes – in particular, noleap vs. Gregorian. Just need to be aware of this: it needs to be set correctly on the files.
+
+## Video tutorials
+
+Adrianna suggests that some short video tutorials could be a helpful way for people to learn various things. e.g., screencasts of doing git stuff, how to find errors in logs, etc.
+
+Having these on YouTube would let us see how much they're being viewed.
+
+Having either short videos or videos broken into short chapters could be more useful than a single, multi-hour video. It sounds like adding chapter bookmarks to a video is pretty easy: see https://support.google.com/youtube/answer/9884579?hl=en
+
+One thing we could do is, for the next CTSM tutorial, focus on how we can break things down into videos that can be posted.
+
+Another thing we can do is: next time we see some need for some documentation of how to do something, try to do a video instead of written documentation: it could actually be faster (and more complete) to do it that way.
+
+The NEON project is another good example of where this could be useful.
+
+## Planning for move to NUOPC
+
+Some things that differ now:
+- setting datm and streams settings
+- cpl log has been replaced by drv log and med log
+- domain file is (mostly) not required for nuopc (but some subtleties about this)
+- also some development-centric things, like new capabilities for 3d stream fields
+
+Plan:
+- Ask Mariana to write up some things about the changes, probably in a CESM forum post that we can point people to
+- In terms of CTSM-specific things, probably the main focus should be on updating our user's guide and README files that will now be incorrect in some ways
+
+The streams differences are big enough that CTSM users probably do need to know about it: any changes you make to datm will need to change now. So probably at least worth bringing this up at a CLM science meeting (and we could record it!). But this isn't super urgent: don't need to have this ready the day we do the code update. Maybe plan on doing this in 4 weeks.
+
+Maybe also do a wider announcement, probably by pointing people to whatever Mariana writes up.
 
 # September 16, 2021
 
