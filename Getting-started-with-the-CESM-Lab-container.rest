@@ -84,15 +84,15 @@ The example below walks through the command line option (recommended), but this 
 
 In your terminal window, type:: 
 
-   docker run -it -p 9999:8888 -v ~/Desktop/CESM_Lab:/home/user escomp/ctsm-lab-2.3-preview
+   docker run -it --rm -p 9999:8888 -v $HOME/Desktop/Simulations:/home/user escomp/ctsm-lab-2.3-preview
 
-* -it = an interactive session
+* -it --rm = 'Ease-of-use’ options: interactive & clean-up
 
 * -p = Port number
 
-* -v - container location
+* -v = Directory to mount into the container (first half), and the container’s mount location
 
-* "escomp..." = container image name
+* "escomp/ctsm-..." = Container Image Name
 
 *Your terminal screen will show the some text* 
 
