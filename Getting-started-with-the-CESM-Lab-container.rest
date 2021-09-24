@@ -52,12 +52,12 @@ Getting CESM-Lab: using a Linux command-line
 
 * Mac: find “Terminal” in your Utilities
 
-* Windows: Run the ‘Command Prompt’ from the Start menu
+* Windows: Run the ‘PowerShell’ from the Start menu
 
 Download the CTSM Docker Container
 ==============
 
-In your terminal or command prompt window, type::
+In your Terminal or PowerShell window, type::
 
   docker pull escomp/ctsm-lab-2.3-preview
 
@@ -69,9 +69,9 @@ Set up a directory for your simulations
 ============
 *These instructions create a new folder 'Simulations' (or whatever name you choose) on your desktop. You may customize the location of the folder.*
 
-In your terminal window, type::
+In your terminal or PowerShell window, type::
 
-   mkdir ~/Desktop/Simulations
+   mkdir $HOME/Desktop/Simulations
  
 ============
 Running CESM-Lab on the command line
@@ -82,7 +82,7 @@ The example below walks through the command line option (recommended), but this 
 
 **This runs the container using an interactive session.** *Descriptions are included below the command line to help understand what it’s doing.*
 
-In your terminal window, type:: 
+In your terminal or PowerShell window, type:: 
 
    docker run -it --rm -p 9999:8888 -v $HOME/Desktop/Simulations:/home/user escomp/ctsm-lab-2.3-preview
 
