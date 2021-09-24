@@ -7,12 +7,9 @@ If you prefer to see a slide deck with more images, see this `Docker Tutorial
 
 .. contents::
 
-.. _container-basics:
-============
-Container Basics
-============
+**Container Basics**
 
-**CESM-Lab: A containerized environment with CESM + Jupyter Lab**
+*CESM-Lab: A containerized environment with CESM + Jupyter Lab*
 
 CTSM and CESM typically require computing resources that can be complicated to set up on a personal computer. Now you can easily run CTSM using a container. A container is preconfigured, portable application that can reliably run on any computing infrastructure.
 
