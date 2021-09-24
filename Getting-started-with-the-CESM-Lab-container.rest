@@ -126,9 +126,9 @@ Accessing the NEON Tower Simulation Tutorial
 
 **Note:** 
 
-* *If you want to access the container again in the future and do not end your session, you can open a web browser and point to the container (Step 6).* 
+* *If you want to access the container again in the future and do not end your session, you can open a web browser and point to the container (Step 5).* 
 
-* *If you end your session (Step 8) or restart your computer, you can restart the container from Step 5*
+* *If you end your session (Step 7) or restart your computer, you can restart the container from Step 4*
 
 
 .. _ending-your-session:
