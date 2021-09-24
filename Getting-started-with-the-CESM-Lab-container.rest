@@ -147,3 +147,5 @@ Once the container ID has been identified, kill the job by typing the following 
    docker kill <session ID> 
 
 
+*If the `docker run` command was not run in the background, you might find that you cannot type anything into the open terminal
+window. Either open a new terminal window to identify and kill sessions, or you can use `ctrl + c` to kill all active sessions.*
