@@ -1,6 +1,15 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# September 30, 2021
+
+## Agenda
+
+- [ ] Erik: Beatrice in the communication review had some really useful ideas about meeting agenda's and is going to do a training on meeting facilitation in October. I thought her suggestions were really useful, and we might want to go over them after she presents them. I want to endorse attending her training.
+- [ ] Erik/Adriana: Note, Adriana pointed this cartoon out to me which points out a specific sort of dysfunction that we should be sure to avoid.
+https://xkcd.com/1597/
+On the other side is requiring scientists to learn too much about software tools (like git) so that they can't actually put effort into their core work. Which is maybe what the point of the cartoon is. git is a powerful tool, and critical for our work as SE's. But, it's good to examine who really needs to work with it as there is a learning curve.
+
 # September 23, 2021
 
 ## Agenda
