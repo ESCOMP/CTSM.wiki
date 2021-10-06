@@ -333,6 +333,8 @@ need to submit a GitHub Pull Request. To do this:
    you'll see a blue button with a "+" appear; if you click this, you
    can enter a comment for that specific change.
 
+`This article <https://mtlynch.io/code-review-love/>`__ gives some useful tips on how to be a good author of Pull Requests.
+
 Incorporating changes in your Pull Request
 ==========================================
 
