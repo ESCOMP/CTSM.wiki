@@ -5,8 +5,17 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Erik/Negin: Negin found an issue with the mkunitymap script which we were using as part of the process for CTSM-WRF coupling. This script is only useful for creating domain files for land-only regional cases. Since, NUOPC means we don't need domain files should we remove this from the process?
-- [ ] Erik: In the update to NUOPC as the default I figure I'll remove PTCLM and associated stuff
+- [x] Erik/Negin: Negin found an issue with the mkunitymap script which we were using as part of the process for CTSM-WRF coupling. This script is only useful for creating domain files for land-only regional cases. Since, NUOPC means we don't need domain files should we remove this from the process?
+- [x] Erik: In the update to NUOPC as the default I figure I'll remove PTCLM and associated stuff
+- [x] Bill: useful blog post on how to be a good author of PRs
+
+## Issue with mkunitymap in the CTSM-WRF process
+
+Background: Negin was helping the Norwegian group with an issue in running CTSM-WRF for their domain. She is getting fracs much larger than 1 on the ESMF-generated mapping files. Will probably ask for help from the ESMF group.
+
+Question of whether to maintain mkunitymap. Feeling is that, as long as ESMF works to create a mapping file between two identical grids, we should probably just use that to have one consistent process.
+
+Note that we DO still need domain files for CTSM-LILAC.
 
 # September 30, 2021
 
