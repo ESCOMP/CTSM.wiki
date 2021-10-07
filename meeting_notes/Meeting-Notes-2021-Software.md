@@ -1,6 +1,13 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# October 7th, 2021
+
+## Agenda
+
+- [ ] Erik/Negin: Negin found an issue with the mkunitymap script which we were using as part of the process for CTSM-WRF coupling. This script is only useful for creating domain files for land-only regional cases. Since, NUOPC means we don't need domain files should we remove this from the process?
+- [ ] Erik: In the update to NUOPC as the default I figure I'll remove PTCLM and associated stuff
+
 # September 30, 2021
 
 ## Agenda
