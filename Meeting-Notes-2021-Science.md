@@ -1,5 +1,14 @@
 # 2021 CTSM science meeting notes
 -----
+# Oct 21
+## Introduction to NUOPC features and changes for CESM and CTSM.
+
+
+# Oct 7
+## Brian Dobbins shares on CESM-Lab and running CTSM in a container.
+- ability to run regional or generic single point without downloading whole inputdata would be nice.
+- Brain and Negin suggested that maybe we can do this interactively using `subset_data`, putting datm_files on an ftp server for download.
+
 
 # Sept 23
 ## [CTSM Wins!](https://docs.google.com/presentation/d/1YyKqPZrtjHJmKpp5sH5wYfjpOigj_p3qfJw2SlDuqbI/edit?usp=sharing)
