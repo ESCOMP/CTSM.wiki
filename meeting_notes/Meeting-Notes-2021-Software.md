@@ -1,6 +1,13 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# October 14th, 2021
+
+## Agena
+
+- [ ] Erik/Greg: What are the best practices for creating baselines that we should adopt? Save generate until last run when all is working?
+
+
 # October 7th, 2021
 
 ## Agenda
