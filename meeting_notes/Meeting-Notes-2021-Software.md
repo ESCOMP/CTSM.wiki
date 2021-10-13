@@ -6,6 +6,7 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agena
 
 - [ ] Erik/Greg: What are the best practices for creating baselines that we should adopt? Save generate until last run when all is working?
+- [ ] Ryan/Greg: Discussion of reduced logging messages and frequent `BalanceCheck, solar radiation balance error (W/m2)`
 
 
 # October 7th, 2021
