@@ -3,11 +3,28 @@ We always need a good chunk of time for prioritization and looking at issues
 
 # October 14th, 2021
 
-## Agena
+## Agenda
 
-- [ ] Erik/Greg: What are the best practices for creating baselines that we should adopt? Save generate until last run when all is working?
-- [ ] Ryan/Greg: Discussion of reduced logging messages and frequent `BalanceCheck, solar radiation balance error (W/m2)` messages https://docs.google.com/presentation/d/1SGtt5wZKHyQeySXi1ED4xc0BDk4-WKJbNGPEOwbUNlM/edit?usp=sharing
+- [x] Erik/Greg: What are the best practices for creating baselines that we should adopt? Save generate until last run when all is working?
+- [x] Ryan/Greg: Discussion of reduced logging messages and frequent `BalanceCheck, solar radiation balance error (W/m2)` messages https://docs.google.com/presentation/d/1SGtt5wZKHyQeySXi1ED4xc0BDk4-WKJbNGPEOwbUNlM/edit?usp=sharing
 
+## Baselines
+
+One issue is that namelist baselines can sometimes not get updated if you rerun an existing test.
+
+Bill's feeling is: he often ignores NLCOMP failures unless it's a tag where this is particularly relevant (e..g, a refactor of build-namelist). Others are okay with that for now.
+
+Note `compare_test_results` and `bless_test_results` scripts in cime can be useful, but Bill's experience is that they are problematic in terms of namelist comparisons.
+
+## Dealing with warnings
+
+We had a long discussion on how to deal with warnings, which I'm not fully capturing here.
+
+A big focus was on dealing with balance check warnings.
+
+One idea would be to have a threshold of the number of warnings that are acceptable before killing the run, if a namelist flag is set. By default this wouldn't happen, but we'd do that in the default testmod. (Ideally the acceptability level would scale with the amount of time and number of grid cells owned by the processor.) But we're not sure if that's worth implementing.
+
+In terms of the FATES solar energy balance warning that Jackie is running into: for now, suggestion is to increase the tolerance on both the warning and the error by 1 order of magnitude, and see if that fixes the issue. (Currently the warning and error tolerances for this check just differ by 2 orders of magnitude; we don't want them to be too much closer than that, since that raises possibilities of the run aborting when it shouldn't in a long production simulation.)
 
 # October 7th, 2021
 
