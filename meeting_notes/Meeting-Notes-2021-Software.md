@@ -5,7 +5,7 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Ryan: Passing model timestep early for fates: https://github.com/ESCOMP/CTSM/pull/1304#discussion_r733053071
+- [ ] Ryan/Greg: Passing model timestep early for fates: https://github.com/ESCOMP/CTSM/pull/1304#discussion_r733053071
 
 # October 14th, 2021
 
