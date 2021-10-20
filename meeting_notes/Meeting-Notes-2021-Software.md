@@ -1,6 +1,12 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# October 21th, 2021
+
+## Agenda
+
+- [ ] Ryan: Passing model timestep early for fates: https://github.com/ESCOMP/CTSM/pull/1304#discussion_r733053071
+
 # October 14th, 2021
 
 ## Agenda
