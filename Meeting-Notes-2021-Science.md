@@ -5,8 +5,9 @@
 - Katya Jay, CU Boulder & Niwot Ridge LTER
 
 ## NUOPC features and changes for CESM and CTSM.
-- [Erik and Marianna's presentation](https://docs.google.com/presentation/d/1yjiKSEV53JDAJbYxhpY2T9GTxlWFzQAn/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
-
+- [Erik and Marianna's presentation slides](https://docs.google.com/presentation/d/1yjiKSEV53JDAJbYxhpY2T9GTxlWFzQAn/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
+- [Presentation video,](https://drive.google.com/file/d/1NtkxyvuOH-dX1SAOU4p-DfMMMKWKuQEG/view?usp=sharing)
+ that you'll have to download to watch
 ## Suggested [timeline for CTSM development](https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing)
 
 
