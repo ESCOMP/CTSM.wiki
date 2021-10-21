@@ -1,7 +1,10 @@
 # 2021 CTSM science meeting notes
 -----
 # Oct 21
-## Introduction to NUOPC features and changes for CESM and CTSM.
+## Introduction and welcome
+- Katya Jay, CU Boulder & Niwot Ridge LTER
+
+## NUOPC features and changes for CESM and CTSM.
 - [Erik and Marianna's presentation](https://docs.google.com/presentation/d/1yjiKSEV53JDAJbYxhpY2T9GTxlWFzQAn/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
 
 ## Suggested [timeline for CTSM development](https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing)
