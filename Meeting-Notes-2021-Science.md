@@ -1,5 +1,12 @@
 # 2021 CTSM science meeting notes
 -----
+# Nov 4
+## nuopc checking
+- do we need office hours to get people up to speed?
+
+## Suggested [timeline for CTSM development](https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing)
+
+
 # Oct 21
 ## Introduction and welcome
 - Katya Jay, CU Boulder & Niwot Ridge LTER
@@ -8,7 +15,6 @@
 - [Erik and Marianna's presentation slides](https://docs.google.com/presentation/d/1yjiKSEV53JDAJbYxhpY2T9GTxlWFzQAn/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
 - [Presentation video,](https://drive.google.com/file/d/1NtkxyvuOH-dX1SAOU4p-DfMMMKWKuQEG/view?usp=sharing)
  that you'll have to download to watch
-## Suggested [timeline for CTSM development](https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing)
 
 
 # Oct 7
