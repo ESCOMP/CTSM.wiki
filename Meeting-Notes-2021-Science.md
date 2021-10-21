@@ -1,7 +1,7 @@
 # 2021 CTSM science meeting notes
 -----
 # Nov 4
-## nuopc checking
+## nuopc check-in
 - do we need office hours to get people up to speed?
 
 ## Suggested [timeline for CTSM development](https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing)
