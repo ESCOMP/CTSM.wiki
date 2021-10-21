@@ -5,7 +5,13 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Ryan/Greg: Passing model timestep early for fates: https://github.com/ESCOMP/CTSM/pull/1304#discussion_r733053071
+- [x] Ryan/Greg: Passing model timestep early for fates: https://github.com/ESCOMP/CTSM/pull/1304#discussion_r733053071
+
+## Passing model timestep early for fates
+
+Long-term it could be good not to rely on the model's dtime being the same as "dtime" from the driver (which specifies the model coupling interval; currently we force the time step to be the same as the coupling interval, but that wouldn't need to be the case).
+
+In the near-term, we're okay with either option: either passing dtime to initialize2 and using that in FATES's initialization, or splitting FATES's initialization to allow it to use the correct dtime.
 
 # October 14th, 2021
 
