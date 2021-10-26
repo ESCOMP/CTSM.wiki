@@ -1,6 +1,14 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# October 27, 2021
+
+## Agenda
+
+- [ ] Bill: Some questions related to FATES performance (I was asked this recently and wasn't sure how to answer):
+  - Do the computationally intensive parts of FATES work on linked lists, or are data copied in and out of arrays for the computationally intensive portions?
+  - I know that CTSM is (significantly) more expensive when running with FATES, but does most of this extra expense occur within the FATES code (thus, working with the FATES data structures) or within the CTSM code (thus,working with the CTSM data structures, and things are just more expensive because there are more patches, for example)?
+
 # October 21th, 2021
 
 ## Agenda
