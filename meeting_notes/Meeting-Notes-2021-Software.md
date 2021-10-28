@@ -5,9 +5,21 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Bill: Some questions related to FATES performance (I was asked this recently and wasn't sure how to answer):
+- [x] Bill: Some questions related to FATES performance (I was asked this recently and wasn't sure how to answer):
   - Do the computationally intensive parts of FATES work on linked lists, or are data copied in and out of arrays for the computationally intensive portions?
   - I know that CTSM is (significantly) more expensive when running with FATES, but does most of this extra expense occur within the FATES code (thus, working with the FATES data structures) or within the CTSM code (thus,working with the CTSM data structures, and things are just more expensive because there are more patches, for example)?
+
+## FATES performance
+
+FATES uses linked lists almost exclusively, though there are some places where array calculations are done.
+
+Bill's over-arching question is what percentage of the time in a CTSM-FATES run is spent working with linked lists vs. arrays (thinking about possibilities for vectorization).
+
+Adrianna also wonders if there are things going on like sorting of the linked lists that themselves might be large costs.
+
+The biggest point may be the need to do a more detailed performance analysis of FATES runs to understand where the time is being spent. How much of the time is spent in FATES itself vs. the CTSM code; how much of the FATES time is spent on the science computations vs. infrastructurey code.
+
+We should add timer calls in the FATES code. Can also use ARM MAP and/or VTune for more detailed analyses.
 
 # October 21th, 2021
 
