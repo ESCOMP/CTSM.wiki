@@ -5,7 +5,7 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
-- [ ] Will:  When do we make our first CTSM5.2 tag (and 'finalize' CTSM5.1)?  We have made progress on a number of accomplishments that makes me inclined to releasing CTSM5.1 including FATES-SP, nuopc, & the PPE branch.  Should we release hillslope hydrology too? This seems worth considering from both a scientific and SE perspective for priorities and dates.
+- [ ] Will:  When do we make our first CTSM5.2 tag (and 'finalize' CTSM5.1)?  We have made progress on a number of accomplishments that makes me inclined to releasing CTSM5.1 including FATES-SP, nuopc, +NEON and PPE branches.  Should we release hillslope hydrology too? This seems worth considering from both a scientific and SE perspective for priorities and dates.
 
 
 
