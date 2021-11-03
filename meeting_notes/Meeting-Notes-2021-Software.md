@@ -9,6 +9,7 @@ We always need a good chunk of time for prioritization and looking at issues
 
 - [ ] Will:  How do we consider supporting and curating tools for model analyses?  Negin has great examples from NEON, Daniel has more for the PPE, ctsm-py also has some useful tools, and FATES likely does too?  These wouldn't be on the escomp/ctsm repo, but elsewhere on github. How do organize & navigate this?  Also maybe worth a science discussion too?
 - [ ] Erik: How should we handle CLM_ACCELERATED_SPINUP turning off MOSART and RTM? I've got it hooked up in MOSART buildnml to set MOSART_MODE=NULL, but this is a awkward thing to do, you don't expect build-namelist to set XML variables. And there might be an order dependence in this (that could be removed by moving it to buildlib though). This is issues 30 and 48 in RTM/MOSART: https://github.com/ESCOMP/RTM/issues/30 and https://github.com/ESCOMP/MOSART/issues/48
+- [ ] Erik/Adrianna: subset_data questions. Can we use base class for shared arguments between point and regional?
 - [ ] Erik/Bill: cime no-leap issue at year 100. https://github.com/ESMCI/cime/issues/3135
 
 
