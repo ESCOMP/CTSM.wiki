@@ -13,7 +13,7 @@
 * CLM5.0 Parameter File: clm50_params.c210217.nc (default in ctsm5.1.dev030)
 * Economy Queue
 
-**Diagnostics for the completed simulations below are [here](https://www.cgd.ucar.edu/tss/clm/diagnostics/clm5.0_ctsm5.1/index.html):**
+**Diagnostics for the completed simulations below are [here](https://www.cgd.ucar.edu/tss/clm/diagnostics/clm5.0_ctsm5.1/index.html)**
 
 **Configurations (Forcing + Model):**
 
