@@ -8,6 +8,7 @@ We always need a good chunk of time for prioritization and looking at issues
 - [ ] Will:  When do we make our first CTSM5.2 tag (and 'finalize' CTSM5.1)?  We have made progress on a number of accomplishments that makes me inclined to releasing CTSM5.1 including FATES-SP, nuopc, +NEON and PPE branches.  Should we release hillslope hydrology too? This seems worth considering from both a scientific and SE perspective for priorities and dates.
 
 - [ ] Will:  How do we consider supporting and curating tools for model analyses?  Negin has great examples from NEON, Daniel has more for the PPE, ctsm-py also has some useful tools, and FATES likely does too?  These wouldn't be on the escomp/ctsm repo, but elsewhere on github. How do organize & navigate this?  Also maybe worth a science discussion too?
+- [ ] Erik: How should we handle CLM_ACCELERATED_SPINUP turning off MOSART and RTM? I've got it hooked up in MOSART buildnml to set MOSART_MODE=NULL, but this is a awkward thing to do, you don't expect build-namelist to set XML variables. And there might be an order dependence in this (that could be removed by moving it to buildlib though). This is issues 30 and 48 in RTM/MOSART: https://github.com/ESCOMP/RTM/issues/30 and https://github.com/ESCOMP/MOSART/issues/48
 
 
 
