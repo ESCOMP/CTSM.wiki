@@ -1,11 +1,29 @@
 # 2021 CTSM science meeting notes
 -----
-# Nov 4
+# Nov 18
 ## nuopc check-in
 - do we need office hours to get people up to speed?
 
-## Suggested [timeline for CTSM development](https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing)
+## LULCC tech note
 
+# Nov 4
+## CTSM and CESM3 development timeline
+- Suggested [timeline for CTSM development](https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing)
+
+- Are we closer to being able to identify what CTSM6 will likely look like?
+  - LULCC on hillslopes?
+  - Global FATES parameterization (of some flavor)?
+
+- When do we make our first CTSM5.2 tag (and 'finalize' CTSM5.1)? 
+  - We have made progress on a number of accomplishments including FATES-SP, nuopc, +NEON and PPE branches. 
+  - Should we release hillslope hydrology with CTSM5.1? 
+  - Can we identify priorities and dates.  
+  - How do we document this 'minor' release?
+
+- How do we consider supporting and curating tools for model analyses? 
+  - Negin has great examples from NEON, Daniel has more for the PPE, ctsm-py also has some useful tools, and FATES likely does too? 
+  - These wouldn't be on the escomp/ctsm repo, but elsewhere on github. 
+  - How do we organize & navigate this? 
 
 # Oct 21
 ## Introduction and welcome
