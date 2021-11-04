@@ -16,6 +16,9 @@ Particularly useful pages for getting started with CTSM use or development:
 
 * `Graphical summary of CTSM5.1 developments, both completed and in progress <https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments>`_
 
+* `Suggested timeline for CTSM6 development for CESM3 <https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing>`_
+
+
 Two pages helpful for CTSM development are the community forum and the ctsm-dev email list:
 
 * `LMWG community for asking questions and getting help from the community
