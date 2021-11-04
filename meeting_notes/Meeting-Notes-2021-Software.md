@@ -1,17 +1,54 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# November 11, 2021
+
+## Agenda
+
+- [ ] Will / Bill: Go through "bug - impacts science" items
+
 # November 4, 2021
 
 ## Agenda
 
-- [ ] Will:  When do we make our first CTSM5.2 tag (and 'finalize' CTSM5.1)?  We have made progress on a number of accomplishments that makes me inclined to releasing CTSM5.1 including FATES-SP, nuopc, +NEON and PPE branches.  Should we release hillslope hydrology too? This seems worth considering from both a scientific and SE perspective for priorities and dates.
-- [ ] Will:  How do we consider supporting and curating tools for model analyses?  Negin has great examples from NEON, Daniel has more for the PPE, ctsm-py also has some useful tools, and FATES likely does too?  These wouldn't be on the escomp/ctsm repo, but elsewhere on github. How do organize & navigate this?  Also maybe worth a science discussion too?
-- [ ] Erik: How should we handle CLM_ACCELERATED_SPINUP turning off MOSART and RTM? I've got it hooked up in MOSART buildnml to set MOSART_MODE=NULL, but this is a awkward thing to do, you don't expect build-namelist to set XML variables. And there might be an order dependence in this (that could be removed by moving it to buildlib though). This is issues 30 and 48 in RTM/MOSART: https://github.com/ESCOMP/RTM/issues/30 and https://github.com/ESCOMP/MOSART/issues/48
-- [ ] Erik/Adrianna: subset_data questions. Can we use base class for shared arguments between point and regional?
-- [ ] Erik/Bill: cime no-leap issue at year 100. https://github.com/ESMCI/cime/issues/3135
-- [ ] Bill: New GitHub projects (https://github.com/orgs/ESCOMP/projects/2/views/8 ). Would this be useful? I'm not sure.... I like that you can dump all issues into a single project and then slice and dice them in various ways (e.g., we could have categories for performance, big projects like water isotopes, etc.). But I'm really not sure if this would help us stay on top of our issues any better than our current systems. Thoughts?
+- [x] Will:  When do we make our first CTSM5.2 tag (and 'finalize' CTSM5.1)?  We have made progress on a number of accomplishments that makes me inclined to releasing CTSM5.1 including FATES-SP, nuopc, +NEON and PPE branches.  Should we release hillslope hydrology too? This seems worth considering from both a scientific and SE perspective for priorities and dates.
+- [x] Will:  How do we consider supporting and curating tools for model analyses?  Negin has great examples from NEON, Daniel has more for the PPE, ctsm-py also has some useful tools, and FATES likely does too?  These wouldn't be on the escomp/ctsm repo, but elsewhere on github. How do organize & navigate this?  Also maybe worth a science discussion too?
+- [x] Erik: How should we handle CLM_ACCELERATED_SPINUP turning off MOSART and RTM? I've got it hooked up in MOSART buildnml to set MOSART_MODE=NULL, but this is a awkward thing to do, you don't expect build-namelist to set XML variables. And there might be an order dependence in this (that could be removed by moving it to buildlib though). This is issues 30 and 48 in RTM/MOSART: https://github.com/ESCOMP/RTM/issues/30 and https://github.com/ESCOMP/MOSART/issues/48
+- [x] Erik/Adrianna: subset_data questions. Can we use base class for shared arguments between point and regional?
+- [x] Erik/Bill: cime no-leap issue at year 100. https://github.com/ESMCI/cime/issues/3135
+- [x] Bill: New GitHub projects (https://github.com/orgs/ESCOMP/projects/2/views/8 ). Would this be useful? I'm not sure.... I like that you can dump all issues into a single project and then slice and dice them in various ways (e.g., we could have categories for performance, big projects like water isotopes, etc.). But I'm really not sure if this would help us stay on top of our issues any better than our current systems. Thoughts?
 
+## When do we make our first CTSM5.2 tag?
+
+Erik: One thing that still needs to come in is CN-Matrix.
+
+We're adding a few other things to the ctsm5.1 milestone.
+
+## Supporting / curating tools for model analyses
+
+Adrianna: It would be helpful to make available some data that the various scripts could run on, so you can see how it's supposed to work (as a more useful tutorial). Others feel that would be very useful.
+
+Is it also useful to have some general-purpose utilities?
+
+This ties in with the need to rewrite the LMWG diagnostics package.
+
+Dave suggests engaging with ESDS. Negin is planning on presenting NEON visualization stuff to ESDS.
+
+Negin: one thing she did was something that reads all of the variables from a single-point simulation and plots them in an interactive way.
+
+ILAMB is also going to keep growing, which we should keep in mind as part of the big picture.
+
+## CLM_ACCELERATED_SPINUP turning off river model
+
+Dave points out reasons why we wouldn't want separate compsets or even user mods directories - since typically you clone a non-spinup case to make a spinup case.
+
+We'll probably go with a solution where you need to explicitly turnoff the runoff model, maybe with a check that forces you to be explicit about it if you have turned on accelerated spinup.
+
+## Thoughts on project management / staying on top of issues
+
+Idea of assigning some measure of size to issues (story points, rough time estimate, etc.) along with importance (how many users would this impact, how big of an impact): having these two pieces of information attached to each issue might help us find good issues to pick off (quick and/or important).
+
+Adrianna also suggests reframing issues as user stories: this can make them clearer as well as provide more clear motivation for working on an issue.
 
 # October 27, 2021
 
