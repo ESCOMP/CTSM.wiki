@@ -1,13 +1,18 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
 We always need a good chunk of time for prioritization and looking at issues
 
+# November 18, 2021
+
+## Agenda
+
+- [ ] Erik: How do we prevent issues like #1543 where a change was made, but then a change against that came in by accident afterwards?
+
 # November 11, 2021
 
 ## Agenda
 
 - [ ] Will / Bill: Go through "bug - impacts science" items
 - [ ] Erik: Add Limitation as a label?
-- [ ] Erik: How do we prevent issues like #1543 where a change was made, but then a change against that came in by accident afterwards?
 
 # November 4, 2021
 
