@@ -6,6 +6,8 @@ We always need a good chunk of time for prioritization and looking at issues
 ## Agenda
 
 - [ ] Will / Bill: Go through "bug - impacts science" items
+- [ ] Erik: Add Limitation as a label?
+- [ ] Erik: How do we prevent issues like #1543 where a change was made, but then a change against that came in by accident afterwards?
 
 # November 4, 2021
 
