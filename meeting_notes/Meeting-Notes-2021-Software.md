@@ -1,5 +1,8 @@
 Feel free to reorder items in the list. Put them in priority order rather than when entered.
-We always need a good chunk of time for prioritization and looking at issues
+We always need a good chunk of time for prioritization and looking at issues.
+Anyone is free to add to the agenda. Anyone is free to reorder, in general we let items that came first go first.
+Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
+Recommend we periodically add highlights or wins of the week.
 
 # November 18, 2021
 
@@ -11,8 +14,12 @@ We always need a good chunk of time for prioritization and looking at issues
 
 ## Agenda
 
+- [ ] Erik: Win for the week -- Bill and Greg quickly found problems I ran into with the nuopc tag. Thanks to both! Also the standup meeting was very helpful and has been helpful for things before this weekly meeting.
+- [ ] Erik: I assume the other win for the week was the NEON meeting?
 - [ ] Will / Bill: Go through "bug - impacts science" items
 - [ ] Erik: Add Limitation as a label?
+- [ ] Erik: I went to the meeting facilitation and also have been talking to Beatrice about meetings. I'd like to hear from people their experience of this meeting (also I'd love to do a quick one on one meeting with you). Beatrice pointed out that having attendees create the agenda would be considered odd (I think it works for us though), and I also discussed with her about working on other things during meetings (I think this is good and bad).
+- [ ] Erik: As a member of MGEN (Men for Gender Equity at NCAR/UCAR/UCP) I'd like to hear the experiences of women in meetings. As a person with a lot of privilege it unfortunately takes effort to identify situations, and figure out how to respond. So please, women if you feel comfortable, setup a time to talk to me about your experiences. This was an assignment we talked about doing from our last months meeting.
 
 # November 4, 2021
 
