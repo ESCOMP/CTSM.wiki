@@ -1,10 +1,12 @@
 # 2021 CTSM science meeting notes
 -----
 # Nov 18
-## nuopc check-in
-- do we need office hours to get people up to speed?
+## Updates and Announcements
+- **recent tags**
+- **nuopc check-in**, do we need office hours to get people up to speed?
+- **LMWG** solicited talks?  Suggested people to encourage participation.  
 
-## LULCC tech note
+## LULCC tech note, Peter Lawrence
 
 # Nov 4
 ## CTSM and CESM3 development timeline
