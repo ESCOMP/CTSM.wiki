@@ -9,17 +9,32 @@ Recommend we periodically add highlights or wins of the week.
 ## Agenda
 
 - [ ] Erik: How do we prevent issues like #1543 where a change was made, but then a change against that came in by accident afterwards?
+- [ ] Keep going through "bug - impacts science"
 
 # November 11, 2021
 
 ## Agenda
 
-- [ ] Erik: Win for the week -- Bill and Greg quickly found problems I ran into with the nuopc tag. Thanks to both! Also the standup meeting was very helpful and has been helpful for things before this weekly meeting.
-- [ ] Erik: I assume the other win for the week was the NEON meeting?
-- [ ] Will / Bill: Go through "bug - impacts science" items
-- [ ] Erik: Add Limitation as a label?
-- [ ] Erik: I went to the meeting facilitation and also have been talking to Beatrice about meetings. I'd like to hear from people their experience of this meeting (also I'd love to do a quick one on one meeting with you). Beatrice pointed out that having attendees create the agenda would be considered odd (I think it works for us though), and I also discussed with her about working on other things during meetings (I think this is good and bad).
-- [ ] Erik: As a member of MGEN (Men for Gender Equity at NCAR/UCAR/UCP) I'd like to hear the experiences of women in meetings. As a person with a lot of privilege it unfortunately takes effort to identify situations, and figure out how to respond. So please, women if you feel comfortable, setup a time to talk to me about your experiences. This was an assignment we talked about doing from our last months meeting.
+- [x] Erik: Win for the week -- Bill and Greg quickly found problems I ran into with the nuopc tag. Thanks to both! Also the standup meeting was very helpful and has been helpful for things before this weekly meeting.
+- [x] Erik: I assume the other win for the week was the NEON meeting?
+- [x] Will / Bill: Go through "bug - impacts science" items
+- [x] Erik: Add Limitation as a label?
+- [x] Erik: I went to the meeting facilitation and also have been talking to Beatrice about meetings. I'd like to hear from people their experience of this meeting (also I'd love to do a quick one on one meeting with you). Beatrice pointed out that having attendees create the agenda would be considered odd (I think it works for us though), and I also discussed with her about working on other things during meetings (I think this is good and bad).
+- [x] Erik: As a member of MGEN (Men for Gender Equity at NCAR/UCAR/UCP) I'd like to hear the experiences of women in meetings. As a person with a lot of privilege it unfortunately takes effort to identify situations, and figure out how to respond. So please, women if you feel comfortable, setup a time to talk to me about your experiences. This was an assignment we talked about doing from our last months meeting.
+
+## Making this meeting more effective
+
+Dave's suggestion: go through agenda items in priority order. Save at least the last 1/2 hour to go through issues and upcoming tags.
+
+Does anyone have ideas for how we can keep others more informed of things that are discussed at the software meetings?
+
+The upcoming tags project could be useful to people; many people may not be aware of that. We could also remind people of where to find the agenda.
+
+Will could summarize the recent tags that have been made at the CLM science meetings.
+
+## bug impacts science
+
+We got through https://github.com/ESCOMP/CTSM/issues/1280
 
 # November 4, 2021
 
