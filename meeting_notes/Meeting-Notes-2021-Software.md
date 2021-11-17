@@ -10,6 +10,7 @@ Recommend we periodically add highlights or wins of the week.
 
 - [ ] Bill: celebration: 200 forks of CTSM!
 - [ ] Erik: How do we prevent issues like #1543 where a change was made, but then a change against that came in by accident afterwards?
+  - Bill: small, short-lived branches
 - [ ] Bill: How should we store netCDF inputs and outputs for use in python testing? https://github.com/ESCOMP/CTSM/issues/1548
 - [ ] Keep going through "bug - impacts science"
 
