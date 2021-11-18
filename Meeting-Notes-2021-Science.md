@@ -1,12 +1,19 @@
 # 2021 CTSM science meeting notes
 -----
+# Dec 2
+## Updates and Announcements
+- **nuopc check-in**, do we need office hours to get people up to speed?
+
+
 # Nov 18
 ## Updates and Announcements
-- **recent tags**
-- **nuopc check-in**, do we need office hours to get people up to speed?
+- **recent tags** 
+Nothing to announce, but ctsm5.1.dev062 will bring in nuopc as default
 - **LMWG** solicited talks?  Suggested people to encourage participation.  
 
 ## LULCC tech note, Peter Lawrence
+- The latest (unpublished) version of the [tech note is linked here](https://drive.google.com/file/d/1GVeAtWEixT3lm-H6Ckhd7S0C7PNanPmd/view?usp=sharing)
+- Peter slides will be posted here.
 
 # Nov 4
 ## CTSM and CESM3 development timeline
