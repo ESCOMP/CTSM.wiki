@@ -8,11 +8,17 @@
 # Nov 18
 ## Updates and Announcements
 - **recent tags** 
-Nothing to announce, but ctsm5.1.dev062 will bring in nuopc as default
-- **LMWG** solicited talks?  Suggested people to encourage participation.  
+  - Nothing to announce, *but* ctsm5.1.dev062 will bring in nuopc as default
+- **Wins:** 
+  - 200+ forks of CTSM! **STAR** the repo to make Bill's day.
+  - Danica and Negin drove a live demo of NCAR-NEON results with 100+ participants in recent workshop.
+  - NCAR-NEON tools will be released Friday.
+- **LMWG meeting Jan 31-Feb 4, 2022**.  Remote.
+  - LMWG solicited talks?  Suggested people to encourage participation.  
+  
 
 ## LULCC tech note, Peter Lawrence
-- The latest (unpublished) version of the [tech note is linked here](https://drive.google.com/file/d/1GVeAtWEixT3lm-H6Ckhd7S0C7PNanPmd/view?usp=sharing)
+- The latest (unpublished) version of the [Land Data tech note is linked here](https://drive.google.com/file/d/1GVeAtWEixT3lm-H6Ckhd7S0C7PNanPmd/view?usp=sharing)
 - Peter slides will be posted here.
 
 # Nov 4
