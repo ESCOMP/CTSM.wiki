@@ -19,7 +19,7 @@
 
 ## LULCC tech note, Peter Lawrence
 - The latest (unpublished) version of the [Land Data tech note is linked here](https://drive.google.com/file/d/1GVeAtWEixT3lm-H6Ckhd7S0C7PNanPmd/view?usp=sharing)
-- Peter [slides are be posted here](https://docs.google.com/presentation/d/1UyZfw-HlQlA2-zX-FT0ASTABOZIvCYEg/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true).
+- Peter's [slides are be posted here](https://docs.google.com/presentation/d/1UyZfw-HlQlA2-zX-FT0ASTABOZIvCYEg/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true).
 
 # Nov 4
 ## CTSM and CESM3 development timeline
