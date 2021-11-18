@@ -4,15 +4,19 @@ Anyone is free to add to the agenda. Anyone is free to reorder, in general we le
 Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
 Recommend we periodically add highlights or wins of the week.
 
+# December 2, 2021
+
+## Agenda
+- [ ] Keep going through "bug - impacts science"
+
 # November 18, 2021
 
 ## Agenda
 
-- [ ] Bill: celebration: 200 forks of CTSM!
-- [ ] Erik: How do we prevent issues like #1543 where a change was made, but then a change against that came in by accident afterwards?
+- [x] Bill: celebration: 200 forks of CTSM!
+- [x] Erik: How do we prevent issues like #1543 where a change was made, but then a change against that came in by accident afterwards?
   - Bill: small, short-lived branches (I think this is the main kind of thing that CI was designed to solve)
-- [ ] Bill: How should we store netCDF inputs and outputs for use in python testing? https://github.com/ESCOMP/CTSM/issues/1548
-- [ ] Keep going through "bug - impacts science"
+- [x] Bill: How should we store netCDF inputs and outputs for use in python testing? https://github.com/ESCOMP/CTSM/issues/1548
 
 # November 11, 2021
 
