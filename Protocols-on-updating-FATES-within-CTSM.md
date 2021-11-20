@@ -68,34 +68,48 @@ happy. In that case do the above steps and then repeat the [steps above](#updati
 
 When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen. For most of this the same process for creating CTSM tags is done, mostly below are outlined the additional steps that need to happen. Note, also that in contrast to FATES Users manage_externals is used to point to the FATES version.
 
-# FATES Updates that don't include API changes
+## General notes about FATES testing
 
-1. Run the fates test list baselines on cheyenne and izumi for the baseline CTSM version.
+The fates test list is run on every FATES tag as it is merged to the main FATES branch in NGEET. This testing is done by checking out the new FATES branch in the context of the last CTSM tag where there was a FATES update, and comparing against baselines that used that same CTSM tag.
+
+For example, if `ctsm5.1.dev061` involved a FATES update to `fates-sci.1.50.0_api.17.0.0`, then the fates test suite would have been run with this tag, creating baselines `fates-sci.1.50.0_api.17.0.0-ctsm5.1.dev061`. Then, for subsequent FATES changes, each new FATES tag will be tested in the context of `ctsm5.1.dev061`. So the next few baselines might be `fates-sci.1.51.0_api.17.0.0-ctsm5.1.dev061`, `fates-sci.1.52.0_api.17.0.0-ctsm5.1.dev061`, `fates-sci.1.52.0_api.17.0.0-ctsm5.1.dev061`, etc. (noting that all of them list `ctsm5.1.dev061`).
+
+## FATES Updates that don't include API changes
+
 1. Create a branch for CTSM that includes the FATES update
-1. Externals_CLM.cfg file should be updated to point to the new FATES version and committed on the branch.
+2. Update Externals_CLM.cfg to point to the latest FATES tag (see `README_EXTERNALS.rst` at the top level of CTSM for more details), then commit that change to the CTSM branch
 (NOTE: If the FATES tag is not made because it needs to be coordinated with the CTSM testing see the section below)
-1. A CTSM/FATES developer runs the standard testing for the FATES update on cheyenne and izumi using both the "aux_clm" and "fates" test lists. 
-1. The changes are presented as a Pull Request to CTSM and approved as a normal CTSM tag \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
+3. Run the aux_clm testing (https://github.com/ESCOMP/CTSM/wiki/System-Testing-Guide#pre-merge-system-testing ), comparing against the previous CTSM tag
+4. Run the fates test list, comparing against the latest existing FATES baselines (these should have been created with the FATES tag you are pulling in, but in the context of an earlier CTSM tag). These should generate baselines with the FATES suite baseline naming convention (e.g., fates-sci.1.50.0_api.17.0.0-ctsm5.1.dev061)
+5. The changes are presented as a Pull Request to CTSM and approved as a normal CTSM tag \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
 
-# FATES Updates that include API changes
+## FATES Updates that include API changes
 
 In this case the FATES tag isn't complete, because it has to be coordinated with the CTSM PR and tag. Most of the above steps still apply, but there are some changes or additional steps that are added.
 
 1. Create a branch in FATES that includes the updates
-1. Create a branch in CTSM that points to the FATES branch
+1. Create a branch in CTSM that includes any updates within the CTSM repository
+1. Update Externals_CLM.cfg to point to the FATES branch (or latest hash on that branch), then commit that change to the CTSM branch
+  - Using a hash ensures that you will use the same, fixed version for all clones; to do this, change the `tag = ...` line to `hash = ...`.
+  - Using a branch allows you to fetch the latest version of the branch each time you run `manage_externals/checkout_externals`; to do this, change the `tag = ...` line to `branch = ...`
+  - In either case, change the `repo_url` to point to your fork
+  - See `README_EXTERNALS.rst` at the top level of CTSM for more details
 1. Create a PR in FATES for the update
 1. Create a PR in CTSM for the update
-1. Externals_CLM.cfg should be updated to point to the branch version (or latest hash on that branch) of FATES and testing done with that branch.
-1. Get approvals for the FATES PR and figure out what the tag name will be for it (make sure no one else is going to put another tag
-on FATES main-dev at the same time -- or plan for doing a branch tag of FATES)
+1. Get approvals for the FATES PR and get it scheduled for next in line
 1. Get the CTSM PR scheduled for next in line
-1. As in the above section (step 1.) create the baselines for the fates test lists for the previous CTSM tag
-1. As in the above section (step 4.) run the standard testing for CTSM
-1. Also run the fates test list
-1. Once, the testing is complete and satisfactory -- create the new FATES tag (this could be a branch tag if FATES master has gone on)
-1. Fetch the changes from FATES origin for the new tag.
-1. Make sure the version of FATES you actually ran with (in src/fates) and the new tag are identical.
-1. Update the Externals_CLM.cfg to point to the new tag, commit and push that change to your branch in the PR.
-1. `manage_externals/checkout_externals -S   # To make sure it's pointing to the right FATES version`
+1. Merge the latest version of FATES master into your branch
+1. Merge the latest version of CTSM master into your branch
+1. Create the baselines for the fates test lists for the previous CTSM tag
+  - To create the baselines, check out the baseline CTSM tag (i.e., the latest CTSM tag, which your CTSM branch should now be up-to-date with) and update the FATES external to the baseline FATES tag (i.e., the latest FATES tag, which your FATES branch should now be up-to-date with); create the baselines from there.
+  - Note that this step is optional, but recommended. You can compare against the existing FATES baselines from the last run of the FATES test suite (i.e., with the latest FATES tag in the context of (generally) some earlier CTSM tag). There are two situations where this can make sense:
+    - If you expect answer changes in all FATES tests anyway (so there's no point in making new baselines since you'll have baseline failures in any case)
+    - If you are confident enough that there have only been bit-for-bit changes on the CTSM side since the last time FATES baselines were generated (so new baselines, i.e., in the context of the latest CTSM tag, would be bit-for-bit with already-existing baselines).
+1. As in the above section (step 3.) run the standard testing for CTSM
+1. As in the above section (step 4.) also run the fates test list, but now compare against the baselines you just created
+1. Once the testing is complete and satisfactory, have the FATES admin create the new FATES tag
+1. Update the Externals_CLM.cfg to point to the new tag, commit and push that change to your branch in the CTSM PR.
+1. Run `manage_externals/checkout_externals` to get the new FATES tag
+1. Make sure the version of FATES you actually ran with (in `src/fates`) and the new tag are identical (by doing a `git diff` of the new tag against the hash you used for testing)
 1. Complete the CTSM as a normal CTSM tag \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
 
