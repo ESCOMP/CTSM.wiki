@@ -90,21 +90,21 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 1. Create a branch in FATES that includes the updates
 1. Create a branch in CTSM that includes any updates within the CTSM repository
 1. Update Externals_CLM.cfg to point to the FATES branch (or latest hash on that branch), then commit that change to the CTSM branch
-  - Using a hash ensures that you will use the same, fixed version for all clones; to do this, change the `tag = ...` line to `hash = ...`.
-  - Using a branch allows you to fetch the latest version of the branch each time you run `manage_externals/checkout_externals`; to do this, change the `tag = ...` line to `branch = ...`
-  - In either case, change the `repo_url` to point to your fork
-  - See `README_EXTERNALS.rst` at the top level of CTSM for more details
+   - Using a hash ensures that you will use the same, fixed version for all clones; to do this, change the `tag = ...` line to `hash = ...`.
+   - Using a branch allows you to fetch the latest version of the branch each time you run `manage_externals/checkout_externals`; to do this, change the `tag = ...` line to `branch = ...`
+   - In either case, change the `repo_url` to point to your fork
+   - See `README_EXTERNALS.rst` at the top level of CTSM for more details
 1. Create a PR in FATES for the update
 1. Create a PR in CTSM for the update
 1. Get approvals for the FATES PR and get it scheduled for next in line
 1. Get the CTSM PR scheduled for next in line
-1. Merge the latest version of FATES master into your branch
-1. Merge the latest version of CTSM master into your branch
+1. Merge the latest version of FATES master into your FATES branch
+1. Merge the latest version of CTSM master into your CTSM branch
 1. Create the baselines for the fates test lists for the previous CTSM tag
-  - To create the baselines, check out the baseline CTSM tag (i.e., the latest CTSM tag, which your CTSM branch should now be up-to-date with) and update the FATES external to the baseline FATES tag (i.e., the latest FATES tag, which your FATES branch should now be up-to-date with); create the baselines from there.
-  - Note that this step is optional, but recommended. You can compare against the existing FATES baselines from the last run of the FATES test suite (i.e., with the latest FATES tag in the context of (generally) some earlier CTSM tag). There are two situations where this can make sense:
-    - If you expect answer changes in all FATES tests anyway (so there's no point in making new baselines since you'll have baseline failures in any case)
-    - If you are confident enough that there have only been bit-for-bit changes on the CTSM side since the last time FATES baselines were generated (so new baselines, i.e., in the context of the latest CTSM tag, would be bit-for-bit with already-existing baselines).
+   - To create the baselines, check out the baseline CTSM tag (i.e., the latest CTSM tag, which your CTSM branch should now be up-to-date with) and update the FATES external to the baseline FATES tag (i.e., the latest FATES tag, which your FATES branch should now be up-to-date with); create the baselines from there.
+   - Note that this step is optional, but recommended. You can compare against the existing FATES baselines from the last run of the FATES test suite (i.e., with the latest FATES tag in the context of (generally) some earlier CTSM tag). There are two situations where this can make sense:
+      - If you expect answer changes in all FATES tests anyway (so there's no point in making new baselines since you'll have baseline failures in any case)
+      - If you are confident enough that there have only been bit-for-bit changes on the CTSM side since the last time FATES baselines were generated (so new baselines, i.e., in the context of the latest CTSM tag, would be bit-for-bit with already-existing baselines).
 1. As in the above section (step 3.) run the standard testing for CTSM
 1. As in the above section (step 4.) also run the fates test list, but now compare against the baselines you just created
 1. Once the testing is complete and satisfactory, have the FATES admin create the new FATES tag
