@@ -4,6 +4,9 @@
 
 # Dec 2
 ## Updates and Announcements
+- **[ClimGrass project](https://nextcloud.bgc-jena.mpg.de/s/LPTe7JFmoLZkTFk?dir=undefined&openfile=24734886) participants**
+  - single point simulations of a managed European C3 grasslands.
+  - CO2 x warming x drought experiment w/ N fertilizations with 2-3 harvests annually.
 - **Recent Tags dev063**, 
   - Makes NUOPC the default driver 
   - Do we need office hours to get people up to speed?
