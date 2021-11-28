@@ -1,8 +1,19 @@
 # 2021 CTSM science meeting notes
 -----
+# Dec 16
+
 # Dec 2
 ## Updates and Announcements
-- **nuopc check-in**, do we need office hours to get people up to speed?
+- **Recent Tags dev063**, 
+  - Makes NUOPC the default driver 
+  - Do we need office hours to get people up to speed?
+- **NCAR-NEON tools released**
+  - This [website has information](https://ncar.github.io/NEON-visualization/), which is likely a temporary home. 
+- **LMWG meeting Jan 31-Feb 4, 2022**.  Remote.
+- Dec 16 meeting?
+
+## Xueli Hao
+- Data assimilation of leaf area index and biomass into CLM in the Arctic Boreal region
 
 
 # Nov 18
@@ -15,7 +26,6 @@
   - NCAR-NEON tools will be released Friday.
 - **LMWG meeting Jan 31-Feb 4, 2022**.  Remote.
   - LMWG solicited talks?  Suggested people to encourage participation.  
-  
 
 ## LULCC tech note, Peter Lawrence
 - The latest (unpublished) version of the [Land Data tech note is linked here](https://drive.google.com/file/d/1GVeAtWEixT3lm-H6Ckhd7S0C7PNanPmd/view?usp=sharing)
