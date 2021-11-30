@@ -7,6 +7,7 @@ Recommend we periodically add highlights or wins of the week.
 # December 2, 2021
 
 ## Agenda
+- [ ] Ryan: FATES unit testing
 - [ ] Keep going through "bug - impacts science"
 
 # November 18, 2021
