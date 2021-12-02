@@ -4,11 +4,42 @@ Anyone is free to add to the agenda. Anyone is free to reorder, in general we le
 Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
 Recommend we periodically add highlights or wins of the week.
 
-# December 2, 2021
+# December 9, 2021
 
 ## Agenda
 - [ ] Ryan: FATES unit testing
 - [ ] Keep going through "bug - impacts science"
+
+# December 2, 2021
+
+## Agenda
+- [x] Adrianna: single point stuff
+- [x] Bill: Sam's upcoming PR on surface dataset tool
+  - netcdf via lfs: importance of having lfs installed; checker via github actions (test in a test repo?)
+  - sys test: note ncar_pylib loading method
+
+## Adrianna - single point tools
+
+Adrianna has been working on the script that Negin had been working on, to subset data for a single point run.
+
+There have been some discussions about different cases that this should handle.
+
+Should datm from tower data be included here?
+- Will: this is so idiosyncratic that we shouldn't try to support that here
+- Negin: put this flag in initially, but agrees this might not be something we want to support now
+- Will: the supported tower sites (for PLUMBER) are already made. Could potentially point to those via user mods.
+
+Regional: question about whether there should be an option to select an initial resolution, and how.
+- Jackie: for FATES, a lot of people do regional cases. She typically subsets the 1 deg or 1/2 deg datasets to do this.
+- Jackie: one of the challenges for a lot of people is finding the file paths. Currently you need to make a dummy case in order to find the most recent files.
+- It might make sense to have the regional subsetting script create a dummy case under the hood: This way, if we update out-of-the-box surface datasets, we don't need to update the files pointed to by the regional subsetting script. So the user would need to specify a compset and grid, then the script would create the case and figure out the file paths.
+  - Adrianna was hoping there would be a way to call the namelist generation script directly without creating a case, but unfortunately that is hard (or impossible) right now. We should keep that in mind when pythonizing build namelist
+- Jackie: one challenge can be coming up with the number of processors. It will fail if you give it too many processors.
+
+Will: Will this be two scripts or one?
+- Adrianna: right now it's one, but you pick regional or single-point when running it, but we might separate that into two separate scripts.
+
+How to subset the mesh file? This will probably be a challenge. We should talk to Mariana or the ESMF group to see if they have any ideas. We might need to back up to the scrip grid file or even a domain file, subset that, and then build a mesh file.
 
 # November 18, 2021
 
