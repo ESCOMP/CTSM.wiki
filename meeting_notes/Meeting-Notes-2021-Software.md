@@ -7,6 +7,7 @@ Recommend we periodically add highlights or wins of the week.
 # December 9, 2021
 
 ## Agenda
+- [ ] Erik: NOTE I have to leave at just before 10am to get my COVID booster. Should be back afterwards.
 - [ ] Ryan: FATES unit testing
 - [ ] Keep going through "bug - impacts science"
 
