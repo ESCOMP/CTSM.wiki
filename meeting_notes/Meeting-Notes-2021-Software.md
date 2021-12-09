@@ -9,7 +9,7 @@ Recommend we periodically add highlights or wins of the week.
 ## Agenda
 - [ ] Erik: NOTE I have to leave at just before 10am to get my COVID booster. Should be back afterwards.
 - [ ] Ryan: FATES unit testing
-- [ ] Lightly use compsets or features we can remove (Gokhan's request to co-chairs), Will
+- [ ] Will: Are there lightly use compsets or features we can remove (Gokhan's request to co-chairs)?
 - [ ] Keep going through "bug - impacts science"
 
 # December 2, 2021
