@@ -10,6 +10,7 @@ Recommend we periodically add highlights or wins of the week.
 - [ ] Erik: NOTE I have to leave at just before 10am to get my COVID booster. Should be back afterwards.
 - [ ] Ryan: FATES unit testing
 - [ ] Will: Are there lightly use compsets or features we can remove (Gokhan's request to co-chairs)?
+- [ ] New soils data from ISRIC should be available next week.
 - [ ] Keep going through "bug - impacts science"
 
 # December 2, 2021
