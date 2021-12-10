@@ -7,11 +7,30 @@ Recommend we periodically add highlights or wins of the week.
 # December 9, 2021
 
 ## Agenda
-- [ ] Erik: NOTE I have to leave at just before 10am to get my COVID booster. Should be back afterwards.
-- [ ] Ryan: FATES unit testing
-- [ ] Will: Are there lightly use compsets or features we can remove (Gokhan's request to co-chairs)?
-- [ ] New soils data from ISRIC should be available next week.
-- [ ] Keep going through "bug - impacts science"
+- [x] Erik: NOTE I have to leave at just before 10am to get my COVID booster. Should be back afterwards.
+- [x] Ryan: FATES unit testing
+- [x] Will: Are there lightly use compsets or features we can remove (Gokhan's request to co-chairs)?
+- [x] New soils data from ISRIC should be available next week.
+- [x] Keep going through "bug - impacts science"
+
+## Any old features that can be dropped?
+
+Point of this is: things that take some support but are less important, since we're getting a growing support burden without an increase in support resources.
+
+One possibility is the river model: it would be great if we could just support a single river model. It might be best overall if we could just use mizuRoute, dropping MOSART and RTM. It sounds like it should be possible to make routings for arbitrary topography, which addresses the need of the paleo group.
+
+We should keep in mind things that are taking some maintenance burden without much value. Can we make a list of such things that we can remove when we come across a project where maintaining those old things is becoming a burden.
+
+Some examples of things that could probably be dropped are:
+- VIC
+- Old snow cover fraction method
+- CNDV
+
+We can also consider: When can we drop support for CLM4.5
+
+Dave also points out: having the new toolchain for making grids will help remove some support needs.
+
+Dave: also, encouraging people to use existing tools rather than everyone building their own custom tools.
 
 # December 2, 2021
 
