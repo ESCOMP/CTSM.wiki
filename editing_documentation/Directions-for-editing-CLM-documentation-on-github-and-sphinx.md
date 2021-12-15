@@ -229,7 +229,7 @@ git lfs pull --exclude="" --include=""
 ```
 
 Note that this is done automatically when building the documentation
-via the Makefile, as described below.
+via the build_docs command, as described below.
 
 ### Seeing what files are tracked by git-lfs
 
@@ -244,7 +244,7 @@ To see every file currently being managed by git-lfs, run the following
 from within your CTSM clone:
 
 ```
-git lfs ls-files --exclude=""
+git lfs ls-files --exclude="" --include=""
 ```
 
 ### Adding a new image file type
