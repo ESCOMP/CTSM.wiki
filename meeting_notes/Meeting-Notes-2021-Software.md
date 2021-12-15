@@ -13,6 +13,7 @@ Recommend we periodically add highlights or wins of the week.
 - [ ] Erik/Bill/Adrianna: CDEPS issue #135
 - [ ] Erik: go over content of answer changing tag
 - [ ] Erik: Note from last week, features that are default for a given version can be removed when that version goes away. This could also be the case for features that are optional, but tied to a version. For example I would envision VIC be tied to clm4_5 and go away with it.
+- [ ] Negin: Python command-line arguments and flags. 
 
 # December 9, 2021
 
