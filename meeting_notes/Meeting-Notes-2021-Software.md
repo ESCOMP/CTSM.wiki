@@ -4,6 +4,16 @@ Anyone is free to add to the agenda. Anyone is free to reorder, in general we le
 Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
 Recommend we periodically add highlights or wins of the week.
 
+# December 16th, 2021
+
+## Agenda:
+
+- [ ] Erik/Negin: Adjust time of standup meeting?
+- [ ] Erik: Meetings for the rest of the year?
+- [ ] Erik/Bill/Adrianna: CDEPS issue #135
+- [ ] Erik: go over content of answer changing tag
+- [ ] Erik: Note from last week, features that are default for a given version can be removed when that version goes away. This could also be the case for features that are optional, but tied to a version. For example I would envision VIC be tied to clm4_5 and go away with it.
+
 # December 9, 2021
 
 ## Agenda
