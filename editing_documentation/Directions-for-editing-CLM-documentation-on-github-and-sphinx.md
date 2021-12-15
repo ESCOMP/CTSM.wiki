@@ -225,7 +225,7 @@ have cloned CTSM or updated an existing clone and want to get the latest
 version of the image files, you can run:
 
 ```
-git lfs pull --exclude=""
+git lfs pull --exclude="" --include=""
 ```
 
 Note that this is done automatically when building the documentation
