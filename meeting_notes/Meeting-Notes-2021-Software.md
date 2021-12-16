@@ -11,8 +11,9 @@ Recommend we periodically add highlights or wins of the week.
 - [ ] Erik/Negin: Adjust time of standup meeting?
 - [ ] Erik: Meetings for the rest of the year?
 - [ ] Erik: Is this last meeting of 2021? What are the CTSM software "wins" of 2021? These are some that I saw looking through the ChangeSum file:
-- FATES on master
-- New science: BHS, grid-cell error checks, Arctic fixes from Leah, NEON!, MIMICS-prep, Antartica compset, Medlyn for non-PHS, FATES-SP mode
+- FATES on main-dev
+- New science: BHS, grid-cell error checks, Arctic fixes from Leah, NEON!, MIMICS-prep, Antartica compset, Medlyn for non-PHS, FATES-SP mode, PPE branch
+- CN-Matrix work (not quite on master, but has been used to do spinutp faster)
 - release-cesm2.2.01
 - New scripts for subset and run NEON
 - Start bounds at 1 on every task
