@@ -11,6 +11,13 @@ Recommend we periodically add highlights or wins of the week.
 - [ ] Erik/Negin: Adjust time of standup meeting?
 - [ ] Erik: Meetings for the rest of the year?
 - [ ] Erik: Is this last meeting of 2021? What are the CTSM software "wins" of 2021?
+-- FATES on master
+-- New science: BHS, grid-cell error checks, Arctic fixes from Leah, NEON!, MIMICS-prep, Antartica compset, Medlyn for non-PHS, FATES-SP mode
+-- release-cesm2.2.01
+-- New scripts for subset and run NEON
+-- Start bounds at 1 on every task
+-- FATES sharing of fire data
+-- NUOPC the mediator default
 - [ ] Erik/Bill/Adrianna: CDEPS issue #135
 - [ ] Erik: go over content of answer changing tag
 - [ ] Erik: Note from last week, features that are default for a given version can be removed when that version goes away. This could also be the case for features that are optional, but tied to a version. For example I would envision VIC be tied to clm4_5 and go away with it.
