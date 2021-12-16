@@ -19,6 +19,7 @@ Recommend we periodically add highlights or wins of the week.
 - Start bounds at 1 on every task
 - FATES sharing of fire data
 - NUOPC the mediator default
+- PTCLM aging off and replaced by the subset_data developed by Negin 
 - [ ] Erik/Bill/Adrianna: CDEPS issue #135
 - [ ] Erik: go over content of answer changing tag
 - [ ] Erik: Note from last week, features that are default for a given version can be removed when that version goes away. This could also be the case for features that are optional, but tied to a version. For example I would envision VIC be tied to clm4_5 and go away with it.
