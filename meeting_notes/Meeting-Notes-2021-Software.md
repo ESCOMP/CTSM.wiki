@@ -11,24 +11,24 @@ Recommend we periodically add highlights or wins of the week.
 - [ ] Erik/Negin: Adjust time of standup meeting?
 - [ ] Erik: Meetings for the rest of the year?
 - [ ] Erik: Is this last meeting of 2021? What are the CTSM software "wins" of 2021?
--- FATES on master
--- New science: BHS, grid-cell error checks, Arctic fixes from Leah, NEON!, MIMICS-prep, Antartica compset, Medlyn for non-PHS, FATES-SP mode
--- release-cesm2.2.01
--- New scripts for subset and run NEON
--- Start bounds at 1 on every task
--- FATES sharing of fire data
--- NUOPC the mediator default
+- FATES on master
+- New science: BHS, grid-cell error checks, Arctic fixes from Leah, NEON!, MIMICS-prep, Antartica compset, Medlyn for non-PHS, FATES-SP mode
+- release-cesm2.2.01
+- New scripts for subset and run NEON
+- Start bounds at 1 on every task
+- FATES sharing of fire data
+- NUOPC the mediator default
 - [ ] Erik/Bill/Adrianna: CDEPS issue #135
 - [ ] Erik: go over content of answer changing tag
 - [ ] Erik: Note from last week, features that are default for a given version can be removed when that version goes away. This could also be the case for features that are optional, but tied to a version. For example I would envision VIC be tied to clm4_5 and go away with it.
 - [ ] Negin: Python command-line arguments and flags. 
 - [ ] Erik: Some thoughts on the purposes of this meeting. If we have time (we could also save this for January to start the year off on
 thinking about how these meetings should be done:
--- CTSM science leads are here to direct priorities of software efforts
--- CTSM scientists are here to represent users of the system
--- CTSM SE's are here partially to get priority direction from CTSM leads
--- CTSM SE's are also here to get technical help on their work for the week (let's make sure this working for everyone and all SE's are getting the input/feedback they need)
--- FATES SE's are critically important parts of the team both as CTSM/FATES users and CTSM/FATES SE. So we need your input to make sure the CTSM system works well from a FATES user and SE perspective.
+- CTSM science leads are here to direct priorities of software efforts
+- CTSM scientists are here to represent users of the system
+- CTSM SE's are here partially to get priority direction from CTSM leads
+- CTSM SE's are also here to get technical help on their work for the week (let's make sure this working for everyone and all SE's are getting the input/feedback they need)
+- FATES SE's are critically important parts of the team both as CTSM/FATES users and CTSM/FATES SE. So we need your input to make sure the CTSM system works well from a FATES user and SE perspective.
 We may want to have a guideline for discussion length that if something isn't resolved reasonably quickly that we setup a different meeting for it (because of the different needs of attendees)
 By the way I think python SE development needs a community to collaborate on best practices.
 
