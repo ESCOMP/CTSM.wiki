@@ -8,9 +8,9 @@ Recommend we periodically add highlights or wins of the week.
 
 ## Agenda:
 
-- [ ] Erik/Negin: Adjust time of standup meeting?
-- [ ] Erik: Meetings for the rest of the year?
-- [ ] Erik: Is this last meeting of 2021? What are the CTSM software "wins" of 2021? These are some that I saw looking through the ChangeSum file:
+- [x] Erik/Negin: Adjust time of standup meeting?
+- [x] Erik: Meetings for the rest of the year?
+- [x] Erik: Is this last meeting of 2021? What are the CTSM software "wins" of 2021? These are some that I saw looking through the ChangeSum file:
 - FATES on main-dev
 - New science: BHS, grid-cell error checks, Arctic fixes from Leah, NEON!, MIMICS-prep, Antartica compset, Medlyn for non-PHS, FATES-SP mode, PPE branch
 - CN-Matrix work (not quite on master, but has been used to do spinutp faster)
@@ -20,10 +20,10 @@ Recommend we periodically add highlights or wins of the week.
 - FATES sharing of fire data
 - NUOPC the mediator default
 - PTCLM aging off and replaced by the subset_data developed by Negin 
-- [ ] Erik/Bill/Adrianna: CDEPS issue #135
-- [ ] Erik: go over content of answer changing tag
-- [ ] Erik: Note from last week, features that are default for a given version can be removed when that version goes away. This could also be the case for features that are optional, but tied to a version. For example I would envision VIC be tied to clm4_5 and go away with it.
-- [ ] Negin: Python command-line arguments and flags. 
+- [x] Erik/Bill/Adrianna: CDEPS issue #135
+- [x] Erik: Note from last week, features that are default for a given version can be removed when that version goes away. This could also be the case for features that are optional, but tied to a version. For example I would envision VIC be tied to clm4_5 and go away with it.
+- [x] Negin: Python command-line arguments and flags. 
+- [x] Erik: go over content of answer changing tag
 - [ ] Erik: Some thoughts on the purposes of this meeting. If we have time (we could also save this for January to start the year off on
 thinking about how these meetings should be done:
 - CTSM science leads are here to direct priorities of software efforts
@@ -33,6 +33,32 @@ thinking about how these meetings should be done:
 - FATES SE's are critically important parts of the team both as CTSM/FATES users and CTSM/FATES SE. So we need your input to make sure the CTSM system works well from a FATES user and SE perspective.
 We may want to have a guideline for discussion length that if something isn't resolved reasonably quickly that we setup a different meeting for it (because of the different needs of attendees)
 By the way I think python SE development needs a community to collaborate on best practices.
+
+## Deprecating options
+
+Erik raised the question of whether we can remove VIC.
+
+There is a tension between wanting to maintain a multi-physics model on the one hand, but also recognizing that each option has a real maintenance cost.
+
+Dave: a general rule is that it makes sense to remove an option when there is pretty clearly no scientific benefit of that option over others. (So, for example, we could remove the old snow cover fraction method because it's hard to justify that it has any scientific benefit over the newer method.)
+
+Regarding VIC, we should probably get input from Martyn and Andy.
+
+## Python command-line arguments and flags for booleans
+
+We had a (somewhat controversial/heated) discussion about how to handle flags like "--no-feature" vs. "--feature false". Negin gave a very helpful presentation on the different options for this.
+
+Our general feeling is that we should stick with `--feature` (for things where something is off by default and you want to turn it on) or `--no-feature` (for things where something is on by default and you want to turn it off). There were concerns raised about the clarity of `--no-feature`. However, this is the way that most Unix utilities work, and the advantage is, for something that is either on or off by default, you can see what the default operation is and what you can change just by looking at the available flag names, without having to read through all of the documentation of default values.
+
+Adrianna made the good suggestion of, whenever possible, thinking about how `--no-feature` can be reworded to be positive - e.g., rather than `--no-single-pft`, instead use something like `--allow-multiple-pfts`.
+
+In any case, a lot of this will come down to having clear documentation. For these boolean flags, we feel it's more confusing than helpful to have something like "default: True" or "default: False". Instead, clearly document what the behavior is if you add the flag, and what the behavior is if you don't add the flag.
+
+## Python version we're supporting
+
+Feeling is we're supporting python 3.7 and later.
+
+We should put in place some GitHub action-based testing to run the python testing on different python versions.
 
 # December 9, 2021
 
