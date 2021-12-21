@@ -1,9 +1,9 @@
 # Tag naming conventions
 
-- [Development Tags)(#development-tags)
-- [Release Tags](#release)
-- [Mksurfdata Tags](#mksurfdata)
-- [Branch Tags](#branch)
+- [Development Tags](#development-tags)
+- [Release Tags](#release-tags)
+- [Mksurfdata Tags](#mksurfdata-branches-and-tags)
+- [Branch Tags](#branch-tags)
 
 
 ## Conventions in this document
