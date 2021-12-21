@@ -1,5 +1,11 @@
 # Tag naming conventions
 
+-[Development Tags|dev]
+-[Release Tags|release]
+-[Mksurfdata Tags|mksurfdata]
+-[Branch Tags|branch]
+
+
 ## Conventions in this document
 
 Words in CAPS are placeholders for names.
@@ -10,7 +16,7 @@ Capital A, B, C, and L stand for version numbers for FATES. In that
 case a single digit is used, but can represent more than a single digit
 number.
 
-## Development tags
+[dev] ## Development tags
 
 Development tags will be named like `ctsmX.Y.devZZZ`
 
@@ -25,7 +31,7 @@ Example: `ctsm1.0.dev020`
 We do **not** add release notes via the GitHub interface for development
 tags.
 
-## Release tags
+[release] ## Release tags
 
 Release branches will be named like `release-NAMEX.Y`
 
@@ -46,7 +52,7 @@ Example: `release-clm5.0.15`
 All tags on the release branch should be labeled as a release on GitHub,
 with appropriate release notes.
 
-## mksurfdata Branches and tags
+[mksurfdata] ## mksurfdata Branches and tags
 
 When there are major developments on the mksurfdata tool that will be brought in for a given CTSM version a branch
 will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksurfdata`. When this branch is done
@@ -63,7 +69,7 @@ Branch tags will follow the normal branch tagging convention (see the section on
 
 Example: `branch_tags/ctsm5.2.mksurfdata.n02_ctsm5.1.dev099`
 
-## Branch tags
+[branch] ## Branch tags
 
 Branch tags can be pushed to the ESCOMP/CTSM repo in limited
 circumstances - e.g., when a given code version is needed for a major
