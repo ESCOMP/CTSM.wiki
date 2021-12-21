@@ -46,6 +46,18 @@ Example: `release-clm5.0.15`
 All tags on the release branch should be labeled as a release on GitHub,
 with appropriate release notes.
 
+## mksurfdata Branches and tags
+
+When there are major developments on the mksurfdata tool that will be brought in for a given CTSM version a branch
+will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksurfdata`.
+
+Example: `ctsm5.2.mksurfdata`
+
+Branch tags will follow the normal branch tagging convention:
+
+Example: `branch_tags/ctsm5.2.mksurfdata.n02_ctsm5.1.dev099`
+
+
 ## FATES main-api tags
 
 Tags of the fates_main_api branch can be made when needed. They document the ctsm version and the FATES API version.
