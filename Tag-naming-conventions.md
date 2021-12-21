@@ -58,7 +58,7 @@ to mksurfdata should NOT go on main-dev while this branch is in active use.
 
 Example: `ctsm5.2.mksurfdata`
 
-Branch tags will follow the normal branch tagging convention:
+Branch tags will follow the normal branch tagging convention (see the section on branch tags below):
 
 Example: `branch_tags/ctsm5.2.mksurfdata.n02_ctsm5.1.dev099`
 
