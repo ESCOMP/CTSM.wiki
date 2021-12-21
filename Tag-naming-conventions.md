@@ -49,7 +49,12 @@ with appropriate release notes.
 ## mksurfdata Branches and tags
 
 When there are major developments on the mksurfdata tool that will be brought in for a given CTSM version a branch
-will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksurfdata`.
+will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksurfdata`. When this branch is done
+changes to mksurfdata should ONLY go on that branch. The branch should run tools testing for incremental branch tags.
+Changes that are tied to updated surface datasets can also go on that branch, or on main-dev if they query for the existence
+of appropriate fields on the fsurdat file. In general though this branch should ONLY be about mksurfdata changes, and changes
+to mksurfdata should NOT go on main-dev while this branch is in active use.
+
 
 Example: `ctsm5.2.mksurfdata`
 
