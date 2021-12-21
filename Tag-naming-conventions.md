@@ -1,6 +1,6 @@
 # Tag naming conventions
 
-- [#Development-Tags]
+- [[Development|#Development-Tags]]
 - [[Release Tags|#release]]
 - [[Mksurfdata Tags|#mksurfdata]]
 - [[Branch Tags|#branch]]
