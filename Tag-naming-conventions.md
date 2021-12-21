@@ -1,6 +1,6 @@
 # Tag naming conventions
 
-- [[Development Tags|#dev]]
+- [#Development-Tags]
 - [[Release Tags|#release]]
 - [[Mksurfdata Tags|#mksurfdata]]
 - [[Branch Tags|#branch]]
@@ -69,7 +69,7 @@ Branch tags will follow the normal branch tagging convention (see the section on
 
 Example: `branch_tags/ctsm5.2.mksurfdata.n02_ctsm5.1.dev099`
 
-## Branch tags[branch]
+## Branch tags
 
 Branch tags can be pushed to the ESCOMP/CTSM repo in limited
 circumstances - e.g., when a given code version is needed for a major
