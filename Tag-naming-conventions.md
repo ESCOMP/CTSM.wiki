@@ -53,7 +53,8 @@ will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksu
 changes to mksurfdata should ONLY go on that branch. The branch should run tools testing for incremental branch tags.
 Changes that are tied to updated surface datasets can also go on that branch, or on main-dev if they query for the existence
 of appropriate fields on the fsurdat file. In general though this branch should ONLY be about mksurfdata changes, and changes
-to mksurfdata should NOT go on main-dev while this branch is in active use.
+to mksurfdata should NOT go on main-dev while this branch is in active use. mksurfdata tags normally will NOT update the ChangeLog
+until the final version comes to ctsm main-dev.
 
 
 Example: `ctsm5.2.mksurfdata`
@@ -83,8 +84,10 @@ where:
 - `XX` is the tag version number along this branch; this should just be
   incremented when a new tag is truly necessary (e.g., **not** for every
   commit along this branch)
-- `BASELINETAG` is the baseline tag on a release branch or master that
+- `BASELINETAG` is the baseline tag on a release branch or main-dev that
   this tag is up-to-date with. For example, this could be
   `release-clm5.0.15` or `ctsm1.0.dev020`.
 
 Example: `branch_tags/ismip6.n02_release-clm5.0.15`
+
+Normally branch tags do not update the ChangeLog until and unless it comes to CTSM main-dev.
