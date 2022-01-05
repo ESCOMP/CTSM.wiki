@@ -8,8 +8,7 @@ Recommend we periodically add highlights or wins of the week.
 
 ## Agenda:
 
-- [ ] Erik: Some thoughts on the purposes of this meeting. If we have time (we could also save this for January to start the year off on
-thinking about how these meetings should be done:
+- [ ] Erik: Some thoughts on the purposes of this meeting:
 - CTSM science leads are here to direct priorities of software efforts
 - CTSM scientists are here to represent users of the system
 - CTSM SE's are here partially to get priority direction from CTSM leads
@@ -22,8 +21,8 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Agenda:
 
-- [ ] Dave/Mariana: High resolution urban streams and other stream data for ultra high-resolution grids
 - [ ] Erik/Adrianna/Negin: Talk about defaults for subset_data.
+- [ ] Dave/Mariana: High resolution urban streams and other stream data for ultra high-resolution grids
 - [ ] Erik: Bill or I should add a testmod and hillslope tests to the hillslope branch. Who should do this? It won't take long. Yifan did spot a restart issue in the branch. I told Sean how to do a simple restart test without this in place. But, we might as well start getting this in place on the branch since several people are using it.
 - [ ] Erik: We need to spinoff a 2022 version of these notes.
 - [ ] Erik: A CTSM win. Keith helped a user get reasonable results with CTSM on the forum. Good job Keith! https://bb.cgd.ucar.edu/cesm/threads/the-simulation-result-gpp-and-le-of-clm4-5-single-point-is-much-lower-than-the-observational-data.6941/#post-42865
