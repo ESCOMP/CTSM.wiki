@@ -4,11 +4,29 @@ Anyone is free to add to the agenda. Anyone is free to reorder, in general we le
 Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
 Recommend we periodically add highlights or wins of the week.
 
+# January 13, 2022
+
+## Agenda:
+
+- [ ] Erik: Some thoughts on the purposes of this meeting. If we have time (we could also save this for January to start the year off on
+thinking about how these meetings should be done:
+- CTSM science leads are here to direct priorities of software efforts
+- CTSM scientists are here to represent users of the system
+- CTSM SE's are here partially to get priority direction from CTSM leads
+- CTSM SE's are also here to get technical help on their work for the week (let's make sure this working for everyone and all SE's are getting the input/feedback they need)
+- FATES SE's are critically important parts of the team both as CTSM/FATES users and CTSM/FATES SE. So we need your input to make sure the CTSM system works well from a FATES user and SE perspective.
+We may want to have a guideline for discussion length that if something isn't resolved reasonably quickly that we setup a different meeting for it (because of the different needs of attendees)
+By the way I think python SE development needs a community to collaborate on best practices.
+
 # January 6, 2022
 
 ## Agenda:
 
 - [ ] Dave/Mariana: High resolution urban streams and other stream data for ultra high-resolution grids
+- [ ] Erik/Adrianna/Negin: Talk about defaults for subset_data.
+- [ ] Erik: Bill or I should add a testmod and hillslope tests to the hillslope branch. Who should do this? It won't take long. Yifan did spot a restart issue in the branch. I told Sean how to do a simple restart test without this in place. But, we might as well start getting this in place on the branch since several people are using it.
+- [ ] Erik: We need to spinoff a 2022 version of these notes.
+- [ ] Erik: A CTSM win. Keith helped a user get reasonable results with CTSM on the forum. Good job Keith! https://bb.cgd.ucar.edu/cesm/threads/the-simulation-result-gpp-and-le-of-clm4-5-single-point-is-much-lower-than-the-observational-data.6941/#post-42865
 
 # December 16th, 2021
 
