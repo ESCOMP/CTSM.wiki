@@ -28,6 +28,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: A CTSM win. Keith helped a user get reasonable results with CTSM on the forum. Good job Keith! https://bb.cgd.ucar.edu/cesm/threads/the-simulation-result-gpp-and-le-of-clm4-5-single-point-is-much-lower-than-the-observational-data.6941/#post-42865
 - [ ] Erik: FYI fire-emission changes are more complex than I originally thought, as it turns out it requires several component tags and a CESM tag to be coordinated.
 - [ ] Erik: One of the things I was going to put in with answer changes, only changes answers for diagnostic fields not normally output. So you can argue that it's a simple-bfb change. But, this makes me think that we should put into place at least one test that turns on all history fields.
+    - Bill: see https://github.com/ESCOMP/CTSM/issues/29
 - [ ] Erik: Go over updated datasets project as well as upcoming tags.
 
 # December 16th, 2021
