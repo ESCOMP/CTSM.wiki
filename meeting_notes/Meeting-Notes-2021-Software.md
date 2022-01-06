@@ -31,7 +31,7 @@ By the way I think python SE development needs a community to collaborate on bes
     - Bill: see https://github.com/ESCOMP/CTSM/issues/29
 - [ ] Erik: Go over updated datasets project as well as upcoming tags.
 
-# Options for subset data
+## Options for subset data
 
 We talked about using a "super" flag option and a few different ways that could work. We decided to go away from that as that will require more internal checking.
 
@@ -41,11 +41,11 @@ Jackie brought the view for anything that is "non-standard" (beyond just subsett
 
 Negin points out it's nice to have defaults so that the user can at least run the script out of the gate. So to make it easier for novice users it's good to have defaults to make it easy to run.
 
-# Hillslope branch
+## Hillslope branch
 
 Erik will add a test-mod and tests for hillslope. And work with Sean about the restart issue.
 
-# High resolution urban streams and other stream data for ultra high-resolution grids
+## High resolution urban streams and other stream data for ultra high-resolution grids
 
 Mariana is running into trouble with having 18,000 processors
 Keith will create a quarter degree dataset (same resolution as the PFT data) for urban that Mariana will use. 
