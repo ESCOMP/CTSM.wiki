@@ -21,15 +21,15 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Agenda:
 
-- [ ] Erik/Adrianna/Negin: Talk about defaults for subset_data.
-- [ ] Dave/Mariana: High resolution urban streams and other stream data for ultra high-resolution grids
-- [ ] Erik: Bill or I should add a testmod and hillslope tests to the hillslope branch. Who should do this? It won't take long. Yifan did spot a restart issue in the branch. I told Sean how to do a simple restart test without this in place. But, we might as well start getting this in place on the branch since several people are using it.
-- [ ] Erik: We need to spinoff a 2022 version of these notes.
-- [ ] Erik: A CTSM win. Keith helped a user get reasonable results with CTSM on the forum. Good job Keith! https://bb.cgd.ucar.edu/cesm/threads/the-simulation-result-gpp-and-le-of-clm4-5-single-point-is-much-lower-than-the-observational-data.6941/#post-42865
-- [ ] Erik: FYI fire-emission changes are more complex than I originally thought, as it turns out it requires several component tags and a CESM tag to be coordinated.
-- [ ] Erik: One of the things I was going to put in with answer changes, only changes answers for diagnostic fields not normally output. So you can argue that it's a simple-bfb change. But, this makes me think that we should put into place at least one test that turns on all history fields.
+- [x] Erik/Adrianna/Negin: Talk about defaults for subset_data.
+- [x] Dave/Mariana: High resolution urban streams and other stream data for ultra high-resolution grids
+- [x] Erik: Bill or I should add a testmod and hillslope tests to the hillslope branch. Who should do this? It won't take long. Yifan did spot a restart issue in the branch. I told Sean how to do a simple restart test without this in place. But, we might as well start getting this in place on the branch since several people are using it.
+- [x] Erik: We need to spinoff a 2022 version of these notes.
+- [x] Erik: A CTSM win. Keith helped a user get reasonable results with CTSM on the forum. Good job Keith! https://bb.cgd.ucar.edu/cesm/threads/the-simulation-result-gpp-and-le-of-clm4-5-single-point-is-much-lower-than-the-observational-data.6941/#post-42865
+- [x] Erik: FYI fire-emission changes are more complex than I originally thought, as it turns out it requires several component tags and a CESM tag to be coordinated.
+- [x] Erik: One of the things I was going to put in with answer changes, only changes answers for diagnostic fields not normally output. So you can argue that it's a simple-bfb change. But, this makes me think that we should put into place at least one test that turns on all history fields.
     - Bill: see https://github.com/ESCOMP/CTSM/issues/29
-- [ ] Erik: Go over updated datasets project as well as upcoming tags.
+- [x] Erik: Go over updated datasets project as well as upcoming tags.
 
 ## Options for subset data
 
@@ -47,9 +47,23 @@ Erik will add a test-mod and tests for hillslope. And work with Sean about the r
 
 ## High resolution urban streams and other stream data for ultra high-resolution grids
 
-Mariana is running into trouble with having 18,000 processors
-Keith will create a quarter degree dataset (same resolution as the PFT data) for urban that Mariana will use. 
-Can streams handle a file with time, but a fixed set of regions?
+Mariana: for EarthWorks, she had a problem with the performance of mapping the urban streams data when using 18000 processors: there is an overflowing of a buffer in creating route handles. So it would probably help to have a somewhat higher resolution; suggestion of a 25 km file.
+
+The only thing the urban streams file does is specify something for air conditioning. There is actually the same value for all points within a given urban region. So in principle we could just have 33-ish values that we use the urban region to index into. It's done as a stream right now to allow it to be time varying. But it seems like we could have a stream that has no spatial dimension, but has one dimension of urban region and another of time.
+
+For now, Keith will provide a 25 km dataset; suggestion of using 1/4 degree (same resolution as PFT data)
+
+## More general high resolution issues
+
+Dave raises the point that a lot of our input datasets aren't at high enough resolution to support high resolution runs.
+
+Erik was able to create a 7.5 km surface dataset using our existing tools (though there was a problem with the 1km source grid).
+
+But there's also the science problem of having higher resolution source input data.
+
+## Turning on more (all) history fields in some (most) tests
+
+In the short-term, we can have a couple of tests that turn on all diagnostic fields (see https://github.com/ESCOMP/CTSM/issues/29 ). Once that works, consider transitioning to having our `default` testmod turn on all diagnostic fields (still maintaining some tests that don't use that testmod and so use the out-of-the-box behavior).
 
 # December 16th, 2021
 
