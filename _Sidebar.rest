@@ -73,6 +73,7 @@
   * `Moving a parameter to the params file <https://github.com/ESCOMP/CTSM/wiki/Moving-a-parameter-to-the-params-file>`_
 
 * Meetings
+
   * `2021 CTSM science meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2021-Science>`_
 
