@@ -164,7 +164,7 @@ For more information on using Git LFS with CTSM, you can search for "lfs" on the
 
 - Later, you are working on the same system, but no longer have the git module loaded, so the Git LFS tool is no longer available
 
-In this case, you can solve the problem by either loading the appropriate git module or running ``git lfs uninstall`` (though in the latter case, you will not be able to obtain the large files stored in the CTSM repository via Git LFS).
+In this case, you can solve the problem either by loading the appropriate git module or by removing the ``[filter "lfs"]`` section from your ``.gitconfig`` file in your home directory (though in the latter case, you will not be able to obtain the large files stored in the CTSM repository via Git LFS).
 
 =============
  Git in Bash
