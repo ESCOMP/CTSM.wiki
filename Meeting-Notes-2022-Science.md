@@ -2,7 +2,7 @@
 -----
 # Jan 16
 ## Updates and Announcements
-  - Welcome Zhonghua, others?
+  - Welcome Zhonghua, Danielle
   - Wins & successes?
   - SE updates?
 
