@@ -18,7 +18,7 @@
   - Volunteers for chairs, moderators
 
 ## CLM / LWMG priorities
-  - We've been talking about FATES and Hillslope for YEARS, but it's been slow going.  
-  - **How do we accelerate the use and support of these tools?**
+  - We've been talking about FATES and Hillslope being the future of CTSM for YEARS, but it's been slow going.  
+  - **How do we accelerate the use of these tools & better support the community?**
 
 
