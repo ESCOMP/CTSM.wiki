@@ -16,9 +16,15 @@
      - talk guidelines & 
      - discussions or breakout sessions
   - Volunteers for chairs, moderators
+[Rosie (PM), Abby, Adrianna, Pete, Ryan, Jackie, Charlie, Polly, Negin]
 
 ## CLM / LWMG priorities
   - We've been talking about FATES and Hillslope being the future of CTSM for YEARS, but it's been slow going.  
   - **How do we accelerate the use of these tools & better support the community?**
-
+    - Identify gaps, pinch points
+    - Run global coupled SP case
+    - Scientifically supported global SP compset
+    - Workflow distinct for global, regional & point cases.
+    - Analysis scripts needed with examples of how to get back big-leaf variables from FATES output.
+    - Afraid, ask Rosie, or at least [see her notes](https://github.com/rosiealice/fates/wiki/Rosie's-developer-instructions)
 
