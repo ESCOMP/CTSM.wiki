@@ -15,6 +15,12 @@ Future meeting to talk about how to improve this meeting:
 We may want to have a guideline for discussion length that if something isn't resolved reasonably quickly that we setup a different meeting for it (because of the different needs of attendees)
 By the way I think python SE development needs a community to collaborate on best practices.
 
+# January 20, 2022
+
+## Agenda
+
+- [ ] Follow up on logging level discussion
+
 # January 13, 2022
 
 ## Agenda:
@@ -23,11 +29,52 @@ By the way I think python SE development needs a community to collaborate on bes
   - `SMS_Ld5.f10_f10_mg37.ISSP370Clm50BgcCrop.cheyenne_gnu.clm-ciso_dec2050Start` had unexpected baseline failures in a bunch of fields when I first ran it. I reran it twice and it passed both times. Probably a system glitch, but FYI.
   - `ERS_Ly20_Mmpi-serial.1x1_numaIA.I2000Clm50BgcCropQianRs.cheyenne_intel.clm-cropMonthOutput` exceeded wallclock time (1:40:00) twice. I have increased the wallclock time to 4:00:00, but I consider that an unreasonable amount of time for a test. The third time through, it completed in a little over an hour. Not sure what to do here....
   - Update (2022-01-12) I brought this up in the software standup meeting. No need to revisit it here.
-- [ ] Erik: FYI Note: Bill and I are going to be talking with Beatrice Meyer PhD about improving these meetings. I've been talking to her a bit about it, and talked to some of you individually about it as well. After we meet with Beatrice we'll likely talk to the group about what we learn. I have some notes above of some questions I put together in that regard, we'll refine it later. But, I'm still interested in hearing from anyone individually if you have any thoughts about the meeting.
-- [ ] Erik: Feb/3rd and after is a GPU tutorial by CISL. Should we change our meeting time? Who should go to those classes from our group?
-- [ ] Erik: More questions on command line interface standard. Add --silent? Should --debug just be logging or also a dry-run? Is it OK to bundle single letter arguments together? Also think we should eliminate abbreviations of arguments.
+- [x] Erik: FYI Note: Bill and I are going to be talking with Beatrice Meyer PhD about improving these meetings. I've been talking to her a bit about it, and talked to some of you individually about it as well. After we meet with Beatrice we'll likely talk to the group about what we learn. I have some notes above of some questions I put together in that regard, we'll refine it later. But, I'm still interested in hearing from anyone individually if you have any thoughts about the meeting.
+- [x] Erik: Feb/3rd and after is a GPU tutorial by CISL. Should we change our meeting time? Who should go to those classes from our group?
+- [x] Erik: More questions on command line interface standard. Add --silent? Should --debug just be logging or also a dry-run? Is it OK to bundle single letter arguments together? Also think we should eliminate abbreviations of arguments.
 
-# January 6, 2022=00
+## Command line arguments
+
+Adding `--silent`: agreement that this should be done; it will change the logging level to errors only.
+
+`--dry-run`: agreement that this should be separate from `--debug`: `--dry-run` should print out what's going to happen without actually doing anything. This makes sense for some scripts but not others.
+
+Bundling single letter arguments (e.g., `ls -lrt`): agreement is we should do whatever argparse does as a standard.
+
+Abbreviations of arguments: perl allows fuzzy matching of argument names. We don't think python's argparse allows that, and we think it again makes sense to do things the way argparse does.
+- Update: python's argparse does allow prefix matching by default; Erik suggests disallowing it with `allow_abbrev=False`; no objections to that.
+
+## Logging levels in python scripts
+
+### Notes from discussion
+
+We had a long discussion on logging levels in python scripts. See also https://github.com/ESCOMP/CTSM/issues/1601 and https://github.com/ESCOMP/CTSM/pull/1598 .
+
+The central question was how to handle output from scripts that we typically want to appear – e.g., along the lines of, "this process completed successfully"? Currently, we follow the python logging standard (laid out in https://docs.python.org/3/howto/logging.html ) of having the default logging level be WARNING, so anything printed via `logger.info` only appears if you specify the `-v` / `--verbose` flag. We additionally use `print` statements for output that we feel should always appear, and so feels like fundamental output from the script. (It is admittedly somewhat subjective when to use `print` vs. when to use a logging-based message; the above howto gives some guidance, but it is not black and white.) (One problem with this is that there is then no way to turn off these print statements.)
+
+The issue is that we often seem to want more output from our scripts than what typically comes out of Unix utilities: The Unix standard is for commands to typically be silent if everything went well, but our group more often wants confirmation that things worked successfully. It feels like this difference leads to friction between what we want and what the standard is for using python logging.
+
+One possibility is to change our default logging level to `INFO`, so anything printed via `logger.info` would appear by default. We then might want to change some of our `logger.info` calls to instead be `logger.debug`. It's not entirely clear what we would do with the `--verbose` and `--debug` flags in this case, but one possibility is that `--verbose` would set the logging level to `DEBUG` (thus printing all logging messages), and `--debug` would do the same but would additionally enable the code that dumps you into the python debugger when the code aborts. We generally feel that this could be a good solution for what we want. The main downside is that we're then doing something non-default with respect to logging, which might be confusing for people contributing to our python code who are coming in with the assumption that `logger.info` calls won't give any output by default.
+
+Adrianna raises another possibility, which would be defining our own logging level between `INFO` and `WARNING`, and make that new level the default level. We feel like that could be a good solution, although the caution in https://docs.python.org/3/howto/logging.html#custom-levels is a little worrisome.
+
+So the three possibilities we would like to consider are:
+1. The current status quo: default is `WARNING`; messages that we want to have typically appear can be done with `print`; other messages go in `info` and if people want to see them they need to add `-v`.
+2. Change the default level to `INFO`
+3. Define a new level between `INFO` and `WARNING` and use that as our default level.
+
+### Bill's notes from after the discussion
+
+Here were notes from the discussion of this issue last August, with Sam, Erik and Negin:
+
+> We'll keep the default log level at warning. We discussed changing the default to info, at least for some scripts such as in the toolchain, so that users see more info about what the tools are doing. But a default level of warning is what's noted as the default in https://docs.python.org/3/howto/logging.html, and makes sense with both a `--verbose` and `--debug` flag (so `--verbose` turns on info-level output and `--debug` turns on debug-level output). Moreover, Sam points out that it can be helpful to by default only see issues in a script, not a bunch of things providing general info – so that issues / warnings stand out more. In general, it seems like in CESM we are more verbose than standard unix utilities, and it might be a good thing to be a little less verbose. So we agree that we'll make the default be warning-level, and users can specify `--verbose` if they want more output (and we might recommend that people use `--verbose` the first time they run a script).
+
+Some other things I found after the discussion:
+- I looked back at the CIME code, and see that that actually uses a default level of `INFO` (with the `--silent` flag changing this to `WARN`). (This may be partly responsible for the perpetuation of the verbosity of CESM scripts as noted above.)
+- I tried looking at various guides on logging best practices, but most of what I can find seem aimed at applications where you're using the logging library for the sake of logging to log files that can be investigated later if needed; that might be appropriate for, say, a web application, but seems to have different requirements than a command-line application.
+
+# January 6, 2022
+
 ## Agenda:
 
 - [x] Erik/Adrianna/Negin: Talk about defaults for subset_data.
