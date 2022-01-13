@@ -129,13 +129,11 @@ local copy of master::
 
   git config --global pull.ff only
 
-.. attention::
-
-   The above settings assume that you use ``git merge`` when merging two different
-   branches together, and ``git pull`` when merging a branch's upstream (remote) copy into
-   the local copy. So, with these settings, you should **NOT** do something like ``git
-   merge escomp/master`` to merge the upstream master branch into your local copy:
-   instead, you should always use ``git pull`` for that scenario.
+**NOTE:** The above settings assume that you use ``git merge`` when merging two different
+branches together, and ``git pull`` when merging a branch's upstream (remote) copy into
+the local copy. So, with these settings, you should **NOT** do something like ``git
+merge escomp/master`` to merge the upstream master branch into your local copy:
+instead, you should always use ``git pull`` for that scenario.
 
 Installing Git LFS
 ==================
@@ -158,17 +156,15 @@ Installing Git LFS on your machine is a two-step process; step (1) needs to be d
 
 For more information on using Git LFS with CTSM, you can search for "lfs" on the `Wiki page on editing the documentation <https://github.com/ESCOMP/CTSM/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx>`_, and the `README file in the python testinputs directory <https://github.com/ESCOMP/CTSM/blob/master/python/ctsm/test/testinputs/README.md>`_.
 
-.. attention::
+**NOTE: If you have run** ``git lfs install`` **on a given machine, then you can get errors when trying to run git commands if the Git LFS tool is no longer available. Solutions are to either reinstall the Git LFS tool or run** ``git lfs uninstall``. For example, this can happen in the following scenario:
 
-   **If you have run** ``git lfs install`` **on a given machine, then you can get errors when trying to run git commands if the Git LFS tool is no longer available. Solutions are to either reinstall the Git LFS tool or run** ``git lfs uninstall``. For example, this can happen in the following scenario:
+- You have loaded a git module that includes an installation of Git LFS
 
-   - You have loaded a git module that includes an installation of Git LFS
+- You then run ``git lfs install``
 
-   - You then run ``git lfs install``
+- Later, you are working on the same system, but no longer have the git module loaded, so the Git LFS tool is no longer available
 
-   - Later, you are working on the same system, but no longer have the git module loaded, so the Git LFS tool is no longer available
-
-   In this case, you can solve the problem by either loading the appropriate git module or running ``git lfs uninstall`` (though in the latter case, you will not be able to obtain the large files stored in the CTSM repository via Git LFS).
+In this case, you can solve the problem by either loading the appropriate git module or running ``git lfs uninstall`` (though in the latter case, you will not be able to obtain the large files stored in the CTSM repository via Git LFS).
 
 =============
  Git in Bash
