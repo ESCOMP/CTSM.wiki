@@ -4,7 +4,7 @@ Anyone is free to add to the agenda. Anyone is free to reorder, in general we le
 Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
 Recommend we periodically add highlights or wins of the week.
 
-Future meeting:
+Future meeting to talk about how to improve this meeting:
 
 - [ ] Erik: Some thoughts on the purposes of this meeting:
 - CTSM science leads are here to direct priorities of software efforts
