@@ -2,3 +2,23 @@
 -----
 # Jan 16
 ## Updates and Announcements
+  - Welcome Zhonghua, others?
+  - Wins & successes?
+  - SE updates?
+
+## Breakout rooms & discussion
+
+## LMWG Jan 31-Feb 4
+ - 50 talk requests, > 115 registered!  (2021 meeting = 35 talks in 3 days).
+ - Are we offering the Slater Award (Dave)?
+ - Suggestions for how to increase 2-way communication?
+     - networking opportunities (coffee or lunch breaks), 
+     - talk guidelines & 
+     - discussions or breakout sessions
+  - Volunteers for chairs, moderators
+
+## CLM / LWMG priorities
+  - We've been talking about FATES and Hillslope for YEARS, but it's been slow going.  
+  - **How do we accelerate the use and support of these tools?**
+
+
