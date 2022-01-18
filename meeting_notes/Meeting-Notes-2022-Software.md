@@ -15,6 +15,11 @@ Future meeting to talk about how to improve this meeting:
 We may want to have a guideline for discussion length that if something isn't resolved reasonably quickly that we setup a different meeting for it (because of the different needs of attendees)
 By the way I think python SE development needs a community to collaborate on best practices.
 
+# March 20th, 2022
+
+## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
+
+
 # January 20, 2022
 
 ## Agenda
