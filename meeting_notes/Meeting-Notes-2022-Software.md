@@ -25,6 +25,12 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 - [ ] Follow up on logging level discussion
+- [ ] Erik: CDEPS issue #143 for nldas2 in DEBUG mode
+- [ ] Erik: surface roughness PR? What is the priority now that Ronny is out?
+- [ ] Erik/Bill: We started working with Beatrice on meetings. She has a lot to offer to
+improve how we are currently doing things. Erik is planning on implementing some
+of those ideas now. Bill and I should meet with Will/Dave to clarify each of our roles, and report 
+back to the group.
 
 # January 13, 2022
 
