@@ -4,7 +4,7 @@ Anyone is free to add to the agenda. Anyone is free to reorder, in general we le
 Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
 Recommend we periodically add highlights or wins of the week.
 
-Future meeting to talk about how to improve this meeting:
+# Future meeting to talk about how to improve this meeting:
 
 - [ ] Erik: Some thoughts on the purposes of this meeting:
 - CTSM science leads are here to direct priorities of software efforts
@@ -15,22 +15,22 @@ Future meeting to talk about how to improve this meeting:
 We may want to have a guideline for discussion length that if something isn't resolved reasonably quickly that we setup a different meeting for it (because of the different needs of attendees)
 By the way I think python SE development needs a community to collaborate on best practices.
 
-Future events for the year:
+# Future events for the year:
 
-# Feb 4th, 2022 -- LMWG spring meeting -- no meeting
-# Feb 11th, 2022 -- what do we need to change in response to the LMWG meeting?
-# Apr 7th, 2022 -- SEA conference -- no meeting
-# Apr 14th, 2022 -- What can we improve that we learned from the SEA conference?
-# May 9th, 2022 -- What do we need to have done by CESM workshop?
-# Jun 16th, 2022 -- CESM Workshop -- no meeting
-# Jun 23rd, 2022 -- What do we need to change in response to the CESM Workshop?
-# Sep 29th, 2022 -- Last day of the fiscal year, do a fall assessment
-# Nov 24th, 2022 -- Thanksgiving -- no meeting
-# Dec 2nd, 2022 -- Winter long term assessment
-# Dec 22nd, 2022 -- No meeting holidays
-# Dec 29th, 2022 -- No meeting holidays
-# Jan 5th, 2023 -- First meeting of the new year
-# Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
+- # Feb 4th, 2022 -- LMWG spring meeting -- no meeting
+- # Feb 11th, 2022 -- what do we need to change in response to the LMWG meeting?
+- # Apr 7th, 2022 -- SEA conference -- no meeting
+- # Apr 14th, 2022 -- What can we improve that we learned from the SEA conference?
+- # May 9th, 2022 -- What do we need to have done by CESM workshop?
+- # Jun 16th, 2022 -- CESM Workshop -- no meeting
+- # Jun 23rd, 2022 -- What do we need to change in response to the CESM Workshop?
+- # Sep 29th, 2022 -- Last day of the fiscal year, do a fall assessment
+- # Nov 24th, 2022 -- Thanksgiving -- no meeting
+- # Dec 2nd, 2022 -- Winter long term assessment
+- # Dec 22nd, 2022 -- No meeting holidays
+- # Dec 29th, 2022 -- No meeting holidays
+- # Jan 5th, 2023 -- First meeting of the new year
+- # Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
 # March ???, 2022
 
