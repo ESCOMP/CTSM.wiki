@@ -42,7 +42,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Agenda
 
-- [ ] All: Any CTSM "wins" for the week?
+- [ ] All: Any CTSM "wins" for the week? Erik is happy about having an initial working test list for mizuRoute.
 - [ ] Follow up on logging level discussion
 - [ ] Erik: CDEPS issue #143 for nldas2 in DEBUG mode
 - [ ] Erik: surface roughness PR? What is the priority now that Ronny is out?
