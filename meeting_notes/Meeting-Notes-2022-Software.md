@@ -15,9 +15,27 @@ Future meeting to talk about how to improve this meeting:
 We may want to have a guideline for discussion length that if something isn't resolved reasonably quickly that we setup a different meeting for it (because of the different needs of attendees)
 By the way I think python SE development needs a community to collaborate on best practices.
 
-# March 20th, 2022
+Future events for the year:
+
+# Feb 4th, 2022 -- LMWG spring meeting -- no meeting
+# Feb 11th, 2022 -- what do we need to change in response to the LMWG meeting?
+# Apr 7th, 2022 -- SEA conference -- no meeting
+# Apr 14th, 2022 -- What can we improve that we learned from the SEA conference?
+# May 9th, 2022 -- What do we need to have done by CESM workshop?
+# Jun 16th, 2022 -- CESM Workshop -- no meeting
+# Jun 23rd, 2022 -- What do we need to change in response to the CESM Workshop?
+# Sep 29th, 2022 -- Last day of the fiscal year, do a fall assessment
+# Nov 24th, 2022 -- Thanksgiving -- no meeting
+# Dec 2nd, 2022 -- Winter long term assessment
+# Dec 22nd, 2022 -- No meeting holidays
+# Dec 29th, 2022 -- No meeting holidays
+# Jan 5th, 2023 -- First meeting of the new year
+# Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
+
+# March ???, 2022
 
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
+## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
 
 
 # January 20, 2022
@@ -32,6 +50,7 @@ improve how we are currently doing things. Erik is planning on implementing some
 of those ideas now. Bill and I should meet with Will/Dave to clarify each of our roles, and report 
 back to the group.
 - [ ] Erik: Changes to get FATES to work with NEON. See issues #1363, and #1609. I think we should add two new use-cases for NEON (one for spinup and one for transient) as well as a FATES compset, and a transient compset for BGC. We haven't distinguished between spinup and transient for NEON to this point, I think we should start doing that.
+- [ ] Erik: What do we need to have done by the LMWG workshop? What can we have done by then?
 
 # January 13, 2022
 
