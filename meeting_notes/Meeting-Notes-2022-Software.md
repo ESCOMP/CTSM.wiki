@@ -31,6 +31,7 @@ By the way I think python SE development needs a community to collaborate on bes
 improve how we are currently doing things. Erik is planning on implementing some
 of those ideas now. Bill and I should meet with Will/Dave to clarify each of our roles, and report 
 back to the group.
+- [ ] Erik: Changes to get FATES to work with NEON. See issues #1363, and #1609. I think we should add two new use-cases for NEON (one for spinup and one for transient) as well as a FATES compset, and a transient compset for BGC. We haven't distinguished between spinup and transient for NEON to this point, I think we should start doing that.
 
 # January 13, 2022
 
