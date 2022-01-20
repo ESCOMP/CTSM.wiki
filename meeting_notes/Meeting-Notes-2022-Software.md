@@ -37,21 +37,60 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
 ## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
 
+# January 27, 2022
+
+## Agenda
+- [ ] Erik: What do we need to have done by the LMWG workshop? What can we have done by then?
 
 # January 20, 2022
 
 ## Agenda
 
-- [ ] All: Any CTSM "wins" for the week? Erik is happy about having an initial working test list for mizuRoute. Fixing exact restart for FATES-SP was significant even if the tag itself was small. 
-- [ ] Follow up on logging level discussion
-- [ ] Erik: CDEPS issue #143 for nldas2 in DEBUG mode
-- [ ] Erik: surface roughness PR? What is the priority now that Ronny is out?
-- [ ] Erik/Bill: We started working with Beatrice on meetings. She has a lot to offer to
-improve how we are currently doing things. Erik is planning on implementing some
-of those ideas now. Bill and I should meet with Will/Dave to clarify each of our roles, and report 
-back to the group.
-- [ ] Erik: Changes to get FATES to work with NEON. See issues #1363, and #1609. I think we should add two new use-cases for NEON (one for spinup and one for transient) as well as a FATES compset, and a transient compset for BGC. We haven't distinguished between spinup and transient for NEON to this point, I think we should start doing that.
-- [ ] Erik: What do we need to have done by the LMWG workshop? What can we have done by then?
+- [x] All: Any CTSM "wins" for the week? Erik is happy about having an initial working test list for mizuRoute. Fixing exact restart for FATES-SP was significant even if the tag itself was small. 
+- [x] Erik: CDEPS issue #143 for nldas2 in DEBUG mode
+- [x] Erik: surface roughness PR? What is the priority now that Ronny is out?
+- [x] Erik/Bill: We started working with Beatrice on meetings. She has a lot to offer to improve how we are currently doing things. Erik is planning on implementing some of those ideas now. Bill and I should meet with Will/Dave to clarify each of our roles, and report back to the group.
+- [x] Erik: Changes to get FATES to work with NEON. See issues #1363, and #1609. I think we should add two new use-cases for NEON (one for spinup and one for transient) as well as a FATES compset, and a transient compset for BGC. We haven't distinguished between spinup and transient for NEON to this point, I think we should start doing that.
+- [x] Follow up on logging level discussion
+
+## Surface roughness PR
+
+Question of how this would apply in a FATES run.
+- Greg notes that FATES does its own calculation of surface roughness.
+- The broader question is how we handle things like this in this interim period when we're working with both big-leaf CLM and FATES. One possibility that Dave suggests is that, once we can show that FATES works well in various aspects in coupled runs, we say we'll stop trying to develop and improve big-leaf CLM. This needs to be discussed in a much broader venue.
+- Erik asks: for PRs like this, should he ping someone on the FATES side to have them look at how this might apply to FATES? Unclear at this point. Greg offers to look at PRs (and possibly bring them to others' attention) if we ping him, but need to keep in mind that he and others might not be able to devote a lot of time to this. In general, continuing communication and bringing things to each other's attention is probably a good thing.
+
+## Changes to get FATES to work with NEON
+
+Erik wonders if we should have two new use-cases for NEON (one for spinup and one for transient).
+
+Will and Negin suggest this may not be needed with the current workflow.
+
+Erik: one issue is that some aspects of transient don't apply to FATES.
+- You still need to spin it up, but you don't need AD mode, for example.
+
+With the standard model, you do the spinup in a standard I1850 compset.
+
+Dave feels we should do something similar for FATES (or these NEON cases in general); he feels that you use a HIST case only when everything is transient. His suggestion is that we use a present-day compset as a starting point for these single-point runs, and then just turn on the appropriate transient aspects.
+
+Erik: but for NEON, we are actually doing just about everything transient, but then just using constant land use. Right now we're doing that by using a present-day compset but then choosing a transient use case, which is inconsistent.
+
+On use cases: This is something that is hidden from most users and can potentially trip people up. Bill raises the question of whether it would make sense (eventually) to ditch use cases and just use namelist defaults, because they are really doing the same thing in different ways. (Where we currently set a use case based on the compset, you could instead set an xml variable that is used to set the default namelist options via namelist_defaults, as is done for other xml variables.) This idea of ditching use cases is not on the table right now, but it might at least argue for not making things more confusing by choosing a use case that disagrees with the compset.
+
+Will likes having a generic compset for single point and then adjust things as needed. Adrianna echoes this: she feels there would be too many compsets, etc. if we wanted to introduce separate compsets for each of these.
+
+One argument for putting the year in the compset is for consistency with how things are done across CESM. This is important for something like an F or B compset.
+
+However, we're coming around to seeing Will and Adrianna's (and others) point. So that will be the plan: Use a standard I1Pt compset (but there will be separate ones for BGC, FATES or SP). Then Erik plans to make a new use case for FATES runs.
+
+But Adrianna points out that we need a different surface dataset for FATES NEON runs than for non-FATES runs.
+- Erik wonders if we can get things running with the non-FATES (78 pft) surface dataset, as long as you set use_crop=.false.
+- Adrianna suggests using a variable in the file name to distinguish FATES vs. non-FATES, avoiding the need for separate user_mods directories (if I understood correctly).
+
+Negin raises the point that it's confusing that we can do things both in run_neon.py and shell_commands. She points out that it would be clearer if this was done in just one place.
+- Erik agrees with this general point; he suggests that shell_commands might be the most appropriate place, since this is accessible to people who are creating a case without using the run_neon script.
+
+Erik will open a PR to illustrate what he's thinking.
 
 # January 13, 2022
 
