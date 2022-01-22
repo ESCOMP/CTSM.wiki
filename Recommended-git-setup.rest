@@ -78,6 +78,9 @@ The email you use here should be an email address associated with your GitHub ac
 <https://help.github.com/articles/setting-your-commit-email-address-on-github/>`__ for
 more details).
 
+Also see the section below on LFS, which is required to build the documentation or run our 
+python tests, but not required for just running the main model.
+
 Convenient (but not required) settings
 ======================================
 
@@ -135,8 +138,8 @@ the local copy. So, with these settings, you should **NOT** do something like ``
 merge escomp/master`` to merge the upstream master branch into your local copy:
 instead, you should always use ``git pull`` for that scenario.
 
-Installing Git LFS
-==================
+Installing Git LFS (required for documentation and python tests)
+================================================================
 
 The Git LFS tool provides support for managing large files. For most use and development of CTSM, you will not need this. However, we use Git LFS to:
 
