@@ -41,6 +41,19 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Agenda
 - [ ] Erik: What do we need to have done by the LMWG workshop? What can we have done by then?
+- [ ] Erik: Some design ideas for where to place different settings:
+we should think about when do you put something in each place: compset, case xml settings, use-case, user-mods, namelist-defaults, or offline run script.
+- Have as few compsets as possible for single-point and use the same compset for generic tower sites as well as NEON.
+- Have the process for running NEON as similar to generic tower sites as possible
+- It's OK for I-only cases to have compsets that don't encapsulate the exact year being simulated
+- In contrast higher level compsets (B, E, F, etc.) do always keep the exact year in the name
+- It's OK for single-point cases to use the same compset for both spinup and transient simulation in contrast to global simulations where we separate the two
+I feel like those two came directly out the discussion. But, I'd like to add a few that we will need to discuss and make sure we all agree on.
+
+- Avoid putting complex logic in user-mod shell_commands
+- Avoid putting things in user-mods that can be handled in use-cases or namelist-defaults
+- Avoid putting things in use-cases that can be handled in namelist-defaults
+- Avoid putting customization in run-scripts that can be handled in the above infrastructure as that allows people who don't use the run-scripts to have access to it as well.
 
 # January 20, 2022
 
