@@ -1,6 +1,20 @@
 # 2022 CTSM science meeting notes
 -----
-# Jan 16
+# Jan 26
+## Updates and Announcements
+  - Wins & successes: Following this our last meeting, lots of FATES discussions that we'll continue today
+  - SE updates?
+  - LWMG [agenda](https://www.cesm.ucar.edu/events/wg-meetings/2022/files/2022-Agenda-Land-BGC.pdf), moderation, etc.
+
+## CTSM-FATES
+  - Global FATES-SP results
+    - ILAMB
+    - Diagnostics
+  - Regional appplicatons
+  - Next steps
+
+
+# Jan 13
 ## Updates and Announcements
   - Welcome Zhonghua, Danielle
   - Wins & successes?
