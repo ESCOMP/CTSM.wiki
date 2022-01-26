@@ -40,7 +40,10 @@ By the way I think python SE development needs a community to collaborate on bes
 # January 27, 2022
 
 ## Agenda
-- [ ] Erik: What do we need to have done by the LMWG workshop? What can we have done by then?
+- [ ] Erik: CTSM wins for the week. Bill's careful work in cleaning up the year-length calendar issues for Gregorian. Sorry for the mess this was. Thanks for your careful work on this that fixes some legit issues, and makes it more obvious what is happening (the worse part of the previous hack was that it was hidden).
+- [ ] Erik: This is late to ask. What do we need to have done by the LMWG workshop? What can we have done by then? Is it helpful to have things to "checkoff" during the WG meetings?
+- [ ] Erik: Does lawrencium-lr3 have ESMF installed on it? This will be required for NUOPC. Are there machines people use for CTSM besides: cheyenne, bluewaters, hobart, and izumi? The CTSM container for NEON includes ESMF so personal laptops are taken care of that way. For someone to build without the container on their own laptop would require installing ESMF though.
+- [ ] Erik: Negin has some slides on Python environments that she prepared for CSEG (but CSEG meetings keep getting cancelled). I'd like to have her show those slides to us, as this will be helpful to this group. The same issue is actually more important for us in CTSM as we require certain Python packages. I want to advocate for making conda the standard for python environments (since conda is now supported in modules on cheyenne).
 - [ ] Erik: Some design ideas for where to place different settings:
 we should think about when do you put something in each place: compset, case xml settings, use-case, user-mods, namelist-defaults, or offline run script.
 - Have as few compsets as possible for single-point and use the same compset for generic tower sites as well as NEON.
@@ -54,6 +57,8 @@ I feel like those two came directly out the discussion. But, I'd like to add a f
 - Avoid putting things in user-mods that can be handled in use-cases or namelist-defaults
 - Avoid putting things in use-cases that can be handled in namelist-defaults
 - Avoid putting customization in run-scripts that can be handled in the above infrastructure as that allows people who don't use the run-scripts to have access to it as well.
+
+- [ ] Erik: Sad note for CTSM community, Johan Feddema is in hospice care...
 
 # January 20, 2022
 
