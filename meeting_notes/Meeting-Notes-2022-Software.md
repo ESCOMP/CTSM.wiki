@@ -50,6 +50,8 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: Does lawrencium-lr3 have ESMF installed on it? This will be required for NUOPC. Are there machines people use for CTSM besides: cheyenne, bluewaters, hobart, and izumi? The CTSM container for NEON includes ESMF so personal laptops are taken care of that way. For someone to build without the container on their own laptop would require installing ESMF though.
 - [ ] Erik: We should have Sam bring in the current version of MIMICS as an experimental option now, as soon as he can schedule it. This will prevent having to maintain it outside of normal development.
 - [ ] Erik: Negin has some slides on Python environments that she prepared for CSEG (but CSEG meetings keep getting cancelled). I'd like to have her show those slides to us, as this will be helpful to this group. The same issue is actually more important for us in CTSM as we require certain Python packages. I want to advocate for making conda the standard for python environments (since conda is now supported in modules on cheyenne).
+- [ ] Erik: Notice that Brian Dobbins let us know is about upcoming workshop on Intel tools. Personally I like the idea of using
+the ARM tools in their place as they are compiler independent. But, I do think it's good for some to know about other options as well.
 - [ ] Erik: Sad note for CTSM community, Johan Feddema is in the equivalent of hospice care...
 
 ### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
