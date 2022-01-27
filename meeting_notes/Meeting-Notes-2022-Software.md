@@ -53,6 +53,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: Notice that Brian Dobbins let us know is about upcoming workshop on Intel tools. Personally I like the idea of using
 the ARM tools in their place as they are compiler independent. But, I do think it's good for some to know about other options as well.
 - [ ] Erik: Sad note for CTSM community, Johan Feddema is in the equivalent of hospice care...
+- [ ] Negin: Quick updates about subset_data.py (~10 mins)
 
 ### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
 - [ ] Erik: Some design ideas for where to place different settings:
