@@ -43,17 +43,16 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Software Wins for the week:
 
-- [ ] Erik: Bill's careful work in cleaning up the year-length calendar issues for Gregorian. Sorry for the mess this was. Thanks for your careful work on this that fixes some legit issues, and makes it more obvious what is happening (the worse part of the previous hack was that it was hidden). We also as a group are making good progress on developing standards for our CTSM python coding which will enable us to work more effectively as an engineering team. It's hard work to do this, but we are making progress.
+- [x] Erik: Bill's careful work in cleaning up the year-length calendar issues for Gregorian. Sorry for the mess this was. Thanks for your careful work on this that fixes some legit issues, and makes it more obvious what is happening (the worse part of the previous hack was that it was hidden). We also as a group are making good progress on developing standards for our CTSM python coding which will enable us to work more effectively as an engineering team. It's hard work to do this, but we are making progress.
 
 ### Short term issues for everyone:
-- [ ] Erik: This is late to ask. What do we need to have done by the LMWG workshop? What can we have done by then? Is it helpful to have things to "checkoff" during the WG meetings?
-- [ ] Erik: Does lawrencium-lr3 have ESMF installed on it? This will be required for NUOPC. Are there machines people use for CTSM besides: cheyenne, bluewaters, hobart, and izumi? The CTSM container for NEON includes ESMF so personal laptops are taken care of that way. For someone to build without the container on their own laptop would require installing ESMF though.
-- [ ] Erik: We should have Sam bring in the current version of MIMICS as an experimental option now, as soon as he can schedule it. This will prevent having to maintain it outside of normal development.
+- [x] Erik: This is late to ask. What do we need to have done by the LMWG workshop? What can we have done by then? Is it helpful to have things to "checkoff" during the WG meetings?
+- [x] Erik: We should have Sam bring in the current version of MIMICS as an experimental option now, as soon as he can schedule it. This will prevent having to maintain it outside of normal development.
+- [x] Erik: Does lawrencium-lr3 have ESMF installed on it? This will be required for NUOPC. Are there machines people use for CTSM besides: cheyenne, bluewaters, hobart, and izumi? The CTSM container for NEON includes ESMF so personal laptops are taken care of that way. For someone to build without the container on their own laptop would require installing ESMF though.
+- [x] Erik: Notice that Brian Dobbins let us know is about upcoming workshop on Intel tools. Personally I like the idea of using the ARM tools in their place as they are compiler independent. But, I do think it's good for some to know about other options as well.
+- [x] Erik: Sad note for CTSM community, Johan Feddema is in the equivalent of hospice care...
+- [x] Negin: quick updates about subset_data.py
 - [ ] Erik: Negin has some slides on Python environments that she prepared for CSEG (but CSEG meetings keep getting cancelled). I'd like to have her show those slides to us, as this will be helpful to this group. The same issue is actually more important for us in CTSM as we require certain Python packages. I want to advocate for making conda the standard for python environments (since conda is now supported in modules on cheyenne).
-- [ ] Erik: Notice that Brian Dobbins let us know is about upcoming workshop on Intel tools. Personally I like the idea of using
-the ARM tools in their place as they are compiler independent. But, I do think it's good for some to know about other options as well.
-- [ ] Erik: Sad note for CTSM community, Johan Feddema is in the equivalent of hospice care...
-- [ ] Negin: Quick updates about subset_data.py (~10 mins)
 
 ### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
 - [ ] Erik: Some design ideas for where to place different settings:
@@ -75,6 +74,48 @@ I feel like those came directly out the discussion. But, I'd like to add a few t
 - A caveat to user-mods is that when someone clones a case for an older version it brings in that case, but doesn't bring in any updates that were made to the user-mods in the newer version.
 - Using user-mods with a clone is awkward (which is primary the cloned case or the user-mods)? Adrianna, noticed it appends the user-mods to the end, this is not always ideal.
 - The easiest to hardest to implement: offline-run script, user-mods, use-case, compset, namelist-defaults, case xml settings
+
+## Tying software development goals to workshops?
+
+Erik asks if it is useful to tie software development goals / deadlines to the timing of workshops.
+
+Will: Yes, this can be useful.
+
+Some possibilities for this upcoming workshop:
+- subset_data / single-point work
+  - emphasizing how easy it is to run single-point cases now
+- dynamic urban
+
+Will is happy to give a brief update on some of these things in his talk.
+
+Dave: in general, want to let people know about capabilities; don't need to give them details on how to do it. Can put contact info for more info. Can also include additional slides at the end of the talk for people to look at on their own. (Need to make sure that slides get posted, and in a timely fashion.)
+
+Dave: back to the original question: doesn't feel we really need to tie our timelines to working group meetings.
+
+Will: one thing that can be helpful is going through the tags since the last meeting in order to pull out highlights.
+
+## Release planning
+
+Will: would it be useful for people in the broader community to have a new release tag that they could use for their work?
+- A related question is whether we treat this as a real release. This would probably imply additional testing as well as possibly long-term support.
+- Dave suggests a "soft release", where we announce a tag but don't promise any support for it. This could be an opportunity to describe what is available through FATES, what parts are robust, what parts are more experimental, etc.
+
+What is needed for a release (we are *not* talking about a release with the updated datasets: we're talking about a release before then):
+- CN-Matrix is the big one
+  - One possible challenge with this is interaction with the MIMICS work... probably will just say that you can't run CN-Matrix with MIMICS.
+- Other things, like the new tools, would be nice to have, but wouldn't hold up a release
+
+## ESMF on machines
+
+Greg thinks that lawrencium probably doesn't have ESMF on it. Erik suggests getting that installed.
+
+## Single point jobs on casper
+
+Keith has been running single point jobs on casper and it has been working really well in terms of stability and number of jobs you can run at once. The latest cime has configuration for it (using `--machine casper`).
+
+Erik and Bill will look into getting cime set up to run single-point jobs automatically on casper.
+
+Keith notes that the default is to use pgi on casper.
 
 # January 20, 2022
 
