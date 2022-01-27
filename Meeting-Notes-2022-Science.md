@@ -17,23 +17,54 @@ _Let's remember what's ongoing in TSS_
   - FATES wannabes, Katya, Will & others
 
 _New in 2022_
-  - **Global FATES** 
-    - Marysa ran CAM6-CLM5%FATES-SP case
-    - Keith found FATES only 5% slower (* Abby noted caveat here)
-      - _Do we need to better understand (or improve) cost estimates with different configurations?_
-    - Dave ran a land only FATES SP and noComp cases
-      - [ILAMB results](https://webext.cgd.ucar.edu/I2000/FATES_SP_4x5test/lnd/_build_FATESSP_FATESnocomp/)
-      - Dave noted "this shows that we can run ILAMB on FATES, but nocomp run started from cold start and ran 3 years, so it isn't at all meaningful"
-      - Ryan, Adrianna noted that FATES GPP is only for natural veg land units. 
-      - Charlie noted there are additional complexes to consider re. FATES output to HLM.
-      - _Are there other considerations for integrating results into ILAMB or Diagnostics?_
-    - Keith ran a historical case without LULCC for CTSM5.1_SP vs. CTSM_FATES_SP
-      - **Noted big difference in albedo**, among other changes...
-      - [Diagnostics](https://webext.cgd.ucar.edu/I20TR/ctsm51fatessp_ctsm51d072_2deg_GSWP3V1_hist/lnd/ctsm51fatessp_ctsm51d072_2deg_GSWP3V1_hist.1995_2014-ctsm51sp_ctsm51d072_2deg_GSWP3V1_hist.1995_2014/setsIndex.html)
-      - [ILAMB](https://webext.cgd.ucar.edu/I20TR/ctsm51fatessp_ctsm51d072_2deg_GSWP3V1_hist/lnd/_build_CTSM51FATESSP_CTSM51SP/)  
+**Global FATES**
 
-  - Next steps
+Coupled Case 
+- Marysa ran CAM6-CLM5%FATES case
+- Keith found Coupled FATES-SP only 5% slower than big leaf-SP (* Abby noted caveat here since it was a short run and cohorts were )
+  - **_Do we need to better understand (or improve) cost estimates with different configurations?_**
+  - Dave asked for a simulation with a spun up land state that can be used in a coupled simulation   
+  - Rosie suggested this be done with fixed biogeography configuration (with competition).
+- Keith will spin up a fix biogeography FATES case to 
+  - Qunatify timing costs, both for land only and coupled cases.
+  - Try this with AD spinup and then postAD to test ILAMB comparisons
+  - Keith asked about what variables you need to check for equilibrium?
+  - Polly noted that stand structure doesn't necessarily come into in equilibrium even though veg biomass does.
+  - Need to write out FATES_AGB, number of plants by size class and pft
+  - Charlie asked if this should be done coupler history, but Dave doesn't think this is needed.
+  
+- Additional FATES resources from Jackie:
+  - This [list](https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes) is helpful for all namelist changes are needed for different configuration.
+  - FATES wiki has a bunch of material that could be summarized into a searchable users guide 
+  - FATES also have this [FAQ](https://github.com/NGEET/fates/wiki/FAQ) page
 
+Land only runs
+- Dave ran a land only FATES SP and noComp cases
+  - [ILAMB results](https://webext.cgd.ucar.edu/I2000/FATES_SP_4x5test/lnd/_build_FATESSP_FATESnocomp/)
+  - Dave noted "this shows that we can run ILAMB on FATES, but nocomp run started from cold start and ran 3 years, so it isn't at all meaningful"
+  - Ryan, Adrianna noted that FATES GPP is only for natural veg land units. 
+  - Charlie noted there are additional complexes to consider re. FATES output to HLM.
+  - _Are there other considerations for integrating results into ILAMB or Diagnostics?_
+
+- Keith ran a historical case without LULCC for CTSM5.1_SP vs. CTSM_FATES_SP
+  - FATES was 15% slower than big leaf
+  - **Noted big difference in albedo**, among other changes...
+  - [Diagnostics](https://webext.cgd.ucar.edu/I20TR/ctsm51fatessp_ctsm51d072_2deg_GSWP3V1_hist/lnd/ctsm51fatessp_ctsm51d072_2deg_GSWP3V1_hist.1995_2014-ctsm51sp_ctsm51d072_2deg_GSWP3V1_hist.1995_2014/setsIndex.html)
+  - [ILAMB](https://webext.cgd.ucar.edu/I20TR/ctsm51fatessp_ctsm51d072_2deg_GSWP3V1_hist/lnd/_build_CTSM51FATESSP_CTSM51SP/)
+
+Rosie suggested the following differences may be responsible for FATES-SP and Bigleaf-SP cases
+  1. Differences in Vcmax (from  LUNA in CLM5.1, parameterized directly in FATES). 
+  2. Daylength adjustment  (on in CLM5 off in FATES)
+  3. Stomatal conductance ( Medlyn in CLM5, BB in FATES)
+  4. Vcmax Acclimation (on in CLM5, not in FATES)
+  5. TPU limitation (on in CLM5, off in FATES)
+  6. Smoothing (on in CLM5, off in FATES)
+  7. PHS (on in CLM5 off in FATES)
+  8. Leaf Optical Properties (which changed in CLM5.1?), Jackie has an update for this.
+  9. Leaf layering and level thickness in FATES
+
+- names list controls in FATES are being over written, but this isn't reflected on lnd_in file (e.g. medlyn vs. bb conductance)
+- LAI still not the same for FATES since [crops](https://github.com/NGEET/fates/pull/817) aren't being considered in FATES      
 
 # Jan 13
 ## Updates and Announcements
