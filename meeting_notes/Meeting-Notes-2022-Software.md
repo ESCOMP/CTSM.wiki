@@ -41,7 +41,9 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Agenda
 
-- [ ] CTSM Software wins for the week. Bill's careful work in cleaning up the year-length calendar issues for Gregorian. Sorry for the mess this was. Thanks for your careful work on this that fixes some legit issues, and makes it more obvious what is happening (the worse part of the previous hack was that it was hidden). We also as a group are making good progress on developing standards for our CTSM python coding which will enable us to work more effectively as an engineering team. It's hard work to do this, but we are making progress.
+### Software Wins for the week:
+
+- [ ] Erik: Bill's careful work in cleaning up the year-length calendar issues for Gregorian. Sorry for the mess this was. Thanks for your careful work on this that fixes some legit issues, and makes it more obvious what is happening (the worse part of the previous hack was that it was hidden). We also as a group are making good progress on developing standards for our CTSM python coding which will enable us to work more effectively as an engineering team. It's hard work to do this, but we are making progress.
 
 ### Short term issues for everyone:
 - [ ] Erik: This is late to ask. What do we need to have done by the LMWG workshop? What can we have done by then? Is it helpful to have things to "checkoff" during the WG meetings?
@@ -58,7 +60,7 @@ we should think about when do you put something in each place: compset, case xml
 - It's OK for I-only cases to have compsets that don't encapsulate the exact year being simulated
 - In contrast higher level compsets (B, E, F, etc.) do always keep the exact year in the name
 - It's OK for single-point cases to use the same compset for both spinup and transient simulation in contrast to global simulations where we separate the two
-I feel like those two came directly out the discussion. But, I'd like to add a few that we will need to discuss and make sure we all agree on.
+I feel like those came directly out the discussion. But, I'd like to add a few that we will need to discuss and make sure we all agree on.
 
 - Avoid putting complex logic in user-mod shell_commands
 - The original design had build-namelist/configure as a tool that was used outside of the context of a CESM case. And the list of XML control variables for CLM was designed to be short and general and not needing expansion. I don't think we need that restriction anymore. Bill added some new XML variables and they seem to work well. It's a bit bigger deal to add new XML variables, but it can be a good way to go.
