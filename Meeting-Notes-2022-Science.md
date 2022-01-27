@@ -2,9 +2,11 @@
 -----
 # Jan 26
 ## Updates and Announcements
-  - Wins & successes: Following this our last meeting, lots of FATES discussions that we'll continue today
+  - Wins & successes: 
+    - Lots of FATES discussions following our last meeting that we'll continue today!
   - SE updates?
-  - LWMG [agenda](https://www.cesm.ucar.edu/events/wg-meetings/2022/files/2022-Agenda-Land-BGC.pdf), moderation, etc.
+    - Negin and Adrianna are closing in on a workflow for creating single point cases... stay tuned!
+  - LWMG [agenda](https://www.cesm.ucar.edu/events/wg-meetings/2022/files/2022-Agenda-Land-BGC.pdf), [moderators](https://docs.google.com/document/d/1Ffg8OK1M5b_UnmPgMQ7EVgt_8544nffBA3Rlx0zYcqY/edit?usp=sharing), etc.
 
 ## CTSM-FATES
 _Let's remember what's ongoing in TSS_
