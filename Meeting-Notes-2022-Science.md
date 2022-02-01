@@ -1,5 +1,13 @@
 # 2022 CTSM science meeting notes
 -----
+# Feb 10
+## Updates and Announcements
+- Welcome:
+  - Amy Liu
+  - Others
+- Wins & successes 
+- SE updates
+
 # Jan 26
 ## Updates and Announcements
   - Wins & successes: 
