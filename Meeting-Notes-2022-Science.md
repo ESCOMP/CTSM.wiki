@@ -1,11 +1,12 @@
 # 2022 CTSM science meeting notes
 -----
-# Feb 10
+# Feb 24
 ## Updates and Announcements
 - Welcome:
   - Amy Liu
   - Others
 - Wins & successes 
+  - Sam and Erik brought MIMICS onto main!
 - SE updates
 
 # Jan 26
