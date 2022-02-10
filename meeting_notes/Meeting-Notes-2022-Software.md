@@ -47,6 +47,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 - [ ] Erik: What came up in the LMWG meetings that we need to respond to?
 - [ ] Erik/Ryan: We should discuss how FATES should interact with soil BGC and work in AD mode, as well as should FATES be run with supplemental Nitrogen? Who needs to be in this discussion? (Charlie, Ryan, Will, Erik, who else wants to be?)
+- [ ] Erik: Dave and others have suggested the idea of having a "less supported release tag". I think the way is to mark the "last stable tag". We did think that we should do more testing on certain tags, and also have Keith periodically run simulations with certain tags. I think the question is how do we mark the latest stable and what are the testing standards for it?
 
 ### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
 - [ ] Erik: Some design ideas for where to place different settings:
