@@ -37,6 +37,53 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
 ## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
 
+# February 17th, 2022
+
+### Software Wins for the week:
+
+### Short term issues for everyone:
+
+### Longer term issues:
+
+- [ ] Erik: What came up in the LMWG meetings that we need to respond to?
+
+### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
+- [ ] Erik: Some design ideas for where to place different settings:
+we should think about when do you put something in each place: compset, case xml settings, use-case, user-mods, namelist-defaults, or offline run script.
+- Have as few compsets as possible for single-point and use the same compset for generic tower sites as well as NEON.
+- Have the process for running NEON as similar to generic tower sites as possible
+- It's OK for I-only cases to have compsets that don't encapsulate the exact year being simulated
+- In contrast higher level compsets (B, E, F, etc.) do always keep the exact year in the name
+- It's OK for single-point cases to use the same compset for both spinup and transient simulation in contrast to global simulations where we separate the two
+I feel like those came directly out the discussion. But, I'd like to add a few that we will need to discuss and make sure we all agree on.
+
+- Avoid putting complex logic in user-mod shell_commands
+- The original design had build-namelist/configure as a tool that was used outside of the context of a CESM case. And the list of XML control variables for CLM was designed to be short and general and not needing expansion. I don't think we need that restriction anymore. Bill added some new XML variables and they seem to work well. It's a bit bigger deal to add new XML variables, but it can be a good way to go.
+- Avoid putting things in user-mods that can be handled in use-cases or namelist-defaults
+- Avoid putting things in use-cases that can be handled in namelist-defaults
+- Use-cases can't always have complex attribute logic for elements in them (only high level options like physics-version, resolution, BGC-mode, etc.)
+- Avoid putting customization in run-scripts that can be handled in the above infrastructure as that allows people who don't use the run-scripts to have access to it as well.
+- Adding history settings in user-mods is useful as a starting point for users to modify the case by themselves. When buried in use-cases or build-namelist users can't easily modify them
+- A caveat to user-mods is that when someone clones a case for an older version it brings in that case, but doesn't bring in any updates that were made to the user-mods in the newer version.
+- Using user-mods with a clone is awkward (which is primary the cloned case or the user-mods)? Adrianna, noticed it appends the user-mods to the end, this is not always ideal.
+- The easiest to hardest to implement: offline-run script, user-mods, use-case, compset, namelist-defaults, case xml settings
+
+
+# February 10th, 2022
+
+## Agenda
+
+### Software Wins for the week:
+
+- [ ] MIMICS is in!
+
+### Short term issues for everyone:
+
+- [ ] Will/Dave: Soil datasets
+- [ ] Erik/Negin/Bill: Discuss adding the type to variable names in python. https://github.com/negin513/ctsm/pull/4#pullrequestreview-878071990
+
+### No longer term issues as we only have a half hour
+
 # January 27, 2022
 
 ## Agenda
