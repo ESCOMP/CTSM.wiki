@@ -77,14 +77,26 @@ I feel like those came directly out the discussion. But, I'd like to add a few t
 
 ### Software Wins for the week:
 
-- [ ] MIMICS is in! We survived the LMWG meeting with lots of great participation and enthusiasm. It's cool to see the international involvement and see everything on YouTube.
+- [x] MIMICS is in! We survived the LMWG meeting with lots of great participation and enthusiasm. It's cool to see the international involvement and see everything on YouTube.
 
 ### Short term issues for everyone:
 
-- [ ] Will/Dave: Soil datasets
+- [x] Will/Dave: Soil datasets
 - [ ] Erik/Negin/Bill/Adrianna: Discuss adding the type to variable names in python? Or have we discussed this enough? :-) I really do like the fact that we are forging our way in making standards for our python coding. https://github.com/negin513/ctsm/pull/4#pullrequestreview-878071990
 
 ### No longer term issues as we only have a half hour
+
+## Soil datasets
+
+Each field is on a geoTiff dataset.
+
+May be worth checking with Sean Swenson about what he needed to do for the 1km topography data.
+
+Do we want 1 km, 5 km or both?
+- Because we've had a lot of trouble with the 1km resolution, Erik suggests doing it at 5km.
+- The situation with 1 km will likely improve with some work Mariana is doing with mksurfdata_map, though it could still make sense to have 5 km for now if we don't need 1 km scientifically for now.
+
+Preserving metadata / provenance? We haven't generally preserved the scripts needed to make raw data files in the past, but there is a push across CESM to preserve more metadata in any file that goes into inputdata. So, if it's not too much burden, it would be good to put the script on GitHub somewhere and point to it in metadata on the file. In addition, point to the original raw data somewhere.
 
 # January 27, 2022
 
