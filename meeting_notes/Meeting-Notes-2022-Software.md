@@ -18,7 +18,7 @@ By the way I think python SE development needs a community to collaborate on bes
 # Future events for the year:
 
 - # Feb 4th, 2022 -- LMWG spring meeting -- no meeting
-- # Feb 11th, 2022 -- what do we need to change in response to the LMWG meeting?
+- # Feb 18th, 2022 -- what do we need to change in response to the LMWG meeting?
 - # Apr 7th, 2022 -- SEA conference -- no meeting
 - # Apr 14th, 2022 -- What can we improve that we learned from the SEA conference?
 - # May 9th, 2022 -- What do we need to have done by CESM workshop?
@@ -46,6 +46,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Longer term issues:
 
 - [ ] Erik: What came up in the LMWG meetings that we need to respond to?
+- [ ] Erik/Ryan: We should discuss how FATES should interact with soil BGC and work in AD mode, as well as should FATES be run with supplemental Nitrogen? Who needs to be in this discussion? (Charlie, Ryan, Will, Erik, who else wants to be?)
 
 ### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
 - [ ] Erik: Some design ideas for where to place different settings:
@@ -75,12 +76,12 @@ I feel like those came directly out the discussion. But, I'd like to add a few t
 
 ### Software Wins for the week:
 
-- [ ] MIMICS is in!
+- [ ] MIMICS is in! We survived the LMWG meeting with lots of great participation and enthusiasm. It's cool to see the international involvement and see everything on YouTube.
 
 ### Short term issues for everyone:
 
 - [ ] Will/Dave: Soil datasets
-- [ ] Erik/Negin/Bill: Discuss adding the type to variable names in python. https://github.com/negin513/ctsm/pull/4#pullrequestreview-878071990
+- [ ] Erik/Negin/Bill/Adrianna: Discuss adding the type to variable names in python? Or have we discussed this enough? :-) I really do like the fact that we are forging our way in making standards for our python coding. https://github.com/negin513/ctsm/pull/4#pullrequestreview-878071990
 
 ### No longer term issues as we only have a half hour
 
