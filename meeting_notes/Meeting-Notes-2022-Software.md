@@ -43,6 +43,9 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Short term issues for everyone:
 
+- [ ] Mariana: new mksurfdata_map
+- [ ] Bill: path forward for use of doalb around phenology / ecosystem-related calls
+
 ### Longer term issues:
 
 - [ ] Erik: What came up in the LMWG meetings that we need to respond to?
