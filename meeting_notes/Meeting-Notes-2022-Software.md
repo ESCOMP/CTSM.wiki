@@ -39,14 +39,16 @@ By the way I think python SE development needs a community to collaborate on bes
 
 # February 17th, 2022
 
+## Agenda
+
 ### Software Wins for the week:
 
 Erik got the answer changing tag in after working through some issues.
 
 ### Short term issues for everyone:
 
-- [ ] Mariana: new mksurfdata_map
-- [ ] Bill: path forward for use of doalb around phenology / ecosystem-related calls
+- [x] Mariana: new mksurfdata_map
+- [x] Bill: path forward for use of doalb around phenology / ecosystem-related calls
 
 ### Longer term issues:
 
@@ -80,6 +82,36 @@ I feel like those came directly out the discussion. But, I'd like to add a few t
 - Using user-mods with a clone is awkward (which is primary the cloned case or the user-mods)? Adrianna, noticed it appends the user-mods to the end, this is not always ideal.
 - The easiest to hardest to implement: offline-run script, user-mods, use-case, compset, namelist-defaults, case xml settings
 
+## Mariana's work on mksurfdata_map
+
+Background: combination of needs for simpler models project and recent experience with challenges creating surface dataset for very high resolution. This made Mariana realize that we could put in place a better surface dataset generation workflow / tool: Rather than creating mapping files as a separate step, create them in mksurfdata_map itself. Two big advantages of this are that it simplifies the workflow and that it is scalable (for memory and time), supporting the creation of high resolution surface datasets.
+
+Another thing Mariana has done is to rework the xml file used for mksurfdata_map. It is MUCH shorter now, largely due to generalizing the looping over years, and partly due to now looking for a mesh file in the existing configuration directory (ccs_config).
+
+One change that Mariana made to the original design for the updated toolchain is that she has gone back to explicitly listing the mesh file for each raw data file, rather than having this in netcdf metadata. There were a number of reasons for this; one big one was that we want to allow the mesh file to change without needing to create a new copy of the raw dataset (this is how things are done in other places in CESM now, and Mariana has found it to be helpful to have mesh files listed separately from the dataset itself for this purpose).
+
+Will: is there a method for generating the mesh files?
+- Mariana: current method is to first create a SCRIP grid file, then use that to create a mesh file (though different people do this in different ways)
+
+The new mksurfdata_map code has essentially been totally rewritten: now it is parallel, leveraging pio for i/o and esmf for regridding (rather than using the offline esmf regrid tool). mkmapdata is no longer needed.
+
+One somewhat tricky thing is getting the right processor count for the mksurfdata_map run. For the sake of the 1km data, she is using 24 nodes with 12 tasks per node.
+
+With this, Mariana can create a 2-degree surface dataset (along with generating all of the necessary mappings) in 8 or 10 minutes using 24 nodes.
+
+So this still requires a relatively large system, but doesn't require large memory nodes like it did before. So this doesn't completely solve the problem of people wanting to create surface datasets on small-ish machines, but if anything it should be better than before.
+
+For job submission: at least for now, user will need to write a job submission script themselves. We'll need to provide some documentation or support for how many nodes / processors are needed.
+
+## doalb
+
+Bill: It seems like, besides the clear use of doalb for controlling when radiation / albedo calculations are done, it also is used to control some phenology-related calls. The use of a doalb conditional was causing problems in the context of Sam Rabin's PR for adding crop planting & harvest date output, so Bill has removed this conditional around the call to CropPhenology, but he is wondering if it should be removed from other calls as well.
+
+Bill looked into the history of this: Back around clm3_6, most / all of the CN code was in a doalb conditional. However, in a commit in the 3_6 series, Peter Thornton changed this so that most of CN was called on the main CLM time step, not the radiation time step. But it was still left in place for a few things.
+
+People can't remember much about why these doalb conditionals were put in, except for recollections that it might have been an attempt to improve performance.
+
+Bill's plan for now is to just remove the doalb call from around CropPhenology, leaving the other uses in place for now.
 
 # February 10th, 2022
 
