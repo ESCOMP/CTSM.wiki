@@ -8,6 +8,12 @@
 - Wins & successes 
   - Sam and Erik brought MIMICS onto main!
 - SE updates
+- LMWG comments, suggestions, thoughts, issues?
+
+## Updates and Announcements
+- Sam's suggested change the structure of crop yield outputs. 
+- See [#1649](https://github.com/ESCOMP/CTSM/issues/1649)
+
 
 # Jan 26
 ## Updates and Announcements
