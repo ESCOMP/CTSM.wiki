@@ -37,6 +37,18 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
 ## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
 
+# February 24th, 2022
+
+## Agenda
+
+### Software Wins for the week:
+
+Negin got her long-outstanding tag on subset_data in! New FATES tag in despite random answer change issue.
+
+### Short term issues for everyone:
+
+### Longer term issues:
+
 # February 17th, 2022
 
 ## Agenda
