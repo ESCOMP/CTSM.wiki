@@ -49,13 +49,57 @@ Negin got her long-outstanding tag on subset_data in! New FATES tag in despite r
 
 ### Longer term issues:
 
-- [ ] Erik: What came up in the LMWG meetings that we need to respond to? SCAM update needs to come in. Emily had a nice illustration of doing simple offline modeling that shows importance, which is then moved into the model.
-- [ ] Erik/Ryan: We should discuss how FATES should interact with soil BGC and work in AD mode, as well as should FATES be run with supplemental Nitrogen? Who needs to be in this discussion? (Charlie, Ryan, Will, Erik, who else wants to be?)
-- [ ] Erik: Dave and others have suggested the idea of having a "less supported release tag". I think the way is to mark the "last stable tag". We did think that we should do more testing on certain tags, and also have Keith periodically run simulations with certain tags. I think the question is how do we mark the latest stable and what are the testing standards for it?
-- [ ] Erik/Negin: Negin has some slides on python environments that she gave to CSEG we should discuss this as well. Let's plan on when to do that. Should we wait until CSEG decides on a path forward?
-- [ ] Erik/Negin/Bill: We had a bunch of discussion on python coding in Negin's PR. I'd like to step back from the details of that discussion and have a subgroup talk about standards in python.
+- [x] Erik: What came up in the LMWG meetings that we need to respond to? SCAM update needs to come in. Emily had a nice illustration of doing simple offline modeling that shows importance, which is then moved into the model.
+- [x] Erik/Ryan: We should discuss how FATES should interact with soil BGC and work in AD mode, as well as should FATES be run with supplemental Nitrogen? Who needs to be in this discussion? (Charlie, Ryan, Will, Erik, who else wants to be?)
+- [x] Erik: Dave and others have suggested the idea of having a "less supported release tag". I think the way is to mark the "last stable tag". We did think that we should do more testing on certain tags, and also have Keith periodically run simulations with certain tags. I think the question is how do we mark the latest stable and what are the testing standards for it?
+- [x] Erik/Negin: Negin has some slides on python environments that she gave to CSEG we should discuss this as well. Let's plan on when to do that. Should we wait until CSEG decides on a path forward?
+- [x] Erik/Negin/Bill: We had a bunch of discussion on python coding in Negin's PR. I'd like to step back from the details of that discussion and have a subgroup talk about standards in python.
 ### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
-- [ ] Erik: Let's decide what subgroup should discuss this, and setup a time for a meeting. See below for the details that I had to cover.
+- [x] Erik: Let's decide what subgroup should discuss this, and setup a time for a meeting. See below for the details that I had to cover.
+
+## Idea of doing initial scientific testing and development outside of CTSM
+
+Erik points out that a number of recent successful scientific developments started their life outside of CTSM before coming into CTSM.
+- Will points out that MIMICS worked that way, too
+
+## Differences between cpl hist forced runs and the underlying coupled runs
+
+One presentation in the LMWG meeting mentioned unexpected differences between cplhist forced runs and the underlying coupled runs.
+
+We do expect some differences between these two. One possible need may be for better documentation of what's expected in this respect. And it might be worth doing some more verification that we're getting scientifically basically the same result with cplhist as in the underlying coupled runs.
+
+## Release support
+
+CLM5.0 is getting old, and no longer getting many updates. Erik suggests that we change the recommendation for what people use for science.
+
+Will: it could make sense to do this once we have a "soft" CTSM5.1 release.
+
+We can plan to have "soft" releases like this for each minor version (CTSM5.1, CTSM5.2, etc.).
+
+What would be done for these?
+- We will run the clm_science test list on it
+- We plan to have some level of simulations / diagnostics showing scientific reasonableness
+
+Realistically, we'll probably need release branches for these. Ideally we wouldn't need to put many updates on these release branches, but realistically we'll probably need a few critical bug fixes over time.
+
+## python environment management
+
+There was some discussion in the CSEG meeting where Negin presented some info on options for managing python environments.
+
+General sense is that most scientists in CGD who are using python for analysis (Jupyter notebooks, etc.) are already using conda. (This could be partly a result of that being the recommendation from Anderson and others, and what their tutorials recommend.)
+
+The conclusions from the CSEG meeting from this are unclear, though one takeaway is the importance of staying with very few, well-supported, stable packages for anything that is invoked in the standard CESM run process (case.setup, case.build, case.submit). So, for example, probably staying away from xarray for things invoked in that process (sticking with lower-level netcdf libraries).
+
+## Soil BGC interaction with FATES
+
+Motivation: Keith is working with Ryan to test out a spinup process with FATES.
+- Since FATES has no dependence on soil carbon, people working with FATES until now have been running without bothering to spinup soil BGC. This is something that really is worth addressing.
+
+Erik points out a difference between the approaches for carbon-only in big-leaf CTSM vs. FATES: For CTSM, supplemental nitrogen is added to make nitrogen non-limiting, whereas FATES doesn't do anything with nitrogen when running carbon-only. Should those approaches be reconciled?
+
+Ryan: there is a practical reason for the different approaches: FATES is very memory intensive, so it is worth not bothering to allocate memory for things that aren't needed.
+
+Regarding testing of AD with FATES: We have an SSP system test that runs through the spinup process. We should either make sure this works for FATES or introduce a new test like it that would work for FATES.
 
 # February 17th, 2022
 
