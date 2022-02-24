@@ -43,7 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Software Wins for the week:
 
-Negin got her long-outstanding tag on subset_data in! New FATES tag in despite random answer change issue.
+Negin got her long-outstanding tag on subset_data in! New FATES tag in despite random answer change issue. Bill's work on single point testing.
 
 ### Short term issues for everyone:
 
