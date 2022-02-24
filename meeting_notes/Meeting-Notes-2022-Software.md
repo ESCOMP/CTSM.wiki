@@ -49,6 +49,14 @@ Negin got her long-outstanding tag on subset_data in! New FATES tag in despite r
 
 ### Longer term issues:
 
+- [ ] Erik: What came up in the LMWG meetings that we need to respond to? SCAM update needs to come in. Emily had a nice illustration of doing simple offline modeling that shows importance, which is then moved into the model.
+- [ ] Erik/Ryan: We should discuss how FATES should interact with soil BGC and work in AD mode, as well as should FATES be run with supplemental Nitrogen? Who needs to be in this discussion? (Charlie, Ryan, Will, Erik, who else wants to be?)
+- [ ] Erik: Dave and others have suggested the idea of having a "less supported release tag". I think the way is to mark the "last stable tag". We did think that we should do more testing on certain tags, and also have Keith periodically run simulations with certain tags. I think the question is how do we mark the latest stable and what are the testing standards for it?
+- [ ] Erik/Negin: Negin has some slides on python environments that she gave to CSEG we should discuss this as well. Let's plan on when to do that. Should we wait until CSEG decides on a path forward?
+- [ ] Erik/Negin/Bill: We had a bunch of discussion on python coding in Negin's PR. I'd like to step back from the details of that discussion and have a subgroup talk about standards in python.
+### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
+- [ ] Erik: Let's decide what subgroup should discuss this, and setup a time for a meeting. See below for the details that I had to cover.
+
 # February 17th, 2022
 
 ## Agenda
@@ -64,11 +72,6 @@ Erik got the answer changing tag in after working through some issues.
 
 ### Longer term issues:
 
-- [ ] Erik: What came up in the LMWG meetings that we need to respond to? SCAM update needs to come in. Emily had a nice illustration of doing simple offline modeling that shows importance, which is then moved into the model.
-- [ ] Erik/Ryan: We should discuss how FATES should interact with soil BGC and work in AD mode, as well as should FATES be run with supplemental Nitrogen? Who needs to be in this discussion? (Charlie, Ryan, Will, Erik, who else wants to be?)
-- [ ] Erik: Dave and others have suggested the idea of having a "less supported release tag". I think the way is to mark the "last stable tag". We did think that we should do more testing on certain tags, and also have Keith periodically run simulations with certain tags. I think the question is how do we mark the latest stable and what are the testing standards for it?
-- [ ] Erik/Negin: Negin has some slides on python environments that she gave to CSEG we should discuss this as well. Let's plan on when to do that. Should we wait until CSEG decides on a path forward?
-- [ ] Erik/Negin/Bill: We had a bunch of discussion on python coding in Negin's PR. I'd like to step back from the details of that discussion and have a subgroup talk about standards in python.
 
 ### Longer Term Design Discussion: (Should just SE's discuss this?) There is utility in everyone understanding these different elements...
 - [ ] Erik: Let's decide what subgroup should discuss this, and setup a time for a meeting. See below for the details that I had to cover.
