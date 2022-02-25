@@ -5,9 +5,14 @@
 - Welcome:
   - Amy Liu
   - Others
+
 - Wins & successes 
-  - Sam and Erik brought MIMICS onto main!
+  - Big participation at LMWG.
+  - Congratulations to Claire and Yifan, winners of the Slater award.
 - SE updates
+  - Sam and Erik brought MIMICS onto main.
+  - Negin brought subset data tag to main.
+  - Bill's making a ton of tags today.
 - LMWG comments, suggestions, thoughts, issues?
 
 ## Suggested change the structure of crop yield outputs
