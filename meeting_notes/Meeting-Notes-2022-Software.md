@@ -32,7 +32,19 @@ By the way I think python SE development needs a community to collaborate on bes
 - # Jan 5th, 2023 -- First meeting of the new year
 - # Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# March ???, 2022
+# March 3, 2022
+
+### Software Wins for the week:
+
+### Short term issues for everyone:
+
+### Longer term issues:
+
+- [ ] Will & Erik: SoilGrids Data update, #1303
+   - 5 km .nc file produced w/ mesh file (Will and Ufuk)
+   - Next steps are to evaluate compatibility in mksurf for using bilinear interpolation (Sam or Erik)
+   - Additional considerations about how best to interpolate fields without mapping units (Erik, Bill, Sam, Will, Mariana, others e.g. ESMF)
+   - Note, SoilGrids team is looking into potential issues with data (soil C:N ratios don't make sense), so updates to 'raw' data may be forthcoming.
 
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
 ## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
