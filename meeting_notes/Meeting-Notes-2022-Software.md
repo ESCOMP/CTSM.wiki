@@ -40,7 +40,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Longer term issues:
 
-- [ ] Will & Erik: SoilGrids Data update, #1303
+- [x] Will & Erik: SoilGrids Data update, #1303
    - 5 km .nc file produced w/ mesh file (Will and Ufuk)
    - Next steps are to evaluate compatibility in mksurf for using bilinear interpolation (Sam or Erik)
    - Additional considerations about how best to interpolate fields without mapping units (Erik, Bill, Sam, Will, Mariana, others e.g. ESMF)
@@ -48,6 +48,16 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
 ## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
+
+## SoilGrids data update
+
+Will produced a 5-km netcdf file. Ufuk made a mesh file from this, which should now be compatible with mksurfdata_map. Next step: plug in the new soils dataset and try mapping it.
+
+Right now mksurfdata_map is trying to use mapping units, but the new dataset doesn't have mapping units on it.
+
+As a first step, we should try just regridding this using our standard mapping approaches.
+
+However, for the real mapping, the problem is that we can't just do a standard mapping, because you'd end up with a weird, unrealistic soil. We need to find out what standard approaches there are for doing these regriddings of soil properties.
 
 # February 24th, 2022
 
