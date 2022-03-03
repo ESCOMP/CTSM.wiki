@@ -34,7 +34,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 # March 3, 2022
 
-### Software Wins for the week:
+### Software Wins for the week: Bill's 4 tags-in-a-day!
 
 ### Short term issues for everyone:
 
