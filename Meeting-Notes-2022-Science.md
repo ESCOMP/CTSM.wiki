@@ -1,5 +1,30 @@
 # 2022 CTSM science meeting notes
 -----
+
+-----
+# April 7
+## Updates and Announcements
+- Welcome:
+  Emma Hauser, Univ of MT
+- Wins & successes 
+- SE updates
+
+## Parameterization of changing foliar C:N targets, 
+## Discussion on enthalpy fluxes in CTSM 
+
+# March 10
+## Updates and Announcements
+- Welcome:
+- Wins & successes 
+- SE updates
+
+## New datasets for CTSM5.2
+- Identify new datasets, people involved, and gitgub issues for CTSM5.2. This includes: 
+  - Updating old datasets (soil properties) & 
+  - Bringing in new ones (e.g. Urban, dust and roughness, etc)
+- We'll [build on this worksheet](https://docs.google.com/spreadsheets/d/1DHrWLgdUFstl7Qk9M-vITeboZ1MZmwNF/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)from Peter.
+## Additional considerations, complications and changes related to dataset and surface data creation, especially related to [mksurfdata_esmf, #1674](https://github.com/ESCOMP/CTSM/issues/1674)
+
 # Feb 24
 ## Updates and Announcements
 - Welcome:
