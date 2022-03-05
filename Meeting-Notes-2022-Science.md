@@ -22,7 +22,7 @@
   
 ## New datasets for CTSM5.2
 - Roadmap of current and proposed data & workflow.
-- **Identify new datasets, people involved, and gitgub issues for CTSM5.2.** This includes: 
+- **Identify new datasets, people involved, and github issues for CTSM5.2.** This includes: 
   - Updating old datasets (soil properties) & 
   - Bringing in new ones (e.g. Urban, dust and roughness, etc)
 - We'll [build on this worksheet](https://docs.google.com/spreadsheets/d/1DHrWLgdUFstl7Qk9M-vITeboZ1MZmwNF/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true) from Peter.
