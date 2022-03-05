@@ -16,14 +16,18 @@
 ## Updates and Announcements
 - Welcome:
 - Wins & successes 
+  - NSF and NCAR leadership are talking about continuing support for NCAR-NEON work.
 - SE updates
-
+  - Any history on coarse root respiration fluxes as part of soil respiration, ([#1676](https://github.com/ESCOMP/CTSM/issues/1676))?
+  
 ## New datasets for CTSM5.2
-- Identify new datasets, people involved, and gitgub issues for CTSM5.2. This includes: 
+- Roadmap of current and proposed data & workflow.
+- **Identify new datasets, people involved, and gitgub issues for CTSM5.2.** This includes: 
   - Updating old datasets (soil properties) & 
   - Bringing in new ones (e.g. Urban, dust and roughness, etc)
-- We'll [build on this worksheet](https://docs.google.com/spreadsheets/d/1DHrWLgdUFstl7Qk9M-vITeboZ1MZmwNF/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)from Peter.
-## Additional considerations, complications and changes related to dataset and surface data creation, especially related to [mksurfdata_esmf, #1674](https://github.com/ESCOMP/CTSM/issues/1674)
+- We'll [build on this worksheet](https://docs.google.com/spreadsheets/d/1DHrWLgdUFstl7Qk9M-vITeboZ1MZmwNF/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true) from Peter.
+## Additional considerations, 
+- Potential complications and changes related to dataset and surface data creation, especially related to [mksurfdata_esmf, #1674](https://github.com/ESCOMP/CTSM/issues/1674)
 
 # Feb 24
 ## Updates and Announcements
