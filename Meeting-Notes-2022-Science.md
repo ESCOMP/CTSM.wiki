@@ -5,11 +5,9 @@
 # April 7
 ## Updates and Announcements
 - Welcome:
-  Emma Hauser, Univ of MT
 - Wins & successes 
 - SE updates
 
-## Parameterization of changing foliar C:N targets, 
 ## Discussion on enthalpy fluxes in CTSM 
 
 # March 10
