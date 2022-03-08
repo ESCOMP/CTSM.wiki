@@ -34,9 +34,13 @@ By the way I think python SE development needs a community to collaborate on bes
 
 # March 10th, 2022
 
-### Software Wins for the week:
+### Software Wins for the week: Negin/Iris and co. getting Norwegian domain to work!
 ### Short term issues for everyone:
 -- Erik/Will: Move single point tests over to subset data? See #1674
+-- Erik/Bill: Standup meeting. Talked about doing the following to shorten (it's been going up to an hour)...
+# We will not all share updates: if there's nothing you're stuck on or need help with, then just pass
+# We can do a little on-the-spot problem solving, but try to keep it to no more than about 5 minutes per person; if more time is needed, then the right people should schedule a follow-up
+# We should keep a brief discussion of upcoming tags to try to keep them moving along
 
 ### Longer term issues:
 
