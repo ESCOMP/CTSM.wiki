@@ -24,8 +24,12 @@
   - Updating old datasets (soil properties) & 
   - Bringing in new ones (e.g. Urban, dust and roughness, etc)
 - We'll [build on this worksheet](https://docs.google.com/spreadsheets/d/1DHrWLgdUFstl7Qk9M-vITeboZ1MZmwNF/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true) from Peter.
+
 ## Additional considerations, 
 - Potential complications and changes related to dataset and surface data creation, especially related to [mksurfdata_esmf, #1674](https://github.com/ESCOMP/CTSM/issues/1674)
+
+## FATES non-coldstart initialization for tests
+- How should we approach adding some reasonable forest structure for fates regression tests?  What insight can ctsm provide here based on non-fates tests?
 
 # Feb 24
 ## Updates and Announcements
