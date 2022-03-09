@@ -41,6 +41,8 @@ By the way I think python SE development needs a community to collaborate on bes
 # We will not all share updates: if there's nothing you're stuck on or need help with, then just pass
 # We can do a little on-the-spot problem solving, but try to keep it to no more than about 5 minutes per person; if more time is needed, then the right people should schedule a follow-up
 # We should keep a brief discussion of upcoming tags to try to keep them moving along
+- Erik/Ryan: We need to add inventory files to startup FATES, so more of the code is exercised on our tests.
+Would this just be a specific single point site?
 
 ### Longer term issues:
 
