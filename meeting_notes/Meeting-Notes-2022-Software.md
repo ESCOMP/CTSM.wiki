@@ -34,7 +34,8 @@ By the way I think python SE development needs a community to collaborate on bes
 
 # March 10th, 2022
 
-### Software Wins for the week: Negin/Iris and co. getting Norwegian domain to work!
+### Software Wins for the week: Negin/Iris and co. getting Norwegian domain to work! Keith figured some things out with the surface roughness PR. Sounds like Sam and Bill are doing good work with the crop changes.
+
 ### Short term issues for everyone:
 - [ ] Erik/Will: Move single point tests over to subset data? See #1674
 - [ ] Erik/Bill: Standup meeting. Talked about doing the following to shorten (it's been going up to an hour)...
