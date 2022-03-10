@@ -34,15 +34,17 @@ By the way I think python SE development needs a community to collaborate on bes
 
 # March 10th, 2022
 
+## Agenda
+
 ### Software Wins for the week: Negin/Iris and co. getting Norwegian domain to work! Keith figured some things out with the surface roughness PR. Sounds like Sam and Bill are doing good work with the crop changes.
 
 ### Short term issues for everyone:
-- [ ] Erik/Will: Move single point tests over to subset data? See #1674
-- [ ] Erik/Bill: Standup meeting. Talked about doing the following to shorten (it's been going up to an hour)...
+- [x] Erik/Will: Move single point tests over to subset data? See #1674
+- [x] Erik/Bill: Standup meeting. Talked about doing the following to shorten (it's been going up to an hour)...
   - We will not all share updates: if there's nothing you're stuck on or need help with, then just pass
   - We can do a little on-the-spot problem solving, but try to keep it to no more than about 5 minutes per person; if more time is needed, then the right people should schedule a follow-up
   - We should keep a brief discussion of upcoming tags to try to keep them moving along
-- [ ] Erik/Greg/Ryan: We need to add inventory files to startup FATES, so more of the code is exercised on our tests.
+- [x] Erik/Greg/Ryan: We need to add inventory files to startup FATES, so more of the code is exercised on our tests.
 Would this just be a specific single point site?
 
 ### Longer term issues:
@@ -52,6 +54,46 @@ Would this just be a specific single point site?
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
 ## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
 
+## Workflow for creating single-point / regional datasets
+
+For single-point cases, our recommended / supported workflow is to use subset_data.
+
+For regional, it is case-by-case: in some cases it makes sense to subset, and in other cases it makes sense to make a surface dataset directly at your resolution with mksurfdata.
+
+The reason why single-point generally / always will use subset_data is because you generally will override the important properties like vegetation type anyway.
+
+Erik asks if it makes sense to switch over the process for creating our out-of-the-box single-point surface datasets now. General feeling is yes. (See issue #1674.)
+
+Will points out that, for the sake of running in a container, it could make sense to do the subsetting from a relatively coarse-resolution dataset (e.g., 1 degree) to avoid the need for downloading a high-resolution dataset in the container.
+
+Negin: the actual downloading of the data is the part that can sometimes be problematic. One possible solution is to bundle the necessary data with the Docker image.
+
+Will points out that the climate data are going to be the especially big piece, so that's more of an issue than the surface dataset anyway.
+
+## Standup meeting
+
+Talked about doing the following to shorten (it's been going up to an hour)...
+- We will not all share updates: if there's nothing you're stuck on or need help with, then just pass
+- We can do a little on-the-spot problem solving, but try to keep it to no more than about 5 minutes per person; if more time is needed, then the right people should schedule a follow-up
+- We should keep a brief discussion of upcoming tags to try to keep them moving along
+
+## Adding inventory files to startup FATES
+
+We need to add inventory files to startup FATES, so more of the code is exercised on our tests. Would this just be a specific single point site?
+
+Currently, regression tests with FATES start from cold start. This doesn't exercise as much of FATES as we'd like.
+
+A fear with this is: there are a lot of restart variables in FATES, and it could be a pain to remake all of the restart files when new state variables are added, etc.
+
+A solution they have been considering is: Have a small initialization file that would provide the key needed variables, but not try to provide all state variables needed for a restart.
+
+This would likely follow similar logic to the inventory file initialization – but inventory files are text files that don't lend themselves well to global, gridded datasets.
+
+Erik: in the short-term, could you use the inventory approach for single-point or small cases? Ryan: it's possible.
+
+Another possibility could be to come up with something in the code that gives you some sort of idealized startup case that is an alternative to cold start – probably leveraging the LAI data.
+
+If we went with the inventory text file approach, there is some question about where we would store the data – noting that there would be a separate file for each grid cell. This starts to feel kind of messy. The other approach would be to write these data to a netCDF files; or to create idealized conditions (e.g., dummy cohorts) based on LAI data.
 
 # March 3, 2022
 
