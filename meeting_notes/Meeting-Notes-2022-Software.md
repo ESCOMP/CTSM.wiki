@@ -32,6 +32,19 @@ By the way I think python SE development needs a community to collaborate on bes
 - # Jan 5th, 2023 -- First meeting of the new year
 - # Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# March 17, 2022
+
+## Agenda
+
+### Software wins for the week:
+- Thank you to Erik and Greg for dealing with the cheyenne mpi-serial module change fire drill on Friday. Their putting in the time to be proactive about this saves the rest of us headaches.
+
+### Short term issues:
+
+### Longer term issues:
+
+- [ ] Ryan/others: Questions about how history fields arrays are (or are not) re-initialized from their last values, upon a restart..
+
 # March 10th, 2022
 
 ## Agenda
@@ -46,10 +59,6 @@ By the way I think python SE development needs a community to collaborate on bes
   - We should keep a brief discussion of upcoming tags to try to keep them moving along
 - [x] Erik/Greg/Ryan: We need to add inventory files to startup FATES, so more of the code is exercised on our tests.
 Would this just be a specific single point site?
-
-### Longer term issues:
-
-- [ ] Ryan/others: Questions about how history fields arrays are (or are not) re-initialized from their last values, upon a restart..
 
 ## Agenda -- Long term (over a year) thinking on our efforts, medium (few months)
 ## Long term agenda -- what accomplishments have to be done and by what dates for funding contracts?
