@@ -43,6 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Bill: To greatly reduce cost and queue wait times of tests, I'm thinking of changing ALL higher-resolution tests to use small-PE count layouts. Production resolutions will be tested via ctsm_sci test list.
   - However, it probably doesn't make sense to change the PFS test to small-PE count. I'm thinking of moving it to the ctsm_sci test list, because I haven't been finding this test as valuable as I thought I would.
   - Any objections? (If so, what alternative plan would you suggest that will allow us to reduce test turnaround time and reduce the cost of running the test suite?)
+- [ ] Keith: Participants for meeting on Meier2022 negative 2-m humidity
 
 ### Longer term issues:
 
