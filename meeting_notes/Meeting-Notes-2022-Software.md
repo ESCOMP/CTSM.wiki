@@ -37,7 +37,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### Software wins for the week:
-- Thank you to Erik and Greg for dealing with the cheyenne mpi-serial module change fire drill on Friday. Their putting in the time to be proactive about this saves the rest of us headaches.
+- Thank you to Erik and Greg for dealing with the cheyenne mpi-serial module change fire drill on Friday. Their putting in the time to be proactive about this saves the rest of us headaches. Happy Saint Patty's day everyone!
 
 ### Short term issues:
 - [ ] Bill: To greatly reduce cost and queue wait times of tests, I'm thinking of changing ALL higher-resolution tests to use small-PE count layouts. Production resolutions will be tested via ctsm_sci test list.
@@ -48,6 +48,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Longer term issues:
 
 - [ ] Ryan/others: Questions about how history fields arrays are (or are not) re-initialized from their last values, upon a restart..
+- [ ] Erik: STRATA workshop was really useful. A lot of it was how "psychological safety" along with accountability leads to the highest performing teams. They are going to share the slides with us. I highly recommend everyone taking the workshop if they do another offering.
 
 # March 10th, 2022
 
