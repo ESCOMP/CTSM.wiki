@@ -40,16 +40,48 @@ By the way I think python SE development needs a community to collaborate on bes
 - Thank you to Erik and Greg for dealing with the cheyenne mpi-serial module change fire drill on Friday. Their putting in the time to be proactive about this saves the rest of us headaches. Happy Saint Patty's day everyone!
 
 ### Short term issues:
-- [ ] Bill: To greatly reduce cost and queue wait times of tests, I'm thinking of changing ALL higher-resolution tests to use small-PE count layouts. Production resolutions will be tested via ctsm_sci test list.
+- [x] Bill: To greatly reduce cost and queue wait times of tests, I'm thinking of changing ALL higher-resolution tests to use small-PE count layouts. Production resolutions will be tested via ctsm_sci test list.
   - However, it probably doesn't make sense to change the PFS test to small-PE count. I'm thinking of moving it to the ctsm_sci test list, because I haven't been finding this test as valuable as I thought I would.
   - Any objections? (If so, what alternative plan would you suggest that will allow us to reduce test turnaround time and reduce the cost of running the test suite?)
-- [ ] Keith: Participants for meeting on Meier2022 negative 2-m humidity
+- [x] Keith: Participants for meeting on Meier2022 negative 2-m humidity
+- [x] Meeting next week?
 
 ### Longer term issues:
 
-- [ ] Ryan/others: Questions about how history fields arrays are (or are not) re-initialized from their last values, upon a restart..
-- [ ] Erik: STRATA workshop was really useful. A lot of it was how "psychological safety" along with accountability leads to the highest performing teams. They are going to share the slides with us. I highly recommend everyone taking the workshop if they do another offering.
-- [ ] Erik/Adrianna: In our meeting yesterday Adrianna had a good point that sometimes it might make sense to make some design notes and work out the user interface for a project first.
+- [x] Ryan/others: Questions about how history fields arrays are (or are not) re-initialized from their last values, upon a restart..
+- [x] Erik: STRATA workshop was really useful. A lot of it was how "psychological safety" along with accountability leads to the highest performing teams. They are going to share the slides with us. I highly recommend everyone taking the workshop if they do another offering.
+- [x] Erik/Adrianna: In our meeting yesterday Adrianna had a good point that sometimes it might make sense to make some design notes and work out the user interface for a project first.
+
+## Reducing PE layout of tests
+
+Bill plans to reduce PE layouts of our high resolution tests. No objection to this.
+
+Bill originally didn't think it made sense to run the PFS test with a small PE count, but on further reflection there probably is still value in running this with a small PE count: it won't be exactly representative of performance at production PE layouts, but should still give good indication of significant performance changes.
+
+## When to run ctsm_sci testing
+
+Erik suggests running this when we change answers.
+
+This makes sense to Bill - answer changes bigger than roundoff.
+- Dave: Or another way of saying this is: when it changes answers because we intend to change answers.
+
+## Doing another round of diagnostics runs on latest code
+
+We will update https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags soon with recent tags, and then Keith will run a set of simulations comparing against the ones from a year ago.
+
+We will list anything that changes answers for clm51 configurations now. Don't bother listing FATES changes.
+
+## Meier2022 negative 2-m humidity
+
+Keith has a possible fix for this negative 2-m humidity issue: if you change the stability parameter (lower it to be a bit closer to what we used to have – like 20, as opposed to the current 100... note that this used to be something like 2), this issue goes away. But he would like to consult with some others on this.
+
+## Restarting history fields
+
+Ryan: in FATES, when they restart the model, they are currently reloading all of the history variables to allow for the possibility that there will be some history averaging time steps before FATES next updates the variable.
+
+Some options for how to avoid the need for this:
+- Have a flag associated with a history field saying "this only needs to be averaged on the day boundary, not every time step"
+- And/or have a flag associated with a history field saying "store the most recent value on the history restart file", which would then get reloaded when you restart a run that stopped in the middle of a history file averaging interval. (This could be enough as long as you aren't trying to write history files more often than the frequency at which FATES updates its variables. If, for example, we are writing a history file every 6 hours and restart on this 6 hour boundary, then the history restart file wouldn't be invoked... however, it doesn't really make sense to have a daily FATES variable on a 6-hourly file anyway.)
 
 # March 10th, 2022
 
