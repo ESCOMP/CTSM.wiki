@@ -49,6 +49,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 - [ ] Ryan/others: Questions about how history fields arrays are (or are not) re-initialized from their last values, upon a restart..
 - [ ] Erik: STRATA workshop was really useful. A lot of it was how "psychological safety" along with accountability leads to the highest performing teams. They are going to share the slides with us. I highly recommend everyone taking the workshop if they do another offering.
+- [ ] Erik/Adrianna: In our meeting yesterday Adrianna had a good point that sometimes it might make sense to make some design notes and work out the user interface for a project first.
 
 # March 10th, 2022
 
