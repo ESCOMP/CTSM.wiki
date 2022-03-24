@@ -50,10 +50,15 @@ for all of us to know.
 - [ ] Erik: Mariana talked to me about another resource improvement to mksurfdata_esmf. The idea is that
 all the time is spent in the 1km file, so save the output of that for creation of new datasets. It's already
 fast so I don't think that matters much (although it does half the time), but it also lowers memory reguirements
-which allows you to use more processors.
+which allows you to use more processors. I think this makes sense, especially if added in a general way, and especially
+if we think we are going to update surface datasets more often.
+- [ ] Erik: Note SEA meeting is week after next, should we cancel for the 7th?
 
 ### Longer term issues:
-
+- [ ] Erik: Jim has new container support for CESM on cheyenne for the cray compiler. Negin do you know more about
+this? What can you tell us about it? I wonder if this is something that we should look more into? Should we think of adding container testing to our standard testing?
+- [ ] Erik: I advocated about the STRATA workshop last week. The slides are now available, I'd like to go over a few of
+them that talk about performance (maybe next week)?
 
 # March 17, 2022
 
