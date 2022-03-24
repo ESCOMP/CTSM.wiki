@@ -45,7 +45,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short term issues:
 - [ ] Erik/Bill: Bill had an interesting solution for small PE layouts that I think we should 
 all understand. The concurrent datm on 1-node and CLM on many is good when they run near the same
-rate, Bill found that datm doesn't scale so you shouldn't give it too many processors. This is good
+rate, Bill found that datm doesn't scale so you shouldn't give it as many processors. This is good
 for all of us to know.
 - [ ] Erik: Mariana talked to me about another resource improvement to mksurfdata_esmf. The idea is that
 all the time is spent in the 1km file, so save the output of that for creation of new datasets. It's already
