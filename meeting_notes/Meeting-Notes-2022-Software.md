@@ -60,7 +60,7 @@ this? What can you tell us about it? I wonder if this is something that we shoul
 - [ ] Erik: I advocated about the STRATA workshop last week. The slides are now available, I'd like to go over a few of
 them that talk about performance (maybe next week)?
 
-# March 17, 2022
+# March 24th, 2022
 
 ## Agenda
 
