@@ -37,6 +37,29 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### Software wins for the week:
+- Erik was able to guess that a problem with CAM was just due to use of year zero.
+- Negin's tag enabled NEON folks to run again!
+- Bill's simplification was great to see in.
+- Erik is up to dev085 for CN-Matrix.
+
+### Short term issues:
+- [ ] Erik/Bill: Bill had an interesting solution for small PE layouts that I think we should 
+all understand. The concurrent datm on 1-node and CLM on many is good when they run near the same
+rate, Bill found that datm doesn't scale so you shouldn't give it too many processors. This is good
+for all of us to know.
+- [ ] Erik: Mariana talked to me about another resource improvement to mksurfdata_esmf. The idea is that
+all the time is spent in the 1km file, so save the output of that for creation of new datasets. It's already
+fast so I don't think that matters much (although it does half the time), but it also lowers memory reguirements
+which allows you to use more processors.
+
+### Longer term issues:
+
+
+# March 17, 2022
+
+## Agenda
+
+### Software wins for the week:
 - Thank you to Erik and Greg for dealing with the cheyenne mpi-serial module change fire drill on Friday. Their putting in the time to be proactive about this saves the rest of us headaches. Happy Saint Patty's day everyone!
 
 ### Short term issues:
