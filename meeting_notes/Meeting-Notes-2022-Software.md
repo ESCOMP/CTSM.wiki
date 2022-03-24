@@ -32,7 +32,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - # Jan 5th, 2023 -- First meeting of the new year
 - # Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# March 17, 2022
+# March 24, 2022
 
 ## Agenda
 
@@ -43,22 +43,22 @@ By the way I think python SE development needs a community to collaborate on bes
 - Erik is up to dev085 for CN-Matrix.
 
 ### Short term issues:
-- [ ] Erik/Bill: Bill had an interesting solution for small PE layouts that I think we should 
-all understand. The concurrent datm on 1-node and CLM on many is good when they run near the same
-rate, Bill found that datm doesn't scale so you shouldn't give it as many processors. This is good
-for all of us to know.
-- [ ] Erik: Mariana talked to me about another resource improvement to mksurfdata_esmf. The idea is that
-all the time is spent in the 1km file, so save the output of that for creation of new datasets. It's already
-fast so I don't think that matters much (although it does half the time), but it also lowers memory reguirements
-which allows you to use more processors. I think this makes sense, especially if added in a general way, and especially
-if we think we are going to update surface datasets more often.
-- [ ] Erik: Note SEA meeting is week after next, should we cancel for the 7th?
+- [x] Okay not to allow year 0, or need workaround in code?
+- [x] Erik/Bill: Bill had an interesting solution for small PE layouts that I think we should all understand. The concurrent datm on 1-node and CLM on many is good when they run near the same rate, Bill found that datm doesn't scale so you shouldn't give it as many processors. This is good for all of us to know.
+- [x] Erik: Mariana talked to me about another resource improvement to mksurfdata_esmf. The idea is that all the time is spent in the 1km file, so save the output of that for creation of new datasets. It's already fast so I don't think that matters much (although it does half the time), but it also lowers memory reguirements which allows you to use more processors. I think this makes sense, especially if added in a general way, and especially if we think we are going to update surface datasets more often.
+- [x] Erik: Note SEA meeting is week after next, should we cancel for the 7th?
 
 ### Longer term issues:
-- [ ] Erik: Jim has new container support for CESM on cheyenne for the cray compiler. Negin do you know more about
-this? What can you tell us about it? I wonder if this is something that we should look more into? Should we think of adding container testing to our standard testing?
-- [ ] Erik: I advocated about the STRATA workshop last week. The slides are now available, I'd like to go over a few of
-them that talk about performance (maybe next week)?
+- [x] Erik: Jim has new container support for CESM on cheyenne for the cray compiler. Negin do you know more about this? What can you tell us about it? I wonder if this is something that we should look more into? Should we think of adding container testing to our standard testing?
+- [x] Erik: I advocated about the STRATA workshop last week. The slides are now available, I'd like to go over a few of them that talk about performance (maybe next week)?
+
+## PR 1616 retrospective: how much time to spend understanding reasons for answer changes
+
+Bill: how much time should we spend – or ask others to spend – making sure we understand reasons for answer changes?
+
+General feeling from Bill, Erik and Adrianna is that it's generally worth spending time to make sure we understand reasons for answer changes, as long as this doesn't take *too long* (for some uncertain definition of *too long*).
+
+However, Dave raised a good point: How much time is worth spending on things like this could depend partly on how much confidence we have in the original code that's being replaced. For something like photosynthesis that has been around for a long time and we feel is probably correct, we'd want to spend more time understanding any answer changes. But for the crop phenology, where our intuition is that the original code could have some issues, it feels less worthwhile to understand all of the reasons for answer changes: if the new code looks right, and we have reason to suspect that the old code might have been wrong, it could be safe to assume that answer changes are coming from fixing issues in the old code, rather than from introducing new issues, and so save some time by not feeling a need to look carefully into the reasons for the answer changes.
 
 # March 24th, 2022
 
