@@ -32,7 +32,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - # Jan 5th, 2023 -- First meeting of the new year
 - # Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# March 24, 2022
+# March 24th, 2022
 
 ## Agenda
 
