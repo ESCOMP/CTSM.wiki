@@ -13,6 +13,7 @@ handful of diagnostic fields.
 - (2020-10-06) We are currently only marking a tag as significant if it
   changes answers for clm50 configurations: if it just changes answers
   for clm51, it is *not* labeled as significant.
+- (2022-03-25) We are now marking a tag as significant even if it just changes answers for clm51 configurations. This changes for tags after ctsm5.1.dev028.
 
 See this landing page for diagnostics noted below:
 http://www.cgd.ucar.edu/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
@@ -610,7 +611,134 @@ ctsm5.1.dev028 with ctsm5.1.dev023. Results are here:
 
 ### Tags that have NOT yet been satisfactorily investigated
 
+* ctsm5.1.dev029: Rework domain initialization for nuopc
+  * Just changes answers for NUOPC and limited changes for LILAC (note that NUOPC was not yet the default at this point)
+  * Roundoff-level changes
+  * For nuopc: changes in area (relatively large differences in the f10 test in the test suite, but Mariana saw only very small changes in an f09 case), landfrac; these influence l2r fields, which in turn influence TWS and methane fields.
+  * For lilac: just changes in area
+
+* ctsm5.1.dev031: Update externals and fixes for nuopc threading
+  * Just changes answers for cases with the NUOPC driver (not yet the default) with CISM
+  * Roundoff-level changes due to the new externals
+
 * :bangbang: **ctsm5.1.dev032 [SIGNIFICANT]**: Fix bugs in co2 from atmosphere
   * There was a bug in co2 from atmosphere; for the default mct driver, this only impacted results if co2 was spatially-varying.
   * This bug was introduced in ctsm5.1.dev002
   * This appears not to impact I compsets, but could impact coupled configurations where CTSM receives spatially-varying CO2 from CAM. In this case, the bug resulted in all CTSM grid cells on a given processor being given the co2 value from the last grid cell on that processor.
+
+* :bangbang: **ctsm5.1.dev034 [SIGNIFICANT]**: Bring in Arctic changes to LUNA from Leah Birch
+  * Changes to improve arctic plants
+  * Changes answers for clm5_1
+  * New climate
+  * **Diagnostics were run to evaluate the new climate**
+
+* ctsm5.1.dev036: FATES tag update and snow occlusion of LAI fix
+  * Larger than roundoff changes for FATES configurations; bit-for-bit for non-FATES configurations
+
+* :bangbang: **ctsm5.1.dev037 [SIGNIFICANT]**: Correct vertical interpolation in init_interp when soil thicknesses change
+  * Answers change for all cases that interpolate from a soil profile found in finidat to a different soil profile used by the model
+  * Expected to be larger than roundoff / same climate
+
+* ctsm5.1.dev039: Add NEON sites, update externals
+  * Just changes answers for cases with CISM on (compsets that end with G)
+  * Expected to be similar climate
+
+* ctsm5.1.dev040: Replace masked with "nomask" SRC files for use with mkmapdata and mksurfdata_map
+  * Will change answers for any new surface datasets, but doesn't change answers for out-of-the-box configurations with existing surface datasets
+
+* ctsm5.1.dev041: Updates to coupling interface to enable FATES-CH4, and to be compatible with FATES-CNP
+  * Just changes answers for FATES configurations
+
+* ctsm5.1.dev042: Small answer changes for double precision constants and limit on organic soil
+  * Changes answers for all configurations
+  * Mostly single-precision roundoff-level: many constants that were single precision are now double
+  * Some limits put on soil organic that weren't there previously
+
+* ctsm5.1.dev044: New stream functionality when using NUOPC or LILAC
+  * Just changes answers for NUOPC & LILAC configurations (note that NUOPC was not yet the default at this point)
+  * Differences larger than roundoff / same climate. Diffs arise due to changes in the interpolation used in
+      cdeps streams vs. the old mct-based streams. Diffs generally keep 3-4 digits of equivalence or better.
+
+* ctsm5.1.dev046: Update FATES
+  * Just changes answers for FATES configurations: minor changes related to a bug fix
+
+* ctsm5.1.dev051: New LUNA-specific ozone stress option
+  * Just changes answers for LUNA cases with the pgi compiler; roundoff-level changes
+
+* ctsm5.1.dev053: Add Antarctica compset and change min_snow_to_keep
+  * Changes answers rarely, when there is a large snow capping flux - removing the entire bottom layer of the snow pack in one time step due to snow capping
+  * Changes are slightly larger than roundoff when they occur
+
+* ctsm5.1.dev054: New parameters on paramsfile, many bit-for-bit changes, new history fields for IWUELN,VPD_2M, allow Medlyn Photosynthesis for non-PHS cases, fixes to HumanStressIndex
+  * Just changes diagnostic fields when HumanStress turned on
+
+* ctsm5.1.dev056: FATES Satellite Phenology mode implemented
+  * Just changes answers for FATES FixedBiogeo mode: larger than roundoff due to corrected hlm-fates PFT mapping
+
+* :bangbang: **ctsm5.1.dev058 [SIGNIFICANT]**: Some miscellaneous small answer changes
+  * Significant answer changes for clm5_1; some answer changes for other configurations
+  * All clm5_1 physics change answers because of change in ceta parameter.
+  * When PHS off for clm5_1 and clm5_0 changes answers because of Medlyn photosynthesis over Ball-Berry.
+  * Photosynthesis potentially changes all the time because a maximum parameter was off.
+  * Answer should be close to roundoff for Sp and Bgc cases without Crop because we now use crop surface datasets.
+  * FATES changes answers since user_nitrif_dentrif is now on by default
+  * COLDSTART BGC cases will change answers because of a change in initial soil temperature
+  * clm4_5 and clm5_0 vichydro results are identical
+  * clm4_5 and clm5_0 single point urban tests are identical
+  * Some tests are still identical mostly crop-cases non-cold-start
+  * In some cases GSSUN and GSSHA will be different.
+
+* ctsm5.1.dev060: Izumi aux_clm test fixes for fates testmods
+  * Just changes answers for FATES configurations because of a FATES tag update
+
+* ctsm5.1.dev061: Changes needed to get aux history output with cmeps
+  * Changes answers for NUOPC configurations only (note that NUOPC was not yet the default at this point)
+  * Just changes missing value patterns for lnd to mediator fields
+
+* :bangbang: **ctsm5.1.dev062 [SIGNIFICANT]**: Make NUOPC the default driver rather than MCT
+  * Changes answers due to new driver/mediator
+  * **Similar climate, as verified with diagnostic runs**
+
+* ctsm5.1.dev063: Provide access to the fraction of canopy covered by snow variable to fates
+  * Changes answers for FATES configurations only due to FATES tag update
+
+* ctsm5.1.dev064: Updates to facilitate FATES history variable overhaul
+  * Changes answers for FATES configurations only, just in diagnostic fields
+
+* ctsm5.1.dev066: API change with FATES to enable running means inside fates, includes passing in of model timestep
+  * Changes answers for FATES configurations only
+
+* ctsm5.1.dev067: NEON UI update, externals updates, small miscellaneous fixes
+  * Just changes answers for NEON sites due to new surface datasets and settings
+
+* ctsm5.1.dev071: Small changes to enable new fates dimension and update fates tag
+  * Just changes answers for some FATES configurations
+
+* ctsm5.1.dev073: Some fixes for Gregorian calendar
+  * Just changes answers for some runs with a Gregorian calendar
+  * Larger than roundoff, same climate - only very small changes
+
+* :bangbang: **ctsm5.1.dev075 [SIGNIFICANT]**: Small answer changes: urban ventilation, fire-emission, irrigate off when not crop, fix two SSP ndep files
+  * Similar climate
+  * **Diagnostic runs were done to validate the new climate (at least for some of these changes)**
+
+* ctsm5.1.dev077: Updates to FATES API, including removal of patch dimensions from fates history and using soil instead of ground layers for fates history.
+  * Just changes answers for FATES-hydro
+
+* :bangbang: **ctsm5.1.dev079 [SIGNIFICANT]**: Changes to CropPhenology timing
+  * Changes answers for all Crop cases
+  * Changes expected to be larger than roundoff / same climate, but not investigated carefully
+  * Possibility of greater changes in F / B compsets (where doalb isn't true every time step), but from looking through the code, nothing was seen that suggested that this would be the case
+
+* ctsm5.1.dev080: Use avg days per year when converting param units
+  * Changes answers for Gregorian cases with BGC
+  * Changes are larger than roundoff / same climate, due to changing a few BGC-related parameters by a small amount (< 1/365 in a relative sense) for Gregorian cases
+
+* ctsm5.1.dev081: Do not subtract irrigation from QRUNOFF diagnostic
+  * Just changes answers in a few diagnostic fields for Crop cases with irrigation: QRUNOFF, QRUNOFF_R, QRUNOFF_TO_COUPLER
+
+* ctsm5.1.dev084: FATES parameter file updated to align with clm pft optical parameters
+  * Just changes answers for FATES configurations (larger than roundoff)
+
+* ctsm5.1.dev085: Expand crop reproductive pools; remove some unused options
+  * Just changes answers in a few C iso diagnostic fields for Clm45 cases (or any cases with use_grainproduct false) with crop and C isotopes
