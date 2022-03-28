@@ -42,6 +42,8 @@
 - see [issue 1672](https://github.com/ESCOMP/CTSM/issues/1672) 
 - recent publication in [JAMES](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021MS002747)
 
+## Brief discussion on [stability issues, #1690](https://github.com/ESCOMP/CTSM/issues/1690)
+
 # March 10
 ## Updates and Announcements
 - Welcome: 
