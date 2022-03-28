@@ -742,3 +742,7 @@ ctsm5.1.dev028 with ctsm5.1.dev023. Results are here:
 
 * ctsm5.1.dev085: Expand crop reproductive pools; remove some unused options
   * Just changes answers in a few C iso diagnostic fields for Clm45 cases (or any cases with use_grainproduct false) with crop and C isotopes
+
+* :bangbang: **ctsm5.1.dev088 [SIGNIFICANT]**: Add outputs for annual crop sowing and harvest dates
+  * Changes answers for Crop configurations
+  * Answer changes are due to fixing issues / oddities in the old code; these changes are greater than roundoff but are expected to be same climate. (Differences may be significant at some times for certain patches, but should probably be small for regional and global averages, and probably even most grid cell averages.)
