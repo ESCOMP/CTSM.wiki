@@ -2,6 +2,26 @@
 -----
 
 -----
+
+
+# May 5
+## Updates and Announcements
+- Welcome:
+- Wins & successes 
+- SE updates
+
+## Irrigation developments
+
+# April 21
+## Updates and Announcements
+- Welcome:
+- Wins & successes 
+- SE updates
+
+## Emma Hauser presents on flexible stoichiometry
+## Ashehad Ali shares grass-cast results
+
+
 # April 7
 ## Updates and Announcements
 - Welcome:
@@ -10,9 +30,22 @@
 
 ## Discussion on enthalpy fluxes in CTSM 
 
-# March 10
+# March 31
 ## Updates and Announcements
 - Welcome:
+- Wins & successes 
+- SE updates?
+- CTSM tutorial, virtual May 25-26.
+  - In the cloud with CESM-Lab
+
+## Rong Li presents on SIF formulation for CLM.
+- see [issue 1672](https://github.com/ESCOMP/CTSM/issues/1672) 
+- recent publication in [JAMES](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021MS002747)
+
+# March 10
+## Updates and Announcements
+- Welcome: 
+  - Emma Hauser, Univ of MT
 - Wins & successes 
   - NSF and NCAR leadership are talking about continuing support for NCAR-NEON work.
 - SE updates
