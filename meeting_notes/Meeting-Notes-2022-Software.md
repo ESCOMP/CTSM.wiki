@@ -22,7 +22,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Apr 7th, 2022 -- SEA conference -- no meeting
 - Apr 14th, 2022 -- What can we improve that we learned from the SEA conference?
 - May 9th, 2022 -- What do we need to have done by CESM workshop?
-- Jun 16th, 2022 -- CESM Workshop -- no meeting, CESM workshop
+- Jun 16th, 2022 -- CESM Workshop -- no meeting
 - Jun 23rd, 2022 -- What do we need to change in response to the CESM Workshop?
 - Sep 29th, 2022 -- Last day of the fiscal year, do a fall assessment
 - Nov 24th, 2022 -- Thanksgiving -- no meeting
