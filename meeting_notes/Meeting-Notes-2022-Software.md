@@ -17,16 +17,16 @@ By the way I think python SE development needs a community to collaborate on bes
 
 # Future events for the year:
 
-- # Feb 4th, 2022 -- LMWG spring meeting -- no meeting
-- # Feb 18th, 2022 -- what do we need to change in response to the LMWG meeting?
-- # Apr 7th, 2022 -- SEA conference -- no meeting
-- # Apr 14th, 2022 -- What can we improve that we learned from the SEA conference?
-- # May 9th, 2022 -- What do we need to have done by CESM workshop?
-- # Jun 16th, 2022 -- CESM Workshop -- no meeting
-- # Jun 23rd, 2022 -- What do we need to change in response to the CESM Workshop?
-- # Sep 29th, 2022 -- Last day of the fiscal year, do a fall assessment
-- # Nov 24th, 2022 -- Thanksgiving -- no meeting
-- # Dec 2nd, 2022 -- Winter long term assessment
+- Feb 4th, 2022 -- LMWG spring meeting -- no meeting
+- Feb 18th, 2022 -- what do we need to change in response to the LMWG meeting?
+- Apr 7th, 2022 -- SEA conference -- no meeting
+- Apr 14th, 2022 -- What can we improve that we learned from the SEA conference?
+- May 9th, 2022 -- What do we need to have done by CESM workshop?
+- Jun 16th, 2022 -- CESM Workshop -- no meeting, CESM workshop
+- Jun 23rd, 2022 -- What do we need to change in response to the CESM Workshop?
+- Sep 29th, 2022 -- Last day of the fiscal year, do a fall assessment
+- Nov 24th, 2022 -- Thanksgiving -- no meeting
+- Dec 2nd, 2022 -- Winter long term assessment
 - # Dec 22nd, 2022 -- No meeting holidays
 - # Dec 29th, 2022 -- No meeting holidays
 - # Jan 5th, 2023 -- First meeting of the new year
@@ -43,7 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: No meeting next week because of SEA ISS conference
 
 ### Longer term issues:
-- [ ] Bill & Will: Time averaging priorities for CESM3
+- [ ] Bill & Will: Time averaging priorities for history files in CESM3.
 - [ ] Will: Development plans, timeline & resources for CESM3 (Summer 2023)
  
 # March 24th, 2022
