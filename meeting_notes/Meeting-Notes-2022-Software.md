@@ -32,6 +32,18 @@ By the way I think python SE development needs a community to collaborate on bes
 - # Jan 5th, 2023 -- First meeting of the new year
 - # Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# March 31st, 2022
+
+## Agenda
+
+### Software wins for the week:
+-- Mariana spent four days to figure out the tricky coszen restart problem! Part of what helped her was creating a much shorter test she could reproduce the problem with. She also added some extra debug output that might help in the future.
+
+### Short term issues:
+- [ ] Erik: No meeting next week because of SEA ISS conference
+
+### Longer term issues:
+
 # March 24th, 2022
 
 ## Agenda
