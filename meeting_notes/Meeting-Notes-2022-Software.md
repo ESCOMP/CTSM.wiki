@@ -43,7 +43,9 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: No meeting next week because of SEA ISS conference
 
 ### Longer term issues:
-
+- [ ] Bill & Will: Time averaging priorities for CESM3
+- [ ] Will: Development plans, timeline & resources for CESM3 (Summer 2023)
+ 
 # March 24th, 2022
 
 ## Agenda
