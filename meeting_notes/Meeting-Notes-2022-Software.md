@@ -41,6 +41,8 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Short term issues:
 - [ ] Erik: No meeting next week because of SEA ISS conference
+- [ ] Erik: It's kind of late right now. But, I realized that there is a small amount of refactoring for CN-Matrix that would've been helpful in keeping matrix up to date in the code. Small changes like formatting changes I've kept around, the introduction of "if ( .not. use_matrix )", and some minor movement of lines. I could bring this in as a bit-for-bit tag right away. Thoughts?
+- [ ] Erik: coszen issue in CESM will probably take a bit, as the next critical thing is CAM running nuopc and move to CICE6.
 
 ### Longer term issues:
 - [ ] Bill & Will: Time averaging priorities for history files in CESM3.
