@@ -44,6 +44,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Longer term issues:
 - [ ] Bill & Will: Time averaging priorities for history files in CESM3.
+  - Bill's slides from co-chairs meeting
 - [ ] Will: Development plans, timeline & resources for CESM3 (Summer 2023)
  
 # March 24th, 2022
