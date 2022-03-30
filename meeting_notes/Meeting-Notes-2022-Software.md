@@ -37,7 +37,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### Software wins for the week:
--- Mariana spent four days to figure out the tricky coszen restart problem! Part of what helped her was creating a much shorter test she could reproduce the problem with. She also added some extra debug output that might help in the future.
+-- Mariana spent four days to figure out the tricky coszen restart problem! Part of what helped her was creating a much shorter test she could reproduce the problem with. She thought four days was too long, but I thought that was very quick for such a tricky problem. She also added some extra debug output that might help in the future. There was also a comment that explained the issue (which of course is hard to find until you identify the problem). But, the comment helps you feel more confident that it's right. So yay Mariana! Yay comments! Yay, finding small tests that show the problem!
+-- CAM is under the gun to move their testing to NUOPC. This makes me glad that we are well past that hurdle! Thanks to Keith, Bill, Mariana, and Erik for their work in getting that to happen.
 
 ### Short term issues:
 - [ ] Erik: No meeting next week because of SEA ISS conference
@@ -52,6 +53,7 @@ By the way I think python SE development needs a community to collaborate on bes
   - Bill's slides from co-chairs meeting
   - Mariana suggests that I should make (3) a priority. Feelings on that?
 - [ ] Will: Development plans, timeline & resources for CESM3 (Summer 2023)
+- [ ] Erik: Some notes on the STRATA workshop that applies to improving performance of teams.
  
 # March 24th, 2022
 
