@@ -45,6 +45,9 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: coszen issue in CESM will probably take a bit, as the next critical thing is CAM running nuopc and move to CICE6.
 
 ### Longer term issues:
+- [ ] Bill: Testing the [answer changing tags for CTSM5.1](https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags)
+  - Look at upcoming tags
+  - Make a plan for testing, or defer to April 14?
 - [ ] Bill & Will: Time averaging priorities for history files in CESM3.
   - Bill's slides from co-chairs meeting
   - Mariana suggests that I should make (3) a priority. Feelings on that?
