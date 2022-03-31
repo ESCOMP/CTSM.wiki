@@ -55,7 +55,10 @@ By the way I think python SE development needs a community to collaborate on bes
   - Bill: Mariana suggests that I should make (3) a priority. Feelings on that?
 - [ ] Erik: In CN-Matrix we can increase the matrix size to account for the new reproductive pools, but this would take some work, and validation. The simple thing I can do is either to require matrix to only have one grain pool, or to have the matrix use the sum of the pools, and then figure they are evenly divided (which is probably a bad assumption). An improvement would be to have a fixed weighting for the grain pools, but you probably should add the new pool at that point. Since, there is currently only one reproductive pool, it seems like filing an issue for this and resolve this later would be reasonable. I'm pretty sure that I understand the matrix enough that I could add a new pool, but it would take some figuring out and some work. If possible I'd have Chris validate what I did. And I think our balance checks will ensure it's correct in the end. Doing that could be a useful exercise, but it would also delay bringing matrix in.
 - [ ] Will: Development plans, timeline & resources for CESM3 (Summer 2023)
-- [ ] Erik: Some notes on the STRATA workshop that applies to improving performance of teams.
+- [ ] Erik: Some notes on the STRATA workshop that applies to improving performance of teams. Highest performing teams coupling
+high psychological safety with accountability. High accountability without psychological safety is stressful, but can be productive in the short term. High psychological safety without accountability leads to complacency. When both are low there's apathy.
+"Psychological safety is a condition in which human beings feel (1) included, (2) safe to learn, (3) safe to contribute, and (4) safe to challenge the status quo – all without fear of being embarrassed, marginalized, or punished in some way." (LeaderFactor https://www.leaderfactor.com)
+https://drive.google.com/drive/folders/1RMcF8z_DFNKDaE_Au_liRxSU6gofyjCo
  
 # March 24th, 2022
 
