@@ -43,6 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
   - Look at upcoming tags
 
 ### Longer-term issues
+- [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? 
 
 # March 31st, 2022
 
