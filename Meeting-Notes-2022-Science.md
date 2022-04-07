@@ -23,18 +23,27 @@
 
 
 # April 7
-## Updates and Announcements
-- Welcome:
-- Wins & successes 
-- SE updates
-
 ## Discussion on enthalpy fluxes in CTSM 
+#### Background
+- New ocean model (MOM) keeps track of enthalpy fluxes, or the advective heat flux, from the heat content of water crossing ocean boundaries.
+- Ideal (long term solution) all components keep track of enthalpy associated with mass exchanged across components. This seems like a big task!
+- Short term could be to use an ad hoc fix for fluxes to/from the ocean.
+#### CTSM notes
+- CTSM has no concept of enthalpy now
+- Example from Marcos & Ryans 2019 ED2.2 paper, 
+  - Add enthalpy flux from percolation, throughfall & canopy dripping, runoff, evaporation, etc to latent heat flux.
+- A simpler approach must track mass and temperature of water fluxes between atmosphere and land
+- CTSM currently not tracking energy associated with precipitation (currently that energy stays in the atmosphere)
+- Determining temperature of water mass flux would be dependent (e.g. temperature of vegetation, soil water, snow temperature, Canopy temperature may be most difficult).
+- Temperature changes associated with water movement between parts of CSTM are not accounted for (e.g., transfers of energy with soil water movement).
+- A robust physical solution may be challenging. Can we find a minimal solution for what to do with enthalpy flux received from atmosphere (pass heat flux to deep soils or immediately route this the rivers / oceans)? 
+- CAM is ~1 year out from passing enthalpy fluxes to land.
+- Current fixes proposed for MOM-CAM are a good enough start for CESM3.
+- Working on this in stand-alone mode, assigning enthalpy from temperature associated with precipitation. 
+- Need to decide how to handle internal enthalpy fluxes (as well as water leaving leaving the land).
 
 # March 31
 ## Updates and Announcements
-- Welcome:
-- Wins & successes 
-- SE updates?
 - CTSM tutorial, virtual May 25-26.
   - In the cloud with CESM-Lab
 
