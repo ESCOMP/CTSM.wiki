@@ -45,8 +45,7 @@ By the way I think python SE development needs a community to collaborate on bes
   - Look at upcoming tags
 - [ ] Erik: FATES-SP compset user-mod for tutorial and longer term plan for how it should be connected.
 - [ ] Erik/Adrianna/Dave: CESM now requires NUOPC since CICE6 is now the standard sea-ice and it doesn't have MCT implemented. What are the things we know how to do in MCT but not NUOPC? Things I think of: Sparse grid, CRUJRA datasets, anomaly forcing
-- [ ] Erik/Adrianna: --driver isn't in the help in create_newcase (because E3SM doesn't support it yet). I could add a check for cimemodel=="cesm" which might work (might be tricky). Should we try to do that?
-- [ ] Erik: FYI. Danny's dust work has resolution dependent datasets that need to come in.
+- [ ] Erik: FYI. Danny's dust work has resolution dependent datasets that need to come in. He also wants to hear about the difference between CESM1 and CESM2 in regard to surface soil moisture. There was some type of surface moisture resistance added in. The DUST looks totally different because of this. Who should Danny connect with to learn more about this?
 
 ### Longer-term issues
 - [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
