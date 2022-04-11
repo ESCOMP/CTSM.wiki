@@ -57,6 +57,7 @@ Take aways for Erik:
 - gcov for coverage of our code in testing
 - Scientific software quality levels
 - Project Tracking Cards for process improvement (PSIP)
+https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - More we can do with github actions? CI for CTSM?
 - Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
 - MPI interface improvements may remove our need for wrappers to MPI code
