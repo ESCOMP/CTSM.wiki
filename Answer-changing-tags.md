@@ -638,6 +638,8 @@ Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d034_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d034_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d028_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  The differences here are very similar to those obtained previously 
 using the PPE tag:  
 
+https://webext.cgd.ucar.edu/I20TR/ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist/lnd/ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist.1995_2014-clm50_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1_hist.1995_2014/setsIndex.html
+
 * ctsm5.1.dev036: FATES tag update and snow occlusion of LAI fix
   * Larger than roundoff changes for FATES configurations; bit-for-bit for non-FATES configurations
 
