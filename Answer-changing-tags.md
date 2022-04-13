@@ -632,7 +632,7 @@ ctsm5.1.dev028 with ctsm5.1.dev023. Results are here:
   * New climate
   * **Diagnostics were run to evaluate the new climate**
 
-(2021-04-12) Keith Oleson ran a full CTSM5.1 AD/pAD spinup and then a full CTSM5.1 historical with ctsm5.1.dev034 and then ran
+(2021-04-12) Keith Oleson ran a full CTSM5.1 AD/pAD spinup and a full CTSM5.1 historical with ctsm5.1.dev034 and then ran
 the LMWG diagnostics, comparing ctsm5.1.dev034 with ctsm5.1.dev028. Note that this is a comparison of CTSM5.1 with CLM5.0.  
 Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d034_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d034_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d028_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  The differences here are very similar to those obtained previously 
