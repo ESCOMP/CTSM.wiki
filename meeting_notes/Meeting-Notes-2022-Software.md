@@ -39,6 +39,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Software wins for the week
 - The ISS conference confirmed Bill's work on the test suite. They talked about how testing is a "tax" and that it needs to be set at the right amount. By, lowering the tax for standard tags, Bill is helping us to get more tags through.
 - The MPI guy at the ISS conference said FORTRAN is a better language than "C" (for MPI because you can overload subroutine calls). I only hear derogatory remarks about FORTRAN so that was good to hear!
+- Adrianna suggested a change to create_newcase, that Erik was able to make a quick PR for and get it approved and merged into cime.
 
 ### Short-term issues
 - [ ] Bill: Testing the [answer changing tags for CTSM5.1](https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags)
