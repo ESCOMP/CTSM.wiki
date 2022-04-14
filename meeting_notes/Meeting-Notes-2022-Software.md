@@ -44,15 +44,15 @@ By the way I think python SE development needs a community to collaborate on bes
 - What else?
 
 ### Short-term issues
-- [ ] Bill: Testing the [answer changing tags for CTSM5.1](https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags)
+- [x] Bill: Testing the [answer changing tags for CTSM5.1](https://github.com/ESCOMP/CTSM/wiki/Answer-changing-tags)
   - Look at upcoming tags
-- [ ] Erik: FATES-SP compset user-mod for tutorial and longer term plan for how it should be connected.
-- [ ] Erik/Adrianna/Dave: CESM now requires NUOPC since CICE6 is now the standard sea-ice and it doesn't have MCT implemented. What are the things we know how to do in MCT but not NUOPC? Things I think of: Sparse grid, CRUJRA datasets, anomaly forcing
-- [ ] Erik: FYI. Danny's dust work has resolution dependent datasets that need to come in. He also wants to hear about the difference between CESM1 and CESM2 in regard to surface soil moisture. There was some type of surface moisture resistance added in. The DUST looks totally different because of this. Who should Danny connect with to learn more about this?
-- [ ] Adrianna/Ryan: We would like to be able to have FATES (via the parameter file) dictate the number of patches per site, but right now this (i.e. the max) is dictated by CTSM. We would like to update this!
-- [ ] Erik/Will: Restart issue likely in ctsm5.1.dev054 that Will noticed?
-- [ ] Erik: Should we close the project board on mksurf portability? Some things still apply... https://github.com/ESCOMP/CTSM/projects/20
-- [ ] Erik: FYI, plan to check with a couple people to ensure this meeting is working for them. Let me know if you'd like to give feedback.
+- [x] Erik: FATES-SP compset user-mod for tutorial and longer term plan for how it should be connected.
+- [x] Erik/Adrianna/Dave: CESM now requires NUOPC since CICE6 is now the standard sea-ice and it doesn't have MCT implemented. What are the things we know how to do in MCT but not NUOPC? Things I think of: Sparse grid, CRUJRA datasets, anomaly forcing
+- [x] Erik: FYI. Danny's dust work has resolution dependent datasets that need to come in. He also wants to hear about the difference between CESM1 and CESM2 in regard to surface soil moisture. There was some type of surface moisture resistance added in. The DUST looks totally different because of this. Who should Danny connect with to learn more about this?
+- [x] Adrianna/Ryan: We would like to be able to have FATES (via the parameter file) dictate the number of patches per site, but right now this (i.e. the max) is dictated by CTSM. We would like to update this!
+- [x] Erik/Will: Restart issue likely in ctsm5.1.dev054 that Will noticed?
+- [x] Erik: Should we close the project board on mksurf portability? Some things still apply... https://github.com/ESCOMP/CTSM/projects/20
+- [x] Erik: FYI, plan to check with a couple people to ensure this meeting is working for them. Let me know if you'd like to give feedback.
 
 ### Longer-term issues
 - [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
@@ -69,6 +69,62 @@ https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
 - MPI interface improvements may remove our need for wrappers to MPI code
 - [ ] Erik: The SourceMod workflow that we show causes problems in being able to bring work back into the model. Examples of this include Danny's and LongLei's work on Dust, as well as the SIF work. I wonder if we shouldn't give more instruction on how to setup a workflow using git, that would allow work to be moved over easier. We should take this into account for the CTSM tutorial as well.
+
+## FATES timing
+
+Brian Dobbins did a timing comparison of FATES-SP with non-FATES; FATES-SP took 3.5x longer. We'd like to investigate this to see if we can find some major culprits that we can speed up, because we don't expect this big of a difference (and it could be that finding the culprit here could help improve the timing of the full FATES runs).
+
+Adrianna suggests getting VTUNE running on this. This could complement our existing manual timing calls.
+
+FATES does have some timing calls in it already. But they are all currently at the interface level. We could consider adding some lower-level timing calls within FATES.
+
+## New soil data
+
+Mariana and Will got things working with the new soil data. Advantages of this are more up-to-date data, and more consistency between different variables. We are ending up using an approach like before: a dominant type approach based on regions.
+
+## Things we know how to do in MCT but not NUOPC
+
+Things Erik can think of: Sparse grid, CRUJRA datasets, anomaly forcing
+- Started on CRUJRA but ran into trouble with it
+- Sparse grid will differ because you have a mesh file
+
+Regional runs will also differ – because of the need to mess with a mesh file.
+
+Keith's script for running historical cases needs to be ported over to NUOPC (hopefully simple).
+- Keith: there is a CDEPS issue that needs to be resolved – for the transition from 1901-1920 to the full series.
+
+There could be others that we'll run into.
+
+When are we comfortable dropping MCT support? Not imminently. One reason for keeping MCT around longer is to provide a step-wise approach for people updating to the latest code: they can first update to the latest code base, then as a separate step update their scripts (e.g., for single-point / regional runs) to use the NUOPC method.
+
+## Dust work
+
+Dave's recollection is that the resolution-dependence might have some trickiness – e.g., as a calibration factor. We probably want to circle back with him on this.
+
+Regarding change between CESM1 and CESM2: the dust looks totally different, presumably due to the change to have a dry surface layer making it harder for soil to evaporate. He's wondering if he should change the dust based on that.
+
+Erik thinks we'll end up with 2 PRs:
+- Base-level work implementing the 2014 formulation
+- Danny's work on top of this, probably with a switch to turn it on/off
+
+## Having FATES dictate the number of patches per site
+
+Would like to have FATES dictate the number of patches per site. This is easy on the FATES side, but some questions on the CTSM side.
+
+Plan is to move the read of FATES parameters to (much) earlier in initialization.
+
+In most cases, Ryan imagines that there will be *fewer* patches than current. But in one scenario, they need somewhat more patches than currently – and for some sensitivity analyses, it could be much higher.
+
+## Restart issue in ctsm5.1.dev054
+
+Will ran into a problem trying to use dev034 restart file in a dev074 run with `init_interp = .true.` (but could run without `init_interp`).
+- It died during interpolation; last variable reported during the interpolation was SOIL10(?).
+
+Keith found that dev054 is the issue.
+
+Workaround is to do a two-step process: create a restart file from an 1850 run in the newer code base, then run with `init_interp` using that.
+
+Feeling is: unless others run into this, let's just document this but not try to figure it out.
 
 # March 31st, 2022
 
