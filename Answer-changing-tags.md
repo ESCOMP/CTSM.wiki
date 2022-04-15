@@ -699,7 +699,7 @@ https://webext.cgd.ucar.edu/I20TR/ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1
 (2021-04-12) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev058 with ctsm5.1.dev034. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d058_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d058_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d034_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  There are small but significant increases in TLAI and GPP in
-forested regions (rf_cwdl2_bgc & rf_cwdl2_bgc, ceta, max CO2 partial pressure changes?).
+forested regions (due to change to rf_cwdl2_bgc & rf_cwdl2_bgc).
 
 * ctsm5.1.dev060: Izumi aux_clm test fixes for fates testmods
   * Just changes answers for FATES configurations because of a FATES tag update
