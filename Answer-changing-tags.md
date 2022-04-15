@@ -758,7 +758,7 @@ forested regions (due to change to rf_cwdl2_bgc & rf_cwdl2_bgc).
 
 * :bangbang: **ctsm5.1.dev088 [SIGNIFICANT]**: Add outputs for annual crop sowing and harvest dates
   * Changes answers for Crop configurations
-  * Answer changes are due to fixing issues / oddities in the old code; these changes are greater than roundoff but are expected to be same climate. (Differences may be significant)
+  * Answer changes are due to fixing issues / oddities in the old code; these changes are greater than roundoff but are expected to be same climate. (Differences may be significant at some times for certain patches, but should probably be small for regional and global averages, and probably even most grid cell averages.)
 
 (2021-04-14) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
