@@ -46,6 +46,8 @@ We have some notes on this for Jan/21/2021. Note this expression from Bill "As a
 Propose removing "branch_tags/" part. Shorten to ctsm5.2.mksrf02_ctsm5.1.dev099?
 https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions#mksurfdata-branches-and-tags
 When making a new mksurf tag should also update to latest ctsm main-dev tag at the same time.
+Should always run tools testing for these tags. And sometimes should run the mksurfdata
+Makefile to make sure you can create all surface datasets.
 Should we send info. on these tags to ctsm-dev? Do it automatically?
 - [ ] Erik/Dave: FATES-SP timing results.
 
