@@ -43,7 +43,10 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Mariana/Sam: Bring #1663 to ctsm5.2 branch? Is there a reason it needs to come to main-dev now?
 We have some notes on this for Jan/21/2021. Note this expression from Bill "As a general rule, we should aim to have mksurfdata_map generate datasets that are the same as what's being used out-of-the-box, to avoid accidental answer changes if someone generates their own surface dataset."
 - [ ] Erik: Naming convention and standards for ctsm5.2 branch. I think I'd like to shorten the names.
+Propose removing "branch_tags/" part. Shorten to ctsm5.2.mksrf02_ctsm5.1.dev099?
 https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions#mksurfdata-branches-and-tags
+When making a new mksurf tag should also update to latest ctsm main-dev tag at the same time.
+Should we send info. on these tags to ctsm-dev? Do it automatically?
 - [ ] Erik/Dave: FATES-SP timing results.
 
 ### Longer-term issues
