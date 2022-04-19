@@ -41,6 +41,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short-term issues
 - [ ] Mariana / Bill: Follow-up on timeline for dropping MCT support
 - [ ] Mariana/Sam: Bring #1663 to ctsm5.2 branch? Is there a reason it needs to come to main-dev now?
+- [ ] Erik: Naming convention and standards for ctsm5.2 branch. I think I'd like to shorten the names.
+https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions#mksurfdata-branches-and-tags
 
 ### Longer-term issues
 - [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
