@@ -4,6 +4,16 @@ Anyone is free to add to the agenda. Anyone is free to reorder, in general we le
 Agenda items can also have a: brainstorm, make-decision, long-term planning, or make criteria for decision marker on them
 Recommend we periodically add highlights or wins of the week.
 
+# General outline of agenda's:
+
+- ## CTSM Software wins for the week
+- ## Short term issues/decisions
+- ## Longer term issues/decisions
+- ## Information gathering that's needed
+- ## Brainstorming on new ideas
+- ## Go through issues: next, high priority
+- ## Go through upcoming tags
+
 # Future meeting to talk about how to improve this meeting:
 
 - [ ] Erik: Some thoughts on the purposes of this meeting:
@@ -38,7 +48,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Software wins for the week
 
-### Short-term issues
+### Short-term issues/decisions:
 - [ ] Mariana / Bill: Follow-up on timeline for dropping MCT support
 - [ ] Mariana/Sam: Bring #1663 to ctsm5.2 branch? Is there a reason it needs to come to main-dev now?
 We have some notes on this for Jan/21/2021. Note this expression from Bill "As a general rule, we should aim to have mksurfdata_map generate datasets that are the same as what's being used out-of-the-box, to avoid accidental answer changes if someone generates their own surface dataset."
@@ -53,7 +63,7 @@ for the ChangeLog for the first ctsm5.2 tag that brings the updates to main-dev.
 Should we send info. on these tags to ctsm-dev? Do it automatically?
 - [ ] Erik/Dave: FATES-SP timing results.
 
-### Longer-term issues
+### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
 - [ ] Erik/Bill: Software priorities for CESM3. We especially need to add our thoughts about land diagnostics..
 https://docs.google.com/document/d/1LRDC9Un3faqZtPJLhejjN5MFgzs-EvlSR_ns66YXJ-M
