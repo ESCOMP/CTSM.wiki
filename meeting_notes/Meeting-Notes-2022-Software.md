@@ -41,6 +41,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short-term issues
 - [ ] Mariana / Bill: Follow-up on timeline for dropping MCT support
 - [ ] Mariana/Sam: Bring #1663 to ctsm5.2 branch? Is there a reason it needs to come to main-dev now?
+We have some notes on this for Jan/21/2021. Note this expression from Bill "Bill: As a general rule, we should aim to have mksurfdata_map generate datasets that are the same as what's being used out-of-the-box, to avoid accidental answer changes if someone generates their own surface dataset."
 - [ ] Erik: Naming convention and standards for ctsm5.2 branch. I think I'd like to shorten the names.
 https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions#mksurfdata-branches-and-tags
 
