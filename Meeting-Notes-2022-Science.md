@@ -42,6 +42,23 @@
 - Working on this in stand-alone mode, assigning enthalpy from temperature associated with precipitation. 
 - Need to decide how to handle internal enthalpy fluxes (as well as water leaving leaving the land).
 
+Note that Keith and Dave L had a followup meeting with Peter Lauritzen and others to talk about whether or not simple ways to implement enthalpy flux could be considered in land in near-term.  Keith and Dave discussed afterwards and see challenges.  Here is summary of our conversation:
+
+Option 1:  An energy flux term, calculated in the coupler based on TBOT and the mass of precipitation, is sent to the land model. 
+
+We were thinking about accounting for this energy flux by adding it to the ground heat flux in the land model.  But, unless we are missing something, this flux would always be positive, at least for rain - whether it is warm or cold rain.  So, this would always warm the top soil layer, which I don't think is what would happen in the real world.  Seems like at the very least, you would need to consider the temperature of the top soil layer vs the temperature of TBOT to calculate whether or not the energy flux into the soil should be positive or negative.  Not really sure how or whether it makes sense to do that, but even if you did do that we started to realize that regardless, you probably need to account for the enthalpy flux from soil layer 1 to soil layer 2.  And, you would need to account for the enthalpy flux associated with plant transpiration.  Presuming you could calculate the mean temperature of the water lost through transpiration, where would that flux be accounted for.
+
+Option 2:  Pass the temperature of the precipitating water to the land
+
+In this option (ignoring challenges associated with canopy interception and surface runoff), we would update the soil temperature of layer 1 by calculating the mass-weighted average temperature of the soil/soil-water with that of the precipitating water that infiltrates into the soil.  That would at least give the intuitive result that precipitation that is colder than the soil temperature would cool the soil and precipitation that is warmer than the soil would warm the soil.  But, I think there is the same question about what happens with the transpiration (or soil evaporation) water.  And, the fact that we aren't tracking the transfer of heat as water filters down into the soil is also likely a problem (though maybe (???) one we can live with).
+
+If we could resolve this overarching question about how to deal with the enthalpy flux associated with evaporation, then there are a host of other challenges related to runoff (surface and subsurface), canopy interception, land surface type heterogeneity, etc, that we might be able to  sort out ... but might not.
+
+We are not really sure how to proceed.  We were talking ourselves into pretzels trying to figure this out.  One thing that might be a little bit helpful (not sure if it WILL be helpful or not) would be a more detailed explanation of what is or will be happening over the ocean.  How exactly with the precipitation enthalpy flux and the evaporation enthalpy flux be handled for the ocean.  Maybe with that information, we will have better understanding.
+
+So, we intend to keep talking about this, maybe with a slightly larger group of land people.  We are concerned that our pretzel conversation (only partially captured with the above) might have gone off the rails and that we are missing something simple.  But, the outcome of our conversation is that without moving to an enthalpy-centered formulation of the model, it may be quite difficult to implement even a kludgy fix, though we are still open to more ideas coming in.
+
+
 # March 31
 ## Updates and Announcements
 - CTSM tutorial, virtual May 25-26.
