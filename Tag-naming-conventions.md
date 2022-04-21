@@ -2,7 +2,7 @@
 
 - [Development Tags](#development-tags)
 - [Release Tags](#release-tags)
-- [Alpha Tags](#mksurfdata-branches-and-tags)
+- [Alpha Tags](#alpha-branches-and-tags)
 - [Branch Tags](#branch-tags)
 
 
@@ -68,12 +68,24 @@ to mksurfdata should NOT go on main-dev while this branch is in active use. mksu
 until the final version comes to ctsm main-dev. The changes for each annotated tag on the branch will go into the tag commit log
 and they will be assembled into the ChangeLog when the branch comes to the development branch.
 
+Alpha Branches will be named like: `ctsmX.Y.NAME`
+
+where:
+- `NAME` is the name of the branch, or some designator of the purpose of
+  this tag (usually will be mksurfdata)
 
 Example: `ctsm5.2.mksurfdata`
 
-Branch tags will include the prefix "alpha", the development version going towards, and "dev" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end of the name it will also include the exact base development version that the tag is based off of.
+Alpha branch tags will be named like: `alpha-ctsmX.Y.SNAME.ZZ_ctsmX.B.CCC`
 
-Example: `alpha.ctsm5.2.mksrf002_ctsm5.1.dev099`
+where:
+- `SNAME` is the short name of the branch (for example mksrf for the mksurfdata alpha branch)
+- `ZZ` is the incremental tag along the branch
+- Note: `Y` will be the increment of `B`
+
+Example: `alpha-ctsm5.2.mksrf002_ctsm5.1.dev099`
+
+Branch tags will include the prefix "alpha", the development version going towards, and "dev" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end of the name it will also include the exact base development version that the tag is based off of.
 
 ## Branch tags
 
