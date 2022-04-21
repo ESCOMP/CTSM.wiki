@@ -8,6 +8,7 @@
 ## Updates and Announcements
 - Welcome:
 - Wins & successes 
+
 - SE updates
 
 ## Irrigation developments
@@ -16,9 +17,27 @@
 ## Updates and Announcements
 - Welcome:
 - Wins & successes 
-- SE updates
+  - Sean made New [Hillslope Hydrology PR](https://github.com/ESCOMP/CTSM/pull/1715)
+  - Erik and Sam made first [CTSM5.2 mksrfdata](https://github.com/ESCOMP/CTSM/tree/ctsm5.2.mksurfdata) branch tag 
+  - [Yui Li’s paper](https://www.nature.com/articles/s41467-022-29601-0) on deforestation and climate change published
+  - NSF is receptive to continuing NCAR-NEON collaboration
 
-## Emma Hauser presents on flexible stoichiometry
+- CTSM Mini-Tutorial: Virtual May 25-26
+  - 55 registrants
+  - Tutorial materials coming together, will use CESM-Lab & Cloud
+
+- CESM Workshop: Virtual June 13-16 
+  - Registration opens Monday
+  - LMWG morning of June 14
+  - Special format for this year's workshop?
+
+- SE updates
+  - Support for mct & coupler 7 will be phasing out in next months as CESM components move to nuopc (cmeps & cdeps)
+     - Several features like regional cases, additional datm options (CRUJRA & anomaly forcing) need to migrate to nupoc.
+     - Additionally workflows may need updating (.csh scripts for historical simulations) 
+  -  `alpha_CTSM5.2_mksrf001*` tags should only be used for High resolution, variable grid, special use cases requiring new mksrfdata & dataset capabilities
+
+## Emma Hauser presents on [flexible stoichiometry](https://docs.google.com/presentation/d/1TYgsteD74A-rLC9DOCqvvmoo6oVErp6a7BXUQPkw2_k/edit?usp=sharing)
 ## Ashehad Ali shares grass-cast results
 
 
