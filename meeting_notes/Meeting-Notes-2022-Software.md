@@ -64,7 +64,7 @@ a ChangeLog for this, just include updates on each tag in the log for it. This w
 for the ChangeLog for the first ctsm5.2 tag that brings the updates to main-dev.
 Should we send info. on these tags to ctsm-dev? Do it automatically?
 - [ ] Erik/Dave: FATES-SP timing results.
-
+- [ ] Ryan: Reducing log messaging https://github.com/NGEET/fates/pull/792
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
 - [ ] Will/Erik: As part of this meeting we should advise Will on what he should tell CTSM scientists as part of the CTSM science meeting. There might not be anything important each week, but likely something roughly monthly.
