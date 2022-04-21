@@ -73,12 +73,13 @@ where:
 
 Example: `ctsm5.2.mksurfdata`
 
-Alpha branch tags will be named like: `alpha-ctsmX.Y.SNAME.ZZ_ctsmX.A.BBB`
+Alpha branch tags will be named like: `alpha-ctsmX.Y.SNAME.ZZ_ctsmX.A.devBBB`
 
 where:
 - `SNAME` is the short name of the branch (for example mksrf for the mksurfdata alpha branch)
 - `ZZ` is the incremental tag along the branch
 - Note: `Y` will be the increment of `A`
+The development `BASELINETAG` that the tag corresponds to is ctsmX.A.devBBB
 
 Example: `alpha-ctsm5.2.mksrf.002_ctsm5.1.dev099`
 
