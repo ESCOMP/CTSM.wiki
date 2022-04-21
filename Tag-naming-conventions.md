@@ -52,22 +52,26 @@ Example: `release-clm5.0.15`
 All tags on the release branch should be labeled as a release on GitHub,
 with appropriate release notes.
 
-## mksurfdata Branches and tags
+## Alpha Branches and tags
+
+Sometimes before development tags can be done, there are changes to inputdata tools that need to happen in front
+of the actual development tag series. Usually, 
 
 When there are major developments on the mksurfdata tool that will be brought in for a given CTSM version a branch
-will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksurfdata`. When this branch is done
+will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksurfdata`. When this branch is made
 changes to mksurfdata should ONLY go on that branch. The branch should run tools testing for incremental branch tags.
 Changes that are tied to updated surface datasets can also go on that branch, or on main-dev if they query for the existence
 of appropriate fields on the fsurdat file. In general though this branch should ONLY be about mksurfdata changes, and changes
 to mksurfdata should NOT go on main-dev while this branch is in active use. mksurfdata tags normally will NOT update the ChangeLog
-until the final version comes to ctsm main-dev.
+until the final version comes to ctsm main-dev. The changes for each annotated tag on the branch will go into the tag commit log
+and they will be assembled into the ChangeLog when the branch comes to the development branch.
 
 
 Example: `ctsm5.2.mksurfdata`
 
-Branch tags will follow the normal branch tagging convention (see the section on branch tags below):
+Branch tags will include the prefix "alpha", the development version going towards, and "dev" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end it will also include the exact base development version that the tag is based off of.
 
-Example: `branch_tags/ctsm5.2.mksurfdata.n02_ctsm5.1.dev099`
+Example: `alpha.ctsm5.2.mksrf002_ctsm5.1.dev099`
 
 ## Branch tags
 
