@@ -48,6 +48,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Software wins for the week:
 - mksurfdata_esmf is ready to be turned into a tag!
+- Hillslope Hydrology has a PR now!
 
 ### Short-term issues/decisions:
 - [ ] Mariana / Bill: Follow-up on timeline for dropping MCT support
@@ -63,6 +64,7 @@ Makefile to make sure you can create all surface datasets. I don't think we shou
 a ChangeLog for this, just include updates on each tag in the log for it. This will then be assembled
 for the ChangeLog for the first ctsm5.2 tag that brings the updates to main-dev.
 Should we send info. on these tags to ctsm-dev? Do it automatically?
+- [ ] Erik: Currently modify_fsurdat and modify_mesh are tools in their own directory for a single tool. It seems to me that these could be combined into one directory for "modify_tools" or something to that effect?
 - [ ] Erik/Dave: FATES-SP timing results.
 - [ ] Ryan: Reducing log messaging https://github.com/NGEET/fates/pull/792
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
