@@ -10,11 +10,8 @@
 
 Words in CAPS are placeholders for names.
 
-Capital X, Y and Z stand in for version numbers. `XX` denotes a
-two-digit number, `YYY` a three-digit number, etc. Likewise,
-Capital A, B, C, and L stand for version numbers for FATES. In that
-case a single digit is used, but can represent more than a single digit
-number.
+Capital X, Y and Z as well as A and B stand in for version numbers. `XX` denotes a
+two-digit number, `YYY` a three-digit number, etc.
 
 ## Development tags
 
@@ -76,12 +73,12 @@ where:
 
 Example: `ctsm5.2.mksurfdata`
 
-Alpha branch tags will be named like: `alpha-ctsmX.Y.SNAME.ZZ_ctsmX.B.CCC`
+Alpha branch tags will be named like: `alpha-ctsmX.Y.SNAME.ZZ_ctsmX.A.BBB`
 
 where:
 - `SNAME` is the short name of the branch (for example mksrf for the mksurfdata alpha branch)
 - `ZZ` is the incremental tag along the branch
-- Note: `Y` will be the increment of `B`
+- Note: `Y` will be the increment of `A`
 
 Example: `alpha-ctsm5.2.mksrf002_ctsm5.1.dev099`
 
