@@ -80,7 +80,7 @@ where:
 - `ZZ` is the incremental tag along the branch
 - Note: `Y` will be the increment of `A`
 
-Example: `alpha-ctsm5.2.mksrf002_ctsm5.1.dev099`
+Example: `alpha-ctsm5.2.mksrf.002_ctsm5.1.dev099`
 
 Branch tags will include the prefix "alpha", the development version going towards, and "dev" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end of the name it will also include the exact base development version that the tag is based off of.
 
