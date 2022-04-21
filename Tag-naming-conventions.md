@@ -2,7 +2,7 @@
 
 - [Development Tags](#development-tags)
 - [Release Tags](#release-tags)
-- [Mksurfdata Tags](#mksurfdata-branches-and-tags)
+- [Alpha Tags](#mksurfdata-branches-and-tags)
 - [Branch Tags](#branch-tags)
 
 
@@ -54,8 +54,10 @@ with appropriate release notes.
 
 ## Alpha Branches and tags
 
-Sometimes before development tags can be done, there are changes to inputdata tools that need to happen in front
-of the actual development tag series. Usually, 
+Sometimes before major development series tags can be done, there are changes to inputdata tools that need to happen in front
+of the actual development tag series. Usually, this is only done for updates to the mksurfdata tool. But, possibly
+it could apply to other inputdata tools or for other reasons. In this case there will be a "alpha" development 
+series proceeding the ctsmX.Y development series.
 
 When there are major developments on the mksurfdata tool that will be brought in for a given CTSM version a branch
 will be made for those changes to go on. The branch will be named: `ctsmX.Y.mksurfdata`. When this branch is made
@@ -69,7 +71,7 @@ and they will be assembled into the ChangeLog when the branch comes to the devel
 
 Example: `ctsm5.2.mksurfdata`
 
-Branch tags will include the prefix "alpha", the development version going towards, and "dev" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end it will also include the exact base development version that the tag is based off of.
+Branch tags will include the prefix "alpha", the development version going towards, and "dev" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end of the name it will also include the exact base development version that the tag is based off of.
 
 Example: `alpha.ctsm5.2.mksrf002_ctsm5.1.dev099`
 
