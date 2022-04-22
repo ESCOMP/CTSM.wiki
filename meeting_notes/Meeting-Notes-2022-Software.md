@@ -79,11 +79,11 @@ https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - Hillslope Hydrology has a PR now!
 
 ### Short-term issues/decisions:
-- [ ] Mariana / Bill: Follow-up on timeline for dropping MCT support
-- [ ] Mariana/Sam: Bring #1663 to ctsm5.2 branch? Is there a reason it needs to come to main-dev now?
+- [x] Mariana / Bill: Follow-up on timeline for dropping MCT support
+- [x] Mariana/Sam: Bring #1663 to ctsm5.2 branch? Is there a reason it needs to come to main-dev now?
 We have some notes on this for Jan/21/2021. Note this expression from Bill "As a general rule, we should aim to have mksurfdata_map generate datasets that are the same as what's being used out-of-the-box, to avoid accidental answer changes if someone generates their own surface dataset."
-- [ ] Dave: new mask file for CRUJRA https://github.com/ESCOMP/CTSM/issues/1701#issuecomment-1096102550
-- [ ] Erik: Naming convention and standards for ctsm5.2 branch. I think I'd like to shorten the names.
+- [x] Dave: new mask file for CRUJRA https://github.com/ESCOMP/CTSM/issues/1701#issuecomment-1096102550
+- [x] Erik: Naming convention and standards for ctsm5.2 branch. I think I'd like to shorten the names.
 Propose removing "branch_tags/" part. Shorten to ctsm5.2.mksrf02_ctsm5.1.dev099?
 https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions#mksurfdata-branches-and-tags
 When making a new mksurf tag should also update to latest ctsm main-dev tag at the same time.
@@ -92,9 +92,10 @@ Makefile to make sure you can create all surface datasets. I don't think we shou
 a ChangeLog for this, just include updates on each tag in the log for it. This will then be assembled
 for the ChangeLog for the first ctsm5.2 tag that brings the updates to main-dev.
 Should we send info. on these tags to ctsm-dev? Do it automatically?
-- [ ] Erik: Currently modify_fsurdat and modify_mesh are tools in their own directory for a single tool. It seems to me that these could be combined into one directory for "modify_tools" or something to that effect?
-- [ ] Erik/Dave: FATES-SP timing results.
-- [ ] Ryan: Reducing log messaging https://github.com/NGEET/fates/pull/792
+- [x] Erik: Currently modify_fsurdat and modify_mesh are tools in their own directory for a single tool. It seems to me that these could be combined into one directory for "modify_tools" or something to that effect?
+- [x] Erik/Dave: FATES-SP timing results.
+- [x] Ryan: Reducing log messaging https://github.com/NGEET/fates/pull/792
+- [ ] Bill: PCT convention on raw datasets; wetland issues
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 
@@ -113,6 +114,37 @@ https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
 - MPI interface improvements may remove our need for wrappers to MPI code
 - [ ] Erik: The SourceMod workflow that we show causes problems in being able to bring work back into the model. Examples of this include Danny's and LongLei's work on Dust, as well as the SIF work. I wonder if we shouldn't give more instruction on how to setup a workflow using git, that would allow work to be moved over easier. We should take this into account for the CTSM tutorial as well.
+
+## Dropping MCT support
+
+Mariana presented reasons for dropping MCT support relatively soon – probably order of a couple of months.
+
+There are a number of things that we still need to get in place, but feeling is that a couple of months should give us time for this, so we are okay with this time frame.
+
+For subsetting mesh files for regional cases:
+- Either Adrianna or Negin will add a capability to do this in subset_data
+- Note that Sam has a recent set of changes that changes the land/ocean mask on a mesh file, but that's a different need
+
+## mksurfdata_esmf
+
+Plan is for this *not* to come to master yet. It will be the first tag on the 5.2 branch.
+
+## Branch tag naming convention for the ctsm5.2 mksurfdata branch
+
+Erik points out that this is a more important / stable / tested branch than our typical branches, arguing for not having a `branch_tags` prefix in this case.
+
+However, Bill & Will would like some clear way to distinguish this from our more supported tags that users are expected to use.
+
+So plan is to prefix these tags with something like `mksrf`, `pre` or `alpha`
+
+## FATES-SP timing results
+
+A big culprit is history averaging.
+- Ryan isn't too surprised because this involves looping over all points every time step
+- Ryan suggests opting out of these high frequency variables by default
+  - However, right now they don't have a good way to say that a certain thing doesn't need to be calculated. Ryan would like to add logic to have this.
+
+Radiation is also more expensive. Again, Ryan isn't too surprised because of the extra canopy layers that need to be looped over.
 
 # April 14, 2022
 
