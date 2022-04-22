@@ -95,25 +95,9 @@ Should we send info. on these tags to ctsm-dev? Do it automatically?
 - [x] Erik: Currently modify_fsurdat and modify_mesh are tools in their own directory for a single tool. It seems to me that these could be combined into one directory for "modify_tools" or something to that effect?
 - [x] Erik/Dave: FATES-SP timing results.
 - [x] Ryan: Reducing log messaging https://github.com/NGEET/fates/pull/792
-- [ ] Bill: PCT convention on raw datasets; wetland issues
+- [x] Bill: PCT convention on raw datasets; wetland issues
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
-
-- [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
-- [ ] Will/Erik: As part of this meeting we should advise Will on what he should tell CTSM scientists as part of the CTSM science meeting. There might not be anything important each week, but likely something roughly monthly.
-- [ ] Erik/Bill: Software priorities for CESM3. We especially need to add our thoughts about land diagnostics..
-https://docs.google.com/document/d/1LRDC9Un3faqZtPJLhejjN5MFgzs-EvlSR_ns66YXJ-M
-- [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
-- [ ] Erik: Improving Scientific Software Conference take aways. I'd like to have our team do the RateYourProject survey on our practices. My rating showed that "planning" is what we are short in. If we all take it, we can see what we agree we are short in and then make steps at improving that part. Any other take aways from the conference on how we can improve?
-Take aways for Erik:
-- gcov for coverage of our code in testing
-- Scientific software quality levels
-- Project Tracking Cards for process improvement (PSIP)
-https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
-- More we can do with github actions? CI for CTSM?
-- Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
-- MPI interface improvements may remove our need for wrappers to MPI code
-- [ ] Erik: The SourceMod workflow that we show causes problems in being able to bring work back into the model. Examples of this include Danny's and LongLei's work on Dust, as well as the SIF work. I wonder if we shouldn't give more instruction on how to setup a workflow using git, that would allow work to be moved over easier. We should take this into account for the CTSM tutorial as well.
 
 ## Dropping MCT support
 
