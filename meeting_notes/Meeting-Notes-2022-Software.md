@@ -55,6 +55,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Short-term issues/decisions:
 - [ ] Erik: Should we add back the ability to bypass the 1km ELEV dataset handling in mksurfdata_esmf?
+- [ ] Keith: We would like to run a fully coupled future scenario simulation (SSP585) with dynamic urban.  The release-cesm2.2.0 doesn't support the BSSP585 compset and release-cesm2.1.3 doesn't support CTSM.  Is there an alpha/beta tag that is tested that we could use and then update the CTSM external?
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
