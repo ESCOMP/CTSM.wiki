@@ -48,6 +48,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### Software wins for the week:
+- mksurfdata_esmf merged to ctsm5.2 branch
 - Greg is doing his final presentation for his grad school class.
 - Sounds like Jim has a more robust build for mksurfdata_esmf
 - Erik has a go at turning off soil BGC for fates-SP
@@ -60,7 +61,10 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Short-term issues/decisions:
 - [ ] Erik: Should we add back the ability to bypass the 1km ELEV dataset handling in mksurfdata_esmf?
+- [ ] Bill: ozone updates; stream vs. surface dataset
 - [ ] Keith: We would like to run a fully coupled future scenario simulation (SSP585) with dynamic urban.  The release-cesm2.2.0 doesn't support the BSSP585 compset and release-cesm2.1.3 doesn't support CTSM.  Is there an alpha/beta tag that is tested that we could use and then update the CTSM external?
+- [ ] Bill / Keith: Plan for https://github.com/ESCOMP/CTSM/issues/1716 : should it be a priority for the ctsm5.2 surface datasets, and who should work on it?
+  - If it's a priority, then we should have a follow-up meeting with the relevant people to chart a more detailed path forward.
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
@@ -77,6 +81,22 @@ https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
 - MPI interface improvements may remove our need for wrappers to MPI code
 - [ ] Erik: The SourceMod workflow that we show causes problems in being able to bring work back into the model. Examples of this include Danny's and LongLei's work on Dust, as well as the SIF work. I wonder if we shouldn't give more instruction on how to setup a workflow using git, that would allow work to be moved over easier. We should take this into account for the CTSM tutorial as well.
+
+## Ozone update, and streams vs. surface dataset
+
+### Previous discussions on streams vs. surface dataset
+
+Erik has suggested using streams for more things.
+
+Discussion in March, 2019:
+- Erik: Suggestion for adding fields to surface datasets. Should only add ones used all the time, at high resolution, non-transient. Optional, low resolution, transient (outside of yearly) should be added as streams. So suggest soil Ph should be own streams for example.
+- When it's a mix of these characteristics, we need to make a case-by-case call. But Erik feels that, in general, optional fields should be on a stream.
+- Dave points out that sometimes a field is tied to another field on the surface dataset (e.g., soil texture).
+- Bill: can we come up with some default options and wrapper code so that it's easy to add a time-constant stream like pH, with a few lines of code rather than a page of new code? Erik thinks that could be possible. (For transient things, there truly are more settings that you need to consciously set.)
+
+Some reasons *not* to use streams that we have discussed in the past are:
+- PCT fields
+- Fields that need special / custom mapping (e.g., some soils data)
 
 # April 21, 2022
 
