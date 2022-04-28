@@ -48,6 +48,11 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### Software wins for the week:
+- Greg is doing his final presentation for his grad school class.
+- Sounds like Jim has a more robust build for mksurfdata_esmf
+- Erik has a go at turning off soil BGC for fates-SP
+- Sounds like work on the tutorial is coming along nicely
+- What else?
 
 ### FATES Update:
 - [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
