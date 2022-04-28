@@ -43,28 +43,13 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# April 28th, 2022
+# May 5, 2022
 
 ## Agenda
 
 ### Software wins for the week:
-- mksurfdata_esmf merged to ctsm5.2 branch
-- Greg is doing his final presentation for his grad school class.
-- Sounds like Jim has a more robust build for mksurfdata_esmf
-- Erik has a go at turning off soil BGC for fates-SP
-- Sounds like work on the tutorial is coming along nicely
-- What else?
-
-### FATES Update:
-- [ ] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
-- [ ] Jackie: In the spirit of above, update us on what's up with FATES
 
 ### Short-term issues/decisions:
-- [ ] Erik: Should we add back the ability to bypass the 1km ELEV dataset handling in mksurfdata_esmf?
-- [ ] Bill: ozone updates; stream vs. surface dataset
-- [ ] Keith: We would like to run a fully coupled future scenario simulation (SSP585) with dynamic urban.  The release-cesm2.2.0 doesn't support the BSSP585 compset and release-cesm2.1.3 doesn't support CTSM.  Is there an alpha/beta tag that is tested that we could use and then update the CTSM external?
-- [ ] Bill / Keith: Plan for https://github.com/ESCOMP/CTSM/issues/1716 : should it be a priority for the ctsm5.2 surface datasets, and who should work on it?
-  - If it's a priority, then we should have a follow-up meeting with the relevant people to chart a more detailed path forward.
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
@@ -82,6 +67,63 @@ https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - MPI interface improvements may remove our need for wrappers to MPI code
 - [ ] Erik: The SourceMod workflow that we show causes problems in being able to bring work back into the model. Examples of this include Danny's and LongLei's work on Dust, as well as the SIF work. I wonder if we shouldn't give more instruction on how to setup a workflow using git, that would allow work to be moved over easier. We should take this into account for the CTSM tutorial as well.
 
+
+# April 28th, 2022
+
+## Agenda
+
+### Software wins for the week:
+- mksurfdata_esmf merged to ctsm5.2 branch
+- Greg is doing his final presentation for his grad school class.
+- Sounds like Jim has a more robust build for mksurfdata_esmf
+- Erik has a go at turning off soil BGC for fates-SP
+- Sounds like work on the tutorial is coming along nicely
+- What else?
+
+### FATES Update:
+- [x] Erik: Would like to have some regular structures to make sure we are hearing about progress in FATES. I think a regular "What's up with FATES?" question each week would be helpful. And on roughly a monthly a basis we should go over what's up and coming for FATES-v1 to happen.  FATES people are very tied into what CTSM is doing, I feel like we could use a little more on the other direction. Are there FATES meetings that Erik should attend more often? One example of something that has fallen through the cracks is that it's on me to get FATES single point simulations to work with crop datasets, I haven't got back to that. Regular accountability helps with making sure things happen.
+- [x] Jackie: In the spirit of above, update us on what's up with FATES
+
+### Short-term issues/decisions:
+- [x] Erik: Should we add back the ability to bypass the 1km ELEV dataset handling in mksurfdata_esmf?
+- [x] Bill: ozone updates; stream vs. surface dataset
+- [x] Keith: We would like to run a fully coupled future scenario simulation (SSP585) with dynamic urban.  The release-cesm2.2.0 doesn't support the BSSP585 compset and release-cesm2.1.3 doesn't support CTSM.  Is there an alpha/beta tag that is tested that we could use and then update the CTSM external?
+- [x] Bill / Keith: Plan for https://github.com/ESCOMP/CTSM/issues/1716 : should it be a priority for the ctsm5.2 surface datasets, and who should work on it?
+  - If it's a priority, then we should have a follow-up meeting with the relevant people to chart a more detailed path forward.
+
+## What's up with FATES
+
+MIMICS coming in: very close.
+
+There is an issue about land cover / land use change; this is really just about finalizing things on the ELM side.
+
+Ryan has been cleaning up logging.
+
+Longer-term:
+- Work on FATES-SP (lots of discussion on that)
+- Upcoming meeting on land cover / land use change
+- Ryan will be making recommendations for linking nutrients (which has been done on the ELM side, but needs to be done on the CTSM side). Ryan is going to take a couple of days to investigate then will report back.
+
+Ryan is working on combining a bunch of parameter changes so they can do a batch of changes to the parameter file. This will require an API update – but will be non-answer changing.
+
+Jackie suggests putting something on the project board for changes that will require an API update.
+
+Dave has filed an issue on the relative costs of FATES vs. non-FATES.
+
+## Notes about updating FATES in a CTSM checkout
+
+If you want to use a more recent version, you can go into your FATES directory and do a `git checkout` of master.
+
+For API changes, there will be a coordinated CTSM tag. Without API changes, you can update the FATES version safely.
+
+They also keep a table of compatibility: https://github.com/NGEET/fates/wiki/Table-of-FATES-API-and-HLM-STATUS
+
+## Bypassing the 1km elevation dataset in mksurfdata_esmf
+
+Should we add back in the capability of bypassing the 1km elevation dataset? The old tool had a flag that set this to a constant.
+
+Bill's feeling: depends on the minimum resource needs of mksurfdata_esmf with and without the 1km file.
+
 ## Ozone update, and streams vs. surface dataset
 
 ### Previous discussions on streams vs. surface dataset
@@ -97,6 +139,37 @@ Discussion in March, 2019:
 Some reasons *not* to use streams that we have discussed in the past are:
 - PCT fields
 - Fields that need special / custom mapping (e.g., some soils data)
+
+### Discussion today
+
+Erik suggests only putting things on the surface dataset if it is tied together with other things – like the PCT fields. Erik feels it would be better if other things are not on the surface dataset.
+
+A downside of putting the data on the surface dataset is that, particularly for high resolution, this is wasteful in terms of space.
+
+A theoretical downside of streams is the initialization time; it could be good to check to have a rough sense of how much initialization time is added for each stream (calculating the regridding weights).
+
+Dave: another nice thing about streams is that you can look in the namelist to see what's used rather than needing to dig into the surface dataset.
+
+**General feeling: for things that are interpolated using a standard approach and aren't tied in with other fields (e.g., the PCT fields), let's default to using streams.**
+- This is at least for moving forward... separate question about whether we'd want to revisit this for existing fields.
+
+What about urban parameters? These have historically accounted for a large portion of the surface dataset size. For now these could be indexed just by region (without having them explicitly spatial)... could make this a stream if streams can handle fields that don't have explicit spatial dimensions.
+
+## SSP585 with dynamic urban
+
+Erik thinks that we have support for the basic SSP compsets in the latest development code. Will need to figure out appropriate initial conditions. However, this might not be a great idea scientifically (in terms of TOA balance, etc.).
+
+## mksurfdata issue
+
+Regarding https://github.com/ESCOMP/CTSM/issues/1716 
+
+Bill's initial suggestion was: let's at least get consistency in terms of raw datasets being specified as pct of grid cell area (requires change in urban data set) and fix the mksurfdata_esmf code to regrid these PCT datasets so that they are remapping in a way that is correct for PCT of grid cell area.
+
+But then Bill realized that making this change for urban would make things worse for urban in terms of PCT urban cover in coastal grid cells unless we also do the other changes suggested in this issue.
+
+So to some extent we need to view these changes as a package and should do them all together.
+
+There is uncertainty about the priority of this. On the one hand, it would be nice to just go ahead and fix this so that we can be consistent and stop thinking about it. On the other hand, the effects are probably small, so it's hard to justify this being very high priority.
 
 # April 21, 2022
 
