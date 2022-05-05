@@ -51,6 +51,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - FATES-MIMICS is working and with threading!
 - Nutrient Refactor
 - Couple more ctsm5.2 alpha tags have happened, the build is pretty robust for cime machines
+- Bob Ohemke is going to work on getting ESMF regridding to work with HRU grids like for mizuRoute
 
 ### Short-term issues/decisions:
 - [ ] Erik: Unfortunately our list for removing support for MCT is the longest in CESM. The recommendation
