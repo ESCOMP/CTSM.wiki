@@ -10,8 +10,20 @@
 - Wins & successes 
 
 - SE updates
+  - Ending support for mct within weeks to a month
+  - Discussion of tutorial on github workflow for project development. 
 
-## Irrigation developments
+## CTSM mini-tutorial [Will, Adrianna, Negin, & Danica]
+  - May 25-26, 9-12 MDT
+  - 60 participants registered
+  - Running with CESM-Lab in the cloud (Amazon Web Service)
+  - Hoping to build a library of tutorials for a variety of users / features.
+    - [Tutorial repository](https://github.com/NCAR/CTSM-Tutorial-2022)
+  - Beta-testers needed
+  - [Agenda + presentations](https://docs.google.com/document/d/1gLkRemzKDaIhI5G4x8Td2zXY8tJnBRmhOc6SCH3ouQU/edit?usp=sharing)
+  - Proposing to make learning pods of students in zoom breakout rooms
+
+## Stability parameterization in [roughness length PR](https://github.com/ESCOMP/CTSM/pull/1596) [Keith & Gordon]
 
 # April 21
 ## Updates and Announcements
