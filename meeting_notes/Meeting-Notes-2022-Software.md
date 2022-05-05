@@ -53,6 +53,9 @@ By the way I think python SE development needs a community to collaborate on bes
 - Couple more ctsm5.2 alpha tags have happened, the build is pretty robust for cime machines
 
 ### Short-term issues/decisions:
+- [ ] Erik: Unfortunately our list for removing support for MCT is the longest in CESM. The recommendation
+is still for it to stay for one or two CESM beta tags. There was thought to be a problem with MARBL, but that
+seems to have been resolved.
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
