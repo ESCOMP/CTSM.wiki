@@ -8,7 +8,7 @@
 ## Updates and Announcements
 - Welcome:
 - Wins & successes 
-
+  - CESM-Lab running in AWS.
 - SE updates
   - Ending support for mct within weeks to a month
   - Discussion of tutorial on github workflow for project development. 
