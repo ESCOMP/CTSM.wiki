@@ -48,6 +48,9 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### Software wins for the week:
+- FATES-MIMICS is working and with threading!
+- Nutrient Refactor
+- Couple more ctsm5.2 alpha tags have happened, the build is pretty robust for cime machines
 
 ### Short-term issues/decisions:
 
