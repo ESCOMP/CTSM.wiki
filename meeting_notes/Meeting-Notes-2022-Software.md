@@ -54,14 +54,12 @@ By the way I think python SE development needs a community to collaborate on bes
 - Bob Ohemke is going to work on getting ESMF regridding to work with HRU grids like for mizuRoute
 
 ### Short-term issues/decisions:
-- [ ] Erik: Unfortunately our list for removing support for MCT is the longest in CESM. The recommendation
-is still for it to stay for one or two CESM beta tags. There was thought to be a problem with MARBL, but that
-seems to have been resolved.
+- [x] Erik: Unfortunately our list for removing support for MCT is the longest in CESM. The recommendation is still for it to stay for one or two CESM beta tags. There was thought to be a problem with MARBL, but that seems to have been resolved.
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
-- [ ] Will/Erik: As part of this meeting we should advise Will on what he should tell CTSM scientists as part of the CTSM science meeting. There might not be anything important each week, but likely something roughly monthly.
-- [ ] Erik/Bill: Software priorities for CESM3. We especially need to add our thoughts about land diagnostics..
+- [x] Will/Erik: As part of this meeting we should advise Will on what he should tell CTSM scientists as part of the CTSM science meeting. There might not be anything important each week, but likely something roughly monthly.
+- [x] Erik/Bill: Software priorities for CESM3. We especially need to add our thoughts about land diagnostics..
 https://docs.google.com/document/d/1LRDC9Un3faqZtPJLhejjN5MFgzs-EvlSR_ns66YXJ-M
 - [ ] Erik: Improving Scientific Software Conference take aways. I'd like to have our team do the RateYourProject survey on our practices. My rating showed that "planning" is what we are short in. If we all take it, we can see what we agree we are short in and then make steps at improving that part. Any other take aways from the conference on how we can improve?
 Take aways for Erik:
@@ -72,8 +70,23 @@ https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - More we can do with github actions? CI for CTSM?
 - Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
 - MPI interface improvements may remove our need for wrappers to MPI code
-- [ ] Erik: The SourceMod workflow that we show causes problems in being able to bring work back into the model. Examples of this include Danny's and LongLei's work on Dust, as well as the SIF work. I wonder if we shouldn't give more instruction on how to setup a workflow using git, that would allow work to be moved over easier. We should take this into account for the CTSM tutorial as well.
+- [x] Erik: The SourceMod workflow that we show causes problems in being able to bring work back into the model. Examples of this include Danny's and LongLei's work on Dust, as well as the SIF work. I wonder if we shouldn't give more instruction on how to setup a workflow using git, that would allow work to be moved over easier. We should take this into account for the CTSM tutorial as well.
 
+## Needs for dropping MCT
+
+See https://github.com/orgs/ESCOMP/projects/2/views/12
+
+Erik was working with Ufuk's tool to convert a domain file to a mesh file. Had to fix some issues. Also some issues with establishing the right python environment – maybe because of Dask requirement.
+- Bill: there may be some broader work by CSEG and/or ESMF to have a supported tool. So we should check in on the plans for that before making our own supported long-term tool.
+
+## Subset data
+
+Negin: new mesh subsetting takes a few minutes. Should we use Dask to speed things up?
+- Feeling is that it's better to keep things simple, even if it takes a few minutes.
+
+## Git vs. SourceMod workflows
+
+Dave: it would be useful to have a tutorial on some realistic science project workflows. For example, incrementally developing along a branch and running cases as you go... how would you manage that with git?
 
 # April 28th, 2022
 
