@@ -43,6 +43,17 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# May 12, 2022
+
+## Agenda
+
+### Software wins for the week
+- Thanks, Erik, for the tag just before cheyenne went down that fixed a number of issues
+
+### FATES updates
+
+### Short-term issues
+
 # May 5, 2022
 
 ## Agenda
