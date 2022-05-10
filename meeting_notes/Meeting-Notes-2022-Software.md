@@ -49,10 +49,23 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Software wins for the week
 - Thanks, Erik, for the tag just before cheyenne went down that fixed a number of issues
+- We have izumi to run on this week!
 
 ### FATES updates
 
 ### Short-term issues
+
+### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
+- [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
+- [ ] Erik: Improving Scientific Software Conference take aways. I'd like to have our team do the RateYourProject survey on our practices. My rating showed that "planning" is what we are short in. If we all take it, we can see what we agree we are short in and then make steps at improving that part. Any other take aways from the conference on how we can improve?
+Take aways for Erik:
+- gcov for coverage of our code in testing
+- Scientific software quality levels
+- Project Tracking Cards for process improvement (PSIP)
+https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
+- More we can do with github actions? CI for CTSM?
+- Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
+- MPI interface improvements may remove our need for wrappers to MPI code
 
 # May 5, 2022
 
