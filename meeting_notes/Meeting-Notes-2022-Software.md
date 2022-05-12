@@ -54,7 +54,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES updates
 
 ### Short-term issues
-- [ ] Erik: I'd like to talk to the team about conda environments. Should this
+- [x] Erik: I'd like to talk to the team about conda environments. Should this
 be a subgroup discussion? I added a file
 that under the python directory that can be used for a working conda environment.
 Is this the way we want it to work? How do we envision having conda environments setup
@@ -62,7 +62,7 @@ for CTSM? I also realize that we will need to update the python environment on o
 and that will mean updating the python code.
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
-- [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
+- [x] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
 - [ ] Erik: Improving Scientific Software Conference take aways. I'd like to have our team do the RateYourProject survey on our practices. My rating showed that "planning" is what we are short in. If we all take it, we can see what we agree we are short in and then make steps at improving that part. Any other take aways from the conference on how we can improve?
 Take aways for Erik:
 - gcov for coverage of our code in testing
@@ -72,6 +72,34 @@ https://betterscientificsoftware.github.io/PSIP-Tools/PSIP-Overview.html
 - More we can do with github actions? CI for CTSM?
 - Using GPU's for mizuRoute? (work is proportional to number of OpenMP directives which is small)
 - MPI interface improvements may remove our need for wrappers to MPI code
+
+## Python environments
+
+Erik has started with a conda environment... may have a discussion of how exactly to manage this.
+
+Which netcdf library should we use for things like modifying the param file: scipy or netcdf4? scipy seems like it may be more ubiquitous, but netcdf4 is more feature-rich (including supporting netcdf4-formatted files). Let's keep talking about this; it would be ideal to settle on one for the use case of modifying the param file for FATES and CTSM.
+
+Negin notes that she has been using xarray or netcdf4 for the python tools.
+
+## Different ways for a compset to adjust model settings
+
+Original question from Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
+
+Bill feels the decision hinges partly on what users feel would be the most usable way to tweak settings after you have set up a compset. Bill's feeling has been that, in general, we should aim to have individual xml variables that are set by the compset (and can later be adjusted by users), moving away from the catch-all `CLM_BUILDNML_OPTS`. Others agree with that.
+
+We'll start with a proposal that we can discuss in the software group. Then can discuss it with the scientists.
+
+## Inter-grid cell communication
+
+Greg: For FATES, they want to do seed dispersal. They've been looking at the prognostic beetle code for how the communication was done there.
+
+This method is inefficient, but probably sufficient for once-a-year communication, which would be the case for seed dispersal as well as beetles.
+
+Greg sees some potential to save some time by storing some information about nearest neighbors in initialization instead of recalculating it each time.
+
+Other potential uses of inter-grid cell communication are fire and lateral water flow. Those are different in that they would need more frequent communication.
+
+To keep this general for the types of grids we may want in the future, we should design this to work with unstructured grids. May be able to use the connectivity information on the mesh file to facilitate this.
 
 # May 5, 2022
 
