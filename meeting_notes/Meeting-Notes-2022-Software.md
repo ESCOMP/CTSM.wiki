@@ -54,6 +54,12 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES updates
 
 ### Short-term issues
+- [ ] Erik: I'd like to talk to the team about conda environments. Should this
+be a subgroup discussion? I added a file
+that under the python directory that can be used for a working conda environment.
+Is this the way we want it to work? How do we envision having conda environments setup
+for CTSM? I also realize that we will need to update the python environment on occasion
+and that will mean updating the python code.
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik: The FATES-SP issue reminds me of #942 and more work we should do on designing how build-namelist and XML settings should work. How they work now, and what we should work towards. This also requires having a small group discussion on how things currently work and the different options (we have several ways to do the same thing). I proposed doing that before, but we decided to delay it. I think I should schedule a meeting with a subgroup: Bill, Erik, Negin, Greg, Ryan?, Adrianna? who else? We want to start with how things currently work, and the pros/cons of each option and then get a feel for what we are working toward.
