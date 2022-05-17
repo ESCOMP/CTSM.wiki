@@ -20,6 +20,7 @@
   - Running with CESM-Lab in the cloud (Amazon Web Service)
   - Hoping to build a library of tutorials for a variety of users / features.
     - [Tutorial repository](https://ncar.github.io/CTSM-Tutorial-2022/README.html)
+    - [Video Archive](https://www.youtube.com/playlist?list=PLsqhY3nFckOF6VRh5gqpNAlHPgP3gLnXn)
   - [Presentation folder](https://drive.google.com/drive/folders/1dI-cBxmh8UNC1xnWk1vIMW9valCGYGQi?usp=sharing)
   - Discussion on FATES-sp results
 
