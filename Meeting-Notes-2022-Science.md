@@ -2,7 +2,26 @@
 -----
 
 -----
+# May 19
+## Updates and Announcements
+- Welcome:
+- Wins & successes 
+- SE updates
 
+## CESM workshop.  
+  - June 13-16, virtual
+  - Presentation request due by May 23
+  - LMWG highlights requested for Gokhan and Will's presentations
+
+## CTSM mini-tutorial [Will, Adrianna, Negin, & Danica]
+  - May 25-26, 9-12 MDT
+  - Familiarity with tutorial encouraged.
+  - [Tutorial home](https://www.cesm.ucar.edu/events/2022/ctsm-tutorial/)
+  - Running with CESM-Lab in the cloud (Amazon Web Service)
+  - Hoping to build a library of tutorials for a variety of users / features.
+    - [Tutorial repository](https://ncar.github.io/CTSM-Tutorial-2022/README.html)
+  - [Presentation folder](https://drive.google.com/drive/folders/1dI-cBxmh8UNC1xnWk1vIMW9valCGYGQi?usp=sharing)
+  - Discussion on FATES-sp results
 
 # May 5
 ## Updates and Announcements
