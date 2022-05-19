@@ -52,17 +52,24 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES updates
 
 ### Short-term issues:
-- [ ] Erik: I started a prototype for a python manager tool. I'd like to do some more
-work with Negin on getting this in a more final form.
-- [ ] Erik: How is the tutorial coming?
+- [x] Erik: I started a prototype for a python manager tool. I'd like to do some more work with Negin on getting this in a more final form.
+- [x] Erik: How is the tutorial coming?
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
-- [ ] Erik/Negin: We plan to put together some slides on the SEA ISS conference and focus on what
-we learned that could help the team here. We should probably present it after the workshop, since
-the tutorial is next and then the workshop shortly after that.
-- [ ] Erik: Is MIMICS the only reason that going beyond 4-digit years would be useful for CTSM?
-It was something needed for TG compsets for CISM, and I suspect useful for Paleo work, but CESM
-is not clamoring for it.
+- [x] Erik/Negin: We plan to put together some slides on the SEA ISS conference and focus on what we learned that could help the team here. We should probably present it after the workshop, since the tutorial is next and then the workshop shortly after that.
+- [x] Erik: Is MIMICS the only reason that going beyond 4-digit years would be useful for CTSM? It was something needed for TG compsets for CISM, and I suspect useful for Paleo work, but CESM is not clamoring for it.
+
+## 4-digit years
+
+ Erik: Is MIMICS the only reason that going beyond 4-digit years would be useful for CTSM? It was something needed for TG compsets for CISM, and I suspect useful for Paleo work, but CESM is not clamoring for it.
+
+Will: we'd really like to have a better spinup, so we don't need to spin up for > 10k years. So not worth working on extending things to work with this long of a run.
+
+## Adding forcing height to datm
+
+Erik suggests adding a stream for forcing height. This way it differs for different forcing streams, which feels like the right way to do it.
+
+For the future, it might be clearer to users (and more self-documenting) if it's on one of the existing files. Either way could be fine.
 
 # May 12, 2022
 
