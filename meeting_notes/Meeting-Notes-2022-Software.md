@@ -54,6 +54,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short-term issues:
 - [ ] Erik: I started a prototype for a python manager tool. I'd like to do some more
 work with Negin on getting this in a more final form.
+- [ ] Erik: How is the tutorial coming?
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 - [ ] Erik/Negin: We plan to put together some slides on the SEA ISS conference and focus on what
