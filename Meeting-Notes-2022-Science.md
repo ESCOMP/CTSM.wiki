@@ -6,7 +6,7 @@
 ## Updates and Announcements
 - Welcome:
 - Wins & successes 
-  - LEAP SE and postdoc to join NCAR (Columbia hire)
+  - LEAP [SE](https://opportunities.columbia.edu/en-us/job/525685/integration-engineer#) and [postdoc](https://apply.interfolio.com/105010) to join NCAR (Columbia hire)
   - Gordon and Keith spotted in the ML!
   - Will, Daniel, Flavio, Isla & others have CESM2-LE paper on snow and runoff accepted to PNAS. 
 - SE updates
