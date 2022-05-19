@@ -6,7 +6,11 @@
 ## Updates and Announcements
 - Welcome:
 - Wins & successes 
+  - LEAP SE and postdoc to join NCAR (Columbia hire)
+  - Gordon and Keith spotted in the ML!
+  - Will, Daniel, Flavio, Isla & others have CESM2-LE paper on snow and runoff accepted to PNAS. 
 - SE updates
+  - [cdeps bug](https://github.com/ESCOMP/CDEPS/issues/162) means that zbot is not read in for single point tower simulations that use nuopc (note, this not an issue with mct).
 
 ## CESM workshop.  
   - June 13-16, virtual
