@@ -60,6 +60,9 @@ work with Negin on getting this in a more final form.
 - [ ] Erik/Negin: We plan to put together some slides on the SEA ISS conference and focus on what
 we learned that could help the team here. We should probably present it after the workshop, since
 the tutorial is next and then the workshop shortly after that.
+- [ ] Erik: Is MIMICS the only reason that going beyond 4-digit years would be useful for CTSM?
+It was something needed for TG compsets for CISM, and I suspect useful for Paleo work, but CESM
+is not clamoring for it.
 
 # May 12, 2022
 
