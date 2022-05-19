@@ -12,12 +12,12 @@
 - SE updates
   - [cdeps bug](https://github.com/ESCOMP/CDEPS/issues/162) means that zbot is not read in for single point tower simulations that use nuopc (note, this not an issue with mct).
 
-## CESM workshop.  
+## CESM workshop  
   - June 13-16, virtual
-  - Presentation request due by May 23
+  - [Register now!](https://www.cesm.ucar.edu/events/workshops/register/?ref=msg) Presentation request due by May 23
   - LMWG highlights requested for Gokhan and Will's presentations
 
-## CTSM mini-tutorial [Will, Adrianna, Negin, & Danica]
+## CTSM mini-tutorial [Will, Adrianna, Negin, Brian, & Danica]
   - May 25-26, 9-12 MDT
   - Familiarity with tutorial encouraged.
   - [Tutorial home](https://www.cesm.ucar.edu/events/2022/ctsm-tutorial/)
