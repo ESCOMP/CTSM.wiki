@@ -43,6 +43,23 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# May 19th, 2022
+
+## Agenda
+
+### Software wins for the week
+
+### FATES updates
+
+### Short-term issues:
+- [ ] Erik: I started a prototype for a python manager tool. I'd like to do some more
+work with Negin on getting this in a more final form.
+
+### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
+- [ ] Erik/Negin: We plan to put together some slides on the SEA ISS conference and focus on what
+we learned that could help the team here. We should probably present it after the workshop, since
+the tutorial is next and then the workshop shortly after that.
+
 # May 12, 2022
 
 ## Agenda
