@@ -632,7 +632,7 @@ ctsm5.1.dev028 with ctsm5.1.dev023. Results are here:
   * New climate
   * **Diagnostics were run to evaluate the new climate**
 
-(2021-04-12) Keith Oleson ran a full CTSM5.1 AD/pAD spinup and a full CTSM5.1 historical with ctsm5.1.dev034 and then ran
+(2022-04-12) Keith Oleson ran a full CTSM5.1 AD/pAD spinup and a full CTSM5.1 historical with ctsm5.1.dev034 and then ran
 the LMWG diagnostics, comparing ctsm5.1.dev034 with ctsm5.1.dev028. Note that this is a comparison of CTSM5.1 with CLM5.0.  
 Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d034_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d034_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d028_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  The differences here are very similar to those obtained previously 
@@ -696,7 +696,7 @@ https://webext.cgd.ucar.edu/I20TR/ctsm51_cesm23a02cPPEn08ctsm51d030_1deg_GSWP3V1
   * Some tests are still identical mostly crop-cases non-cold-start
   * In some cases GSSUN and GSSHA will be different.
 
-(2021-04-12) Keith Oleson ran the LMWG diagnostics, comparing
+(2022-04-12) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev058 with ctsm5.1.dev034. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d058_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d058_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d034_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  There are small but significant increases in TLAI and GPP in
 forested regions (due to change to rf_cwdl2_bgc & rf_cwdl2_bgc).
@@ -766,7 +766,7 @@ forested regions (due to change to rf_cwdl2_bgc & rf_cwdl2_bgc).
 * ctsm5.1.dev090:
   *
 
-(2021-04-14) Keith Oleson ran the LMWG diagnostics, comparing
+(2022-04-14) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d090_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d090_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d058_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  I don't see much going on here other than some changes in the seasonal cycle of runoff, which presumably is due to the change in ctsm5.1.dev081 where irrigation is no longer subtracted from runoff (e.g., apparent in crop-intensive India).  I don't see any changes in the seasonal cycle of LAI in crop-intensive areas (such as might be caused by ctsm5.1.dev079).  I do see some increases in fractional burned area - crop in crop-intensive regions (e.g., Central Africa, not sure what the cause of that is).
 
