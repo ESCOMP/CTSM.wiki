@@ -52,9 +52,9 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES updates
 
 ### Short-term issues:
-- [] Keith: Status of anomaly forcing update?
-- [] Keith: How to proceed on surface roughness testing
-- [] Keith: Effects of cam reordering on CTSM shortwave/albedo calculations
+- [ ] Keith: Status of anomaly forcing update?
+- [ ] Keith: How to proceed on surface roughness testing
+- [ ] Keith: Effects of cam reordering on CTSM shortwave/albedo calculations
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
 
