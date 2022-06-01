@@ -43,6 +43,21 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# June 2nd, 2022
+
+## Agenda
+
+### Software wins for the week
+
+### FATES updates
+
+### Short-term issues:
+- [x] Keith: Status of anomaly forcing update?
+- [x] Keith: How to proceed on surface roughness testing
+- [x] Keith: Effects of cam reordering on CTSM shortwave/albedo calculations
+
+### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
+
 # May 19th, 2022
 
 ## Agenda
