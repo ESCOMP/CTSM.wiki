@@ -48,6 +48,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### Software wins for the week
+ - CTSM Tutorial last week! Jupyter notebooks and AWS cloud was amazing.
+   Thanks: Will, Danica, Adrianna, and Negin and everyone else that helped.
 
 ### FATES updates
 
@@ -55,8 +57,11 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Keith: Status of anomaly forcing update?
 - [ ] Keith: How to proceed on surface roughness testing
 - [ ] Keith: Effects of cam reordering on CTSM shortwave/albedo calculations
+- [ ] Negin: Show us more about the pre-commit hook.
+- [ ] Erik: There's a PR that Jim needs to work with SCAM.
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
+- [ ] Erik: Anything that needs to happen before the CESM workshop?
 
 # May 19th, 2022
 
