@@ -49,19 +49,42 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Software wins for the week
  - CTSM Tutorial last week! Jupyter notebooks and AWS cloud was amazing.
-   Thanks: Will, Danica, Adrianna, and Negin and everyone else that helped.
+   Thanks: Will, Danica, Adrianna, Negin, Brian, and everyone else that helped.
 
 ### FATES updates
-
+ - Ryan and Erik working on a big PR that includes several issues  (#1766) 
+  - FATES patch count issue.  
+  - FATES-SP adjustments have been made.
+  - Parameter files updates are still in progress, but a bunch of renaming comes in with #1766.
+  - LULCC changes require an API change (including passing product pools back to HLM). Changes are needed on CTSM side to point to the right API. 
+  - There are special considerations for SP and NoComp mode where FATES is getting information for HLM surface dataset. 
+  - PR isn't passing BFB CTSM tests.  
+  - Maybe theses could be expected, but Ryan's planning to split this PR to isolate the issues
 ### Short-term issues:
-- [ ] Keith: Status of anomaly forcing update?
-- [ ] Keith: How to proceed on surface roughness testing
-- [ ] Keith: Effects of cam reordering on CTSM shortwave/albedo calculations
-- [ ] Negin: Show us more about the pre-commit hook.
-- [ ] Erik: There's a PR that Jim needs to work with SCAM.
+- [x] Keith: Status of anomaly forcing update?  Several requests coming for this to different people, and several issues about this already.  
+  - Currently data are in Keith's directory (not input data), This should be fixed.
+  - Erik is going to work on the nuopc issue
+  - Sean asked if Negin could bring his python script into 'official' tools for CTSM.
+- [x] Keith: How to proceed on surface roughness testing
+  - migrate to CRU-JRA, should we set the forcing height (10m)? (can we use the LW forcing from new dataset)?
+  - set zeta max to 2 globally.
+  - Will suggested we meet next week to discuss further.
+  - Adrianna is working on bringing Ronnie's roughness length approach into FATES too.
+- [x] Keith: Effects of cam reordering on CTSM shortwave/albedo calculations. 
+  - Skip this for now, but we need to make sure the CAM radiation calculations synced up correctly with CLM albedo (so far Keith doesn't see any issues).
+- [x] Negin: Show us more about the pre-commit hook.
+  - PR for using black to correct python scripts
+  - Pre-commit hooks run before git commit and automatically formats python code with black.
+  - Whole repository needs to be cleaned up for everyone?
+  - Erik suggested we get our feet wet with this (e.g. the python directory) before expanding to additional functionality in .f90 code.
+  - Erik asked if we needed to re-run testing after formatting is changed with pre-commit hooks.
+  - Interest in expanding to fortran code, but Erik's cautious too.
+- [x] Erik: There's a PR that Jim needs to work with SCAM.
+  - Erik will include with some BFB tags
 
 ### Longer-term issues/decisions/information gathering for a decision/brainstorming new ideas
-- [ ] Erik: Anything that needs to happen before the CESM workshop?
+- [x] Erik: Anything that needs to happen before the CESM workshop?
+  - Will would appreciate clarification for our plan to articulate to the LWMG
 
 # May 19th, 2022
 
