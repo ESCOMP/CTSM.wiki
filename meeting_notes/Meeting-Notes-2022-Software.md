@@ -48,11 +48,29 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
-
+- Excess ice PR coming in, Sean's taken a first look and it seems pretty good.
+- Erik juggles lots of tasks with a smile and laugh.
 
 ### FATES Update
+- Ryan, Marcos, & Greg have integrated a bunch of things into several PRs (from #800) that includes a number of improvements and a bug fix.
+- [#1766](https://github.com/ESCOMP/CTSM/pull/1766), CTSM PR address the patch count issue and parameter file format & and should be merged shortly (pending Erik's review), **this PR will have impacts on FATES users**.
+  - Erik noted that currently FATES won't run with generic crop land units, except for FATES-SP mode.
+  - Ryan suggested that we just need to create the mapping between generic crops and the FATES pfts.
+  - Greg noted that Rosie has a PR work in progress to facilitate this [#817](https://github.com/NGEET/fates/pull/817).
+  - Currently FATES-SP with generic crops still won't be on their own land units.  Dave noted that this is something we'll want (**both for running with SP and BGC crops on their own land unit**). Ryan thinks this should be doable, but Erik seems less sure...
+  - Long term, it would be nice to decide if you're using FATES or BGC-CROP on any land unit.  This will be a task for Erik soon.
+  - Erik said we'd want to use the 78-pft surface dataset, as we're doing for CTSM-SP and does't want to maintain the 16 pft surface dataset in CTSM5.2.  Which would require collapsing all the crops on the CFT array into one FATES crop functional type, or mapping this on the binary file that maps between the surface dataset and FATES parameter file.
+  - Ryan will bring this up at the next FATES-SE meeting (in two weeks).
 
+- #1515 Greg's removing working on cleaning up some more stuff...
+- Adrianna asked about setting bounds on parameter files that won't cause the model to crash.
+  - Dave noted that the PPE spreadsheet sets these limits for users, which may be a lower cost mechanism to accomplish this same thing.
+  - Ryan suggested using the `modify_FATES_params.py` script could be modified to provide these range checks pretty easily, by adding min-max data to the metadata attributes on the parameter file.
+  - These are potentially two issues, one that involves absolute ranges for some parameters (e.g. 0-1) that could have ranges on the parameter file vs. parameters that have some imposed 'fuzzy' ranges, based on information in the PPE spreadsheet.  Adrianna's question for FATES seems to be in this second category, and is a longer term goal (maybe sooner for FATES)
+
+ 
 ### Short term issues/decisions
+Negin suggested that we hold off all topics related to Black until Bill gets back.
 - [ ] Erik: I put together a github action to run black on python code. This sort of thing can be used
 for various other things as well. It dovetails with the pre-commit hook that Negin is working on. It'll
 run even if you don't opt into pre-commit hooks. Let me show how it will work.
