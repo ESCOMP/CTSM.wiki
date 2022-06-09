@@ -43,6 +43,25 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# June 9th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+
+### FATES Update
+
+### Short term issues/decisions
+- [ ] Erik: I put together a github action to run black on python code. This sort of thing can be used
+for various other things as well. It dovetails with the pre-commit hook that Negin is working on. It'll
+run even if you don't opt into pre-commit hooks. Let me show how it will work.
+### Longer term issues/decisions
+### Information gathering that's needed
+### Brainstorming on new ideas
+### Go through issues: next, high priority
+### Go through upcoming tags
+
 # June 2nd, 2022
 
 ## Agenda
