@@ -56,6 +56,14 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: I put together a github action to run black on python code. This sort of thing can be used
 for various other things as well. It dovetails with the pre-commit hook that Negin is working on. It'll
 run even if you don't opt into pre-commit hooks. Let me show how it will work.
+- [ ] Erik/Negin: Proposed sequence to start running black for supported python:
+- Erik bring run of black as part of his tag. Also does the github action for black check
+- Negin add the black pre-commit hook in her regional tag.
+- Black tells you how to run black on saves in your editor (for a particular list of editors). Should we all
+learn about this?
+- Black reformat commits should go into the .git-blame-ignore-revs file. Using it is something you have to opt into
+for git.
+- After that point we make sure python code is black clean when reviews are asked for.
 ### Longer term issues/decisions
 ### Information gathering that's needed
 ### Brainstorming on new ideas
