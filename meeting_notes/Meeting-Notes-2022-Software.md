@@ -51,7 +51,7 @@ By the way I think python SE development needs a community to collaborate on bes
 -- CESM workshop is done
 
 ### FATES Update
-- [ ] Erik: I want to propose that DryDep and MEGAN only be invoked for FATES-SP. We should be able to get that working soon, but normal FATES patches don't lend themselves to how DryDep and MEGAN use the veg-type in the patch to determine behavior.
+- [ ] Erik: I want to propose that DryDep and MEGAN only be invoked for FATES-SP. We should be able to get that working soon, but normal FATES patches don't lend themselves to how DryDep and MEGAN use the veg-type in the patch to determine behavior. I also propose that Patch%itype should be a special value for normal FATES natural veg (maybe negative so that subscript checking will show an error if it's used).
  
 ### Short term issues/decisions
 - [ ] Erik: I put together a github action to run black on python code. This sort of thing can be used
