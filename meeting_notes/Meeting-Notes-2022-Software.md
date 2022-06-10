@@ -43,6 +43,33 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# June 16th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+-- CESM workshop is done
+
+### FATES Update
+- [ ] Erik: I want to propose that DryDep and MEGAN only be invoked for FATES-SP. We should be able to get that working soon, but normal FATES patches don't lend themselves to how DryDep and MEGAN use the veg-type in the patch to determine behavior.
+ 
+### Short term issues/decisions
+- [ ] Erik: I put together a github action to run black on python code. This sort of thing can be used
+for various other things as well. It dovetails with the pre-commit hook that Negin is working on. It'll
+run even if you don't opt into pre-commit hooks. Let me show how it will work.
+- [ ] Erik/Negin: Proposed sequence to bring in black PR's.
+- Black tells you how to run black on saves in your editor (for a particular list of editors). Should we all
+learn about this?
+- Black reformat commits should go into the .git-blame-ignore-revs file. Using it is something you have to opt into
+for git.
+- After that point we make sure python code is black clean when reviews are asked for.
+### Longer term issues/decisions
+- [ ] Erik: What did we learn from the CESM meeting that we need to act on (short or long term)?
+### Information gathering that's needed
+### Brainstorming on new ideas
+### Go through issues: next, high priority
+### Go through upcoming tags
+
 # June 9th, 2022
 
 ## Agenda
