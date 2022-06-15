@@ -52,6 +52,11 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### FATES Update
 - [ ] Erik: I want to propose that DryDep and MEGAN only be invoked for FATES-SP. We should be able to get that working soon, but normal FATES patches don't lend themselves to how DryDep and MEGAN use the veg-type in the patch to determine behavior. I also propose that Patch%itype should be a special value for normal FATES natural veg (maybe negative so that subscript checking will show an error if it's used).
+- [ ] Erik: Do we want FATES and collapse options to work together? We don't test, but most should work.
+Should we keep that attitude, of expect it to work, but don't test? It does seem like possibly collapse
+options might be useful with FATES-SP mode.
+- [ ] Erik: Both FATES and CTSM have options to collapse patches/PFTS should we do this on the CTSM side or FATES side
+for example to collapse crops?
  
 ### Short term issues/decisions
 - [ ] Erik: I put together a github action to run black on python code. This sort of thing can be used
