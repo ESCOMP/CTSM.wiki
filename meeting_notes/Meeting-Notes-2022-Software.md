@@ -43,7 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# June 16th, 2022
+# June 23, 2022
 
 ## Agenda
 
@@ -52,29 +52,88 @@ By the way I think python SE development needs a community to collaborate on bes
 -- ctsm5.1.dev099 has a nice advancement for FATES to only create memory for patches needed for FATES
 
 ### FATES Update
-- [ ] Erik: I want to propose that DryDep and MEGAN only be invoked for FATES-SP. We should be able to get that working soon, but normal FATES patches don't lend themselves to how DryDep and MEGAN use the veg-type in the patch to determine behavior. I also propose that Patch%itype should be a special value for normal FATES natural veg (maybe negative so that subscript checking will show an error if it's used).
-- [ ] Erik: Do we want FATES and collapse options to work together? We don't test, but most should work.
-Should we keep that attitude, of expect it to work, but don't test? It does seem like possibly collapse
-options might be useful with FATES-SP mode.
-- [ ] Erik: Both FATES and CTSM have options to collapse patches/PFTS should we do this on the CTSM side or FATES side
-for example to collapse crops?
+- [x] Erik: I want to propose that DryDep and MEGAN only be invoked for FATES-SP. We should be able to get that working soon, but normal FATES patches don't lend themselves to how DryDep and MEGAN use the veg-type in the patch to determine behavior. I also propose that Patch%itype should be a special value for normal FATES natural veg (maybe negative so that subscript checking will show an error if it's used).
+- [x] Erik: Do we want FATES and collapse options to work together? We don't test, but most should work. Should we keep that attitude, of expect it to work, but don't test? It does seem like possibly collapse options might be useful with FATES-SP mode.
+- [x] Erik: Both FATES and CTSM have options to collapse patches/PFTS should we do this on the CTSM side or FATES side for example to collapse crops?
  
 ### Short term issues/decisions
-- [ ] Erik: I put together a github action to run black on python code. This sort of thing can be used
-for various other things as well. It dovetails with the pre-commit hook that Negin is working on. It'll
-run even if you don't opt into pre-commit hooks. Let me show how it will work.
-- [ ] Erik/Negin: Proposed sequence to bring in black PR's.
-- Black tells you how to run black on saves in your editor (for a particular list of editors). Should we all
-learn about this?
-- Black reformat commits should go into the .git-blame-ignore-revs file. Using it is something you have to opt into
-for git.
+- [x] Erik: I put together a github action to run black on python code. This sort of thing can be used for various other things as well. It dovetails with the pre-commit hook that Negin is working on. It'll run even if you don't opt into pre-commit hooks. Let me show how it will work.
+- [x] Erik/Negin: Proposed sequence to bring in black PR's.
+- Black tells you how to run black on saves in your editor (for a particular list of editors). Should we all learn about this?
+- Black reformat commits should go into the .git-blame-ignore-revs file. Using it is something you have to opt into for git.
 - After that point we make sure python code is black clean when reviews are asked for.
 ### Longer term issues/decisions
-- [ ] Erik: What did we learn from the CESM meeting that we need to act on (short or long term)?
+- [x] Erik: What did we learn from the CESM meeting that we need to act on (short or long term)?
 ### Information gathering that's needed
 ### Brainstorming on new ideas
 ### Go through issues: next, high priority
 ### Go through upcoming tags
+
+## FATES changes
+
+Now, FATES dictates number of patches allocated, rather than going with the CTSM default. This will save memory in typical cases, and give flexibility to run with a larger number of patches if desired.
+
+Also, overhauled naming convention of namelist parameters. Now namelist parameters have a prefix so you can see parameters related to a particular aspect of the model.
+
+## DryDep and MEGAN with FATES
+
+Erik's proposal: DryDep and MEGAN only be invoked for FATES-SP. Ryan's PR got this working, though want to confirm that it's working correctly.
+
+Problem: FATES patches don't lend themselves to how DryDep and MEGAN use the patch type. Erik suggests setting `patch%itype` to a negative value for standard FATES runs so that debug tests will fail if you try to use it.
+
+For SP and nocomp, with each PFT on its own patch, you don't need to make any choices about how to summarize the different PFTs within a patch. But for FATES with competition, you *do* need to figure out how to aggregate things for different PFTs.
+
+Note also that MEGAN currently calculates its own PAR... ideally it would get PAR from the model.
+
+Ideally we would refactor MEGAN so that both FATES and non-FATES could call the same subroutine.
+
+Is it acceptable to defer getting this working in FATES-comp mode? General feeling is yes.
+
+There is a challenge with changing PFT definitions when coupled with CAM, since CAM uses an emissions file that is tied in with this.
+
+We want to make MEGAN folks aware of the challenge – and opportunity – related to coupling with FATES. Also the issue of where PAR is calculated.
+
+## FATES and the collapse options
+
+Do we want FATES and collapse options to work together?
+
+FATES can't work with the dominant PFT option, but it should work with everything else.
+
+We won't worry about getting FATES working with the dominant PFT option for now.
+
+## Kaveh orientation
+
+One possibility is that Kaveh follows along with Erik's review of the upcoming excess ice PR.
+
+Also taking on a small tag.
+
+## Running black on python code
+
+Erik has added a black check via a GitHub action.
+
+This dovetails with a pre-commit hook that Negin added – which is opt-in – which will actually run black on the code (among other things).
+
+Running black in your editor: Let's get some experience with this vs. using the pre-commit hook so we can share experiences with which has the least friction.
+
+If you do a commit where you have just run black, then add it to the `.git-blame-ignore-revs` file.
+
+Erik's proposal (Bill agrees) is that the pre-commit hooks just be run under the python directory for now.
+
+## Updating our documentation on workflows
+
+We now have some out-of-date information in the wiki and User's Guide, especially related to running single-point and regional cases.
+
+Given the ease of creating tutorial notebooks, Will is somewhat inclined to use them for this kind of documentation moving forward.
+
+However, there is potentially a distinction between a tutorial aimed at first-time users vs. more of a reference manual.
+
+Maybe we should have a hackathon to work together to update the documentation, sometime before the next release.
+
+See https://documentation.divio.com/ for some useful information on writing good documentation.
+
+Jackie suggests:
+- Making documentation searchable
+- An indication of when documentation was last updated (ideally for each page; would there be a way to get this automatically from Sphinx?)
 
 # June 9th, 2022
 
