@@ -49,6 +49,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### CTSM Software wins for the week
 -- CESM workshop is done
+-- ctsm5.1.dev099 has a nice advancement for FATES to only create memory for patches needed for FATES
 
 ### FATES Update
 - [ ] Erik: I want to propose that DryDep and MEGAN only be invoked for FATES-SP. We should be able to get that working soon, but normal FATES patches don't lend themselves to how DryDep and MEGAN use the veg-type in the patch to determine behavior. I also propose that Patch%itype should be a special value for normal FATES natural veg (maybe negative so that subscript checking will show an error if it's used).
