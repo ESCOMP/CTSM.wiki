@@ -43,6 +43,22 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# June 30, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+### FATES Update
+
+### Short term issues/decisions
+- [ ] Mariana/Bill/Erik: Don't remake init files if they already exist.
+### Longer term issues/decisions
+### Information gathering that's needed
+### Brainstorming on new ideas
+### Go through issues: next, high priority
+### Go through upcoming tags
+
 # June 23, 2022
 
 ## Agenda
