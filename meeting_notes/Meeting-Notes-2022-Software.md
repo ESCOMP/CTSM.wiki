@@ -52,12 +52,39 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions
-- [ ] Mariana/Bill/Erik: Don't remake init files if they already exist.
+- [x] Mariana/Bill/Erik: Don't remake init files if they already exist.
 ### Longer term issues/decisions
 ### Information gathering that's needed
 ### Brainstorming on new ideas
 ### Go through issues: next, high priority
 ### Go through upcoming tags
+
+## Mariana's changes to initialization
+
+Mariana is about to submit a PR that changes logic for an initial run. Currently, we always interpolate initial conditions. This can take a long time (13 min for ne30, 45 min for 7.5 km). Knowledgeable users can reuse this interpolated file after the first run of the initial case, but most people don't know to do this. (There is a similar issue for the creation of the land fraction in initialization – though that's a memory issue more than a time issue.)
+
+Mariana has introduced a new directory in your run directory (`init_generated_files`). These two files – `finidat_interp_dest.nc` and the land fraction file (which is new in this PR) – are put in that directory when they are created. Then, if they already exist, they are reused rather than being regenerated. (Technically, it looks for a status file that flags successful creation of this file.)
+
+For tests, this `init_generated_files` directory is removed before running, so that rerunning a test will do the same thing the second time.
+
+There are occasional, rare cases when a user would need to manually remove the `init_generated_files` directory – e.g., when changing things about N dominant landunits or PFTs.
+
+Bill: we may want a test that exercises this and ensures things are bit-for-bit.
+
+## FATES update
+
+Have incorporated LULC changes for ELM. Will require an API change (though no impact on the CTSM side).
+
+Summary of a recent discussion:
+- Short-term: FATES needs a way to do something for crop areas so that there is at least LAI that exists over crop areas. (There are a few different ways that could be done.)
+- Medium-term: There are a few different ways for handling this – e.g., the collapse capability, or using FATES's ability for mapping PFTs. Would like to map out the different options, considering the complexity of balancing FATES, CTSM and ELM.
+- Long-term: When FATES becomes the standard way of running the model, FATES needs some way of handling crop. (Although another option would be to allow the host land model to continue to handle crops – though that has some undesirable aspects in terms of crop using different biogeophysics and biogeochemistry for crops than for natural vegetation.)
+
+More on crops:
+- We're tentatively thinking that we should put our focus on APSIM and FATES (rather than the existing crop model)
+- A first step is adding flexibility for FATES to either handle the crop landunit or not. (Ryan feels like this wouldn't be too hard to first order, but dynamic landunits may be hard.)
+- For generic crops, there should at a minimum be two rather than one generic crops: C3 and C4.
+- We should have a bigger meeting on crops with a broader group.
 
 # June 23, 2022
 
