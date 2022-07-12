@@ -64,10 +64,13 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### CTSM Software wins for the week
 - First CN Matrix tag came in!
+- LILAC is working again!
 
 ### FATES Update
 
 ### Short term issues/decisions
+- [ ] Erik: What is the status of PR #1647? Is someone working on this?
+- [ ] Erik: What is the status of PR #1249 us this still something we want?
 ### Longer term issues/decisions
 - [ ] Erik: Let's go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
 aren't important? Some are more involved and maybe can't be marked as low priority either.
