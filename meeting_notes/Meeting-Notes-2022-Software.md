@@ -78,6 +78,9 @@ file agree. Currently the last generic crop maps to C4.
 - [ ] Erik: Created a DUST project, can I add Danny Leung to ESCOMP and CTSM? So he can triage the board? Otherwise, I need
 to move to google docs
 ### Longer term issues/decisions
+- [ ] Erik: For DUST we need the surface roughness data from Catherine Priglent that's part of the surface roughness PR. We had
+talked about not doing this part as it involves bringing in new datasets either into CTSM as a stream or on the surface dataset.
+Because of it's importance for dust, I think we do need to incorporate it.
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
 aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
