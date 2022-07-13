@@ -67,12 +67,18 @@ By the way I think python SE development needs a community to collaborate on bes
 - LILAC is working again!
 
 ### FATES Update
+- [ ] Erik: The veg-type "IVT" vector and PFT types in CTSM is wrong for FATES, to get it correct we'd need to use what's on
+the FATES parameter file. Is this what we should do? This is needed for MEGAN/DryDep as put together now.
+- [ ] Erik: For FATES-SP mode both generic crops should map to a C3 grass, so that FATES and the CTSM parameter
+file agree. Currently the last generic crop maps to C4.
 
 ### Short term issues/decisions
 - [ ] Erik: What is the status of PR #1647? Is someone working on this?
 - [ ] Erik: What is the status of PR #1249 us this still something we want?
+- [ ] Erik: Created a DUST project, can I add Danny Leung to ESCOMP and CTSM? So he can triage the board? Otherwise, I need
+to move to google docs
 ### Longer term issues/decisions
-- [ ] Erik: Let's go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
 aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
 ### Brainstorming on new ideas
