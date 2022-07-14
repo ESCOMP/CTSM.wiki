@@ -43,10 +43,9 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# July 21st, 2022
+# July 28th, 2022
 
 ## Agenda
--- Erik out
 
 ### CTSM Software wins for the week
 
@@ -54,6 +53,8 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Short term issues/decisions
 ### Longer term issues/decisions
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
+aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
 ### Brainstorming on new ideas
 ### Go through issues: next, high priority
