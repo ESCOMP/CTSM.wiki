@@ -78,6 +78,7 @@ file agree. Currently the last generic crop maps to C4.
 - [ ] Erik: What is the status of PR #1249 us this still something we want?
 - [ ] Erik: Created a DUST project, can I add Danny Leung to ESCOMP and CTSM? So he can triage the board? Otherwise, I need
 to move to google docs
+- [ ] Erik: manage_python_env, what should we change the name to? Should we go over how this works?
 ### Longer term issues/decisions
 - [ ] Erik: For DUST we need the surface roughness data from Catherine Priglent that's part of the surface roughness PR. We had
 talked about not doing this part as it involves bringing in new datasets either into CTSM as a stream or on the surface dataset.
