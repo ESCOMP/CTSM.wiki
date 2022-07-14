@@ -46,6 +46,7 @@ By the way I think python SE development needs a community to collaborate on bes
 # July 21st, 2022
 
 ## Agenda
+-- Erik out
 
 ### CTSM Software wins for the week
 
@@ -80,7 +81,7 @@ to move to google docs
 ### Longer term issues/decisions
 - [ ] Erik: For DUST we need the surface roughness data from Catherine Priglent that's part of the surface roughness PR. We had
 talked about not doing this part as it involves bringing in new datasets either into CTSM as a stream or on the surface dataset.
-Because of it's importance for dust, I think we do need to incorporate it.
+Because of it's importance for dust, we do need to incorporate it.
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
 aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
