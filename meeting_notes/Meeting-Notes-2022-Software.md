@@ -68,27 +68,67 @@ By the way I think python SE development needs a community to collaborate on bes
 - LILAC is working again!
 
 ### FATES Update
-- [ ] Erik: The veg-type "IVT" vector and PFT types in CTSM is wrong for FATES, to get it correct we'd need to use what's on
+- [x] Erik: The veg-type "IVT" vector and PFT types in CTSM is wrong for FATES, to get it correct we'd need to use what's on
 the FATES parameter file. Is this what we should do? This is needed for MEGAN/DryDep as put together now.
-- [ ] Erik: For FATES-SP mode both generic crops should map to a C3 grass, so that FATES and the CTSM parameter
+- [x] Erik: For FATES-SP mode both generic crops should map to a C3 grass, so that FATES and the CTSM parameter
 file agree. Currently the last generic crop maps to C4.
 
 ### Short term issues/decisions
-- [ ] Erik: What is the status of PR #1647? Is someone working on this?
-- [ ] Erik: What is the status of PR #1249 us this still something we want?
-- [ ] Erik: Created a DUST project, can I add Danny Leung to ESCOMP and CTSM? So he can triage the board? Otherwise, I need
+- [x] Erik: What is the status of PR #1647? Is someone working on this?
+- [x] Erik: What is the status of PR #1249 us this still something we want?
+- [x] Erik: Created a DUST project, can I add Danny Leung to ESCOMP and CTSM? So he can triage the board? Otherwise, I need
 to move to google docs
-- [ ] Erik: manage_python_env, what should we change the name to? Should we go over how this works?
+- [x] Erik: manage_python_env, what should we change the name to? Should we go over how this works?
+- [x] Bill: brief AgSys update
+- [x] Bill: brief hillslope update
 ### Longer term issues/decisions
-- [ ] Erik: For DUST we need the surface roughness data from Catherine Priglent that's part of the surface roughness PR. We had
-talked about not doing this part as it involves bringing in new datasets either into CTSM as a stream or on the surface dataset.
-Because of it's importance for dust, we do need to incorporate it.
+- [x] Erik: For DUST we need the surface roughness data from Catherine Priglent that's part of the surface roughness PR. We had talked about not doing this part as it involves bringing in new datasets either into CTSM as a stream or on the surface dataset. Because of it's importance for dust, we do need to incorporate it.
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
 aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
 ### Brainstorming on new ideas
 ### Go through issues: next, high priority
 ### Go through upcoming tags
+
+## FATES update
+
+Will have an update coming in with some history field fixes, and added a FATES land fraction. Also includes some bug fixes from Greg, and externals update to support an LBL machine.
+
+Testing a PR that has potential answer changes with grasses. Jackie is testing to see how big the impacts are.
+
+MEGAN:
+- Thanks to Erik for doing work related to this.
+- Thinking of a FATES parameter that gives mapping from FATES PFTs to MEGAN PFTs (so not tied to one default parameter file in FATES).
+- One thing Erik realized is that the FATES parameter file overrides the CTSM parameter file in terms of PFT names, etc. This is probably good, but may be confusing to some.
+- One thing you want to do with names in the parameter file is check to make sure they agree with expectations.
+- Erik notes: The MEGAN file has a list of the 78 CTSM PFTs, but groups them into 6 classes. But this is based on the CTSM PFTs, which is a problem when running with FATES. Jackie would like this list of 6 to be expanded to more. Will discuss this with Louisa tomorrow.
+
+Erik: ivt is incorrect when running with FATES.
+- Ryan feels like it fundamentally *can't* be right with FATES.
+- Erik sees a way this could work with a connection to the FATES parameter file. This could work in SP mode. It wouldn't work in general when a patch is a mix of PFTs.
+- Erik suggests setting ivt to negative numbers with FATES, so that it aborts if you try to use it. As far as he can tell, the only time it's being used with FATES is with drydep and MEGAN.
+
+Erik: FATES-SP is incorrect right now in its treatment of the generic crop: both generic crops are C3 on the CTSM side, whereas FATES treats one as C4. It seems like the correct thing to do would be to treat all of the generic crop as a C3 grass.
+
+## manage_python_env
+
+Rename suggestion: `py_env_create`
+
+## Regional subsetting
+
+Bill asks about this approach vs. an approach in which the user defines their own grid and uses nco commands (to create a SCRIP grid file) together with the ESMF tool to convert a SCRIP file to mesh.
+
+Adrianna points out that there is real value in the regional subsetting approach in that the user doesn't need to make as many decisions. Will echoes this.
+
+So we'll likely have two approaches for regional runs:
+- The subsetting approach for people who don't have a specific resolution in mind, but just want to run over a region clipped from an arbitrary global dataset
+- An approach that lends itself better to running over a specific regional grid
+
+## Surface roughness for dust
+
+We need to bring this in somehow. Question is whether to bring it in on the surface dataset or as a stream.
+
+There is an open question about what regridding means here. Previous discussions have highlighted that results are very sensitive to the resolution.
 
 # June 30, 2022
 
