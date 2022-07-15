@@ -52,6 +52,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions
+- [ ] Erik/Negin: Go over manage_python_env (will rename to py_env_create) usage and testing
 ### Longer term issues/decisions
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
 aren't important? Some are more involved and maybe can't be marked as low priority either.
