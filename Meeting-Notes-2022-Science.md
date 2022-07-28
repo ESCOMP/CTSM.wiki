@@ -16,6 +16,7 @@
 
 ## CSL allocation
 - [JamBoard](https://www.google.com/url?q=https://jamboard.google.com/d/1WUbdtkOlp0sYbxQpLZEPj5lIYWx7l7KC6smsqpGltOM/edit?usp%3Dsharing&sa=D&source=calendar&ust=1659459907530441&usg=AOvVaw0e7MQ2JnulsJsTwWjyc4YY)
+ - [2020 proposal SI](https://drive.google.com/file/d/15J6d-LyhLqUokXBEUMWtimYd4bnR1Cg7/view?usp=sharing)
 
 
 -----
