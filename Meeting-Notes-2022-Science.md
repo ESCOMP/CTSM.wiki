@@ -1,5 +1,22 @@
 # 2022 CTSM science meeting notes
 -----
+-----
+# July 28
+## Updates and Announcements
+- Welcome: 
+  - Finley & Donovan 
+  - Others?
+- Wins & successes: 
+  - Adrianna's review paper submitted! 
+  - More?
+
+## Bash script to easily submit a chain of CESM jobs, Sam R.
+- submit_chain.sh in my git repo [here](https://github.com/samsrabin/CESM_myscripts/tree/main/cesm) 
+- build out for more support (e.g. Keith's Run historical .csh script)?
+
+## CSL allocation
+- [JamBoard](https://www.google.com/url?q=https://jamboard.google.com/d/1WUbdtkOlp0sYbxQpLZEPj5lIYWx7l7KC6smsqpGltOM/edit?usp%3Dsharing&sa=D&source=calendar&ust=1659459907530441&usg=AOvVaw0e7MQ2JnulsJsTwWjyc4YY)
+
 
 -----
 # May 19
