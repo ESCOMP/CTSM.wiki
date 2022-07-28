@@ -58,6 +58,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 - [ ] Erik: Dust work. Prigent data comes in 2005 and 2012 versions. It looks like both Leung and Meier use the 2005 version.
  Danny's version is "drag partition factor" and must be something different from momentum roughness for Meier work.
+- [ ] Erik/Danica: How do we communicate to outside groups more about how their PR's can come into CTSM?
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
 aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
