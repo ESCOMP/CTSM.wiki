@@ -52,19 +52,59 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions
-- [ ] Erik/Negin: Go over py_env_create usage and testing
-- [ ] Adrianna: Bug in FATES SP compset with latest API update?
+- [x] Erik/Negin: Go over py_env_create usage and testing
+- [x] Adrianna: Bug in FATES SP compset with latest API update?
 ### Longer term issues/decisions
 
-- [ ] Erik: Dust work. Prigent data comes in 2005 and 2012 versions. It looks like both Leung and Meier use the 2005 version.
- Danny's version is "drag partition factor" and must be something different from momentum roughness for Meier work.
+- [ ] Erik: Dust work. Prigent data comes in 2005 and 2012 versions. It looks like both Leung and Meier use the 2005 version. Danny's version is "drag partition factor" and must be something different from momentum roughness for Meier work.
 - [ ] Erik/Danica: How do we communicate to outside groups more about how their PR's can come into CTSM?
-- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
-aren't important? Some are more involved and maybe can't be marked as low priority either.
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
 ### Brainstorming on new ideas
 ### Go through issues: next, high priority
 ### Go through upcoming tags
+
+## Creating a regional mesh
+
+We now have two possible approaches working:
+- Negin has a script based on a script from Sean to subset a mesh file
+- Sam has an approach based on an nco command to create a mesh from a dataset
+
+## FATES updates
+
+Minor API update last week (PR 1515)
+
+## Bug in FATES SP compset with latest API update
+
+Adrianna: it seems like some of the hist_fexcls for FATES SP are wrong with the latest update. (This is related to the usermods that are picked up by the compset.)
+
+Probably the tests currently override the usermods, which is why this wasn't detected. We should probably change the testmods to use the usermods directly so that we're actually testing what a user would get.
+
+## py_env_create
+
+Erik has changed the name of this to py_env_create.
+
+This is set up to list exact versions of a number of things.
+- python itself: conda does manage this, so it can pull down a specific version. There is a bug on CGD systems that forces us to use 3.7.0, but if you have installed your own version of conda on CGD systems, then you can use something else.
+- xarray is changing frequently, so it's helpful to list a specific version
+- pylint gives different errors for different versions, so it's important that we use a stable version
+- black: in principle version could matter, though Erik sees that, for our code, the latest version of black doesn't change anything.
+
+Once you install it, you would just activate that environment.
+
+Potentially there would be a different environment for different versions of CTSM, so need to make sure you have the right environment loaded for the version of CTSM you're using. So you should rerun py_env_create after updating your CTSM version.
+- Jackie: but sometimes updating your environment can be really slow... can we avoid needing to rerun it all the time?
+- It could also be painful to need to change your environment for each version, because you're often going back and forth between a few different versions
+- So maybe we don't expect users to update all the time... and maybe that's actually overkill given that the packages we depend on probably don't introduce breaking changes *too* often.
+- We could have a section in the ChangeLog that indicates whether you need to update your ctsm python environment for a given tag.
+- Erik does note, though, that running the script is very fast if all of the packages are already installed.
+
+On cheyenne, you need to module unload python and load conda. izumi has an overall similar process, but need to module load lang/python and use the cgd-specific file.
+
+Will points out that there is a pre-existing ctsm_py (started by Joe Hammon), so we should consider using a different name.
+- Adrianna suggests ctsm_pylib
+
+Bill: Longer-term, thinking about how this might fit into a broader CESM python ecosystem – e.g., running tools across multiple components, where presumably a user wouldn't want separate environments for each tool. Would it work, for example, to specify a minimum and maximum version and then have automated testing to ensure that the min and max versions work with our code – so that we could hope to fit in with other components in terms of the requirements for different versions.
 
 # July 14th, 2022
 
