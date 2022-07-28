@@ -54,6 +54,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short term issues/decisions
 - [ ] Erik/Negin: Go over py_env_create usage and testing
 ### Longer term issues/decisions
+- [ ] Adrianna: Bug in FATES SP compset with latest API update.
 - [ ] Erik: Dust work. Prigent data comes in 2005 and 2012 versions. It looks like both Leung and Meier use the 2005 version.
  Danny's version is "drag partition factor" and must be something different from momentum roughness for Meier work.
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they
