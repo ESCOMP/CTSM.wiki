@@ -1,6 +1,15 @@
 # 2022 CTSM science meeting notes
 -----
 -----
+# Aug 11
+## Updates and Announcements
+- Welcome: 
+  - Hyunyoung 
+  - Others?
+- Wins & successes: 
+  - Flux Course success! Danica, Negin, Gordon, Katya, Brian and Will have 1 day tutorial at Mountain Research Station.
+
+-----
 # July 28
 ## Updates and Announcements
 - Welcome: 
