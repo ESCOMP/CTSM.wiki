@@ -43,6 +43,24 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# August 4th, 2022
+
+## Agenda
+
+## CTSM Software wins for the week
+
+### FATES Update
+
+### Short term issues/decisions
+### Longer term issues/decisions
+- [ ] Erik: Dust work. Prigent data comes in 2005 and 2012 versions. It looks like both Leung and Meier use the 2005 version. Danny's version is "drag partition factor" and modifies it with an expression. So we can use the Meier version of the data and use it for the dust work as well. Danny is verifying that his version and Ronny's version compares well.
+- [ ] Erik/Danica: How do we communicate to outside groups more about how their PR's can come into CTSM?
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
+### Information gathering that's needed
+### Brainstorming on new ideas
+### Go through issues: next, high priority
+### Go through upcoming tags
+
 # July 28th, 2022
 
 ## Agenda
