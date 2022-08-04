@@ -52,15 +52,26 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions
-- [ ] Erik: The code review of the excess ice work largely looks good. I think we need to meet with Kaveh and Matvey to plan how to finish it out.
+- [x] Erik: The code review of the excess ice work largely looks good. I think we need to meet with Kaveh and Matvey to plan how to finish it out.
+- [x] Bill: extra step for LILAC
 ### Longer term issues/decisions
-- [ ] Erik: Dust work. Prigent data comes in 2005 and 2012 versions. It looks like both Leung and Meier use the 2005 version. Danny's version is "drag partition factor" and modifies it with an expression. So we can use the Meier version of the data and use it for the dust work as well. Danny is verifying that his version and Ronny's version compares well.
-- [ ] Erik/Danica: How do we communicate to outside groups more about how their PR's can come into CTSM?
+- [x] Erik: Dust work. Prigent data comes in 2005 and 2012 versions. It looks like both Leung and Meier use the 2005 version. Danny's version is "drag partition factor" and modifies it with an expression. So we can use the Meier version of the data and use it for the dust work as well. Danny is verifying that his version and Ronny's version compares well.
+- [x] Erik/Danica: How do we communicate to outside groups more about how their PR's can come into CTSM?
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
 ### Information gathering that's needed
 ### Brainstorming on new ideas
 ### Go through issues: next, high priority
 ### Go through upcoming tags
+
+## Dust work
+
+Erik is suggesting using a stream so that we can just have one resolution that gets interpolated at runtime.
+
+Why use the 2005 version? Apparently Danny was advised to use the 2005 version by Katherine.
+
+Dave: let's use the 1/4 degree version for the stream to help support higher-resolution simulations – though we could start with the 1/2 degree and swap it out later.
+
+Erik is thinking of starting with the 1/2 degree and making sure that the interpolation ends up with something similar to he 1 degree file.
 
 # July 28th, 2022
 
