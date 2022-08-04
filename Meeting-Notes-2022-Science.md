@@ -8,7 +8,7 @@
   - Others?
 - Wins & successes: 
   - Flux Course success! Danica, Negin, Gordon, Katya, Brian and Will had 1 day tutorial at Mountain Research Station building on the CTSM-mini tutorial and NEON examples.
-  - NEON projected receiving 1 year extension.
+  - NEON project receiving 1 year extension.
   
 
 -----
