@@ -49,7 +49,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## CTSM Software wins for the week
 - Baby shower for Danica and Adrianna was awesome.
-- FORTRAN is a language that you can be fluent in.
+- FORTRAN is a language that you can be fluent in (Joke at the multicultural workshop)
 
 ### FATES Update
 
@@ -58,8 +58,12 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: Passing filters into InitCold? I suggested this for #1787 I think I should probably
 withdraw that request.
 - ## Longer term issues/decisions
-- [ ] Erik: With the Norway connection being important I think perhaps we should get access to a
-Norway machine. Who? Is the Norway machine a standard part of ccs_config?
+- [ ] Erik/Kaveh: With the Norway connection being important I think we should get access to a
+Norway machine. Who? Is the Norway machine a standard part of ccs_config? Should we run testing
+there on a regular basis.
+- [ ] Erik/Kaveh: I'm going to work with Kaveh on the excess_ice tag together. Then we'll also do
+the PR's he's prepared. Doing two tags together, first just watching, second driving is probably a
+good way onboard someone onto the team.
 - ## Information gathering that's needed
 - ## Brainstorming on new ideas
 
