@@ -47,27 +47,55 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Agenda
 
-## CTSM Software wins for the week
+### CTSM Software wins for the week
 - Baby shower for Danica and Adrianna was awesome.
 - FORTRAN is a language that you can be fluent in (Joke at the multicultural workshop)
 
 ### FATES Update
 
 ### Short term issues/decisions
-- [ ] Erik: Outstanding PR's, notably prioritization for [FAN #767](https://github.com/ESCOMP/CTSM/pull/767).
-- [ ] Erik: Passing filters into InitCold? I suggested this for #1787 I think I should probably
-withdraw that request.
-- ## Longer term issues/decisions
-- [ ] Erik/Kaveh: With the Norway connection being important I think we should get access to a
-Norway machine. Who? Is the Norway machine a standard part of ccs_config? Should we run testing
-there on a regular basis.
-- [ ] Erik/Kaveh: I'm going to work with Kaveh on the excess_ice tag together. Then we'll also do
-the PR's he's prepared. Doing two tags together, first just watching, second driving is a
-good way onboard someone onto the team. I think we should make that a standard way of bringing
-new people on.
-- ## Information gathering that's needed
-- ## Brainstorming on new ideas
+- [x] Erik: Outstanding PR's, notably prioritization for [FAN #767](https://github.com/ESCOMP/CTSM/pull/767).
+- [x] Erik: Passing filters into InitCold? I suggested this for #1787 I think I should probably withdraw that request.
 
+### Longer term issues/decisions
+- [x] Erik/Kaveh: With the Norway connection being important I think we should get access to a Norway machine. Who? Is the Norway machine a standard part of ccs_config? Should we run testing there on a regular basis.
+- [x] Erik/Kaveh: I'm going to work with Kaveh on the excess_ice tag together. Then we'll also do the PR's he's prepared. Doing two tags together, first just watching, second driving is a good way onboard someone onto the team. I think we should make that a standard way of bringing new people on.
+
+## FAN
+
+There are some research priorities with FAN, but it's questionable whether the 3-year-old PR is still useful as it is.
+
+What would the feasibility be to bring the current branch up to date with the latest master?
+- Note that there are quite a few conflicting files, so this probably won't be trivial.
+- On the other hand, the changes in FAN are pretty minimal outside of a few files, so maybe it won't be too bad???
+
+## Passing filters into InitCold?
+
+For the excess ice PR, Erik initially suggested changing a type conditional to a filter. But now we realize that this is in initCold, and we generally don't seem to use filters there. So it seems okay to use a type-based conditional there.
+
+## Access to a Norway machine
+
+There is support there for adding someone from here to the Norway machine. Probably one person from here is fine for now.
+
+In terms of porting: They currently have a `.cime` directory that they point people to.
+
+## FATES test mods
+
+There are two issues that add complexity to FATES test mods:
+1. FATES compsets leverage user mods
+  - We'd like to do away with this, leveraging other mechanisms to set options. For history variables, there could be code in FATES to turn off some history variables with certain options
+2. There is a lot of layering in the use of FATES test mods
+  - There is general agreement that we should flatten this structure, even if it means some duplication between test mods. Adrianna will give this a shot.
+
+## Negative runoff
+
+There are some islands where we have negative runoff. We currently classify those islands as wetlands (due to a mismatch between the landfrac being used in the run and the landfrac used in generating the surface dataset).
+
+Note that MOSART doesn't allow routing of negative runoff. The standard option is to pull that directly from the ocean. MOSART has an option to route the negative runoff to the river mouth so that positive and negative runoff can cancel out; it doesn't seem to be working currently, but it's probably worth investigating this further.
+
+If we had mizuRoute with dynamic lakes, that could solve the lake issue – since a lake would just dry up rather than generating consistent negative water balance. The potential issue with this is that it could be less realistic scientifically: lakes could dry up during model spinup.
+
+In terms of the negative water balance from wetlands: feeling is that we should try modeling those areas as land rather than wetland to avoid negative water balance. That isn't ideal scientifically, but maybe is okay. There is a question of what the surface (i.e., vegetation) type should be in those areas. If it's a grid cell that already has some vegetation present, then we can apply the vegetation fraction from the land-covered portion to the entire grid cell (Bill's note: I think that might be what is already done). For a land grid cell without any vegetation information, we guess we'll leave it as bare ground (we'll have big beaches in CLM!)... this doesn't feel ideal scientifically, but hopefully there aren't too many grid cells where this is happening.
 
 # August 4th, 2022
 
