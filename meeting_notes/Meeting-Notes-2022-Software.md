@@ -43,16 +43,25 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# August 17th, 2022
+# August 18th, 2022
 
 ## Agenda
 
 ## CTSM Software wins for the week
+- Baby shower for Danica and Adrianna was awesome.
+- FORTRAN is a language that you can be fluent in.
 
 ### FATES Update
 
 ### Short term issues/decisions
-- [ ] Outstanding PR's, notably prioritization for [FAN #767](https://github.com/ESCOMP/CTSM/pull/767).
+- [ ] Erik: Outstanding PR's, notably prioritization for [FAN #767](https://github.com/ESCOMP/CTSM/pull/767).
+- [ ] Erik: Passing filters into InitCold? I suggested this for #1787 I think I should probably
+withdraw that request.
+- ## Longer term issues/decisions
+- [ ] Erik: With the Norway connection being important I think perhaps we should get access to a
+Norway machine. Who? Is the Norway machine a standard part of ccs_config?
+- ## Information gathering that's needed
+- ## Brainstorming on new ideas
 
 
 # August 4th, 2022
