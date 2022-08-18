@@ -62,8 +62,9 @@ withdraw that request.
 Norway machine. Who? Is the Norway machine a standard part of ccs_config? Should we run testing
 there on a regular basis.
 - [ ] Erik/Kaveh: I'm going to work with Kaveh on the excess_ice tag together. Then we'll also do
-the PR's he's prepared. Doing two tags together, first just watching, second driving is probably a
-good way onboard someone onto the team.
+the PR's he's prepared. Doing two tags together, first just watching, second driving is a
+good way onboard someone onto the team. I think we should make that a standard way of bringing
+new people on.
 - ## Information gathering that's needed
 - ## Brainstorming on new ideas
 
