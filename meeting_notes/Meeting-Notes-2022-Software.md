@@ -43,6 +43,20 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# August 31st, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+
+### FATES Update
+
+### Short term issues/decisions:
+
+### Longer term issues/decisions
+- [ ] Greg: Some considerations of polymorphism
+
 # August 25th, 2022
 
 ## Agenda
@@ -68,6 +82,7 @@ Four level system:
 Expertise:
 - Negin: CTSM-WRF, NEON and subset_data
 - Adrianna/Jackie: FATES for NCAR folks
+- Greg/Ryan: FATES for non-NCAR folks
 
 In general direct people with issues to the expert. When they can't respond we point out they are out. If they get stuck they bring it up to the team, and then we work on it together (part of the reason why we should be most responsive to the team).
 
