@@ -43,6 +43,35 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# August 25th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+
+### FATES Update
+
+### Short term issues/decisions:
+
+### Longer term issues/decisions
+- [ ] Erik: Help Response levels. I want to get a handle on my own time spent on helping people, and think it would be good if we coordinate this. I suggest a four level response, with only one level being immediate.
+
+Four level system:
+- A CTSM-Software Team: (Bill, Adrianna, Negin, Sam, Naoki) should respond fairly quickly
+- B CTSM/CESM Leadership: (Will, Dave, Danica, Mariana) Respond quickly, but schedule
+- C CESM Wide at NCAR: Scheduled response
+- C CESM Active Collaborators: Schedule response
+- D CESM Wide: In general – make them go through the forum
+- D CESM Forums: Keith and I monitor daily, respond when mentioned, or answer doesn’t come
+
+Expertise:
+- Negin: CTSM-WRF, NEON and subset_data
+- Adrianna/Jackie: FATES for NCAR folks
+
+In general direct people with issues to the expert. When they can't respond we point out they are out. If they get stuck they bring it up to the team, and then we work on it together (part of the reason why we should be most responsive to the team).
+
+
 # August 18th, 2022
 
 ## Agenda
