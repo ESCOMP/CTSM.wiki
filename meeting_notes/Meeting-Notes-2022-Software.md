@@ -85,6 +85,7 @@ Expertise:
 - Greg/Ryan: FATES for non-NCAR folks
 
 In general direct people with issues to the expert. When they can't respond we point out they are out. If they get stuck they bring it up to the team, and then we work on it together (part of the reason why we should be most responsive to the team).
+- [ ] Adrianna: Design doc template.
 
 
 # August 18th, 2022
