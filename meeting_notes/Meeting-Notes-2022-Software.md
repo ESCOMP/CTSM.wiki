@@ -67,6 +67,11 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
+- [ ] Quick updates on outstanding projects, the list below is likely incomplete. This can also be something we discuss at another time...
+  - anomaly forcing (usermods_dirs?, compsets? documentation?)
+  - regional cases
+  - CTSM5.2 branch, (have we tried running with any of the updated datasets)?
+  - Others?  
 
 ### Longer term issues/decisions
 - [ ] Erik: Help Response levels. I want to get a handle on my own time spent on helping people, and think it would be good if we coordinate this. I suggest a four level response, with only one level being immediate.
