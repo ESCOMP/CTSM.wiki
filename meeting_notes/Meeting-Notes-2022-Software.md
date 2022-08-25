@@ -43,7 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# August 31st, 2022
+# September 1st, 2022
 
 ## Agenda
 
@@ -63,19 +63,18 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### CTSM Software wins for the week
 
-
 ### FATES Update
 
 ### Short term issues/decisions:  
 
 ### Longer term issues/decisions
-- [ ] Quick updates on outstanding projects, the list below is likely incomplete. This can also be something we discuss at another time...
+- [x] Quick updates on outstanding projects, the list below is likely incomplete. This can also be something we discuss at another time...
   - anomaly forcing (usermods_dirs?, compsets? documentation?)
   - regional cases
   - CTSM5.2 branch, (have we tried running with any of the updated datasets)?
   - Others?
 (Erik: We could make this kind of update a regular thing for important projects. Have to think how that would look...)
-- [ ] Erik: Help Response levels. I want to get a handle on my own time spent on helping people, and think it would be good if we coordinate this. I suggest a four level response, with only one level being immediate.
+- [x] Erik: Help Response levels. I want to get a handle on my own time spent on helping people, and think it would be good if we coordinate this. I suggest a four level response, with only one level being immediate.
 
 Four level system:
 - A CTSM-Software Team: (Bill, Adrianna, Negin, Sam, Naoki) should respond fairly quickly
@@ -93,6 +92,51 @@ Expertise:
 In general direct people with issues to the expert. When they can't respond we point out they are out. If they get stuck they bring it up to the team, and then we work on it together (part of the reason why we should be most responsive to the team).
 - [ ] Adrianna: Design doc template.
 
+## FAN updates
+
+Erik is doing 4 updates to different versions... will take longer than he originally thought, but not forever. He's probably 1/4 of the way done.
+
+## FATES update
+
+Working through a restart problem.
+
+Want to add a test to the FATES test suite that does longer runs.
+
+Want to get an ILAMB automated test going. Probably wouldn't be in the standard test suite, but could be run similarly. Probably, rather than giving you images, it would give you some summary numbers telling you the difference from the baseline.
+
+## Anomaly forcing
+
+Erik: we have an issue saying what to do. What's left to do is to bring this into a CDEPS tag and make it happen automatically. Probably fairly straightforward (involving some changes to namelist defaults), but Erik hasn't actually tried doing it.
+
+Will: Should also add some documentation of this.
+- Erik: ideally, in the end, this should just give you what you need automatically, so may not need a lot of documentation.
+- But there is some documentation that Sean added, which will need to be updated: what Sean added is for MCT rather than NUOPC. (The MCT documentation will still be around in the 5.0 release documentation.)
+
+## Making it clear what "done" looks like for an issue
+
+Adrianna has pointed out that it would help our issue management if we made it more clear what "done" looks like. Let's try to be more explicit about this moving forward.
+
+## CTSM5.2 branch
+
+Sam has been working on this – mostly focusing on making mksurfdata_esmf easier to use.
+
+## Response levels
+
+See Erik's proposed four-level system above.
+
+What does "fairly quickly" mean for responding to emails among the software team?
+- Bill's approach: use email for things that don't need an absolute immediate (within the day) response... using chat for things that need a more immediate response.
+
+Should we have more of an email ticketing system?
+- Is there an advantage of this over our existing systems (forums, GitHub)
+- Would GitHub Discussions be useful... or just one more thing?
+- Possible concern that someone would be uncomfortable posting basic questions in a public forum.
+
+There is some interest in at least exploring GitHub Discussions and seeing if it could work well... though concerns about overlap with the Forums. Maybe long-term we just keep one.... For now, if people email us, let's point people to Discussions.
+
+In terms of expertise:
+- For FATES, who should answer a question isn't necessarily clear-cut based on institution. Maybe it's more of a question of infrastructure/software vs. science.
+- We should be comfortable telling people that the point person on a particular topic is out but will answer this when back to work.
 
 # August 18th, 2022
 
