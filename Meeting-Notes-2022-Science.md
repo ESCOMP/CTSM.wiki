@@ -1,6 +1,20 @@
 # 2022 CTSM science meeting notes
 -----
 -----
+# Aug 25
+## Updates and Announcements
+- Welcome: 
+  - Many visitors!  
+- Wins & successes: 
+  - CESM tutorial!  Kudos to Peter and thanks to everyone who helped / presented
+  - Jackie's fire paper in PNAS.
+  
+## Danny Leung
+- *Dust updates*
+
+## James King 
+- *CESM2 LULCC ensemble*
+-----
 # Aug 11
 ## Updates and Announcements
 - Welcome: 
