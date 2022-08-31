@@ -53,6 +53,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
+- [ ] should we have a longer discussion on datasets for CTSM5.2 next week with Sam Levis?
 
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism
