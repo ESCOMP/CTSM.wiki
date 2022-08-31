@@ -54,7 +54,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Short term issues/decisions:
 - [ ] Should we have a longer discussion on datasets for CTSM5.2 next week with Sam Levis?
-- [ ] How are _Discussions_ working?  When / how do you want to start conditioning others to use them?
+- [ ] How are _Discussions_ working?  When / how do we want to start conditioning others to use them?
 
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism
