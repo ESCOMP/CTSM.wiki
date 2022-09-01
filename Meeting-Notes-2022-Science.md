@@ -16,7 +16,7 @@
 
 ## Negative runoff
   - [Discussion](https://github.com/ESCOMP/CTSM/discussions/1835)
-  - [Slides](https://docs.google.com/presentation/d/1r3jX8xg00fID8ujXn_XujXjD9X9gO1k3/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
+  - [Slides](https://docs.google.com/presentation/d/1KXViewzqME4nFFgSMDQDx5_UgKJ1QSxT/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
 -----
 # Aug 25
 ## Updates and Announcements
