@@ -1,6 +1,22 @@
 # 2022 CTSM science meeting notes
 -----
 -----
+# Sept 1
+## Updates and Announcements
+- Welcome:   
+
+- Wins & successes: 
+  - Dave and Danica were able to meet with Sarah Ruth and others at NSF
+
+## CESM academy
+  - Monthly engagement with CESM community
+  - short, focused trainings to compliment larger tutorials
+  - Brian asked if we'd like a CTSM focused session?
+
+## Negative runoff
+  - [Discussion](https://github.com/ESCOMP/CTSM/discussions/1835)
+  - [Slides](https://docs.google.com/presentation/d/1r3jX8xg00fID8ujXn_XujXjD9X9gO1k3/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
+-----
 # Aug 25
 ## Updates and Announcements
 - Welcome: 
