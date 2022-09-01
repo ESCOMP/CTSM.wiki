@@ -78,6 +78,7 @@ that are read in with Infinity, which I interpreted as missing value, but it's p
 indicate a large value. Nitrogen balance checks are an issue. I kind of want to move forward in the midst of
 a bunch of problems just to get us to the end of the merge and then bring in the group. But, I'm afraid that
 will cause problems harder to solve.
+- [ ] Erik: CGD Peeps be sure to take the CGD culture survey which will be announced today...
 
 ### Longer term issues/decisions
 
