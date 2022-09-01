@@ -43,7 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# September 1st, 2022
+# September 8th, 2022
 
 ## Agenda
 
@@ -53,11 +53,32 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
-- [ ] Should we have a longer discussion on datasets for CTSM5.2 next week with Sam Levis?
-- [ ] How are _Discussions_ working?  When / how do we want to start conditioning others to use them?
 
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism
+
+# September 1st, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+- Adrianna Ozone and externals update
+
+
+### FATES Update
+- [ ] Erik: Greg show us the FATES issue board you put together
+
+### Short term issues/decisions:
+- [ ] Should we have a longer discussion on datasets for CTSM5.2 next week with Sam Levis?
+- [ ] How are _Discussions_ working?  When / how do we want to start conditioning others to use them?
+- [ ] Erik: I am running into trouble with FAN. FAN doesn't work with threading (which is a problem for 
+running with CAM). It also doesn't work in DEBUG mode (which I might have solved). There are some fields
+that are read in with Infinity., which I interpreted as missing value, but it's possible it's intended to
+indicate a large value. Nitrogen balance checks are an issue. I kind of want to move forward in the midst of
+a bunch of problems just to get us to the end of the merge and then bring in the group. But, I'm afraid that
+will cause problems harder to solve.
+
+### Longer term issues/decisions
 
 # August 25th, 2022
 
