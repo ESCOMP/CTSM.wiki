@@ -7,6 +7,7 @@
 
 - Wins & successes: 
   - Dave and Danica were able to meet with Sarah Ruth and others at NSF
+  - No new babies yet...
 
 ## CESM academy
   - Monthly engagement with CESM community
