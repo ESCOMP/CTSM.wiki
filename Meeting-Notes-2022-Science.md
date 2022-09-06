@@ -1,11 +1,11 @@
 # 2022 CTSM science meeting notes
 -----
 -----
-# Sept 9
+# Sept 8
 ## Updates and Announcements
 - Welcome: Mahjabeen (Mim) Rahman, others?  
 
-- Wins & successes: 
+- Wins & successes: Peter's going to COP27 in Egypt as part of the NCAR delegation!
 
 ## Elin's updates on MIMICS+
 
