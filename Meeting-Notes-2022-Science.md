@@ -1,6 +1,16 @@
 # 2022 CTSM science meeting notes
 -----
 -----
+# Sept 9
+## Updates and Announcements
+- Welcome: Mahjabeen (Mim) Rahman, others?  
+
+- Wins & successes: 
+
+## Elin's updates on MIMICS+
+
+
+-----
 # Sept 1
 ## Updates and Announcements
 - Welcome:   
