@@ -70,10 +70,9 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
-- [ ] Design doc template?
 
 ### Longer term issues/decisions:
-- [ ] Datasets for CTSM5.2
+- [x] Datasets for CTSM5.2
 - [ ] Status of various tools
 
 # September 1st, 2022
