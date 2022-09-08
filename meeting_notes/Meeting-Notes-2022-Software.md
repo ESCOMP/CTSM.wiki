@@ -55,7 +55,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short term issues/decisions:
 
 ### Longer term issues/decisions
-- [ ] Greg: Some considerations of polymorphism- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
+- [ ] Greg: Some considerations of polymorphism
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
 - [ ] Design docs
 
 # September 8th, 2022
@@ -69,7 +70,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
-- Design doc template?
+- [ ] Design doc template?
 
 ### Longer term issues/decisions:
 - [ ] Datasets for CTSM5.2
