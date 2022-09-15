@@ -57,7 +57,28 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
-- [ ] Design docs
+- [x] Design docs
+
+## Design docs
+
+There is general support for the design doc template that Adrianna put together – thanks, Adrianna!
+
+There are potentially two purposes that these serve:
+1. Aiding an initial design review before implementation begins
+2. Long-term documentation of design / architectural decisions (particularly useful for big things)
+
+Where should we put these?
+- Possibly putting them in the issue, PR and/or ChangeLog (at least putting the relevant information there)
+  - Probably put it as a comment, possibly as part of the initial PR comment (as opposed to attaching a file)
+- For things we want to stick around longer-term – especially big, architectural decisions – putting them in the `doc/design` directory in the repository.
+
+We'll put the template in the repository.
+
+We'll be flexible and treat this as an evolving process – e.g., using this template as a guide but not necessarily feeling the need to fill out every section for everything.
+
+There's a balance here: we don't want to have design documents for every little thing, but we've probably been too much on the side of not having design documents when they would be helpful.
+
+Sam: Should we consider having an issue type with a template for this design doc, so that if people are opening an issue where they have an idea for a design they have a template that they can fill out?
 
 # September 8th, 2022
 
