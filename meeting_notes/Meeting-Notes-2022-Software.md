@@ -59,6 +59,26 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
 - [x] Design docs
 
+# September 22nd, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+
+### FATES Update
+
+### Short term issues/decisions:
+- [ ] Erik/Sam: How to handle lake datasets for depth. We have three files for depth 1850, 1900, 2017. If depth
+is just on the surface dataset it will be fixed at 1850 throughout a historical or future SSP. Also for a 2000 control if
+2017 is used it will be off. It would be better to have depth also be transient. Is that even a possibility? That
+would likely mess up the science when it changes. So it would take research science effort to have it be transient.
+Alternatively we could have it fixed for one year and would need to pick what year that should be (presumably 2017).
+
+### Longer term issues/decisions
+- [ ] Greg: Some considerations of polymorphism
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
+
 ## Design docs
 
 There is general support for the design doc template that Adrianna put together – thanks, Adrianna!
