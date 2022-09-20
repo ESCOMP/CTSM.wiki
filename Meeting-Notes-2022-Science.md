@@ -15,6 +15,7 @@
 ## If time allows:
 - Discussion on ET fluxes from CESM2 deforestation experiment.
 
+-----
 # Sept 8
 ## Updates and Announcements
 - Welcome: Mahjabeen (Mim) Rahman, others?  
