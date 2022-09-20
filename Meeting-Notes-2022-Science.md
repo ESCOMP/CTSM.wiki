@@ -1,13 +1,27 @@
 # 2022 CTSM science meeting notes
 -----
 -----
+
+# Sept 22
+## Updates and Announcements
+- Welcome: 
+
+- Wins & successes: 
+  - Congratulations Dave, new interim CGD director!
+  - Land Model Summit was excellent, as is the CTSM + FATES science and community.
+
+## Steve Raciti, visiting Boulder from Hofstra University, shares about his N deposition work.
+
+## If time allows:
+- Discussion on ET fluxes from CESM2 deforestation experiment.
+
 # Sept 8
 ## Updates and Announcements
 - Welcome: Mahjabeen (Mim) Rahman, others?  
 
 - Wins & successes: Peter's going to COP27 in Egypt as part of the NCAR delegation!
 
-## Elin's updates on MIMICS+
+## Elin Aas' updates on MIMICS+
 
 
 -----
