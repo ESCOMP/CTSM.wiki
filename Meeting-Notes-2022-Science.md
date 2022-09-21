@@ -14,7 +14,7 @@
 - Visiting Boulder from Hofstra University, shares about his N deposition work.
 
 ## If time allows:
-- Jackie presents on [Dear Colleague Letter: Planning Proposals to Catalyze Innovative and Inclusive Wildland Fire Science through Diverse Collaborations](https://www.nsf.gov/pubs/2022/nsf22122/nsf22122.jsp}
+- Jackie presents on [Dear Colleague Letter: Planning Proposals to Catalyze Innovative and Inclusive Wildland Fire Science through Diverse Collaborations](https://www.nsf.gov/pubs/2022/nsf22122/nsf22122.jsp)
 
 
 -----
