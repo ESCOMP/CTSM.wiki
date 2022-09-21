@@ -10,10 +10,12 @@
   - Congratulations Dave, new interim CGD director!
   - Land Model Summit was excellent, as is the CTSM + FATES science and community.
 
-## Steve Raciti, visiting Boulder from Hofstra University, shares about his N deposition work.
+## Steve Raciti, 
+- Visiting Boulder from Hofstra University, shares about his N deposition work.
 
 ## If time allows:
-- Discussion on ET fluxes from CESM2 deforestation experiment.
+- Jackie presents on [Dear Colleague Letter: Planning Proposals to Catalyze Innovative and Inclusive Wildland Fire Science through Diverse Collaborations](https://www.nsf.gov/pubs/2022/nsf22122/nsf22122.jsp}
+
 
 -----
 # Sept 8
