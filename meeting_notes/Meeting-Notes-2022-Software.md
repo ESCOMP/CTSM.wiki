@@ -43,7 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# September 15th, 2022
+# September 29th, 2022
 
 ## Agenda
 
@@ -78,6 +78,20 @@ Alternatively we could have it fixed for one year and would need to pick what ye
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
+
+# September 15th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+
+### FATES Update
+
+### Short term issues/decisions:
+
+### Longer term issues/decisions
+- [x] Design docs
 
 ## Design docs
 
