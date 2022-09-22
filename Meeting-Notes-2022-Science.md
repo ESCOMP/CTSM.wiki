@@ -7,14 +7,14 @@
 - Welcome: 
 
 - Wins & successes: 
+  - Baby Tiko arrived, congratulations Danica and Jon!
   - Congratulations Dave, new interim CGD director!
   - Land Model Summit was excellent, as is the CTSM + FATES science and community.
 
+- Announcement: Jackie introduces [Dear Colleague Letter: Planning Proposals to Catalyze Innovative and Inclusive Wildland Fire Science through Diverse Collaborations](https://www.nsf.gov/pubs/2022/nsf22122/nsf22122.jsp)
+
 ## Steve Raciti, 
 - Visiting Boulder from Hofstra University, shares about his N deposition work.
-
-## If time allows:
-- Jackie presents on [Dear Colleague Letter: Planning Proposals to Catalyze Innovative and Inclusive Wildland Fire Science through Diverse Collaborations](https://www.nsf.gov/pubs/2022/nsf22122/nsf22122.jsp)
 
 
 -----
