@@ -63,12 +63,14 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### CTSM Software wins for the week
 
+- Not a win, but we will miss Negin working with us.
+- Sam did get a couple tags in place
+- Naoki with mizuRoute has handling of irrigation, qgrwl field, and route_to_outlet in place
+
 ### FATES Update
 
 ### Short term issues/decisions:
 - [ ] Erik: Things to finish dropping support of MCT. https://github.com/orgs/ESCOMP/projects/2/views/12
-
-### Longer term issues/decisions
 
 
 # September 22nd, 2022
