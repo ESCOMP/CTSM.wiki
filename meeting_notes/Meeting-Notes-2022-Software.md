@@ -69,8 +69,14 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
-- [ ] Erik: Things to finish dropping support of MCT. https://github.com/orgs/ESCOMP/projects/2/views/12
+- [x] Erik: Things to finish dropping support of MCT. https://github.com/orgs/ESCOMP/projects/2/views/12
 
+## Extra testing for externals updates
+
+We wonder if it's worth adding a test to cover the NEON spinup. Bill thinks it might be overkill to have an extra test to cover just a few lines of code.
+
+Will suggests having a separate test suite that's run when updating externals that could include things like this. We like this idea.
+- We could consider not having baseline comparisons for this – or generate baselines on the previous tag before running this.
 
 # September 22nd, 2022
 
