@@ -55,6 +55,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short term issues/decisions:
 - [ ] Erik: Sparse grid status. Need to change forcing "mesh" to a list of disconnected points. I think we should make this something that we turn into a user-mod that we test, because of the effort to get it working. Should we checkin the forcing data and put it in the standard location? It's currently under scratch and only 4GB.
 - [ ] Erik: FAN work in CAM. We need to get a group together for this and look how this was done before.
+- [ ] Erik: Are all the direct_to_place fixes in place? https://github.com/ESCOMP/MOSART/pull/57
 
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism
