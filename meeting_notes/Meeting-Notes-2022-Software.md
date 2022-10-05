@@ -48,10 +48,13 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
+- ctsm5.1.dev111 brought work from a bunch of people to get NEON working again
 
 ### FATES Update
 
 ### Short term issues/decisions:
+- [ ] Erik: Sparse grid status. Need to change forcing "mesh" to a list of disconnected points. I think we should make this something that we turn into a user-mod that we test, because of the effort to get it working. Should we checkin the forcing data and put it in the standard location? It's currently under scratch and only 4GB.
+- [ ] Erik: FAN work in CAM. We need to get a group together for this and look how this was done before.
 
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism
