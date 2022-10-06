@@ -49,6 +49,9 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### CTSM Software wins for the week
 - ctsm5.1.dev111 brought work from a bunch of people to get NEON working again
+- Systems of oppression was good. You can watch it here for a limited time:
+https://operations.ucar.edu/erg
+An impactful insight for me was that racism was the coupling of prejudice with power. Minority groups by definition don't have power.
 
 ### FATES Update
 
@@ -58,8 +61,8 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: Are all the direct_to_place fixes in place? https://github.com/ESCOMP/MOSART/pull/57
 
 ### Longer term issues/decisions
-- [ ] Greg: Some considerations of polymorphism
-- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either.
+- [ ] Greg: Some considerations of polymorphism -- next time?
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either. -- next time?
 
 # September 29th, 2022
 
