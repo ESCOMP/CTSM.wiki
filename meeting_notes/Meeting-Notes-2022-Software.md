@@ -55,9 +55,9 @@ An impactful insight for me was that racism was the coupling of prejudice with p
 
 ### FATES Update
 link to long FATES notes: https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-03-2022
-- [PR914 (bareground & veg temp)](https://github.com/NGEET/fates/pull/914 ): will fix [908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908): and [911 (veg temp looping)](https://github.com/NGEET/fates/issues/911)
-- [PR1827 (updated test mods)](https://github.com/ESCOMP/CTSM/pull/1827):uncovered issues [908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908): & [911 (veg temp looping)](https://github.com/NGEET/fates/issues/911)
-- [PR1849 (add long term restarts)](https://github.com/ESCOMP/CTSM/pull/1849):still in testing to fix fates 
+- [PR914 (bareground & veg temp)](https://github.com/NGEET/fates/pull/914 ) will fix [908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908) and [911 (veg temp looping)](https://github.com/NGEET/fates/issues/911)
+- [PR1827 (updated test mods)](https://github.com/ESCOMP/CTSM/pull/1827) uncovered issues [908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908) & [911 (veg temp looping)](https://github.com/NGEET/fates/issues/911)
+- [PR1849 (add long term restarts)](https://github.com/ESCOMP/CTSM/pull/1849) still in testing to fix fates 
 [897(ERS test fail for long tests)](https://github.com/NGEET/fates/issues/897)
 
 ### Short term issues/decisions:
