@@ -56,13 +56,33 @@ An impactful insight for me was that racism was the coupling of prejudice with p
 ### FATES Update
 
 ### Short term issues/decisions:
-- [ ] Erik: Sparse grid status. Need to change forcing "mesh" to a list of disconnected points. I think we should make this something that we turn into a user-mod that we test, because of the effort to get it working. Should we checkin the forcing data and put it in the standard location? It's currently under scratch and only 4GB.
-- [ ] Erik: FAN work in CAM. We need to get a group together for this and look how this was done before.
-- [ ] Erik: Are all the direct_to_place fixes in place? https://github.com/ESCOMP/MOSART/pull/57
+- [x] Erik: Sparse grid status. Need to change forcing "mesh" to a list of disconnected points. I think we should make this something that we turn into a user-mod that we test, because of the effort to get it working. Should we checkin the forcing data and put it in the standard location? It's currently under scratch and only 4GB.
+- [x] Erik: FAN work in CAM. We need to get a group together for this and look how this was done before.
+- [x] Erik: Are all the direct_to_outlet fixes in place? https://github.com/ESCOMP/MOSART/pull/57
 
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism -- next time?
 - [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either. -- next time?
+
+## FATES updates
+
+Greg figured out exact restart issue around vegetation temperatures. The issue ended up being with the bare ground patch, and a mismatch between two loops.
+
+Ryan's thoughts on FATES-CTSM coupling:
+- He has been working on the FATES side of nutrients
+- A few people might start working on a design document to scope out changing the communication level with FATES: currently, have FATES patches communicating with CTSM patches. But because of nutrients, hydraulics and land use, thinking of having each FATES patch point to a column.
+  - Each patch would have its own column, so that each patch has its own nutrient and hydrologic environment.
+  - Bill: Currently, you can have multiple vegetated columns, although transient land use doesn't work with that yet. One concern is the computational expense. Would also probably want to treat conservation of below-ground water and energy more rigorously when changing column areas, splitting or merging columns.
+
+## Sparse grid
+
+Suggestion from Bob Oehmke is to create infinitesimally small points in the mesh that have no connectivity. Erik will try this.
+
+Erik suggests having a usermod directory for this and having a test for it.
+
+## Simulations for 5.2
+
+Are roughness changes in? No, these are still outstanding in https://github.com/ESCOMP/CTSM/pull/1596
 
 # September 29th, 2022
 
