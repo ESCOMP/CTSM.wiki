@@ -54,7 +54,7 @@ https://operations.ucar.edu/erg
 An impactful insight for me was that racism was the coupling of prejudice with power. Minority groups by definition don't have power.
 
 ### FATES Update
-link to long FATES notes: https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-03-2022
+link to long FATES notes: [Oct 3, 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-03-2022)
 - [CTSM_PR1827 (updated test mods)](https://github.com/ESCOMP/CTSM/pull/1827) uncovered issues [FATES_908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908) & [FATES_911 (veg temp looping)](https://github.com/NGEET/fates/issues/911)
 - [FATES_PR914 (bareground & veg temp)](https://github.com/NGEET/fates/pull/914 ) will fix [FATES_908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908) and [FATES_911 (veg temp looping)](https://github.com/NGEET/fates/issues/911)
 - [CTSM_PR1849 (add long term restarts)](https://github.com/ESCOMP/CTSM/pull/1849) still in testing to fix  
