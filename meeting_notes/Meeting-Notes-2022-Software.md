@@ -48,6 +48,24 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
+- 
+
+### FATES Update
+link to long FATES notes: [Oct 10, 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-10-2022)
+- [CTSM_PR1827 (updated test mods)](https://github.com/ESCOMP/CTSM/pull/1827) uncovered issues [FATES_908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908) & [FATES_911 (veg temp looping)](https://github.com/NGEET/fates/issues/911)
+
+
+### Short term issues/decisions:
+- [] 
+
+### Longer term issues/decisions
+- [] 
+
+# October 6th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
 - ctsm5.1.dev111 brought work from a bunch of people to get NEON working again
 - Systems of oppression was good. You can watch it here for a limited time:
 https://operations.ucar.edu/erg
