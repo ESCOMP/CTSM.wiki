@@ -57,7 +57,7 @@ link to long FATES notes: [Oct 10, 2022](https://github.com/NGEET/fates/wiki/202
 - [CTSM_PR1849 (add long restarts)](https://github.com/ESCOMP/CTSM/pull/1849) still in testing to fix  
 [FATES_897(ERS fail in long tests)](https://github.com/NGEET/fates/issues/897). Retest after [FATES_PR914](https://github.com/NGEET/fates/pull/914)
 
-- [E3SM#5106 (C-based harvests)](https://github.com/E3SM-Project/E3SM/pull/5106) in review. CTSM has [CTSM_PR1040 (area-based harvest)](https://github.com/ESCOMP/CTSM/pull/1040) , but needs to test read of LUH2 or update to streams [CTSM_1077 (read raw LUH2)](https://github.com/ESCOMP/CTSM/issues/1077)
+- [E3SM#5106 (C-based harvests)](https://github.com/E3SM-Project/E3SM/pull/5106) in review. [CTSM_PR1040 (area-based harvest)](https://github.com/ESCOMP/CTSM/pull/1040), need to test read of LUH2 or update to streams [CTSM_1077 (read raw LUH2)](https://github.com/ESCOMP/CTSM/issues/1077)
 
 ### Short term issues/decisions:
 - [ ] 
