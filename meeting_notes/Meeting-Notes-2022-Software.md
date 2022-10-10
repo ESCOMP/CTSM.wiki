@@ -43,7 +43,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
-# October 6th, 2022
+# October 13th, 2022
 
 ## Agenda
 
@@ -56,10 +56,10 @@ link to long FATES notes: [Oct 10, 2022](https://github.com/NGEET/fates/wiki/202
 
 
 ### Short term issues/decisions:
-- [] 
+- [ ] 
 
 ### Longer term issues/decisions
-- [] 
+- [ ] 
 
 # October 6th, 2022
 
