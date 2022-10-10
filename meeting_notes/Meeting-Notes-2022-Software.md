@@ -52,9 +52,9 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### FATES Update
 link to long FATES notes: [Oct 10, 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-10-2022)
-- [E3SM#5106 (C-based harvests)] Ryan started review](https://github.com/E3SM-Project/E3SM/pull/5106) will this also be compatible for CTSM, or CTSM updates needed? 
 - [FATES_PR914 (bareground & veg temp)](https://github.com/NGEET/fates/pull/914 ) will fix [FATES_908 (bare ground area_pft)](https://github.com/NGEET/fates/issues/908) and [FATES_911 (veg temp looping)](https://github.com/NGEET/fates/issues/911) Looks good, and Greg investigating expected differences.
 
+- [E3SM#5106 (C-based harvests)] in review](https://github.com/E3SM-Project/E3SM/pull/5106) Use this to motivate CTSM updates needed?
 
 ### Short term issues/decisions:
 - [ ] 
