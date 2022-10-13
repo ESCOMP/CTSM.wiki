@@ -48,7 +48,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
-- 
+- I got the sparse matrix case to work with NUOPC!
 
 ### FATES Update
 link to long FATES notes: [Oct 10, 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-10-2022)
@@ -63,7 +63,8 @@ link to long FATES notes: [Oct 10, 2022](https://github.com/NGEET/fates/wiki/202
 - [ ] 
 
 ### Longer term issues/decisions
-- [ ] 
+- [ ] Greg: Some considerations of polymorphism -- next time?
+- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either. -- next time?
 
 # October 6th, 2022
 
@@ -88,8 +89,7 @@ link to long FATES notes: [Oct 3, 2022](https://github.com/NGEET/fates/wiki/2022
 - [x] Erik: Are all the direct_to_outlet fixes in place? https://github.com/ESCOMP/MOSART/pull/57
 
 ### Longer term issues/decisions
-- [ ] Greg: Some considerations of polymorphism -- next time?
-- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either. -- next time?
+
 
 ## FATES updates
 
