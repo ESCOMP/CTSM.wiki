@@ -60,11 +60,11 @@ link to long FATES notes: [Oct 10, 2022](https://github.com/NGEET/fates/wiki/202
 - [E3SM#5106 (C-based harvests)](https://github.com/E3SM-Project/E3SM/pull/5106) in review. [CTSM_PR1040 (area-based harvest)](https://github.com/ESCOMP/CTSM/pull/1040), need to test read of LUH2 or update to streams [CTSM_1077 (read raw LUH2)](https://github.com/ESCOMP/CTSM/issues/1077)
 
 ### Short term issues/decisions:
-- [ ] 
+- [x] Update on regional script status
 
 ### Longer term issues/decisions
 - [ ] Greg: Some considerations of polymorphism -- next time?
-- [ ] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either. -- next time?
+- [x] Erik: I'd like to go through the "bug impacts science" list of issues. Can we mark most as "low priority" if they aren't important? Some are more involved and maybe can't be marked as low priority either. -- next time?
 
 # October 6th, 2022
 
