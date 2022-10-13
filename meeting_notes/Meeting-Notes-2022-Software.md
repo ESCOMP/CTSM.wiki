@@ -43,6 +43,21 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# October 20th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+### FATES Update
+
+### Short term issues/decisions:
+
+### Longer term issues/decisions:
+
+### Brainstorming on new ideas:
+- [ ] Erik: Gordon's point about things that are "experimental", don't fully work, but we need to come in so others can work on them. What are different ways to approach this? What standards do we need to insist on and what can we let slide for this category? What about maintaining long term branches for these type of efforts?
+
 # October 13th, 2022
 
 ## Agenda
