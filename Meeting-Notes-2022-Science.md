@@ -4,7 +4,7 @@
 # Oct 20
 ## Updates and Announcements
 - Welcome: 
-
+  - Guoqiang Tang, new to TSS!
 - Wins & successes: 
   - Baby Penelope arrived, congratulations Adrianna and Nic!
   - NEON tags made, container is built, and paper submitted to GCB. Huge thanks to Negin, Erik, Brian, Jim, Danica, Gordon, & Bill.
