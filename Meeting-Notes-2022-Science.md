@@ -1,6 +1,18 @@
 # 2022 CTSM science meeting notes
 -----
 -----
+# Oct 20
+## Updates and Announcements
+- Welcome: 
+
+- Wins & successes: 
+  - Baby Penelope arrived, congratulations Adrianna and Nic!
+
+## Discussion on CTSM5.2 results. 
+- Discussion can be found [here](https://www.google.com/url?q=https://github.com/ESCOMP/CTSM/discussions/1868&sa=D&source=calendar&ust=1666459114657018&usg=AOvVaw1UvtVmN6gR2wTbWoj6_Eak).
+- Summary slides are [here](https://www.google.com/url?q=https://docs.google.com/presentation/d/1fmReSb6XKQjChSjMTAxAp-p0BAR4HibsHya1y43udeg/edit?usp%3Dsharing&sa=D&source=calendar&ust=1666459114657018&usg=AOvVaw14Dvb_EkW8oPI1oOFuN3oT).
+ 
+---
 
 # Sept 22
 ## Updates and Announcements
