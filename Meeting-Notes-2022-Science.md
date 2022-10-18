@@ -4,7 +4,9 @@
 # Oct 20
 ## Updates and Announcements
 - Welcome: 
-  - Guoqiang Tang, new to TSS!
+  - Guoqiang Tang, new postdoc to TSS with Andy
+  - Yi-Shin Jang, visiting Sean
+  - Teagan King, joining to help with NEON
 - Wins & successes: 
   - Baby Penelope arrived, congratulations Adrianna and Nic!
   - NEON tags made, container is built, and paper submitted to GCB. Huge thanks to Negin, Erik, Brian, Jim, Danica, Gordon, & Bill.
