@@ -52,9 +52,16 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
+- [ ] Will plans to introduce [discussion feature re. CTSM5.2](https://github.com/ESCOMP/CTSM/discussions/1868) at CLM meeting today (this will not be a focus of the meeting).
+- [ ] What are happened in the CTSM5.2 BGC testing with transient lakes?  Are there additional 'issues' with LULCC?
 
 ### Longer term issues/decisions:
-
+- [ ] Science and SE priorities for CTSM5.x 
+    - [Roughness length](https://github.com/ESCOMP/CTSM/pull/1596)
+    - [Hillslope Hydrology](https://github.com/ESCOMP/CTSM/pull/1715)
+    - [Excess Ice](https://github.com/ESCOMP/CTSM/pull/1787)
+    - [SNICAR](https://github.com/ESCOMP/CTSM/pull/1861)
+    - Others?
 ### Brainstorming on new ideas:
 - [ ] Erik: Gordon's point about things that are "experimental", don't fully work, but we need to come in so others can work on them. What are different ways to approach this? What standards do we need to insist on and what can we let slide for this category? What about maintaining long term branches for these type of efforts?
 
