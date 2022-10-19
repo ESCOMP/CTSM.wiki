@@ -7,9 +7,12 @@
   - Guoqiang Tang, new postdoc to TSS with Andy
   - Yi-Shin Jang, visiting Sean
   - Teagan King, joining to help with NEON
-- Wins & successes: 
+  - Samar Minallah
+ 
+- Wins, successes, and chances to try again...: 
   - Baby Penelope arrived, congratulations Adrianna and Nic!
   - NEON tags made, container is built, and paper submitted to GCB. Huge thanks to Negin, Erik, Brian, Jim, Danica, Gordon, & Bill.
+  - Another NEON tag needs to be made, the container has to be rebuild, and paper resubmitted after being desk rejected by GCB...
 
 ## Discussion on CTSM5.2 results. 
 - Discussion can be found [here](https://www.google.com/url?q=https://github.com/ESCOMP/CTSM/discussions/1868&sa=D&source=calendar&ust=1666459114657018&usg=AOvVaw1UvtVmN6gR2wTbWoj6_Eak).
