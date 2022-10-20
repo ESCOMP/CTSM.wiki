@@ -58,7 +58,7 @@ link to long [FATES notes 17 October](https://github.com/NGEET/fates/wiki/2022-S
   - [917 (github automated issue to project board)](https://github.com/NGEET/fates/pull/917)
   - Of interest to CTSM? method from @glemieux
 - Still in testing
-  - [CTSM#1849 & 1827 (fates test updates)](https://github.com/ESCOMP/CTSM/pull/1849)
+  - [CTSM#1849 (exact restart) & 1827 (afoster fates test updates)](https://github.com/ESCOMP/CTSM/pull/1849)
 
 ### Short term issues/decisions:
 - [ ] Will plans to introduce [discussion feature re. CTSM5.2](https://github.com/ESCOMP/CTSM/discussions/1868) at CLM meeting today (this will not be a focus of the meeting).
