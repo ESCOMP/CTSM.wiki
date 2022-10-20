@@ -18,6 +18,16 @@
 - Discussion can be found [here](https://www.google.com/url?q=https://github.com/ESCOMP/CTSM/discussions/1868&sa=D&source=calendar&ust=1666459114657018&usg=AOvVaw1UvtVmN6gR2wTbWoj6_Eak).
 - Summary slides are [here](https://www.google.com/url?q=https://docs.google.com/presentation/d/1fmReSb6XKQjChSjMTAxAp-p0BAR4HibsHya1y43udeg/edit?usp%3Dsharing&sa=D&source=calendar&ust=1666459114657018&usg=AOvVaw14Dvb_EkW8oPI1oOFuN3oT).
 
+- Action items
+  - Spike in land C in 1940 due to lake data 1940, 1941 
+    - Talk to Inne (Sam L)
+  - Total global ecosystem C seems low
+  - Complete LU change datasets (Peter L)
+  - Wetlands 
+  - Compare GSWP3 to CRUJRA w/ modern CTSM tag
+  - Test new input data (TRENDY)
+
+
 - [meeting notes 20 October](https://docs.google.com/document/d/1E3-8Bgdp3rF2OG23mpE-7Y9zfvGxz0OnK1bOVk80VZ8/edit#heading=h.42xe76snam0r)
  
 ---
