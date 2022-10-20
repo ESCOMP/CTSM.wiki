@@ -61,18 +61,52 @@ link to long [FATES notes 17 October](https://github.com/NGEET/fates/wiki/2022-S
   - [CTSM#1849 (exact restart) & 1827 (afoster fates test updates)](https://github.com/ESCOMP/CTSM/pull/1849)
 
 ### Short term issues/decisions:
-- [ ] Will plans to introduce [discussion feature re. CTSM5.2](https://github.com/ESCOMP/CTSM/discussions/1868) at CLM meeting today (this will not be a focus of the meeting).
-- [ ] What are happened in the CTSM5.2 BGC testing with transient lakes?  Are there additional 'issues' with LULCC?
+- [x] Will plans to introduce [discussion feature re. CTSM5.2](https://github.com/ESCOMP/CTSM/discussions/1868) at CLM meeting today (this will not be a focus of the meeting).
+- [x] What are happened in the CTSM5.2 BGC testing with transient lakes?  Are there additional 'issues' with LULCC?
 
 ### Longer term issues/decisions:
-- [ ] Science and SE priorities for CTSM5.x 
+- [x] Science and SE priorities for CTSM5.x 
     - [Roughness length](https://github.com/ESCOMP/CTSM/pull/1596)
     - [Hillslope Hydrology](https://github.com/ESCOMP/CTSM/pull/1715)
     - [Excess Ice](https://github.com/ESCOMP/CTSM/pull/1787)
     - [SNICAR](https://github.com/ESCOMP/CTSM/pull/1861)
     - Others?
 ### Brainstorming on new ideas:
-- [ ] Erik: Gordon's point about things that are "experimental", don't fully work, but we need to come in so others can work on them. What are different ways to approach this? What standards do we need to insist on and what can we let slide for this category? What about maintaining long term branches for these type of efforts?
+- [x] Erik: Gordon's point about things that are "experimental", don't fully work, but we need to come in so others can work on them. What are different ways to approach this? What standards do we need to insist on and what can we let slide for this category? What about maintaining long term branches for these type of efforts?
+
+## subset_data update
+
+The one thing that isn't working in Negin's script is subsetting mesh files. Sam has an nco-based method for that piece. Sam is still using Negin's script for subsetting the surface dataset.
+
+Will asks if we can add the nco commands to the python script. Sam thinks that could be possible.
+
+Once we have this working, we can move ahead with the deprecation of MCT.
+
+## FATES GitHub action for automatically adding issues to project board
+
+https://github.com/NGEET/fates/pull/917
+
+## Handling negative ice runoff from ice sheets
+
+Bill described a proposed strategy from the LIWG to greatly reduce negative ice runoff from ice sheets by integrating in space and time. Feeling is that this is probably worth moving forward with.
+
+## Dealing with negative runoff
+
+Plan is to do three things:
+- Changing wetlands to bare ground [Bill]
+- River model option to make positive runoff offset negative [Erik]
+- (Hardest) global spreading of the remaining negative runoff, which we remove from positive runoff [TBD]
+  - Where would we want to do this? If it were in the land model, then you'd be spreading before dealing with the offsetting of positive with negative. So maybe spread in the river model or in the coupler? The coupler would have the advantage of only needing to do it once, not in each river model, but the implementation might be harder for that.
+
+## BGC testing with transient lakes
+
+Sam got BGC with transient lakes working for hybrid cases by bypassing the ch4 balance checks at the start of the run.
+
+Longer-term we should resolve this correctly (https://github.com/escomp/ctsm/issues/43)
+
+## Bringing in experimental / partially-working things
+
+We are happy to bring in experimental / partially-working things in some cases. We have done that for a number of things. It's often better to bring it in than to maintain a long-term branch, since the latter can have a high maintenance cost.
 
 # October 13th, 2022
 
