@@ -10,7 +10,7 @@
   - Samar Minallah
  
 - Wins, successes, and chances to try again...: 
-  - Baby Penelope arrived, congratulations Adrianna and Nic!
+  - Baby Penelope arrived, congratulations Adrianna and Nich!
   - NEON tags made, container is built, and paper submitted to GCB. Huge thanks to Negin, Erik, Brian, Jim, Danica, Gordon, & Bill.
   - Another NEON tag needs to be made, the container has to be rebuild, and paper resubmitted after being desk rejected by GCB...
 
