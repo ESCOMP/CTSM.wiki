@@ -50,6 +50,9 @@ By the way I think python SE development needs a community to collaborate on bes
 ### CTSM Software wins for the week
 
 ### FATES Update
+link to long [FATES notes 17 October](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-17-2022) 
+Testing regional subsetting method by @slevis 
+two regional subset methods [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) & [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
 
 ### Short term issues/decisions:
 - [ ] Will plans to introduce [discussion feature re. CTSM5.2](https://github.com/ESCOMP/CTSM/discussions/1868) at CLM meeting today (this will not be a focus of the meeting).
