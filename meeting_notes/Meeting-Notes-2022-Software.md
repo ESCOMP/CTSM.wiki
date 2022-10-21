@@ -43,6 +43,22 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# October 27th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+### FATES Update
+
+### Short term issues/decisions:
+- [ ] Erik: Proposal for turning direct_to_outlet on in MOSART. One way would be a user-mod directory that is turned
+on when it sees the compset uses MOM. This could be done either at the CESM level for all-active compsets, or in MOSART.
+Another way would be for the buildnml to query COMP_OCN and if it's MOM turn direct_to_outlet to true. The query could also
+be to check for either MOM or POP, or if COMP_OCN is not: socn, xocn, or docn.
+
+### Longer term issues/decisions:
+
 # October 20th, 2022
 
 ## Agenda
