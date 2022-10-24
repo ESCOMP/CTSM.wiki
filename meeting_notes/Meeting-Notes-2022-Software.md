@@ -50,6 +50,13 @@ By the way I think python SE development needs a community to collaborate on bes
 ### CTSM Software wins for the week
 
 ### FATES Update
+FATES notes Oct 24
+Nutrients - Ryan completed initial scoping work for CTSM-FATES (maybe early 2023)
+[CROPS - changes per nutrient work](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493)
+[FATESPR880 - nutrients v2](https://github.com/NGEET/fates/pull/880)
+Higher order history output CLM/ELM, abandon multiplexing? - Erik Kluzek & Ryan Knox per 880
+	Can CLM accommodate this with reliance on netcdf libraries?
+
 
 ### Short term issues/decisions:
 - [ ] Erik: Proposal for turning direct_to_outlet on in MOSART. One way would be a user-mod directory that is turned
