@@ -63,6 +63,11 @@ By the way I think python SE development needs a community to collaborate on bes
 on when it sees the compset uses MOM. This could be done either at the CESM level for all-active compsets, or in MOSART.
 Another way would be for the buildnml to query COMP_OCN and if it's MOM turn direct_to_outlet to true. The query could also
 be to check for either MOM or POP, or if COMP_OCN is not: socn, xocn, or docn.
+- [ ] Erik: When ctsm5.2 comes to main the surface datasets and thus answers will change for all physics options.
+Should we continue to make answer changing ctsm5.2 tags or fairly quickly go to ctsm5.3 tags, once we have something
+that changes answers?
+- [ ] Erik/Bill: Also along with above should the one change for clm5_2 physics be to do beaches rather than wetlands for
+coastal/islands that disagree with ocean mask?
 
 ### Longer term issues/decisions:
 
