@@ -70,6 +70,8 @@ that changes answers?
 coastal/islands that disagree with ocean mask?
 
 ### Longer term issues/decisions:
+- [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues
+can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
 
 # October 20th, 2022
 
