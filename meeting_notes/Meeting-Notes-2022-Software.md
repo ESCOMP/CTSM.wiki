@@ -59,19 +59,13 @@ By the way I think python SE development needs a community to collaborate on bes
 
 
 ### Short term issues/decisions:
-- [ ] Erik: Proposal for turning direct_to_outlet on in MOSART. One way would be a user-mod directory that is turned
-on when it sees the compset uses MOM. This could be done either at the CESM level for all-active compsets, or in MOSART.
-Another way would be for the buildnml to query COMP_OCN and if it's MOM turn direct_to_outlet to true. The query could also
-be to check for either MOM or POP, or if COMP_OCN is not: socn, xocn, or docn.
-- [ ] Erik: When ctsm5.2 comes to main the surface datasets and thus answers will change for all physics options.
-Should we continue to make answer changing ctsm5.2 tags or fairly quickly go to ctsm5.3 tags, once we have something
-that changes answers?
-- [ ] Erik/Bill: Also along with above should the one change for clm5_2 physics be to do beaches rather than wetlands for
-coastal/islands that disagree with ocean mask?
+- [ ] Erik: Proposal for turning direct_to_outlet on in MOSART. One way would be a user-mod directory that is turned on when it sees the compset uses MOM. This could be done either at the CESM level for all-active compsets, or in MOSART. Another way would be for the buildnml to query COMP_OCN and if it's MOM turn direct_to_outlet to true. The query could also be to check for either MOM or POP, or if COMP_OCN is not: socn, xocn, or docn.
+- [ ] Erik: When ctsm5.2 comes to main the surface datasets and thus answers will change for all physics options. Should we continue to make answer changing ctsm5.2 tags or fairly quickly go to ctsm5.3 tags, once we have something that changes answers?
+- [ ] Erik/Bill: Also along with above should the one change for clm5_2 physics be to do beaches rather than wetlands for coastal/islands that disagree with ocean mask?
+    - Bill: How important is it to have this option differ for 5_2 vs. 5_1, and more generally how important is it to introduce a 5_2 physics option? I realized that a lot of changes are needed to introduce a new 5_2 physics option. (This is another thing that I think will become easier once we pythonize build-namelist.)
 
 ### Longer term issues/decisions:
-- [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues
-can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
+- [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
 
 # October 20th, 2022
 
