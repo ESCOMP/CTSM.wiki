@@ -54,6 +54,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Nutrients - Ryan completed initial scoping work for CTSM-FATES (maybe early 2023)
   - [CROPS - changes per nutrient work](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493)
   - [FATES-PR880 - nutrients v2](https://github.com/NGEET/fates/pull/880)
+  - Update to filters in CTSM? See: https://docs.google.com/spreadsheets/d/1GHu8gEDWAjPJCI1Afyt2IQOaQujh-G9_p2HbMEFiBoU/edit?usp=sharing
 - Higher order history output CLM/ELM, abandon multiplexing? - Erik Kluzek & Ryan Knox per FATES-PR880
   - Can CLM accommodate this with reliance on netcdf libraries?
 - Subset data 
