@@ -63,16 +63,58 @@ By the way I think python SE development needs a community to collaborate on bes
   - This will take nco commands from [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) and add it to[CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
 
 ### Short term issues/decisions:
-- [ ] Erik: Proposal for turning direct_to_outlet on in MOSART. One way would be a user-mod directory that is turned on when it sees the compset uses MOM. This could be done either at the CESM level for all-active compsets, or in MOSART. Another way would be for the buildnml to query COMP_OCN and if it's MOM turn direct_to_outlet to true. The query could also be to check for either MOM or POP, or if COMP_OCN is not: socn, xocn, or docn.
-- [ ] Erik: When ctsm5.2 comes to main the surface datasets and thus answers will change for all physics options. Should we continue to make answer changing ctsm5.2 tags or fairly quickly go to ctsm5.3 tags, once we have something that changes answers?
-- [ ] Erik/Bill: Also along with above should the one change for clm5_2 physics be to do beaches rather than wetlands for coastal/islands that disagree with ocean mask?
+- [x] Erik: Proposal for turning direct_to_outlet on in MOSART. One way would be a user-mod directory that is turned on when it sees the compset uses MOM. This could be done either at the CESM level for all-active compsets, or in MOSART. Another way would be for the buildnml to query COMP_OCN and if it's MOM turn direct_to_outlet to true. The query could also be to check for either MOM or POP, or if COMP_OCN is not: socn, xocn, or docn.
+- [x] Erik: When ctsm5.2 comes to main the surface datasets and thus answers will change for all physics options. Should we continue to make answer changing ctsm5.2 tags or fairly quickly go to ctsm5.3 tags, once we have something that changes answers?
+- [x] Erik/Bill: Also along with above should the one change for clm5_2 physics be to do beaches rather than wetlands for coastal/islands that disagree with ocean mask?
     - Bill: How important is it to have this option differ for 5_2 vs. 5_1, and more generally how important is it to introduce a 5_2 physics option? I realized that a lot of changes are needed to introduce a new 5_2 physics option. (This is another thing that I think will become easier once we pythonize build-namelist.)
-- [ ] Bill: Do we want the negative runoff fixes (https://github.com/ESCOMP/CTSM/discussions/1835#discussioncomment-3926444) to only apply for fully-coupled cases, or for all cases? (See also some discussion in https://github.com/ESCOMP/CTSM/issues/1878 )
-- [ ] Bill: Connected with the above point: it seems like `LND_TUNING_MODE` should be set to use the CAM-specific tunings when doing a cplhist-forced run. Is that what's typically done?
-- [ ] Erik: Should the I1Pt compsets set to use the new 2018_control and 2018-PD_transient use-cases I'm setting up?
+- [x] Bill: Do we want the negative runoff fixes (https://github.com/ESCOMP/CTSM/discussions/1835#discussioncomment-3926444) to only apply for fully-coupled cases, or for all cases? (See also some discussion in https://github.com/ESCOMP/CTSM/issues/1878 )
+- [x] Bill: Connected with the above point: it seems like `LND_TUNING_MODE` should be set to use the CAM-specific tunings when doing a cplhist-forced run. Is that what's typically done?
+- [x] Erik: Should the I1Pt compsets set to use the new 2018_control and 2018-PD_transient use-cases I'm setting up?
 
 ### Longer term issues/decisions:
 - [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
+
+## New filters for FATES
+
+We support Ryan's ideas for new filters for the sake of FATES.
+
+## When should the new runoff handling apply?
+
+Two main questions:
+1. Should these things apply only in coupled runs, or all?
+2. Should these things apply only in ctsm5_2 or all phys versions?
+
+On question (1), the river model changes are probably the more important. There is probably some scientific benefit to only applying these in coupled cases where they're needed.
+
+The wetland change can apply to clm51 and beyond – no need for a new clm52 for that. That's going to be awkward for the river model changes, though.
+
+The initial plan will be:
+- Do *not* depend on coupled vs. uncoupled (we might revisit that)
+- Wetland change will apply to clm51 and beyond; river model changes will be the new river model default (not depending on CTSM physics version)
+
+Keith notes that the differences from the direct_to_outlet+wet2veg in terms of runoff are small.
+
+## LND_TUNING_MODE
+
+Bill: it seems like `LND_TUNING_MODE` should be set to use the CAM-specific tunings when doing a cplhist-forced run. Is that what's typically done?
+
+Keith: For the official spinups for CESM2, he used CLM5_CAM6 tunings for the CPLHIST-based spinups.
+
+## How are we defining CLM52?
+
+Erik points out that we're going to use new surface datasets that apply to all physics options. Do we want to put new answer changes in CLM52, or quickly move on to CLM53?
+
+In the past, we've used a change in the tag version to indicate the introduction of a new physics version, without implying a change in the behavior of past physics versions. CLM52 will differ in that it implies a change to all previous physics versions.
+
+People are okay with the idea that we will introduce a CLM53 once we want new answer changes beyond the new surface datasets.
+
+## Version of CLM physics in runs towards CESM3
+
+We notice that they're currently using CLM50... we should suggest changing to CLM51.
+
+## Use case for I1Pt compsets
+
+Will: The I1Pt compsets will probably be used for a variety of purposes, so doesn't want these to be tied too much to NEON. But doesn't see strong arguments one way or the other. Would ideally like it to be clear to users that you might need to change this whenever running an I1Pt compset.
 
 # October 20th, 2022
 
