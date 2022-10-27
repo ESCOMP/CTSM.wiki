@@ -48,6 +48,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
+- CGD-DEI lunch about MGEN yesterday
 
 ### FATES Update
 [FATES notes Oct 24](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-24-2022)
@@ -68,6 +69,7 @@ By the way I think python SE development needs a community to collaborate on bes
     - Bill: How important is it to have this option differ for 5_2 vs. 5_1, and more generally how important is it to introduce a 5_2 physics option? I realized that a lot of changes are needed to introduce a new 5_2 physics option. (This is another thing that I think will become easier once we pythonize build-namelist.)
 - [ ] Bill: Do we want the negative runoff fixes (https://github.com/ESCOMP/CTSM/discussions/1835#discussioncomment-3926444) to only apply for fully-coupled cases, or for all cases? (See also some discussion in https://github.com/ESCOMP/CTSM/issues/1878 )
 - [ ] Bill: Connected with the above point: it seems like `LND_TUNING_MODE` should be set to use the CAM-specific tunings when doing a cplhist-forced run. Is that what's typically done?
+- [ ] Erik: Should the I1Pt compsets set to use the new 2018_control and 2018-PD_transient use-cases I'm setting up?
 
 ### Longer term issues/decisions:
 - [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
