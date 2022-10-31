@@ -54,8 +54,7 @@ By the way I think python SE development needs a community to collaborate on bes
 [FATES notes Oct 31](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-31-2022)
 - Short term: no CTSM api impact changes coming
   - integration of [788 (crown damage)](https://github.com/NGEET/fates/pull/788), [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916), [891 (grass fire handling)](https://github.com/NGEET/fates/pull/891)
-- Long term
-  - integration of [851 (hydro stability)](https://github.com/NGEET/fates/pull/851), [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880), [888 (ELM c-based harvest)](https://github.com/NGEET/fates/pull/888)
+- Long term: integration of [851 (hydro stability)](https://github.com/NGEET/fates/pull/851), [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880), [888 (ELM c-based harvest)](https://github.com/NGEET/fates/pull/888)
 
  - MCT & regional subset data
    - Negin working on [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
