@@ -59,7 +59,9 @@ By the way I think python SE development needs a community to collaborate on bes
 
  - MCT & regional subset data
    - Negin working on [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
-   - nco two-line not long term solution due to CIME dependance for modules [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584)
+   - [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) is NOT long term solution (CIME dependance for module compatibility)
+   - gnu MCT fail https://github.com/ESCOMP/CTSM/issues/1887#issuecomment-1295665202
+     - Erik work around
 
 ### Short term issues/decisions:
 
