@@ -58,8 +58,8 @@ By the way I think python SE development needs a community to collaborate on bes
   - integration of [851 (hydro stability)](https://github.com/NGEET/fates/pull/851), [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880), [888 (ELM c-based harvest)](https://github.com/NGEET/fates/pull/888)
 
  - MCT & regional subset data
-  - Negin working on [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
-  - nco two-line not long term solution due to CIME dependance for modules [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584)
+   - Negin working on [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
+   - nco two-line not long term solution due to CIME dependance for modules [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584)
 
 ### Short term issues/decisions:
 
