@@ -67,6 +67,11 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Short term issues/decisions:
 - [ ] Negin: Update on the regional mesh subset_data work.
 - [ ] Bill: planning to move ahead with other changes to mksurfdata (to handle coastal areas more rigorously)
+- [ ] Erik: Two NEON questions. I have it setup to run KONA and STER with BGC/Crop, if you really do want to run with SP
+or BGC without CROP, you'd need to explicitly do this afterwards.
+- [ ] Erik: The other NEON/subset_data question is that when you set dompft to a natural veg type the PCT_CFT array is still filled,
+I wonder if it should be reset just so that it "looks right". Otherwise it looks "wrong". It doesn't honestly cause a problem, but it
+gives me pause when I look at the datasets. There is a similar problem for a AG site.
 
 ### Longer term issues/decisions:
 - [ ] Erik: For the long term is SLIM something that LMWG supports? I think the long term support of it won't be a lot, maybe a few hours a month at most (it'll be similar to support of RTM/MOSART). But it is non-zero. One reason for LMWG to support it is that it's code base is more similar to CTSM than CAM.
