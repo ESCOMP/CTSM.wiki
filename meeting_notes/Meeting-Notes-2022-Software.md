@@ -71,6 +71,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Erik: For the long term is SLIM something that LMWG supports? I think the long term support of it won't be a lot, maybe
 a few hours a month at most (it'll be similar to support of RTM/MOSART). But it is non-zero. One reason for LMWG to support it is that
 it's code base is more similar to CTSM than CAM.
+- [ ] Erik: I'm noticing glitchy issues with run_neon.py that indicate to me that we should add more testing for it. Currently we only have a few tests that run it at the system level. I think the guts should be moved to the python/ctsm directory and then unit and system python tests be added. Specifically we want to make sure all of the command line options work and continue to work.
 - [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
 
 # October 27th, 2022
