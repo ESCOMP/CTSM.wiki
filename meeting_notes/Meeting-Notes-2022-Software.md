@@ -66,7 +66,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Short term issues/decisions:
 - [ ] Negin: Update on the regional mesh subset_data work.
-- [ ] Bill: still planning to do other changes to mksurfdata (to handle coastal areas more rigorously), but okay to delay these a week or two?
+- [ ] Bill: planning to move ahead with other changes to mksurfdata (to handle coastal areas more rigorously)
 
 ### Longer term issues/decisions:
 - [ ] Erik: For the long term is SLIM something that LMWG supports? I think the long term support of it won't be a lot, maybe a few hours a month at most (it'll be similar to support of RTM/MOSART). But it is non-zero. One reason for LMWG to support it is that it's code base is more similar to CTSM than CAM.
