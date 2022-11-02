@@ -49,6 +49,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### CTSM Software wins for the week
 - Nice to have Negin back as our guest.
+- We had a planning session about SLIM that happened and went well.
 - Danny was able to show that he gets similar results with his dust model updated to ctsm5.1.dev106
 ![Screenshot 2022-10-31 at 5 12 05 PM](https://user-images.githubusercontent.com/11545792/199417704-33a3d91f-2080-48e2-a15d-ae6950a74286.png)
 
