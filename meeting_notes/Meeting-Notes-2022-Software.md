@@ -48,7 +48,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
-- 
+- Nice to have Negin back as our guest.
+- Danny was able to show that he gets similar results with his dust model updated to ctsm5.1.dev106
 
 ### FATES Update
 [FATES notes Oct 31](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#october-31-2022)
