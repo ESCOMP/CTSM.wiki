@@ -71,7 +71,7 @@ By the way I think python SE development needs a community to collaborate on bes
   - with filters at patch and column levels, use filter most appropriate for process
   - work on fates side to identify columns for fates use (crop or natural)
   - would clean up and clear up code by removing /if/else statements
-  - Ryan Knox needs this for nutrient work, and will add filters incrementally. 
+  - Ryan Knox needs this for [nutrient work (CTSM 1046)](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493), and will add filters incrementally. 
   - Greg suggests sketching it out in design document to build off of later
 
 ### Short term issues/decisions:
