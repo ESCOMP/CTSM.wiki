@@ -66,6 +66,7 @@ By the way I think python SE development needs a community to collaborate on bes
      - Erik work around
 
 - Filtering discussion
+  - [Updated filter map concept](https://docs.google.com/spreadsheets/d/1GHu8gEDWAjPJCI1Afyt2IQOaQujh-G9_p2HbMEFiBoU/edit#gid=0)
   - FATES group agrees this is a good idea
   - with filters at patch and column levels, use filter most appropriate for process
   - work on fates side to identify columns for fates use (crop or natural)
