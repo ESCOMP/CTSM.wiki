@@ -65,20 +65,36 @@ By the way I think python SE development needs a community to collaborate on bes
      - Erik work around
 
 ### Short term issues/decisions:
-- [ ] Negin: Update on the regional mesh subset_data work.
-- [ ] Bill: planning to move ahead with other changes to mksurfdata (to handle coastal areas more rigorously)
-- [ ] Erik: Three NEON questions. I have it setup to run KONA and STER with BGC/Crop, if you really do want to run with SP
-or BGC without CROP, you'd need to explicitly do this afterwards. Also because there are now two compsets for run_neon.py you
-have to overwrite the previous main case that you clone from. This could be more robust by checking the compset of
-the case being cloned from. I think that's the right thing to do.
-- [ ] Erik: The other NEON/subset_data question is that when you set dompft to a natural veg type the PCT_CFT array is still filled,
-I wonder if it should be reset just so that it "looks right". Otherwise it looks "wrong". It doesn't honestly cause a problem, but it
-gives me pause when I look at the datasets. There is a similar problem for a AG site.
+- [x] Negin: Update on the regional mesh subset_data work.
+- [x] Bill: planning to move ahead with other changes to mksurfdata (to handle coastal areas more rigorously)
+- [x] Erik: Three NEON questions. I have it setup to run KONA and STER with BGC/Crop, if you really do want to run with SP or BGC without CROP, you'd need to explicitly do this afterwards. Also because there are now two compsets for run_neon.py you have to overwrite the previous main case that you clone from. This could be more robust by checking the compset of the case being cloned from. I think that's the right thing to do.
+- [x] Erik: The other NEON/subset_data question is that when you set dompft to a natural veg type the PCT_CFT array is still filled, I wonder if it should be reset just so that it "looks right". Otherwise it looks "wrong". It doesn't honestly cause a problem, but it gives me pause when I look at the datasets. There is a similar problem for a AG site.
 
 ### Longer term issues/decisions:
 - [ ] Erik: For the long term is SLIM something that LMWG supports? I think the long term support of it won't be a lot, maybe a few hours a month at most (it'll be similar to support of RTM/MOSART). But it is non-zero. One reason for LMWG to support it is that it's code base is more similar to CTSM than CAM.
 - [ ] Erik: I'm noticing glitchy issues with run_neon.py that indicate to me that we should add more testing for it. Currently we only have a few tests that run it at the system level. I think the guts should be moved to the python/ctsm directory and then unit and system python tests be added. Specifically we want to make sure all of the command line options work and continue to work.
 - [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
+
+## Keith L's Newton-Krylov method
+
+Keith L is close to getting his Newton-Krylov method working. In contrast to CN-Matrix, it doesn't assume linearity, so will hopefully be useful for MIMICS.
+
+Keith wonders if it could be a helpful method for FATES as well. Ryan suggests talking to Charlie about this.
+
+## New approach for mesh files for regional cases
+
+Rather than subsetting mesh files, Negin's new approach involves creating a mesh from the center coordinates on the surface dataset. This works for curvilinear grids, though not for unstructured grids; feeling is that that is probably an uncommon use case for regional cases.
+- There is a separate workflow that could be used for unstructured grids.
+
+The new approach also leverages dask arrays for the sake of performance.
+
+Negin will open a new PR for this, since the old PR was based on the approach of subsetting an existing mesh file.
+
+## Compset for NEON cases
+
+Suggestion of using BGC-Crop for everything. (It shouldn't matter much, if at all, to use BGC-Crop for sites without crop.)
+
+For FATES, though, you currently can't run with crop. So, given that issue, let's not change the compset across the board to BGC-Crop.
 
 # October 27th, 2022
 
