@@ -1,7 +1,21 @@
 # 2022 CTSM science meeting notes
 -----
 -----
-# Nov 2
+# Nov 17
+
+## Updates and Announcements
+- Welcome:
+
+- Wins, successes, and chances to try again...
+
+- LMWG workshop
+
+## Follow up on surface dataset issues:
+
+## CTSM 6: Roadmap, milestones & priorities?
+
+-----
+# Nov 3
 
 ## Updates and Announcements
 - Welcome:
