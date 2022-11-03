@@ -7,7 +7,10 @@
 - Welcome:
   - Linnia Hawkins, new postdoc with LEAP
 
-- Wins, successes, and chances to try again...: 
+- Wins, successes, and chances to try again...
+  - Sam L. worked through some surface data issues to run CESM with unstructured grid.
+  - Keith L. seems close to having an N-K solver for soil BGC spinup.
+ 
 
 ## Aleya Kaushik presents her drought work.
 
