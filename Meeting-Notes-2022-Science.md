@@ -1,6 +1,17 @@
 # 2022 CTSM science meeting notes
 -----
 -----
+# Nov 2
+
+## Updates and Announcements
+- Welcome:
+  - Linnia Hawkins, new postdoc with LEAP
+
+- Wins, successes, and chances to try again...: 
+
+## Aleya Kaushik presents her drought work.
+
+-----
 # Oct 20
 ## Updates and Announcements
 - Welcome: 
