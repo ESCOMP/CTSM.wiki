@@ -43,6 +43,29 @@ By the way I think python SE development needs a community to collaborate on bes
 - Jan 5th, 2023 -- First meeting of the new year
 - Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
 
+# November 10, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+
+### FATES Update
+
+### Short term issues/decisions:
+
+### Longer term issues/decisions:
+- [ ] Erik: We had some offline discussion about keeping healthy lines of communication open. Talking about our work
+as we are making decisions works better than working in isolation and then others having issues with the completed work. How
+do we keep these lines open? Does everyone feel able to ask for help or questions on your work? Beatrice's communication
+model of Frisbee vs. Shotput helps with this. As well as the idea of psychological safety. Do we feel safe enough to bring up
+problems, or admit not knowing something? The ability to have difficult conversations also rests on our level of trust with each
+other. The one idea I have here right now is to make sure we all have an open Google chat line with each other? And possibly we should
+make a point of doing a small project with someone we haven't worked with before? This will need some long term thinking and
+we'll need to come back to it...
+- [ ] Erik: For the long term is SLIM something that LMWG supports? I think the long term support of it won't be a lot, maybe a few hours a month at most (it'll be similar to support of RTM/MOSART). But it is non-zero. One reason for LMWG to support it is that it's code base is more similar to CTSM than CAM.
+- [ ] Erik: I'm noticing glitchy issues with run_neon.py that indicate to me that we should add more testing for it. Currently we only have a few tests that run it at the system level. I think the guts should be moved to the python/ctsm directory and then unit and system python tests be added. Specifically we want to make sure all of the command line options work and continue to work.
+- [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
 # November 3, 2022
 
 ## Agenda
