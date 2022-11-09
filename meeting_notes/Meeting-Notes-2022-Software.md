@@ -48,7 +48,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
-
+- Have a PR for regional work
+- Bill helped me solve a python issue in 2 seconds
 
 ### FATES Update
 
