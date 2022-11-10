@@ -80,24 +80,36 @@ Ryan Knox pointed out that there is overlap with this work and a move towards pa
   - Jessie Needham, C Koven testing new respiration model
 
 ### Short term issues/decisions:
-- [ ] Erik: FYI. mizuRoute Lake will need a different grid. Thinking about names like: hcru_hcru_mt13_rHDMA-lake
-- [ ] Erik: Planning issue for ndep. Mariana implemented passing ndep in datm, so now it appears that ndep comes
-both from datm and CTSM which is confusing. It will likely change answers to start using ndep from datm. And what
-do we do about ndep from CAM for non WACCM cases? There's an issue in CAM to pass ndep, but it's not done as far 
-as I can tell.
+- [x] Erik: FYI. mizuRoute Lake will need a different grid. Thinking about names like: hcru_hcru_mt13_rHDMA-lake
+- [x] Erik: Planning issue for ndep. Mariana implemented passing ndep in datm, so now it appears that ndep comes both from datm and CTSM which is confusing. It will likely change answers to start using ndep from datm. And what do we do about ndep from CAM for non WACCM cases? There's an issue in CAM to pass ndep, but it's not done as far as I can tell.
+- [x] Longwave issue
+- [x] How are discussions working?
 
 ### Longer term issues/decisions:
-- [ ] Erik: We had some offline discussion about keeping healthy lines of communication open. Talking about our work
-as we are making decisions works better than working in isolation and then others having issues with the completed work. How
-do we keep these lines open? Does everyone feel able to ask for help or questions on your work? Beatrice's communication
-model of Frisbee vs. Shotput helps with this. As well as the idea of psychological safety. Do we feel safe enough to bring up
-problems, or admit not knowing something? The ability to have difficult conversations also rests on our level of trust with each
-other. The one idea I have here right now is to make sure we all have an open Google chat line with each other? And possibly we should
-make a point of doing a small project with someone we haven't worked with before? This will need some long term thinking and
-we'll need to come back to it...
-- [ ] Erik: For the long term is SLIM something that LMWG supports? I think the long term support of it won't be a lot, maybe a few hours a month at most (it'll be similar to support of RTM/MOSART). But it is non-zero. One reason for LMWG to support it is that it's code base is more similar to CTSM than CAM.
-- [ ] Erik: I'm noticing glitchy issues with run_neon.py that indicate to me that we should add more testing for it. Currently we only have a few tests that run it at the system level. I think the guts should be moved to the python/ctsm directory and then unit and system python tests be added. Specifically we want to make sure all of the command line options work and continue to work.
-- [ ] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
+- [ ] Erik: We had some offline discussion about keeping healthy lines of communication open. Talking about our work as we are making decisions works better than working in isolation and then others having issues with the completed work. How do we keep these lines open? Does everyone feel able to ask for help or questions on your work? Beatrice's communication model of Frisbee vs. Shotput helps with this. As well as the idea of psychological safety. Do we feel safe enough to bring up problems, or admit not knowing something? The ability to have difficult conversations also rests on our level of trust with each other. The one idea I have here right now is to make sure we all have an open Google chat line with each other? And possibly we should make a point of doing a small project with someone we haven't worked with before? This will need some long term thinking and we'll need to come back to it...
+- [x] Erik: For the long term is SLIM something that LMWG supports? I think the long term support of it won't be a lot, maybe a few hours a month at most (it'll be similar to support of RTM/MOSART). But it is non-zero. One reason for LMWG to support it is that it's code base is more similar to CTSM than CAM.
+- [x] Erik: I'm noticing glitchy issues with run_neon.py that indicate to me that we should add more testing for it. Currently we only have a few tests that run it at the system level. I think the guts should be moved to the python/ctsm directory and then unit and system python tests be added. Specifically we want to make sure all of the command line options work and continue to work.
+- [x] Erik: I'm noticing we are opening new issues for existing issues. I think making sure we search for relevant older issues can be helpful for that. Also some issues are hard to figure out what the "definition of done" is. It would be good to have this in mind when we create an issue (unless the purpose is for discussion, when it should be opened as a discussion). It would be good to be able to close many issues that have been mostly addressed.
+
+## Pasture
+
+Jackie's impression is that we should have a larger group discussion on pastures, so we'll probably wait to talk more with Sam Rabin about this until we can schedule a larger discussion that includes FATES folks.
+
+## New grid for mizuRoute with lake
+
+Erik proposes hcru_hcru_mt13_rHDMA-lake. Question about whether the dash is okay.
+
+Note that glacier grids have the glacier grid before the mask. We'll talk about which feels best.
+
+## GitHub discussions
+
+Keith feels this has been working so far. He directs people to GitHub discussions for things that seem like they would benefit from more input.
+
+## SLIM support long-term?
+
+For the long-term, is SLIM something that LMWG supports? Hopefully this won't be a huge amount of support, but it's non-zero.
+
+General feeling is that it makes sense for LMWG to support it since the code base is similar to CTSM. But we also need recognition that we can't keep supporting more and more things with flat resources.
 
 # November 3, 2022
 
