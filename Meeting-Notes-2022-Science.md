@@ -10,6 +10,10 @@
 
 - LMWG workshop
 
+- Github:
+  - Star the CTSM repository, let's get to 200+!
+  - Issues with issues, please check for existing issues before opening a new one
+
 ## Follow up on surface dataset issues:
 
 ## CTSM 6: Roadmap, milestones & priorities?
