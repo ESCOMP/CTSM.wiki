@@ -52,6 +52,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Bill helped me solve a python issue in 2 seconds
 
 ### FATES Update
+- [long FATES notes Nov 7, 2022] (https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#november-07-2022)
 - Integrated
   - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916)
   - [788 (crown damage)](https://github.com/NGEET/fates/pull/788) (much cheering)
@@ -70,14 +71,16 @@ By the way I think python SE development needs a community to collaborate on bes
   - Should be default ON - test impact of this change (impact calibration)
   - TASK - Katie M test with her simulations
   - Rosie test with SP calibration
-- LU 
-  - number of decisions to be made regarding crops and pastures. 
-  - task of implementing pasture practices on gridded cells, Rosie had planned for she and Matvey to work on this
-  - separate task (someone else) transitions in and out of pasture through connections to LUH2 data 
-
-Ryan Knox pointed out that there is overlap with this work and a move towards patches on unique soil columns, and we should synchronize and be sure to build in future compatibility that includes functionality with FATES and future efforts. By working together we can avoid redundancy.
-- Respiration
-  - Jessie Needham, C Koven testing new respiration model
+- [LU pastures and crops](https://github.com/NGEET/fates/discussions/936)
+  - Rosie started discussion on this
+  - number of decisions to be made regarding crops and pastures.
+  - task of implementing pasture practices on gridded cells, Rosie had planned for she and Matvey to work on this (but can shift)
+  - separate task (someone else) transitions in and out of pasture through connections to LUH2 data
+  - Ryan Knox - there is overlap with patches on unique soil columns
+  - we should synchronize and build in future compatibility including functionality with FATES and future efforts
+  - working together we can avoid redundancy
+- [Respiration Atkin 2017](https://github.com/NGEET/fates/pull/931)
+  - Jessie Needham, C Koven testing new respiration model (Atkin 2017)
 
 ### Short term issues/decisions:
 - [x] Erik: FYI. mizuRoute Lake will need a different grid. Thinking about names like: hcru_hcru_mt13_rHDMA-lake
