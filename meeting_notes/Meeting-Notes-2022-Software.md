@@ -71,7 +71,11 @@ By the way I think python SE development needs a community to collaborate on bes
   - TASK - Katie M test with her simulations
   - Rosie test with SP calibration
 - LU 
-  - 
+  - number of decisions to be made regarding crops and pastures. 
+  - task of implementing pasture practices on gridded cells, Rosie had planned for she and Matvey to work on this
+  - separate task (someone else) transitions in and out of pasture through connections to LUH2 data 
+
+Ryan Knox pointed out that there is overlap with this work and a move towards patches on unique soil columns, and we should synchronize and be sure to build in future compatibility that includes functionality with FATES and future efforts. By working together we can avoid redundancy.
 - Respiration
   - Jessie Needham, C Koven testing new respiration model
 
