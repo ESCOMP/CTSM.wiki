@@ -52,7 +52,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Bill helped me solve a python issue in 2 seconds
 
 ### FATES Update
-- [long FATES notes Nov 7, 2022] (https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#november-07-2022)
+- [long FATES notes Nov 7, 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#november-07-2022)
 - Integrated
   - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916)
   - [788 (crown damage)](https://github.com/NGEET/fates/pull/788) (much cheering)
