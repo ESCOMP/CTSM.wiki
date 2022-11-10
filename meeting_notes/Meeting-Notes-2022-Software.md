@@ -52,6 +52,28 @@ By the way I think python SE development needs a community to collaborate on bes
 - Bill helped me solve a python issue in 2 seconds
 
 ### FATES Update
+- Integrated
+  - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916)
+  - [788 (crown damage)](https://github.com/NGEET/fates/pull/788) (much cheering)
+- Calibration - Rosie working on ILAMB for ensembles
+  - Issue with albedo related to clumping (higher value lets light to understory)
+  - SP runs with clumping have high bias, 0 clumping reduces bias
+  - Perhaps an issue with LAI from MODIS (already accounts for clumping)?
+  - Handle this by reducing clumping, use clumping and increase LAI, other?
+- [AD spin-up](https://github.com/NGEET/fates/issues/930) and [CTSM_AD](https://github.com/ESCOMP/CTSM/issues/1879)
+  - AD seems to be working, but TOTSOMC should not be so large
+  - Too much ending up on soil C - needs investigation
+  - Non-spin off differences suggest problem (TOTSOMC and TOTECOSYSC)
+- [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
+  - Being turned off on CLM side?
+  - Interface should be able to accommodate bedrock update
+  - Should be default ON - test impact of this change (impact calibration)
+  - TASK - Katie M test with her simulations
+  - Rosie test with SP calibration
+- LU 
+  - 
+- Respiration
+  - Jessie Needham, C Koven testing new respiration model
 
 ### Short term issues/decisions:
 - [ ] Erik: FYI. mizuRoute Lake will need a different grid. Thinking about names like: hcru_hcru_mt13_rHDMA-lake
