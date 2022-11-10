@@ -54,6 +54,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
+- [ ] Erik: FYI. mizuRoute Lake will need a different grid. Thinking about names like: hcru_hcru_mt13_rHDMA-lake
 
 ### Longer term issues/decisions:
 - [ ] Erik: We had some offline discussion about keeping healthy lines of communication open. Talking about our work
