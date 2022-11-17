@@ -57,6 +57,10 @@ By the way I think python SE development needs a community to collaborate on bes
 - [Use_bedrock PR](https://github.com/ESCOMP/CTSM/pull/1902)
   - run failures from NaN for [rootr_patch](https://github.com/ESCOMP/CTSM/blob/979c71f70ad40cb4ff3f6d528d8b6016a8e5f028/src/biogeophys/SoilWaterPlantSinkMod.F90#L402-L414)(Greg)
 
+- Calibration: 
+  - Rosie: more study on clumping sensitivity with ilamb. Differences are significant in the tropics
+  - Jessie: Working on respiration, studying the base rate at Ryan et al., found that increasing base respiration, improved global biomass, but made negative progress on LAI and GPP. [Atkin respiration](https://github.com/NGEET/fates/pull/931) is showing collapse in certain areas.
+
 ### Short term issues/decisions:
 - [] 
 
@@ -66,9 +70,10 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Pasture
 - group discussion Nov 14 & online discussion [pastures dev] (https://github.com/NGEET/fates/discussions/936)
 - further discussion CLM meeting Dec 1
-- FATES group to determine targeted recommendations for LU development needs
-- Matvey and Sam Rabin proposing same development
+- FATES group will set recommendations for LU development needs
+- Matvey and Sam Rabin proposing same infrastructure development
 - advance development to consider FATES with LU
+- 
 
 # November 10, 2022
 
