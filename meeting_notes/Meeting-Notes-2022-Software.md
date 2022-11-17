@@ -63,12 +63,13 @@ By the way I think python SE development needs a community to collaborate on bes
 - Pasture discussion for FATES LU development targets/needs
 
 ### Short term issues/decisions:
-- [ ] Erik: Will run_neon be run outside of cheyenne?
-- [ ] No meeting next week, but then in two weeks?
+- [x] Erik: Will run_neon be run outside of cheyenne?
+- [x] No meeting next week, but then in two weeks?
+- [x] Current thoughts on % wetland
 
 ### Longer term issues/decisions:
-- [] Communications article from Jackie -- for two weeks?
-- [] Erik: CSEG talked about mizuRoute grid aliases. At least Jim Edwards wanted shorter names for mizuRoute. HMDA, MERIT-Hydro, USGS-GF could be: H, M, U? Lake just l? I need Naoki to agree to this as well.
+- [ ] Communications article from Jackie -- for two weeks?
+- [ ] Erik: CSEG talked about mizuRoute grid aliases. At least Jim Edwards wanted shorter names for mizuRoute. HMDA, MERIT-Hydro, USGS-GF could be: H, M, U? Lake just l? I need Naoki to agree to this as well.
 
 ## Pasture
 - group discussion Nov 14 & online discussion [pastures dev] (https://github.com/NGEET/fates/discussions/936)
@@ -76,7 +77,42 @@ By the way I think python SE development needs a community to collaborate on bes
 - FATES group will set recommendations for LU development needs
 - Matvey and Sam Rabin proposing same infrastructure development
 - advance development to consider FATES with LU
-- 
+- question of whether it's worth the effort to put pasture on its own landunit
+- this raised a big set of questions around how to implement landuse with FATES; part of this is the desire to switch from net to gross transitions
+
+## run_neon on machines other than cheyenne
+
+Erik: will run_neon be run outside of cheyenne? The issue is that its defaults assume the path on cheyenne. A better way to do it would be to have a command-line input giving the path to inputdata so you can run on any machine (with a default set up for cheyenne), but this depends on how important it is to run places other than cheyenne.
+
+Will: It has run in containers and on the cloud; not sure how Brian has gotten that working.
+- Erik wonders if Brian set up the containers with paths mimicking cheyenne
+
+Will does feel it would be good to allow this to work outside of cheyenne, like Erik suggested.
+
+## Regional runs with NUOPC
+
+Jackie: Regional subsetting runs are functional, but NUOPC is significantly slower in runtime – something like 3x slower.
+
+Jackie didn't subset the forcing data, but she didn't on the MCT side either.
+
+Bill: let's look at the timing files between the MCT and NUOPC runs.
+- Jackie notes that the MCT runs she has are about a year old, but she wouldn't expect big timing differences between then and now on the FATES side.
+
+Will noticed really slow single-point runs last week, but it seems that was due to running in the share queue.
+- Could force using JOB_QUEUE=premium
+
+Sam: has had faster regional runs compared to someone else due to some settings he made based on Mariana's suggestions. This included forcing use of pnetcdf, which is likely the main thing that helps.
+
+Suggestion: Jackie will run 10-day runs with:
+- Current setup
+- Changing NTASKS=-1 for all components
+- Additionally using pnetcdf rather than netcdf
+
+Then we can look at timing files for those different runs, see if the final run achieves a reasonable turnaround, and determine whether to change any out-of-the-box settings.
+
+## Python code organization
+
+There is general agreement that, moving forward, the guts of python scripts should go in the python directory (the exception potentially being if someone initially develops something outside of CTSM and contributes it: then it can go as is into the contrib directory). In terms of existing scripts: run_neon is a relatively high priority to do this with, as are the new mksurfdata tools.
 
 # November 10, 2022
 
