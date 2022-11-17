@@ -66,6 +66,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### Longer term issues/decisions:
 - [] 
+- [] Erik: CSEG talked about mizuRoute grid aliases. At least Jim Edwards wanted shorter names for mizuRoute
 
 ## Pasture
 - group discussion Nov 14 & online discussion [pastures dev] (https://github.com/NGEET/fates/discussions/936)
