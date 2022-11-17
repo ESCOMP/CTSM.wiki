@@ -60,6 +60,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - Calibration: 
   - Rosie: more study on clumping sensitivity with ilamb. Differences are significant in the tropics
   - Jessie: Working on respiration, studying the base rate at Ryan et al., found that increasing base respiration, improved global biomass, but made negative progress on LAI and GPP. [Atkin respiration](https://github.com/NGEET/fates/pull/931) is showing collapse in certain areas.
+- Pasture discussion for FATES LU development targets/needs
 
 ### Short term issues/decisions:
 - [] 
