@@ -56,7 +56,6 @@ By the way I think python SE development needs a community to collaborate on bes
 - [935 (Longwave rad error)](https://github.com/NGEET/fates/issues/935) - CTSM or forcing issue
 - [Use_bedrock PR](https://github.com/ESCOMP/CTSM/pull/1902)
   - run failures from NaN for [rootr_patch](https://github.com/ESCOMP/CTSM/blob/979c71f70ad40cb4ff3f6d528d8b6016a8e5f028/src/biogeophys/SoilWaterPlantSinkMod.F90#L402-L414)(Greg)
-
 - Calibration: 
   - Rosie: more study on clumping sensitivity with ilamb. Differences are significant in the tropics
   - Jessie: Working on respiration, studying the base rate at Ryan et al., found that increasing base respiration, improved global biomass, but made negative progress on LAI and GPP. [Atkin respiration](https://github.com/NGEET/fates/pull/931) is showing collapse in certain areas.
