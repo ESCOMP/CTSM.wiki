@@ -54,8 +54,14 @@ By the way I think python SE development needs a community to collaborate on bes
 - FATES api update w/ Ryan's nutrient work
 - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880) Ready to test.
 - [935 (Longwave rad error)](https://github.com/NGEET/fates/issues/935) - CTSM or forcing issue
+- [Use_bedrock PR](https://github.com/ESCOMP/CTSM/pull/1902)
+  - run failures from NaN for [rootr_patch](https://github.com/ESCOMP/CTSM/blob/979c71f70ad40cb4ff3f6d528d8b6016a8e5f028/src/biogeophys/SoilWaterPlantSinkMod.F90#L402-L414)(Greg)
 
+### Short term issues/decisions:
+- [] 
 
+### Longer term issues/decisions:
+- [] 
 
 # November 10, 2022
 
