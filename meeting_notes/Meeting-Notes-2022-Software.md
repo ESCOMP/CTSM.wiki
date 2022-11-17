@@ -63,6 +63,13 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Longer term issues/decisions:
 - [] 
 
+## Pasture
+- group discussion Nov 14 & online discussion [pastures dev] (https://github.com/NGEET/fates/discussions/936)
+- further discussion CLM meeting Dec 1
+- FATES group to determine targeted recommendations for LU development needs
+- Matvey and Sam Rabin proposing same development
+- advance development to consider FATES with LU
+
 # November 10, 2022
 
 ## Agenda
