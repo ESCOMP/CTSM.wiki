@@ -51,6 +51,7 @@ By the way I think python SE development needs a community to collaborate on bes
 -
 
 ### FATES Update
+- [FATES detail notes Nov 14 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#november-14-2022)
 - FATES api update w/ Ryan's nutrient work
 - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880) Ready to test.
 - [935 (Longwave rad error)](https://github.com/NGEET/fates/issues/935) - CTSM or forcing issue
