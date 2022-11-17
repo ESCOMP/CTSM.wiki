@@ -63,11 +63,12 @@ By the way I think python SE development needs a community to collaborate on bes
 - Pasture discussion for FATES LU development targets/needs
 
 ### Short term issues/decisions:
-- [] 
+- [ ] Erik: Will run_neon be run outside of cheyenne?
+- [ ] No meeting next week, but then in two weeks?
 
 ### Longer term issues/decisions:
-- [] 
-- [] Erik: CSEG talked about mizuRoute grid aliases. At least Jim Edwards wanted shorter names for mizuRoute
+- [] Communications article from Jackie -- for two weeks?
+- [] Erik: CSEG talked about mizuRoute grid aliases. At least Jim Edwards wanted shorter names for mizuRoute. HMDA, MERIT-Hydro, USGS-GF could be: H, M, U? Lake just l? I need Naoki to agree to this as well.
 
 ## Pasture
 - group discussion Nov 14 & online discussion [pastures dev] (https://github.com/NGEET/fates/discussions/936)
