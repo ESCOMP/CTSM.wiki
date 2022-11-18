@@ -53,7 +53,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 
 ### Short term issues/decisions:
-- [] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907)
+- [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907)
 
 ### Longer term issues/decisions:
 - [ ] 
