@@ -1,8 +1,20 @@
 # 2022 CTSM science meeting notes
 -----
+# Dec 1
+## Updates and Announcements
+- Welcome:
+
+- Wins, successes, and chances to try again...
+
+- LMWG workshop Feb 6-8 2023 Hybrid meeting!
+
+## Pasture in CTSM-FATES:
+- Dynamic land unit implementation on the CTSM side(see [FATES discussion #943](https://github.com/NGEET/fates/discussions/943)), 
+- Particulars of pasture implementation (see [FATES discussion #936](https://github.com/NGEET/fates/discussions/936)), but will work to clarify before our meeting.
+
+
 -----
 # Nov 17
-
 ## Updates and Announcements
 - Welcome:
 
