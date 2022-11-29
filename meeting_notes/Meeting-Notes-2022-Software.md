@@ -51,7 +51,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - 
 
 ### FATES Update
-- - [FATES detail notes Nov 28 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#november-28-2022)
+- [FATES detail notes Nov 28 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#november-28-2022)
 - [769 (reduce cohort memory arrays)](https://github.com/NGEET/fates/pull/769) part of leaf layer optimization, make things local or send to history, should speed things up (Ryan Knox)
 - Calibration update: Rosie: albedo bias responds to leaf layering, but not solved with increased layers.
 
