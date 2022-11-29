@@ -51,9 +51,11 @@ By the way I think python SE development needs a community to collaborate on bes
 - 
 
 ### FATES Update
+- [769 (reduce cohort memory arrays)](https://github.com/NGEET/fates/pull/769) part of leaf layer optimization, make things local or send to history, should speed things up (Ryan Knox)
+- Calibration update: Rosie: albedo bias responds to leaf layering, but not solved with increased layers.
 
 ### Short term issues/decisions:
-- [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907)?  
+- [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907)  
 
 ### Longer term issues/decisions:
 - [ ] 
