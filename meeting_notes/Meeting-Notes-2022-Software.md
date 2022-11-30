@@ -59,7 +59,8 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907)  
 
 ### Longer term issues/decisions:
-- [ ] 
+- [ ] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
+- [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
 
 # November 17, 2022
 
