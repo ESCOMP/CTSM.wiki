@@ -12,6 +12,9 @@
 - Dynamic land unit implementation on the CTSM side(see [FATES discussion #943](https://github.com/NGEET/fates/discussions/943)), 
 - Particulars of pasture implementation (see [FATES discussion #936](https://github.com/NGEET/fates/discussions/936)), but will work to clarify before our meeting.
 
+[Agenda](today's agenda: https://docs.google.com/document/d/1pR9lvfWhj5UefWBvHnNF_HAp9mHCJhWFeu_I-PG-p_4/edit)
+[Slides](https://docs.google.com/presentation/d/1y3sFr1293hfLdwo3tcbzprsGzZTiRE8yqF0N-bbGLw8/edit#slide=id.p)
+
 
 -----
 # Nov 17
