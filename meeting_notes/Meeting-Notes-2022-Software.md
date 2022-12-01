@@ -58,19 +58,19 @@ By the way I think python SE development needs a community to collaborate on bes
 - Calibration update: Rosie: albedo bias responds to leaf layering, but not solved with increased layers.
 
 ### Short term issues/decisions:
-- [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907) 
-- [ ] Erik: Jackie and I will meet with Beatrice to talk about this meeting and improving communication
-- [ ] Erik/Jackie: Jackie notes that the regional setup assumes 100% land covered, so you need to modify the mesh mask
-to mask out inactive points. (From Negin: `--mask` + giving the name of the land mask variable in mesh_maker.py create a mesh file with the land mask on. When the `--mask` is not identified it assume all points are land points. For example `--mask LANDMASK`. This is similar to how we have to identify the names of lat and long variables in `mesh_maker` script.  )
-- [ ] Erik: I've been working on excess_ice PR. Kaveh is now gone and Marius is defending thesis this month. So will probably
-do the update to newer version myself if it's easy.
+- [x] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907)
+- [x] Erik: Jackie and I will meet with Beatrice to talk about this meeting and improving communication
+- [x] Erik/Jackie: Jackie notes that the regional setup assumes 100% land covered, so you need to modify the mesh mask to mask out inactive points. (From Negin: `--mask` + giving the name of the land mask variable in mesh_maker.py create a mesh file with the land mask on. When the `--mask` is not identified it assume all points are land points. For example `--mask LANDMASK`. This is similar to how we have to identify the names of lat and long variables in `mesh_maker` script. )
+- [x] Erik: I've been working on excess_ice PR. Kaveh is now gone and Marius is defending thesis this month. So will probably do the update to newer version myself if it's easy.
+- [x] Bill: quick update on mksurfdata changes
+- [x] Bill: quick update on Iris's WRF issue
 
 ### Longer term issues/decisions:
 - [ ] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
 - [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
-- Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids
-spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will
-run on a regular grid and CTSM on HRU's?
+  - Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
+
+## 
 
 # November 17, 2022
 
