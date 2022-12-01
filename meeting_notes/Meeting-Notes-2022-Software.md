@@ -61,7 +61,7 @@ By the way I think python SE development needs a community to collaborate on bes
 - [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907) 
 - [ ] Erik: Jackie and I will meet with Beatrice to talk about this meeting and improving communication
 - [ ] Erik/Jackie: Jackie notes that the regional setup assumes 100% land covered, so you need to modify the mesh mask
-to mask out inactive points. 
+to mask out inactive points. (From Negin: `--mask` + giving the name of the land mask variable in mesh_maker.py create a mesh file with the land mask on. When the `--mask` is not identified it assume all points are land points. For example `--mask LANDMASK`. This is similar to how we have to identify the names of lat and long variables in `mesh_maker` script.  )
 - [ ] Erik: I've been working on excess_ice PR. Kaveh is now gone and Marius is defending thesis this month. So will probably
 do the update to newer version myself if it's easy.
 
