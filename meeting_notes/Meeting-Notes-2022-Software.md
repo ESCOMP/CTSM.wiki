@@ -48,7 +48,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
-- 
+- Value of belonging in work environments: https://docs.google.com/presentation/d/13zgi97r0-jXz_RG351NOdNWcMv8UCaZmw5waTQk3rqA
+- ?
 
 ### FATES Update
 - [FATES detail notes Nov 28 2022](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes#november-28-2022)
@@ -56,7 +57,10 @@ By the way I think python SE development needs a community to collaborate on bes
 - Calibration update: Rosie: albedo bias responds to leaf layering, but not solved with increased layers.
 
 ### Short term issues/decisions:
-- [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907)  
+- [ ] Recommendations on setup for [1907 regional cases](https://github.com/ESCOMP/CTSM/issues/1907) 
+- [ ] Erik: Jackie and I will meet with Beatrice to talk about this meeting and improving communication
+- [ ] Erik/Jackie: Jackie notes that the regional setup assumes 100% land covered, so you need to modify the mesh mask
+to mask out inactive points. 
 
 ### Longer term issues/decisions:
 - [ ] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
