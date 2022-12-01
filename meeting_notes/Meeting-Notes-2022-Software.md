@@ -48,6 +48,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
+- ctsm5.1.dev114 fixed a bunch of NEON issues, became our first development tag labeled as a pre-release tag with a DOI
 - Value of belonging in work environments: https://docs.google.com/presentation/d/13zgi97r0-jXz_RG351NOdNWcMv8UCaZmw5waTQk3rqA
 - ?
 
