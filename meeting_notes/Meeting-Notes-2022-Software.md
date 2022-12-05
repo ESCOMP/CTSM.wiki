@@ -55,13 +55,15 @@ By the way I think python SE development needs a community to collaborate on bes
 ### FATES Update
 - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880) need PR on E3SM side
 - [955 (hydro bug fix)](https://github.com/NGEET/fates/pull/955) important for variable root depth
-- [888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888) move ahead on E3SM side; Integrate recent CTSM api changes into E3SM PR
+- [888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888) move ahead on E3SM side; Integrate recent CTSM api changes in E3SM PR
 - [Use bedrock default on for CTSM-FATES](https://github.com/ESCOMP/CTSM/pull/1902)
 Triggering root density arrays (Greg in progress)
 - [Decreasing memory arrays](https://github.com/NGEET/fates/pull/769) (Ryan in progress)
-
-
-
+- [Atkin respiration model](https://github.com/NGEET/fates/pull/931)
+Update to option, not default (Charlie in progress)
+- Calibration progress: 
+    - (Rosie) high bias complexity in RTM resolving empty layers for Norman Radiation, most bias in NIR, ensemble for NIR parameters, [FATES albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
+    - (Jessie) demographic benchmarking in progress
 
 ### Short term issues/decisions:
 - [] 
