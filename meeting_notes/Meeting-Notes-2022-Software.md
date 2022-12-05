@@ -53,7 +53,7 @@ By the way I think python SE development needs a community to collaborate on bes
 -
 
 ### FATES Update
-- [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880) need PR on E3SM side
+- [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880) (Ryan close to done for E3SM)
 - [955 (hydro bug fix)](https://github.com/NGEET/fates/pull/955) important for variable root depth
 - [888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888) move ahead on E3SM side; Integrate recent CTSM api changes in E3SM PR
 - [Use bedrock default on for CTSM-FATES](https://github.com/ESCOMP/CTSM/pull/1902)
