@@ -64,6 +64,8 @@ Update to option, not default (Charlie in progress)
 - Calibration progress: 
     - (Rosie) high bias complexity in RTM resolving empty layers for Norman Radiation, most bias in NIR, ensemble for NIR parameters, [FATES albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
     - (Jessie) demographic benchmarking in progress
+- Pasture/ LU discussion:
+    - schedule meeting to discuss data processing for gross transitions and dynamic land units (January)
 
 ### Short term issues/decisions:
 - [] 
