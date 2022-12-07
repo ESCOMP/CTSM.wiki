@@ -31,7 +31,7 @@
 ## Follow up on surface dataset issues:
 
 ## CTSM 6: Roadmap, milestones & priorities?
-
+  - [Slides here](https://docs.google.com/presentation/d/17NxdBMueC2ehjplahcoI4Gahn4pL16e2VTFlWZoOiA4/edit?usp=sharing)
 -----
 # Nov 3
 
