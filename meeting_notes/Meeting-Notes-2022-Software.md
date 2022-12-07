@@ -45,7 +45,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## 
 
-# December 5, 2022
+# December 8, 2022
 
 ## Agenda
 
@@ -66,7 +66,7 @@ Update to option, not default (Charlie in progress)
     - schedule meeting to discuss data processing for gross transitions and dynamic land units (January)
 
 ### Short term issues/decisions:
-- [] 
+- [ ] Bill: after a lot of discussion, the plan is to put pasture as a column (or multiple columns) on the natural vegetated landunit, rather than having a separate landunit for pasture. The main rationale for this is that there doesn't seem to be a clear-cut rule for the distinction between pasture vs. natural veg: there could be gradients of behavior (e.g., natural veg could have some herbivory), and there is some desire to run natural PFTs each on their own columns, so there isn't a clear-cut distinction in terms of the subgrid structure, either.
 
 ### Longer term issues/decisions:
 - [] 
