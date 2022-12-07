@@ -50,7 +50,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
--
+- Solved Iris's CTSM-WRF problem (turned out to be a subtle bug in PIO)
 
 ### FATES Update
 - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880) (E3SM), [955 (hydro bug fix)](https://github.com/NGEET/fates/pull/955) (Junyan E3SM-Hydro),[888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888) (E3SM; use recent CTSM api)
