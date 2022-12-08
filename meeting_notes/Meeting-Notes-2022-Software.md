@@ -104,7 +104,7 @@ Jackie: Critical things are having FATES functional with land use (highest prior
   - Rosie: CTSM-FATES global calibration[albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
   - Jessie: ELM calibration global and demographic benchmarking w/ VDM MIP
 - [MEGAN and Dry Dep](https://github.com/ESCOMP/CTSM/issues/1784) seems to be functional in FATES-SP 
-  - long term work to get it functional for other FATES complexity modes
+  - long term work to get it functional for other FATES complexity modes (low priority to LU and nutrients)
   - Erik and Jackie reviewed these issue over summer 2022
 
 ## Tentative plan for pasture
