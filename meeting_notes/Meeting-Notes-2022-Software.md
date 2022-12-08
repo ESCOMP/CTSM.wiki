@@ -52,6 +52,18 @@ By the way I think python SE development needs a community to collaborate on bes
 ### CTSM Software wins for the week
 
 ### FATES Update
+## Where are we with progress towards CTSM/FATESv1?
+- [FATES functional with land use](https://github.com/NGEET/fates/issues/450) (highest priority)
+- [FATES nutrients](https://github.com/NGEET/fates/pull/880) (high priority)
+  - implemented in ELM-FATES
+- FATES-SP (functional and in calibration)
+- Calibration work (in progress)
+  - Rosie: CTSM-FATES global calibration[albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
+  - Jessie: ELM calibration global and demographic benchmarking w/ VDM MIP
+- [MEGAN and Dry Dep](https://github.com/ESCOMP/CTSM/issues/1784) seems to be functional in FATES-SP 
+  - long term work to get it functional for other FATES complexity modes (low priority to LU and nutrients)
+  - Erik and Jackie reviewed these issue over summer 2022
+- [CTSM-HH-FATES](https://github.com/ESCOMP/CTSM/pull/1715) functional w/ FATES; need better way to analyze data
 
 ### Short term issues/decisions:
 
@@ -106,6 +118,7 @@ Jackie: Critical things are having FATES functional with land use (highest prior
 - [MEGAN and Dry Dep](https://github.com/ESCOMP/CTSM/issues/1784) seems to be functional in FATES-SP 
   - long term work to get it functional for other FATES complexity modes (low priority to LU and nutrients)
   - Erik and Jackie reviewed these issue over summer 2022
+- [CTSM-HH-FATES](https://github.com/ESCOMP/CTSM/pull/1715) functional w/ FATES; need better way to analyze data
 
 ## Tentative plan for pasture
 
