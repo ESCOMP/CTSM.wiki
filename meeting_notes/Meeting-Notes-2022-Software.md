@@ -66,9 +66,7 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ### CTSM Software wins for the week
 - Bill, solved Iris's CTSM-WRF problem (turned out to be a subtle bug in PIO). Nice. Erik -- Bill show us what you did.
-- Erik: I do appreciate efforts that Jackie has done in working on project management type things. Making sure tasks that
-need to happen are accomplished and the like. Good job on running the pasture conversation by the way. The reminder that
-she gave me was particularly helpful as well.
+- Erik: I do appreciate efforts that Jackie has done in working on project management type things. Making sure tasks that need to happen are accomplished and the like. Good job on running the pasture conversation by the way. The reminder that she gave me was particularly helpful as well.
 - ?
 
 ### FATES Update
@@ -86,14 +84,27 @@ Update to option, not default (Charlie in progress)
 - Erik: Do we have a way to "picture" where we are at in terms of progress for CTSM/FATESv1?
 
 ### Short term issues/decisions:
-- [ ] Bill: after a lot of discussion, the plan is to put pasture as a column (or multiple columns) on the natural vegetated landunit, rather than having a separate landunit for pasture. The main rationale for this is that there doesn't seem to be a clear-cut rule for the distinction between pasture vs. natural veg: there could be gradients of behavior (e.g., natural veg could have some herbivory), and there is some desire to run natural PFTs each on their own columns, so there isn't a clear-cut distinction in terms of the subgrid structure, either.
-- [ ] Erik: Beatrice has time on Dec 22nd at 10am that we could utilize her. Who will be available then?
-She also has time the week after, but I suspect many of us (including me) will be out then.
+- [x] Bill: after a lot of discussion, the plan is to put pasture as a column (or multiple columns) on the natural vegetated landunit, rather than having a separate landunit for pasture. The main rationale for this is that there doesn't seem to be a clear-cut rule for the distinction between pasture vs. natural veg: there could be gradients of behavior (e.g., natural veg could have some herbivory), and there is some desire to run natural PFTs each on their own columns, so there isn't a clear-cut distinction in terms of the subgrid structure, either.
+- [x] Erik: Beatrice has time on Dec 22nd at 10am that we could utilize her. Who will be available then? She also has time the week after, but I suspect many of us (including me) will be out then.
 
 ### Longer term issues/decisions:
 - [] 
 
-##
+## TRENDY data
+
+Keith: the current TRENDY data are on campaign store. But he created a link as part of Globus that will let you get the data even if you don't have access to campaign store.
+
+## Where are we with progress towards CTSM/FATESv1?
+
+Jackie: Critical things are having FATES functional with land use; calibration work; maybe one or two other things.
+
+## Tentative plan for pasture
+
+After a lot of discussion, the plan is to put pasture as a column (or multiple columns) on the natural vegetated landunit, rather than having a separate landunit for pasture. The main rationale for this is that there doesn't seem to be a clear-cut rule for the distinction between pasture vs. natural veg: there could be gradients of behavior (e.g., natural veg could have some herbivory), and there is some desire to run natural PFTs each on their own columns, so there isn't a clear-cut distinction in terms of the subgrid structure, either.
+
+Part of this is conceptualizing this as consumption rather than just grazing. So there is a gradient of landuse, rather than a clear-cut distinction. And in the future we may have things like fertilization and irrigation on some natural tiles.
+
+Part of this is also that it's easiest to get started this way and then add a separate landunit if we decide we want in down the line.
 
 # December 1, 2022
 
