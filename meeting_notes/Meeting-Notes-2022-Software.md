@@ -67,8 +67,8 @@ Update to option, not default (Charlie in progress)
 
 ### Short term issues/decisions:
 - [ ] Bill: after a lot of discussion, the plan is to put pasture as a column (or multiple columns) on the natural vegetated landunit, rather than having a separate landunit for pasture. The main rationale for this is that there doesn't seem to be a clear-cut rule for the distinction between pasture vs. natural veg: there could be gradients of behavior (e.g., natural veg could have some herbivory), and there is some desire to run natural PFTs each on their own columns, so there isn't a clear-cut distinction in terms of the subgrid structure, either.
-- [] Keith: https://bb.cgd.ucar.edu/cesm/threads/how-can-i-create-pre-industry-surface-data-for-clm.7833/
-- [] Keith: https://bb.cgd.ucar.edu/cesm/threads/where-can-i-look-for-the-surface-data-for-2018.7862/
+- [ ] Keith: https://bb.cgd.ucar.edu/cesm/threads/how-can-i-create-pre-industry-surface-data-for-clm.7833/
+- [ ] Keith: https://bb.cgd.ucar.edu/cesm/threads/where-can-i-look-for-the-surface-data-for-2018.7862/
 
 ### Longer term issues/decisions:
 - [] 
