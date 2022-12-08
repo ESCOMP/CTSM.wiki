@@ -45,12 +45,31 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## 
 
+# December 15th, 2022
+
+## Agenda
+
+### CTSM Software wins for the week
+
+### FATES Update
+
+### Short term issues/decisions:
+
+### Longer term issues/decisions:
+- [ ] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
+- [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
+  - Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
+
 # December 8, 2022
 
 ## Agenda
 
 ### CTSM Software wins for the week
-- Solved Iris's CTSM-WRF problem (turned out to be a subtle bug in PIO)
+- Bill, solved Iris's CTSM-WRF problem (turned out to be a subtle bug in PIO). Nice. Erik -- Bill show us what you did.
+- Erik: I do appreciate efforts that Jackie has done in working on project management type things. Making sure tasks that
+need to happen are accomplished and the like. Good job on running the pasture conversation by the way. The reminder that
+she gave me was particularly helpful as well.
+- ?
 
 ### FATES Update
 - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880) (E3SM), [955 (hydro bug fix)](https://github.com/NGEET/fates/pull/955) (Junyan E3SM-Hydro),[888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888) (E3SM; use recent CTSM api)
@@ -64,6 +83,7 @@ Update to option, not default (Charlie in progress)
     - (Jessie) demographic benchmarking in progress
 - Pasture/ LU discussion:
     - schedule meeting to discuss data processing for gross transitions and dynamic land units (January)
+- Erik: Do we have a way to "picture" where we are at in terms of progress for CTSM/FATESv1?
 
 ### Short term issues/decisions:
 - [ ] Bill: after a lot of discussion, the plan is to put pasture as a column (or multiple columns) on the natural vegetated landunit, rather than having a separate landunit for pasture. The main rationale for this is that there doesn't seem to be a clear-cut rule for the distinction between pasture vs. natural veg: there could be gradients of behavior (e.g., natural veg could have some herbivory), and there is some desire to run natural PFTs each on their own columns, so there isn't a clear-cut distinction in terms of the subgrid structure, either.
