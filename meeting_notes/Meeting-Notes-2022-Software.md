@@ -58,7 +58,7 @@ By the way I think python SE development needs a community to collaborate on bes
   - implemented in ELM-FATES
 - FATES-SP (functional and in calibration)
 - Calibration work (in progress)
-  - Rosie: CTSM-FATES global calibration[albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
+  - Rosie: CTSM-FATES global calibration [albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
   - Jessie: ELM calibration global and demographic benchmarking w/ VDM MIP
 - [MEGAN and Dry Dep](https://github.com/ESCOMP/CTSM/issues/1784) seems to be functional in FATES-SP 
   - long term work to get it functional for other FATES complexity modes (low priority to LU and nutrients)
@@ -113,7 +113,7 @@ Jackie: Critical things are having FATES functional with land use (highest prior
 - [FATES nutrients](https://github.com/NGEET/fates/pull/880) (high priority)
 - FATES-SP (functional and in calibration)
 - Calibration work (in progress)
-  - Rosie: CTSM-FATES global calibration[albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
+  - Rosie: CTSM-FATES global calibration [albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
   - Jessie: ELM calibration global and demographic benchmarking w/ VDM MIP
 - [MEGAN and Dry Dep](https://github.com/ESCOMP/CTSM/issues/1784) seems to be functional in FATES-SP 
   - long term work to get it functional for other FATES complexity modes (low priority to LU and nutrients)
