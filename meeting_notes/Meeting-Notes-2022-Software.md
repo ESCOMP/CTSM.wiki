@@ -97,12 +97,15 @@ Keith: the current TRENDY data are on campaign store. But he created a link as p
 ## Where are we with progress towards CTSM/FATESv1?
 
 Jackie: Critical things are having FATES functional with land use (highest priority); nutrients, FATES-SP, FATES calibration and PPE; MEGAN and Dry Dep (lowest priority)
-- [FATES functional with land use](https://github.com/NGEET/fates/issues/450)
-- [FATES nutrients](https://github.com/NGEET/fates/pull/880)
+- [FATES functional with land use](https://github.com/NGEET/fates/issues/450) (highest priority)
+- [FATES nutrients](https://github.com/NGEET/fates/pull/880) (high priority)
 - FATES-SP (functional and in calibration)
-- Calibration work
+- Calibration work (in progress)
   - Rosie: CTSM-FATES global calibration[albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
   - Jessie: ELM calibration global and demographic benchmarking w/ VDM MIP
+- [MEGAN and Dry Dep](https://github.com/ESCOMP/CTSM/issues/1784) seems to be functional in FATES-SP 
+  - long term work to get it functional for other FATES complexity modes
+  - Erik and Jackie reviewed these issue over summer 2022
 
 ## Tentative plan for pasture
 
