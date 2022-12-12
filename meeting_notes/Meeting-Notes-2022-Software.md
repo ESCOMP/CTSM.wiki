@@ -61,6 +61,8 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## Where are we with progress towards CTSM/FATESv1?
 - [FATES functional with land use](https://github.com/NGEET/fates/issues/450) (highest priority)
+  - create a [design doc](https://github.com/ESCOMP/CTSM/blob/master/doc/design/design_doc_template.md) per Adrianna recommendation?
+  - Example from ELM-FATES for [seed-dispersal design doc](https://fates-users-guide.readthedocs.io/en/latest/developer/elm-fates_seed-dispersal_design_doc.html) and [fire data api](https://fates-users-guide.readthedocs.io/en/latest/developer/elm-fates-fire-design_doc.html)
 - [FATES nutrients](https://github.com/NGEET/fates/pull/880) (high priority)
   - implemented in ELM-FATES
 - FATES-SP (functional and in calibration)
