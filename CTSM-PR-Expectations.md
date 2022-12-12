@@ -4,6 +4,8 @@ We don't expect that all contributors will be able to meet all of these requirem
 1. **Make measurable improvements to the model (correct biases, limitations)**
 ###### _or_
 2. **Introduce new scientific capabilities to the code**
+
+######
 ######
 
 3. DON'T degrade or break other parts of the model (i.e., do no harm) 
@@ -12,8 +14,8 @@ We don't expect that all contributors will be able to meet all of these requirem
 ######
 
 5. Meets CTSM-CLM [coding guidelines and recommendations](https://github.com/ESCOMP/CTSM/wiki) 
-6. Running [test suite](https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-high-level-workflow) and adding new tests for the code (in collaboration with CTSM SE team)
-7. Include a publication (preferred), LMWG workshop, or at a CLM science meeting; and
+6. Pass the CTSM [test suite](https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-high-level-workflow) and add new tests for the code (in collaboration with CTSM SE team)
+7. Include a publication (preferred), presentation at LMWG workshop, or presentation at a CLM science meeting; and
 8. Include updates to [documentation for the CTSM technote](https://github.com/ESCOMP/CTSM/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx).
 
 ### *Contributors to new science PRs will be included as co-authors on overview / documentation papers of new CTSM model releases.*
