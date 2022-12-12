@@ -52,12 +52,19 @@ By the way I think python SE development needs a community to collaborate on bes
 ### CTSM Software wins for the week
 
 ### FATES Update
+- No immediate impacts on CTSM
+- In progress: [958 (drought decid phen)](https://github.com/NGEET/fates/pull/958) (Marcos), [959 (allometry storage)](https://github.com/NGEET/fates/pull/959) (Marcos)
+[888 (c-based harvest)](https://github.com/NGEET/fates/pull/888) ([Ryan's branch](https://github.com/rgknox/E3SM/tree/fatesluc_cbasedhrv_v2_api25) to bring [Shijie's E3SM PR](https://github.com/E3SM-Project/E3SM/pull/5345) up to API 25)[769 (leaf memory)](https://github.com/NGEET/fates/pull/769) (Ryan)
+
+- Calibration: Rosie Preparing to do ensemble of NIR parameters in FATES. Highlighted in [albedo bias discussion](https://github.com/adrifoster/fates-global-cal/discussions/5)
+- CLM vs ELM there are differences in surface data files. Jessie documenting these. Highlighted in the [ELM-SP issue](https://github.com/NGEET/fates/issues/953)
+
 ## Where are we with progress towards CTSM/FATESv1?
 - [FATES functional with land use](https://github.com/NGEET/fates/issues/450) (highest priority)
 - [FATES nutrients](https://github.com/NGEET/fates/pull/880) (high priority)
   - implemented in ELM-FATES
 - FATES-SP (functional and in calibration)
-- Calibration work (in progress)
+- Calibration work (in progress, high priority)
   - Rosie: CTSM-FATES global calibration [albedo bias](https://github.com/adrifoster/fates-global-cal/discussions/5)
   - Jessie: ELM calibration global and demographic benchmarking w/ VDM MIP
 - [MEGAN and Dry Dep](https://github.com/ESCOMP/CTSM/issues/1784) seems to be functional in FATES-SP 
