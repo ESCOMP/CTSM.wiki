@@ -36,6 +36,9 @@
   * `Recommended git setup
     <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_
 
+  * `Pull request expectations
+    <https://github.com/ESCOMP/CTSM/wiki/CTSM-pr-expectations>`_
+
   * `Coding guidelines
     <https://github.com/ESCOMP/CTSM/wiki/CTSM-coding-guidelines>`_
 
