@@ -1,10 +1,12 @@
 ## Expectations for CTSM-CLM Pull Requests:
+We don't expect that all contributors will be able to meet all of these requirements, but in general these are broad expectations for merging pull requests to the main development branch of the CTSM repository.  Developers need to document that their code modifications.
+
 1. **Make measurable improvements to the model (correct biases, limitations)**
 ###### _or_
 2. **Introduce new scientific capabilities to the code**
 ######
 
-3. NOT degrade or break other parts of the model (i.e., do no harm) 
+3. DON'T degrade or break other parts of the model (i.e., do no harm) 
 ###### _or_
 4. Only be used for for defined configurations or applications
 ######
