@@ -60,6 +60,7 @@ By the way I think python SE development needs a community to collaborate on bes
   - CLM vs ELM there are differences in surface data files. Jessie documenting these. Highlighted in the [ELM-SP issue](https://github.com/NGEET/fates/issues/953)
 
 ## Where are we with progress towards CTSM/FATESv1?
+- [CTSM-FATES priorities by category](https://github.com/orgs/ESCOMP/projects/10)
 - [FATES functional with land use](https://github.com/NGEET/fates/issues/450) (highest priority)
   - create a [design doc](https://github.com/ESCOMP/CTSM/blob/master/doc/design/design_doc_template.md) per Adrianna recommendation?
   - Example from ELM-FATES for [seed-dispersal design doc](https://fates-users-guide.readthedocs.io/en/latest/developer/elm-fates_seed-dispersal_design_doc.html) and [fire data api](https://fates-users-guide.readthedocs.io/en/latest/developer/elm-fates-fire-design_doc.html)
