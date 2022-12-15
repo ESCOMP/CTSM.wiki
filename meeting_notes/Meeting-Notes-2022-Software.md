@@ -50,6 +50,8 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
+- I ran a case with CTSM and mizuRoute with lakes on.
+- Sam has trimmed down SLIM to about the right size
 
 ### FATES Update
 - No immediate impacts on CTSM
@@ -76,11 +78,20 @@ By the way I think python SE development needs a community to collaborate on bes
 - [CTSM-HH-FATES](https://github.com/ESCOMP/CTSM/pull/1715) functional w/ FATES; need better way to analyze data
 
 ### Short term issues/decisions:
+- [ ] Erik: Excess ice to truly be tested we need to run long enough that at least one grid cell melts. Should we setup
+a test for this?
+- [ ] Erik: This is unfortunately my fault. But, Peter had a couple PR's about shifting cultivation. We integrated
+some of it so that unrepresented change is zero on the current surface datasets. There's another PR
+that in my head was tied up with CTSM5.2, but probably could have come to main without CTSM5.2. The one issue
+with it is that to know if it's functioning properly we need to have datasets with non-zero values to truly test it, and we
+only have that with TRENDY datasets and CTSM5.2 datasets.
 
 ### Longer term issues/decisions:
 - [ ] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
 - [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
+- [ ] Erik: On mizuRoute we plan to bring mizuRoute into CTSM main when we get lakes fully functioning and are
+passing lake precip/ET from CTSM to mizuRoute.
 
 # December 8, 2022
 
