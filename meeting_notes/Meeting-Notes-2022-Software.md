@@ -80,7 +80,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ### Longer term issues/decisions:
 - [ ] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
 - [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
-  - Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
+- [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
 
 # December 8, 2022
 
