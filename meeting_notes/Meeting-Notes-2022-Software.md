@@ -61,7 +61,7 @@ By the way I think python SE development needs a community to collaborate on bes
   - Rosie Preparing to do ensemble of NIR parameters in FATES. Highlighted in [albedo bias discussion](https://github.com/adrifoster/fates-global-cal/discussions/5)
   - CLM vs ELM there are differences in surface data files. Jessie documenting these. Highlighted in the [ELM-SP issue](https://github.com/NGEET/fates/issues/953)
 
-## Where are we with progress towards CTSM/FATESv1?
+### Where are we with progress towards CTSM/FATESv1?
 - [CTSM-FATES priorities by category](https://github.com/orgs/ESCOMP/projects/10)
 - [FATES functional with land use](https://github.com/NGEET/fates/issues/450) (highest priority)
   - create a [design doc](https://github.com/ESCOMP/CTSM/blob/master/doc/design/design_doc_template.md) per Adrianna recommendation?
@@ -78,20 +78,72 @@ By the way I think python SE development needs a community to collaborate on bes
 - [CTSM-HH-FATES](https://github.com/ESCOMP/CTSM/pull/1715) functional w/ FATES; need better way to analyze data
 
 ### Short term issues/decisions:
-- [ ] Erik: Excess ice to truly be tested we need to run long enough that at least one grid cell melts. Should we setup
-a test for this?
-- [ ] Erik: This is unfortunately my fault. But, Peter had a couple PR's about shifting cultivation. We integrated
-some of it so that unrepresented change is zero on the current surface datasets. There's another PR
-that in my head was tied up with CTSM5.2, but probably could have come to main without CTSM5.2. The one issue
-with it is that to know if it's functioning properly we need to have datasets with non-zero values to truly test it, and we
-only have that with TRENDY datasets and CTSM5.2 datasets.
+- [x] Erik: Excess ice to truly be tested we need to run long enough that at least one grid cell melts. Should we setup a test for this?
+- [x] Erik: This is unfortunately my fault. But, Peter had a couple PR's about shifting cultivation. We integrated some of it so that unrepresented change is zero on the current surface datasets. There's another PR that in my head was tied up with CTSM5.2, but probably could have come to main without CTSM5.2. The one issue with it is that to know if it's functioning properly we need to have datasets with non-zero values to truly test it, and we only have that with TRENDY datasets and CTSM5.2 datasets.
 
 ### Longer term issues/decisions:
-- [ ] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
+- [x] Status on surface datasets and CTSM5.2 branch [discussion #1868](https://github.com/ESCOMP/CTSM/discussions/1868)
 - [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
-- [ ] Erik: On mizuRoute we plan to bring mizuRoute into CTSM main when we get lakes fully functioning and are
-passing lake precip/ET from CTSM to mizuRoute.
+- [x] Erik: On mizuRoute we plan to bring mizuRoute into CTSM main when we get lakes fully functioning and are passing lake precip/ET from CTSM to mizuRoute.
+
+## mizuRoute update
+
+Erik and Naoki think: once we have lakes working and are passing lake precip/ET from CTSM to mizuRoute, that's probably the time to bring it into CTSM main.
+
+However, mizuRoute isn't ready to couple to the ocean yet, because we aren't passing ice streams.
+
+It would be good to evaluate whether mizuRoute with lakes fixes the negative runoff issues.
+
+mizuRoute will change lake depth, but for now not lake area.
+
+Technically mizuRoute could have a lake totally dry out, but there isn't a way to feed this back to CTSM.
+- Bill: until we have fully dynamic two-way connections, I'm thinking we'll need to keep negative runoff to avoid long-term transients that take us out of water balance.
+
+Bill: what's the plan for connecting dynamic lake areas to mizuRoute?
+- Erik: unsure. We should get the right people together to understand this.
+
+## New spinup method
+
+Will: He, Sam and Keith L have been working on a new spinup method (Newton-Krylov) that is an alternative to matrix and AD. This seems close to working. It may not be as fast as matrix, but works with MIMICS (and may work with FATES, in contrast to CN-Matrix), may be more sustainable, and has in-house expertise – and is consistent with the ocean model spinup (the main difference being that the ocean model spinup needs to deal with lateral transport).
+
+With FATES, an issue could be patches changing in time: you could spin up woody pools, but maybe not deal with patches changing in time.
+
+## CTSM-FATES priorities
+
+Jackie has put together https://github.com/orgs/ESCOMP/projects/10/views/1
+
+Highest priorities are LULCC and nutrients. MEGAN/dry-dep lower priority right now... would eventually be needed for coupled runs, although this should already work for FATES-SP (pending a little more testing).
+
+We should consider merging https://github.com/ESCOMP/CTSM/projects/28 with this.
+
+## Testing excess ice
+
+It would be good to have a test of the behavior of fully melting. But we don't want to slow down our whole test suite for this purpose.
+
+One possibility would be a single-point run with really hot anomaly forcing. That could have some side benefits of stress-testing the model.
+
+But, since it will take some work to put that test together, it could be worth deferring that until excess ice becomes a standard part of the model.
+
+## Shifting cultivation PRs
+
+Erik: Best plan is probably: Bring this into master (won't have any impact, but also won't really be tested well in that context), then merge it to the 5.2 branch, and have Peter test it there with the new datasets to make sure it's working properly.
+
+Others agree with this plan.
+
+## Reviewing PRs periodically
+
+Erik: It would be good for the whole group to review outstanding PRs periodically. This would help prevent things from falling through the cracks.
+
+(Today we reviewed from old to new, getting through #1596.)
+
+## Where to put preprocessing scripts for input data?
+
+See https://docs.google.com/document/d/1up1pfdfiA9IPoOH8o-eM7bBX80SszEb6F2PMtTQ7jnY/edit#
+
+NCAR organization may be most appropriate.
+
+Can tag repos with something like CTSM for discoverability.
 
 # December 8, 2022
 
