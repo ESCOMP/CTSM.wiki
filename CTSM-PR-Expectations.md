@@ -18,4 +18,6 @@ We don't expect that all contributors will be able to meet all of these requirem
 7. Include a publication (preferred), presentation at LMWG workshop, or presentation at a CLM science meeting; and
 8. Include updates to [documentation for the CTSM technote](https://github.com/ESCOMP/CTSM/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx).
 
+Decisions about the suitability of PRs to be integrated into the code will ultimately be made by the LMWG co-chairs, in consultation with the LMWG.  
+
 ### *Contributors to new science PRs will be included as co-authors on overview / documentation papers of new CTSM model releases.*
