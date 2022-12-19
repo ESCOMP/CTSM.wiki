@@ -49,6 +49,7 @@ By the way I think python SE development needs a community to collaborate on bes
 ## Agenda
 
 ### CTSM Software wins for the week
+-
 
 ### FATES Update
 - No immediate impacts on CTSM
