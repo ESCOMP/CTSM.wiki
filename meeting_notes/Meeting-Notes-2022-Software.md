@@ -45,6 +45,21 @@ By the way I think python SE development needs a community to collaborate on bes
 
 ## 
 
+# December 22nd, 2022
+## Agenda
+
+### CTSM Software wins for the week
+
+### FATES Update
+- No immediate impacts on CTSM
+  - In progress:[E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345) (integrated ELM only), [958 (drought decid phen)](https://github.com/NGEET/fates/pull/958) (Marcos - new version, easier to integrate, elongation factor may allow for slower drop & not instantaneous, drought decid now PFT specific), [959 (allometry storage)](https://github.com/NGEET/fates/pull/959) (Marcos option to scale by untrimmed leaf from day before) 
+  - Long term: [E3SM 5369 (elm-fates fire api)](https://github.com/E3SM-Project/E3SM/pull/5369) (Greg ongoing ELM bring up to CLM-FATES-SPITFIRE), [769 (leaf memory)](https://github.com/NGEET/fates/pull/769) (Ryan) scientific testing results slight diff not b4b, [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888) --> [API 25 compliant PR](https://github.com/sshu88/E3SM/pull/2) (Shijie in progress ELM only)
+Ryan - wants patch levels clean up. No history, no allocation, daily next level, 
+  - [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) - no update
+  - ### Where are we with progress towards CTSM/FATESv1?
+    - [CTSM-FATES priorities by category](https://github.com/orgs/ESCOMP/projects/10)
+    - Highest priority - Land Use w/ FATES
+
 # December 15th, 2022
 
 ## Agenda
