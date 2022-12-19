@@ -60,6 +60,12 @@ Ryan - wants patch levels clean up. No history, no allocation, daily next level,
     - [CTSM-FATES priorities by category](https://github.com/orgs/ESCOMP/projects/10)
     - Highest priority - Land Use w/ FATES
 
+### Short term issues/decisions:
+- [x]
+
+### Long term issues/decisions:
+- [x]
+
 # December 15th, 2022
 
 ## Agenda
