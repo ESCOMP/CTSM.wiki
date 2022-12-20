@@ -80,7 +80,7 @@
   * `2023 CTSM science meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2023-Science>`_
 
- * `2022 CTSM science meeting notes
+  * `2022 CTSM science meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2022-Science>`_
 
   * `2022 CTSM software engineering meeting notes
