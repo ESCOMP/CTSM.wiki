@@ -1,9 +1,9 @@
 # 2022 CTSM science meeting notes
 -----
 # Dec 15, 29
-## No meeting, we'll gather again in 2023.
+## No meetings for AGU and the holidays, we'll gather again in 2023.
 
-- LMWG workshop Feb 6-8 2023 Hybrid meeting, [registration open](https://www.cesm.ucar.edu/events/working-groups/2023/land)!
+- LMWG workshop Feb 6-8 2023: hybrid meeting and joint with BGCWG, [registration open](https://www.cesm.ucar.edu/events/working-groups/2023/land)!
 
 # Dec 1
 ## Updates and Announcements
