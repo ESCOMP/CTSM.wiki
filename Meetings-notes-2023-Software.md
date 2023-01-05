@@ -40,9 +40,15 @@
 
 - ## Short term issues/decisions
 - ## Longer term issues/decisions
-- [ ] Erik: I think we should have some project meetings for longer term priorities on a monthly and quarterly basis. We might
-invite more people to these meetings.
+- [x] Erik: I think we should have some project meetings for longer term priorities on a monthly and quarterly basis. We might invite more people to these meetings.
 - ## Information gathering that's needed
 - ## Brainstorming on new ideas
 - ## Go through issues: next, high priority
 - ## Go through upcoming tags
+
+## Recommendations from meeting with Beatrice
+
+Some big recommendations
+- Try to keep this meeting to an hour
+- Try to move prioritization to either the monthly TSS meetings or a separate monthly-ish meeting with more people present, so that more people have a voice in this.
+
