@@ -16,7 +16,7 @@
 
 ## 
 
-# January 5th, 2023
+# January 12th, 2023
 ## Agenda
 
 - ## CTSM Software wins for the week
@@ -24,7 +24,24 @@
 - ## FATES Update
 
 - ## Short term issues/decisions
+
+### Longer term issues/decisions:
+- [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
+- [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
+
+# January 5th, 2023
+## Agenda
+
+- ## CTSM Software wins for the week
+- Hope everyone had a wonderful holiday break.
+- I thought the meeting on meetings with Beatrice was helpful
+
+- ## FATES Update
+
+- ## Short term issues/decisions
 - ## Longer term issues/decisions
+- [ ] Erik: I think we should have some project meetings for longer term priorities on a monthly and quarterly basis. We might
+invite more people to these meetings.
 - ## Information gathering that's needed
 - ## Brainstorming on new ideas
 - ## Go through issues: next, high priority
