@@ -1,22 +1,22 @@
 ## Expectations for CTSM-CLM Pull Requests:
 We don't expect that all contributors will be able to meet all of these requirements, but in general these are broad expectations for merging pull requests to the main development branch of the CTSM repository.  Developers need to document that their code modifications.
 
-1. **Make measurable improvements to the model (correct biases, limitations)**
+1a. **Make measurable improvements to the model (correct biases, limitations)**
 ###### _or_
-2. **Introduce new scientific capabilities to the code**
+1b. **Introduce new scientific capabilities to the code**
 
 ######
 ######
 
-3. DON'T degrade or break other parts of the model (i.e., do no harm) 
+2a. DON'T degrade or break other parts of the model (i.e., do no harm) 
 ###### _or_
-4. Only be used for for defined configurations or applications
+2b. Only be used for for defined configurations or applications
 ######
 
-5. Meets CTSM-CLM [coding guidelines and recommendations](https://github.com/ESCOMP/CTSM/wiki) 
-6. Pass the CTSM [test suite](https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-high-level-workflow) and add new tests for the code (in collaboration with CTSM SE team)
-7. Include a publication (preferred), presentation at LMWG workshop, or presentation at a CLM science meeting; and
-8. Include updates to [documentation for the CTSM technote](https://github.com/ESCOMP/CTSM/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx).
+3. Meets CTSM-CLM [coding guidelines and recommendations](https://github.com/ESCOMP/CTSM/wiki) 
+4. Pass the CTSM [test suite](https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-high-level-workflow) and add new tests for the code (in collaboration with CTSM SE team)
+5. Include a publication (preferred), presentation at LMWG workshop, or presentation at a CLM science meeting; and
+6. Include updates to [documentation for the CTSM technote](https://github.com/ESCOMP/CTSM/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx).
 
 Decisions about the suitability of PRs to be integrated into the code will ultimately be made by the LMWG co-chairs, in consultation with the LMWG.  
 
