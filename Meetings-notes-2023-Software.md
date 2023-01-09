@@ -24,6 +24,7 @@
 - ## FATES Update
 
 - ## Short term issues/decisions
+- [ ] Erik: I removed Negin from all her assigned issues, and made a bunch of them a "next" to figure out how to handle. I want to suggest that we need a dedicated person for WRF-CTSM work and as such should note that WRF-CTSM is stopped until there is funding for that person.
 
 ### Longer term issues/decisions:
 - [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
