@@ -31,6 +31,18 @@
 - [ ] Land use transitions with FATES, can we make some progress on the technical side of passing information between the HLM and FATES?
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's?
 
+# January 9th, 2023 - software standup
+
+## Possible ways for outside SE to contribute to CTSM
+
+Bill: There is an outside SE (a Google SE) who wants to volunteer some time helping with CESM, particularly if there are some refactoring / code cleanup tasks that he can help with.
+
+Some ideas:
+- Probably start with simple bfb stuff
+- Documentation: could find some area of the documentation that isn't well fleshed out; he could learn how to do the given thing then document it for others
+- Bigger project: Convert Peter's tool from C to Python
+- Bigger project: Refactoring photosynthesis
+
 # January 5th, 2023
 ## Agenda
 
