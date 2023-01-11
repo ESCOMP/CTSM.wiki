@@ -22,6 +22,7 @@
 - ## CTSM Software wins for the week
 - Adrianna is back!
 - Penelope is growing and on her way in the world. Future scientist or engineer?
+- Teagan is officially part of ESCOMP and CTSM on github
 
 - ## FATES Update
 
