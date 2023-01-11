@@ -64,6 +64,18 @@
 - [ ] Erik: I'd like to establish some "norms" on how we plan on handling PR's (and issues as appropriate) so expectations for all are set. This would be things like when a new PR comes in, how soon we will assign someone to review it, how soon we will first schedule it, etc. There needs to be some flexibility, but also accountability and expectations on both our side and the author. One way to do this would be for me to come up with a straw man, and then bring in a few others for feedback. After we have a small group we bring it to this group and then to TSS and then CTSM science group.
 - [ ] Erik: Things go from "that can be done anytime" to "needs to be done now" really quickly. One part of the problem is lack of transparency in priorities and sequencing of order (this thing needs to happen so X person can do Y which enables Z person to do ZZ). For our internal stuff maybe we can add a "Needed for:" attribute to issues and PR's, so we can start to track this. We have this for version milestones like CTSM5.2, maybe other things could use it.
 - [ ] Erik: It's hard for us as individuals or groups to keep track of more than 3 things at once. I want to suggest a workflow where we each individually have three things we are working on. I'm not going to do anything with that other than for myself. But, as a group, for this meeting I'd like to have three goals we examine each work and work towards. The three goals I suggest right now are: CTSM3, CTSM5.2, and CTSM/FATES-v1. We should adjust to the three things that most of this group is working on. For each of these goals then we want to have a way to visualize how much progress we are making on that goal, with metrics to see progress and how far we have to go. Being able to see that we are making progress on a goal is motivating, adds interest, and feels good for all. I propose that we also highlight blockers and needs for the three goals.
+- [ ] Erik: Suggestion for list for monthly meetings:
+* Go through status on goals
+* Go through project boards on each goal
+* Go through high priority project board
+* Go through high priority issues
+* What do we need to accomplish next month?
+* How did we do on this month?
+* What are long term issues/priorities we need to bring up in TSS and/or CTSM-science?
+- [ ] Erik: Suggestion for list of quarterly meetings:
+* Go through all PR's and update status
+* Go through issues that affect answers: label "bug impacts science"
+* Long term priorities/issues that we need to bring up in TSS/CTSM-science?
 
 # January 9th, 2023 - software standup
 
