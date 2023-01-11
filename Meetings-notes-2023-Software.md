@@ -12,7 +12,34 @@
 # Future events for the year:
 
 - Jan 5th, 2023 -- First meeting of the new year
-- Jan 12th, 2023 -- What needs to be done by the LMWG meeting?
+- Jan 12th, 2023 -- What needs to be done by the LMWG meeting? Winter Qtr
+- Jan 26th, 2023 -- Last meeting of January
+- Feb 9th, 2023 -- What do we need to adjust based on the LMWG meeting?
+- Feb 23rd, 2023 -- Last meeting of February
+- Mar 30th, 2023 -- Last meeting of March
+- Apr 13th, 2023 -- Spring Qtr
+- Apr 20th, 2023 -- SEA Conference cancelled
+- Apr 27th, 2023 -- what did we learn from the SEA conference? Last meeting of April
+- May 4th, 2023 -- Star Wars Day, More on SEA conference
+- May 18th, 2023 -- What do we need ready for the CESM workshop?
+- May 25th, 2023 -- Last meeting of May
+- Jun 15th, 2023 -- cancelled, CESM Workshop
+- Jun 22nd, 2023 -- What do we need to adjust based on the CESM workshop?
+- Jun 29th, 2023 -- Last meeting of June
+- Jul 13th, 2023 -- Summer Qtr
+- Jul 27th, 2023 -- Last meeting of July
+- Aug 31st, 2023 -- Last meeting of August
+- Sep 28th, 2023 -- Last meeting of September
+- Oct 5th, 2023 -- First meeting of FY2024
+- Oct 12th, 2023 -- Fall Qtr
+- Oct 26th, 2023 -- Last meeting of October
+- Nov 23rd, 2023 -- Cancelled Thanksgiving
+- Nov 20th, 2023 -- Last meeting of November
+- Dec 14th, 2023 -- AGU
+- Dec 21st, 2023 -- Last meeting of December
+- Dec 28th, 2023 -- Cancelled Christmas
+- Jan 4th, 2023 -- First meeting of the new year
+- Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
 ## 
 
