@@ -4,8 +4,10 @@
 # Jan 12
 ## Updates and Announcements
 - Welcome:
-- Wins, successes, and chances to try again...
+- Wins:
+  - Adrianna & Danica are back from parental leave
 - LMWG workshop Feb 6-8 2023. [Register for the hybrid meeting and present!](https://docs.google.com/forms/d/e/1FAIpQLSd6DlkGTU3gnweo1XpO4QgtwRFXYCGFks86spBAO1H0fDSz-A/viewform)
+- post-LMWG CTSM-FATES discussion (hybrid, Feb 9?). Focus on LULCC + tutorial.  
 
 ## Updates on CTSM5.2 datasets (Sam, Erik, Peter)
 - [Project Board](https://github.com/ESCOMP/CTSM/projects/36), 
