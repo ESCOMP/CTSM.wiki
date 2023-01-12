@@ -20,8 +20,9 @@
 - FATES (Adrianna)
 - MIMICS (Will)
 - Hillslope & more...
-- Tutorial opportunities & timeline
 - Overview of changes & discussion on potential workflows
+- Tutorial opportunities & timeline
 - Timeline & priorities
+
 
 -----
