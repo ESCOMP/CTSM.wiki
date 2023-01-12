@@ -46,18 +46,18 @@
 # January 12th, 2023
 ## Agenda
 
-- ## CTSM Software wins for the week
+### CTSM Software wins for the week
 - Adrianna is back!
 - Penelope is growing and on her way in the world. Future scientist or engineer?
 - Teagan is officially part of ESCOMP and CTSM on github
 
-- ## FATES Update
+### FATES Update
 
-- ## Short term issues/decisions
-- [ ] Erik: I removed Negin from all her assigned issues, and made a bunch of them a "next" to figure out how to handle. I want to suggest that we need a dedicated person for WRF-CTSM work and as such should note that WRF-CTSM is stopped until there is funding for that person.
-- [ ] Erik: Mariana's PR breaks the perl build-namelist to the point I think we need to dig up the idea of moving to python sooner than later.
+### Short term issues/decisions
+- [x] Erik: I removed Negin from all her assigned issues, and made a bunch of them a "next" to figure out how to handle. I want to suggest that we need a dedicated person for WRF-CTSM work and as such should note that WRF-CTSM is stopped until there is funding for that person.
+- [x] Erik: Mariana's PR breaks the perl build-namelist to the point I think we need to dig up the idea of moving to python sooner than later.
+- [x] Erik: Is run_neon.py --fates something hard to do?
 - [ ] Erik: What would we like to have done before the LMWG meeting?
-- [ ] Erik: Is run_neon.py --fates something hard to do?
 
 ### Longer term issues/decisions:
 - [ ] Erik: In talking with Peter L. he thought we should have different columns for natural vegetation (primary and secondary forest, pasture, and grazeland). I think we should open up a discussion on this.
@@ -78,6 +78,56 @@
 * Go through all PR's and update status
 * Go through issues that affect answers: label "bug impacts science"
 * Long term priorities/issues that we need to bring up in TSS/CTSM-science?
+
+## FATES update
+
+Something the FATES group has been talking about is having a new dimension in the output for land use type.
+
+## WRF-CTSM work
+
+Agreement that this will be back-burnered for now, since we don't have someone to work on these. Bill will look through these issues and decide which, if any, should be totally closed.
+
+## Conversion of perl build-namelist to python
+
+Erik has some experience putting together python build-namelists now for mizuRoute and SLIM.
+
+It would be great to leverage Alper's ParamGen tool, which CAM is moving to.
+
+## run_neon for FATES
+
+Erik: would it be hard to add a `--fates` option to `run_neon`?
+
+Adrianna: technically it's easy. The harder part is deciding what the defaults should be for FATES vs. non-FATES. For example, there are differences in whether you want a dominant PFT or all PFTs for a site: most FATES users would want a mix of PFTs.
+
+Jackie: one problem with run_neon is that it's too easy to treat it as a black box; with FATES, we really want people to think about these things and not just go with the default option.
+
+Will: the advantage of run_neon is that it simplifies things for new users. There's an option to set up the case and not run it; would it make sense to use run_neon to set things up initially and then let FATES users modify things from there?
+
+Adrianna has tried to break this into pieces: first getting things functional at all; then we can come back and build on this later.
+
+## Organization of NEON usermods
+
+Erik presented a way that we could avoid duplication of the settings for each site. The downside would be that there are 3 instances of directories for each site.
+
+Another option would be to have multiple user mods directories, either via multiple things in `--user-mods-dirs` or having something picked up via the compset – but that only works easily if we can key off of the compset or running via a script that sets the multiple `--user-mods-dirs` for you (because it's a pain to require the user to do that).
+
+Another option is Adrianna's original suggestion of having a variable in the includes; this probably wouldn't be too hard if this variable can be limited to something that keys off of the compset.
+
+Feeling is: let's move forward with something, even if it isn't perfect or where we want to end up long-term. This could either be what Adrianna has now or what Erik is suggesting. Then we can revisit this once we have a 3rd case and so have a better sense of what might be needed.
+
+## Regional mesh subsetting PR
+
+Erik: one issue is that the mesh class doesn't have tests. We ideally would have tests for this, as for other things.
+
+Bill: agree that we want tests with things like this... but it's most efficient for the tests to be written at the same time as the code... it feels inefficient to go and try to add tests to this now, and this is likely to hold up this PR. So suggests deferring tests and just adding these if/when someone comes back to this code to change it. One other note is that we might be replacing this mesh stuff with a more general CESM-wide or ESMF-wide solution at some point.
+
+Will suggests adding some documentation in this module mentioning that this is untested.
+
+## Retrospective on today's meeting
+
+It may be that we should start with upcoming tags, since that's something important that all people want to be involved with.
+
+We may want more deliberate thought about what makes it onto the agenda – including what piece of upcoming tags are vs. aren't discussed.
 
 # January 9th, 2023 - software standup
 
