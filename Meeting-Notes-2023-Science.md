@@ -13,7 +13,14 @@
 - [Project Board](https://github.com/ESCOMP/CTSM/projects/36), 
 - [Discussion thread](https://github.com/ESCOMP/CTSM/discussions/1868),
 - Outstanding tasks and timeline
+  - Peter will contribute raw LULCC data for -6000 to 2300
+  - Peter will add new files for Gross Unrepresented Land Use
+  - Sam will generate new surface datasets once raw data are in place
+  - Peter is looking for help reading the Land Use Tech Note
+
 - Next steps
+  - Will: ask at co-chairs re. resolution currently proposing time slices at 0.05 or 0.01 degrees.
+  - Peter will work with Sam and Erik to make this in an ESCOMP repository and train them on the workflow.
 
 ## Discussion on plans for enabling new single point simulations with NEON infrastructure:
 - [Slides](https://docs.google.com/presentation/d/1ZnQ9sxcZd1RsX1kaBiPFUntRkU6MIgRtHr09rLPNxUM/edit?usp=sharing)
@@ -23,8 +30,8 @@
 - MIMICS (Will)
 - Hillslope & more...
 - Overview of changes & discussion on potential workflows
+  - At SE meeting we'll implement something simple for running FATES, but this will be a work in progress moving forward.
 - Tutorial opportunities & timeline
 - Timeline & priorities
-
 
 -----
