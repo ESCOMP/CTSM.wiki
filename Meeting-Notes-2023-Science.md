@@ -13,7 +13,7 @@
 - Outstanding tasks and timeline
 - Next steps
 
-## Discussion on plans for enabling new single point simulations with NEON:
+## Discussion on plans for enabling new single point simulations with NEON infrastructure:
 - [Slides](https://docs.google.com/presentation/d/1ZnQ9sxcZd1RsX1kaBiPFUntRkU6MIgRtHr09rLPNxUM/edit?usp=sharing)
 - Overview (Will) 
 - PRISM precipitation (Teagan)
