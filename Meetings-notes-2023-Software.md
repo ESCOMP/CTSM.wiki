@@ -91,6 +91,13 @@ discussion for new dimension (LU-type and LU-type by PFT) and integration after 
 ## FATES update
 
 Something the FATES group has been talking about is having a new dimension in the output for land use type.
+- PR 971 needs testing in CTSM 
+discussion for new dimension (LU-type and LU-type by PFT) and integration after E3SM5106
+- In progress: [971 (C starvation)](https://github.com/NGEET/fates/pull/971) (Jessie); [964 (land-use-category history var)](https://github.com/NGEET/fates/issues/964) add new dimension for LU-type and LU-type by PFT (after E3SM5106)
+- PR prioritization
+  - Add “refactor, reduce technical debt” to list for 1 [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations)
+  - Discussion - bug fixes highlight biases, we should allow for this possibility
+  - Ryan and Greg provide significant time to testing CTSM-FATES for integration of PRs
 
 ## WRF-CTSM work
 
