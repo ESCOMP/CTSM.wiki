@@ -56,7 +56,8 @@
 discussion for new dimension (LU-type and LU-type by PFT) and integration after E3SM5106
 - In progress: [971 (C starvation)](https://github.com/NGEET/fates/pull/971) (Jessie); units descriptions: [969 (bsap description)](https://github.com/NGEET/fates/issues/969); [968 (bleaf units](https://github.com/NGEET/fates/issues/968)), [E3SM#5106 (c-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5106) (in testing ELM) up to date with [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888)] deconflicted and up-to-date with API25; [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): scientific testing ongoing; [964 (land-use-category history var)](https://github.com/NGEET/fates/issues/964) add new dimension for LU-type and LU-type by PFT (after E3SM5106)
 - Calibration: no update
-- PR prioritization
+- [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations)
+ prioritization
   - Add “refactor, reduce technical debt” to list for 1 [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations)
   - Discussion - bug fixes highlight biases, we should allow for this possibility
   - Ryan and Greg provide significant time to testing CTSM-FATES for integration of PRs
