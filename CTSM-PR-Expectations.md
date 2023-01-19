@@ -4,7 +4,7 @@ We don't expect that all contributors will be able to meet all of these requirem
 1a. **Make measurable improvements to the model (correct biases, limitations)**
 ###### _or_
 1b. **Introduce new scientific capabilities to the code**
-######
+###### _or_
 1c. **Completes code refactoring, clean-up, bug fixes or performance improvement**
 ######
 
