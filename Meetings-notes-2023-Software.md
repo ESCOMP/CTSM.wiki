@@ -48,8 +48,6 @@
 
 ### CTSM Software wins for the week
 - LULCC Hackathon for LMWG on schedule and structure developing
-- 
-
 
 ### FATES Update
 -  [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations)
@@ -57,10 +55,31 @@
 -  2a. DON'T degrade or break other parts of the model (i.e., do no harm)
 
 ### Short term issues/decisions
-- [ ] Erik: What would we like to have done before the LMWG meeting?
+- [x] Erik: What would we like to have done before the LMWG meeting?
 
 ### Longer term issues/decisions:
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
+
+## PR expectations
+
+Will clarifies that https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations comes from requests from the community for a better sense of what the PR process / expectations are. This isn't meant to be a significant change to our existing process / expectations, but more writing down our existing process / expectations.
+
+How to word 2a, currently worded as "DON'T degrade or break other parts of the model (i.e., do no harm)"
+- We don't want things that substantially degrade the system, but in practice many changes will lead to degradations in some areas
+- Decision: we'll take out "degrade"
+
+## Is there anything we'd like to have done before the LMWG meeting?
+
+Erik will try to wrap up some tags; suggests trying to get Adrianna's recent FATES branch in.
+
+Sam R would like to have his crop calendar stuff done (though not critical that it be totally merged by the LMWG meeting).
+
+## Surface datasets for FATES with NEON
+
+Erik suggests having a more descriptive name for these surface datasets like "16PFTs_mixed"... probably not having "FATES" in the name because this isn't really FATES-specific.
+
+Will asks if there will be changes to the wrapper script.
+- Adrianna: yes: it will add flags to do this the new way; if not specified, it won't change how it was done before.
 
 # January 12th, 2023
 ## Agenda
