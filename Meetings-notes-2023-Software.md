@@ -53,7 +53,8 @@
 
 ### FATES Update
 -  [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations)
--  modify per [FATES dev suggestions](https://github.com/NGEET/fates/wiki/2023-Software-Engineering-meeting-notes#ctsm-pr-expectations-and-ncar-resource-allocation)
+-  How to reword 2a so as to not suggest precluding turn on FATERS by default? (Prescribing from data will always be "better")
+-  2a. DON'T degrade or break other parts of the model (i.e., do no harm)
 
 ### Short term issues/decisions
 - []
