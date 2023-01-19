@@ -7,6 +7,7 @@ We don't expect that all contributors will be able to meet all of these requirem
 ###### _or_
 1c. **Completes code refactoring, clean-up, bug fixes or performance improvement**
 ######
+######
 
 2a. DON'T degrade or break other parts of the model (i.e., do no harm) 
 ###### _or_
