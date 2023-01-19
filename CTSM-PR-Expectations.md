@@ -9,7 +9,7 @@ We don't expect that all contributors will be able to meet all of these requirem
 ######
 ######
 
-2a. DON'T degrade or break other parts of the model (i.e., do no harm) 
+2a. Don't break other parts of the model (i.e., do no harm) 
 ###### _or_
 2b. Only be used for for defined configurations or applications
 ######
