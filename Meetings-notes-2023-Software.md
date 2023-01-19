@@ -43,6 +43,24 @@
 
 ## 
 
+# January 19th, 2023
+## Agenda
+
+### CTSM Software wins for the week
+- LULCC Hackathon for LMWG on schedule and structure developing
+- 
+
+
+### FATES Update
+-  [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations)
+-  modify per [FATES dev suggestions](https://github.com/NGEET/fates/wiki/2023-Software-Engineering-meeting-notes#ctsm-pr-expectations-and-ncar-resource-allocation)
+
+### Short term issues/decisions
+- []
+
+### Longer term issues/decisions:
+- [ ]
+
 # January 12th, 2023
 ## Agenda
 
