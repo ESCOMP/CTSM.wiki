@@ -5,7 +5,7 @@
 ## Updates and Announcements
 - Welcome:
 - Wins:
-  - Yifan's paper out in WRR![doi: 10.1029/2022WR032204](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032204)
+  - Yifan's paper out in WRR! [doi: 10.1029/2022WR032204](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032204)
 
 - LMWG workshop Feb 6-8 2023. [Register for the hybrid meeting](https://docs.google.com/forms/d/e/1FAIpQLSd6DlkGTU3gnweo1XpO4QgtwRFXYCGFks86spBAO1H0fDSz-A/viewform)
   - Requesting volunteers to help introduce speakers.
