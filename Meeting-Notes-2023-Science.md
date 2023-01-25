@@ -1,6 +1,22 @@
 # 2023 CTSM science meeting notes
 
 -----
+# Jan 26
+## Updates and Announcements
+- Welcome:
+- Wins:
+- LMWG workshop Feb 6-8 2023. [Register for the hybrid meeting](https://docs.google.com/forms/d/e/1FAIpQLSd6DlkGTU3gnweo1XpO4QgtwRFXYCGFks86spBAO1H0fDSz-A/viewform)
+- post-LMWG CTSM-FATES discussion (hybrid, Feb 9). Focus on LULCC.  
+  - Bill and Jackie are coordinating.  Thank you.
+
+## Continue discussion on plans for enabling new single point simulations with NEON infrastructure:
+- [Slides](https://docs.google.com/presentation/d/1ZnQ9sxcZd1RsX1kaBiPFUntRkU6MIgRtHr09rLPNxUM/edit?usp=sharing)
+- Overview of changes & discussion on potential workflows
+  - especially for PRISM, FATES
+- Tutorial opportunities & timeline
+- Timeline & priorities
+
+-----
 # Jan 12
 ## Updates and Announcements
 - Welcome:
