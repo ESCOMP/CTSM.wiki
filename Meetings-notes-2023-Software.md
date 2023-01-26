@@ -50,7 +50,7 @@
 - ctsm5.1.dev116! With PR's started back in July finally in!
 - Adrianna's pronunciation -- Ahh-drianna. Please correct us when we get it wrong. A workplace of
 respect and belonging means we get each other names right. This is especially important for people with
-unfamiliar names or for example a transgender colleague who transitions at work.
+unfamiliar names (people from foreign countries) or for example a transgender colleague who transitions at work.
 
 ### FATES Update
 
@@ -62,6 +62,9 @@ clearer to have another set even though it will add additional logic.
 
 ### Longer term issues/decisions:
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
+- [ ] Erik: Proposed a meeting with Bill/Jackie for next week to talk about meeting agendas
+- [ ] Erik: Some things from the FATES meetings. FATES PR board. The pre-meeting to set the agenda
+looks useful.
 
 # January 19th, 2023
 
