@@ -43,7 +43,7 @@
 
 ## 
 
-# January 19th, 2023
+# January 25th, 2023
 ## Agenda
 
 ### CTSM Software wins for the week
