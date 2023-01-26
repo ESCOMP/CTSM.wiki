@@ -59,7 +59,7 @@ unfamiliar names (people from foreign countries) or for example a transgender co
 to work on the coupler to pass lake Precip and ET.
 - [ ] Erik: mizuRoute fields to pass. When we pass lake Precip and ET, the QGWL field (which normally is: lake, wetland, and glacier) probably should be just glacier and wetland. Should I setup a new set of arrays for QGW or overuse QGWL for both purposes? It's likely
 clearer to have another set even though it will add additional logic.
-- [ ] Will: DOC production and export, (issues [#1458](https://github.com/ESCOMP/CTSM/issues/1458) & [#1216](https://github.com/ESCOMP/CTSM/issues/1216) introduce a number of CTSM, river, and ocean science opportunities and SE challenges.  I don't really know how we handle this without additional support?  Marius will present and the BGCWG & we can take it from there.
+- [ ] Will: DOC production and export, (issues [#1458](https://github.com/ESCOMP/CTSM/issues/1458) & [#1216](https://github.com/ESCOMP/CTSM/issues/1216)) introduce a number of CTSM, river, and ocean science opportunities and SE challenges.  I don't really know how we handle this without additional support?  Marius will present and the BGCWG & we can take it from there.
  
 ### Longer term issues/decisions:
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
