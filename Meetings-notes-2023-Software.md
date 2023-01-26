@@ -47,6 +47,27 @@
 ## Agenda
 
 ### CTSM Software wins for the week
+- ctsm5.1.dev116! With PR's started back in July finally in!
+- Adrianna's pronunciation -- Ahh-drianna. Please correct us when we get it wrong. A workplace of
+respect and belonging means we get each other names right. This is especially important for people with
+unfamiliar names or for example a transgender colleague who transitions at work.
+
+### FATES Update
+
+### Short term issues/decisions
+- [ ] Erik: We have a mapping problem with the mizuRoute lake grid. We are also at a point where I need
+to work on the coupler to pass lake Precip and ET.
+- [ ] Erik: mizuRoute fields to pass. When we pass lake Precip and ET, the QGWL field (which normally is: lake, wetland, and glacier) probably should be just glacier and wetland. Should I setup a new set of arrays for QGW or overuse QGWL for both purposes? It's likely
+clearer to have another set even though it will add additional logic.
+
+### Longer term issues/decisions:
+- [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
+
+# January 19th, 2023
+
+## Agenda
+
+### CTSM Software wins for the week
 - LULCC Hackathon for LMWG on schedule and structure developing
 
 ### FATES Update
