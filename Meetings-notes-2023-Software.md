@@ -43,30 +43,40 @@
 
 ## 
 
-# January 25th, 2023
+# January 26th, 2023
 ## Agenda
 
 ### CTSM Software wins for the week
 - ctsm5.1.dev116! With PR's started back in July finally in!
-- Adrianna's pronunciation -- Ahh-drianna. Please correct us when we get it wrong. A workplace of
-respect and belonging means we get each other names right. This is especially important for people with
-unfamiliar names (people from foreign countries) or for example a transgender colleague who transitions at work.
+- Sam and Erik resolved a bunch of SLIM test failures!
+- Adrianna's pronunciation -- Ahh-drianna. Please correct us when we get it wrong. A workplace of respect and belonging means we get each other names right. This is especially important for people with unfamiliar names (people from foreign countries) or for example a transgender colleague who transitions at work.
 
 ### FATES Update
 
 ### Short term issues/decisions
-- [ ] Erik: We have a mapping problem with the mizuRoute lake grid. We are also at a point where I need
-to work on the coupler to pass lake Precip and ET.
-- [ ] Erik: mizuRoute fields to pass. When we pass lake Precip and ET, the QGWL field (which normally is: lake, wetland, and glacier) probably should be just glacier and wetland. Should I setup a new set of arrays for QGW or overuse QGWL for both purposes? It's likely
-clearer to have another set even though it will add additional logic.
-- [ ] Will: DOC production and export, (issues [#1458](https://github.com/ESCOMP/CTSM/issues/1458) & [#1216](https://github.com/ESCOMP/CTSM/issues/1216)) introduce a number of CTSM, river, and ocean science opportunities and SE challenges.  I don't really know how we handle this without additional support?  Marius will present and the BGCWG & we can take it from there.
-- [ ] Will: Should we check in on the [CTSM6 project board](https://github.com/ESCOMP/CTSM/projects/40) at this meeting periodically?
+- [x] Erik: We have a mapping problem with the mizuRoute lake grid. We are also at a point where I need to work on the coupler to pass lake Precip and ET.
+- [x] Erik: mizuRoute fields to pass. When we pass lake Precip and ET, the QGWL field (which normally is: lake, wetland, and glacier) probably should be just glacier and wetland. Should I setup a new set of arrays for QGW or overuse QGWL for both purposes? It's likely clearer to have another set even though it will add additional logic.
+- [x] Will: DOC production and export, (issues [#1458](https://github.com/ESCOMP/CTSM/issues/1458) & [#1216](https://github.com/ESCOMP/CTSM/issues/1216)) introduce a number of CTSM, river, and ocean science opportunities and SE challenges. I don't really know how we handle this without additional support? Marius will present and the BGCWG & we can take it from there.
+- [x] Will: Should we check in on the [CTSM6 project board](https://github.com/ESCOMP/CTSM/projects/40) at this meeting periodically?
  
 ### Longer term issues/decisions:
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
 - [ ] Erik: Proposed a meeting with Bill/Jackie for next week to talk about meeting agendas
-- [ ] Erik: Some things from the FATES meetings. FATES PR board. The pre-meeting to set the agenda
-looks useful.
+- [ ] Erik: Some things from the FATES meetings. FATES PR board. The pre-meeting to set the agenda looks useful.
+
+## Passing fields to mizuRoute
+
+Erik: When we pass lake Precip and ET, the QGWL field (which normally is: lake, wetland, and glacier) probably should be just glacier and wetland. Should I setup a new set of arrays for QGW or overuse QGWL for both purposes? It's likely clearer to have another set even though it will add additional logic.
+
+Bill's gut feeling: Maybe easiest to use QGWL always, but sometimes the lake contribution is 0. This feels similar to what we do with glacier, where contributions to certain flux fields are 0 if we are / aren't running with dynamic glaciers.
+
+## DOC production and export
+
+Erik: one concern is that mizuRoute currently can't handle tracers.
+
+## Periodic review of the CTSM6 project board
+
+Probably about monthly is the right frequency for this.
 
 # January 19th, 2023
 
