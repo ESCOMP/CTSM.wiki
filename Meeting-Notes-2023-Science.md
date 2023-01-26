@@ -14,7 +14,12 @@
   - Sufficient time for FATES overview (Jackie), CTSM5.2 (Sam & Peter).  
   - Suggestions for hybrid meeting?
      - Dave [circulated this resource](https://static1.squarespace.com/static/582cce42bebafbfc47a82b04/t/63b5bfe84d90036456a062aa/1672855534277/Inclusive+Scientific+Meeting+Guide+2023.pdf)
+     - Virtual coffee and lunch room for on-line participants
+     - contingency plan for sharing talks (google drive)
+     - communicate clearly with speakers, coordinate with Elizabeth.
+
   - Requesting volunteers to help moderate & introduce speakers.
+     - Peter, Jackie, Polly, Danica, Katie, Aleya (moderate online)
 
 - post-LMWG CTSM-FATES discussion (hybrid, Feb 9). Focus on LULCC.  
   - Bill and Jackie are coordinating.  Thank you.
