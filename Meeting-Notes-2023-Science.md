@@ -4,6 +4,7 @@
 # Jan 26
 ## Updates and Announcements
 - Welcome:
+  - Zhe Zhang, new postdoc in RAL
 - Wins:
   - Yifan's paper out in WRR! [doi: 10.1029/2022WR032204](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032204)
 
