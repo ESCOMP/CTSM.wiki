@@ -9,8 +9,13 @@
   - Yifan's paper out in WRR! [doi: 10.1029/2022WR032204](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032204)
 
 - LMWG workshop Feb 6-8 2023. [Register for the hybrid meeting](https://docs.google.com/forms/d/e/1FAIpQLSd6DlkGTU3gnweo1XpO4QgtwRFXYCGFks86spBAO1H0fDSz-A/viewform)
-  - Requesting volunteers to help introduce speakers.
-  - Agenda coming shortly
+  - 52 speakers, 31 graduate students and postdocs!
+  - [Draft agenda here](https://drive.google.com/file/d/1mK63q4OcJptw0x9ySoV-bxAU3SjVRv8n/view?usp=sharing), will be posted shortly
+  - Sufficient time for FATES overview (Jackie), CTSM5.2 (Sam & Peter).  
+  - Suggestions for hybrid meeting?
+     - Dave [circulated this resource](https://static1.squarespace.com/static/582cce42bebafbfc47a82b04/t/63b5bfe84d90036456a062aa/1672855534277/Inclusive+Scientific+Meeting+Guide+2023.pdf)
+  - Requesting volunteers to help moderate & introduce speakers.
+
 - post-LMWG CTSM-FATES discussion (hybrid, Feb 9). Focus on LULCC.  
   - Bill and Jackie are coordinating.  Thank you.
 
