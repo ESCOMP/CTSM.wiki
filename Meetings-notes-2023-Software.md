@@ -55,6 +55,13 @@
 - LMWG next week already!
 
 ### FATES Update
+Short term
+- [ ] [E3SM#5106 (c-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5106) (Testing. Ryan investigating p test failure for eca) [971](https://github.com/NGEET/fates/pull/971) (C starvation) and [926](https://github.com/NGEET/fates/pull/926) (mortality and productivity) (testing. Jessie. Implement soon) [910 (water balance grass FATES-Hyrdo)](https://github.com/NGEET/fates/pull/910): Greg to make changes and test.
+Long term
+- [ ] [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): Closed and split up into three separate tasks.
+[978 below](https://github.com/NGEET/fates/issues/978) (cohort trimming) Ryan plan to implement adaptive trimming so that for cohorts that are non trimmable. 
+- [ ]Testing Atkin respiration across tropics. 
+- [ ]Tutorial: NGEET tutorial around ForestGeo maybe in summer. E3SM all hands meeting not scheduled (maybe May?). Focus this around NEON workflow. Adrianna focusing on datasets and workflow in terms of how to decide on PFT make up.
 
 ### Short term issues/decisions
 - [ ] Erik: Proposal for interface for subset_data to create mesh. Require --create-domain option (if you want a mask that isn't 1 everywhere). Domain files are no longer useful, but they are a way that we can get the mask. Will make it optional to do the plots.
