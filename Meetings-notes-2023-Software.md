@@ -60,18 +60,29 @@ Long term
 - [ ] [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): Closed and split up into three separate tasks.
 [978 below](https://github.com/NGEET/fates/issues/978) (cohort trimming) Ryan plan to implement adaptive trimming so that for cohorts that are non trimmable. 
 - [ ]Testing Atkin respiration across tropics. 
-- [ ] LAI issue
+- [ ] [LAI issue](https://fates-users-guide.readthedocs.io/en/latest/user/Canopy-Layering-Convention.html)
 - [ ]Tutorial: NGEET tutorial around ForestGeo maybe in summer. E3SM all hands meeting not scheduled (maybe May?). Focus this around NEON workflow. Adrianna focusing on datasets and workflow in terms of how to decide on PFT make up.
 
 ### Short term issues/decisions
 - [ ] Erik: Proposal for interface for subset_data to create mesh. Require --create-domain option (if you want a mask that isn't 1 everywhere). Domain files are no longer useful, but they are a way that we can get the mask. Will make it optional to do the plots.
 --create-mesh, --create-domain, will be required for --create-user-mods. So you either say "--create-domain" or something like "--land-everywhere", "--nomask", "--mask-active-everywhere". I'd like to tie it to the existing domain files for now as this will work, and eventually ESMF is going to have more tools for mesh files. Another way to do this is to use the mesh_modifier tool -- but still I need a valid mask for the region.
-- [ ] Erik: Subtle limitation with the mesh maker right now is that it will only work on regular lat/lon grids. This is a problem for CTSM/WRF grids.
+  - `--create-domain` only needed for regional runs that include ocean to create masks, otherwise this can be a `--land-everywhere` flag
+  - Otherwise, this PR will make MCT obsolete (with the exception of the domain file that we're still using for a land mask).
+  - This isn't ideas, but it seems like this is a short-term solution that ESMF will help support moving forward.
+  - Erik feels like this is a more expedient way to run regional cases, without fixing bugs in the mesh capabilities from regional script that Negin made.
+  - Erik will finish the regional PR and work on cleaning up the sparse grid capabilities is working too, see [#1919](https://github.com/ESCOMP/CTSM/discussions/1919) and [#1731](https://github.com/ESCOMP/CTSM/issues/1731)
+  - Next tag will remove MCT testing from CTSM
+
+- [x] Erik: Subtle limitation with the mesh maker right now is that it will only work on regular lat/lon grids. This is a problem for CTSM/WRF grids.
+  - This will also be an ESMF task moving forward, but Sam Levis' seems to have a workaround using ncks, again see [#1919](https://github.com/ESCOMP/CTSM/discussions/1919)
+  - Erik and Sam will meet to discuss this further.
 
 ### Longer term issues/decisions:
-- [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
-- [ ] Erik: Some things from the FATES meetings. FATES PR board. The pre-meeting to set the agenda looks useful.
-
+- [x] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
+  - Likely a science discussion, when do we want to run land on different grid than the atmosphere?
+  - Erik will create an issue for this, but for now a simple fix would be to create a test where we run the atmosphere on SE and land on FV grid.
+- [x] Erik: Some things from the FATES meetings. FATES PR board. The pre-meeting to set the agenda looks useful.
+  
 
 # January 26th, 2023
 ## Agenda
