@@ -43,6 +43,27 @@
 
 ## 
 
+# February 2nd, 2023
+## Agenda
+
+## Agenda
+
+### CTSM Software wins for the week
+-- Adrianna and I demonstrated the value of "Test Driven Development". You add a test, show that it fails, and then add the feature until the test passes. We did that and the test didn't fail -- which meant there was a problem with it.
+-- It's ground hog day
+-- LMWG next week already!
+
+### FATES Update
+
+### Short term issues/decisions
+- [ ] Erik: Proposal for interface for subset_data to create mesh. Require --create-domain option (if you want a mask that isn't 1 everywhere). Domain files are no longer useful, but they are a way that we can get the mask. Will make it optional to do the plots.
+--create-mesh, --create-domain, will be required for --create-user-mods.
+
+### Longer term issues/decisions:
+- [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
+- [ ] Erik: Some things from the FATES meetings. FATES PR board. The pre-meeting to set the agenda looks useful.
+
+
 # January 26th, 2023
 ## Agenda
 
@@ -61,7 +82,7 @@
  
 ### Longer term issues/decisions:
 - [ ] Erik: We've been talking about CESM grid aliases in CSEG because of mizuRoute. We plan to have mizuRoute grids spelled out for example: f09_f09_rHDMAlk_mg17. Is there still a need for tri-grids? And is there work where the atmosphere will run on a regular grid and CTSM on HRU's? We currently aren't testing tri-grids I think that's a problem.
-- [ ] Erik: Proposed a meeting with Bill/Jackie for next week to talk about meeting agendas
+- [x] Erik: Proposed a meeting with Bill/Jackie for next week to talk about meeting agendas
 - [ ] Erik: Some things from the FATES meetings. FATES PR board. The pre-meeting to set the agenda looks useful.
 
 ## Passing fields to mizuRoute
