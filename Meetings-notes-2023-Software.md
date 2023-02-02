@@ -51,6 +51,7 @@
 ### CTSM Software wins for the week
 -- Adrianna and I demonstrated the value of "Test Driven Development". You add a test, show that it fails, and then add the feature until the test passes. We did that and the test didn't fail -- which meant there was a problem with it.
 -- It's ground hog day
+-- Adrianna's NEON/FATES tag will be done before LMWG!
 -- LMWG next week already!
 
 ### FATES Update
