@@ -41,11 +41,26 @@
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
-## 
-
-# February 2nd, 2023
+# February 16nd, 2023
 ## Agenda
 
+### CTSM Software wins for the week
+- LMWG was a big success.  
+  - Thanks for your presentations, Jackie, Erik, Ryan, & Sam. 
+  - Congrats to Keith for work with CLM-U, really impressive group of students presenting work at the meeting.
+- Erik made dev tag 118!
+- Sam L's making progress on merging LULCC datasets for CTSM5.2 
+- Sam R started in SE position
+
+### FATES Update
+
+### Short term issues/decisions
+[ ] Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
+  
+### Longer term issues/decisions:
+
+
+# February 2nd, 2023
 ## Agenda
 
 ### CTSM Software wins for the week
