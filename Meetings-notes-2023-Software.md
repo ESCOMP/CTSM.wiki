@@ -55,8 +55,8 @@
 ### FATES Update
 
 ### Short term issues/decisions
-- [ ] Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
-- [ ] CAM is working on this [Cloud to ground lightning flash frequency passed to land model](https://github.com/ESCOMP/CAM/pull/747).  I'm assuming we should be testing this out on the land side. As always... by whom and when?
+- [ ] Will: Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
+- [ ] Will: I saw that CAM is working on [Cloud to ground lightning flash frequency passed to land model](https://github.com/ESCOMP/CAM/pull/747).  I'm assuming we should be testing this out on the land side. As always... by whom and when? * **Note**, _this may be more appropriate to discuss at a science meeting?_ 
   
 ### Longer term issues/decisions:
 
