@@ -55,7 +55,7 @@
 ### FATES Update
 
 ### Short term issues/decisions
-[ ] Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
+- [ ] Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
   
 ### Longer term issues/decisions:
 
