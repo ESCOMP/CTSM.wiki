@@ -54,9 +54,11 @@
 
 ### FATES Update
 - ELM making progress on C-based harvest with FATES (CLM is still behind on this) [E3SM #5429](https://github.com/E3SM-Project/E3SM/pull/5429)
-- finished: return status checks in cohort deallocations (#824)[https://github.com/NGEET/fates/pull/824]
+- finished: return status checks in cohort deallocations [#824](https://github.com/NGEET/fates/pull/824)
   - fixed problem with IBM and Cray compilers not working with FATES
   - Greg made a toy model to diagnose and solve this problem, also helped to read the compiler documentation
+- Ryan and Adrianna working on C and N balance checking between FATES and CTSM - what is the best way to do this?
+- Adrianna going to start implementing multi-column FATES
 
 ### Short term issues/decisions
 - [ ] Will: Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
