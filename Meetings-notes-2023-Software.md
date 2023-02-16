@@ -42,6 +42,7 @@
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
 # February 16th, 2023
+
 ## Agenda
 
 ### CTSM Software wins for the week
@@ -61,12 +62,57 @@
 - Adrianna going to start implementing multi-column FATES
 
 ### Short term issues/decisions
-- [ ] Will: Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
-- [ ] Will: I saw that CAM is working on [Cloud to ground lightning flash frequency passed to land model](https://github.com/ESCOMP/CAM/pull/747).  I'm assuming we should be testing this out on the land side. As always... by whom and when? * **Note**, _this may be more appropriate to discuss at a science meeting?_ 
-- [ ] Erik: Can I get a subgroup to discuss conda?
+- [x] Will: Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
+- [x] Will: I saw that CAM is working on [Cloud to ground lightning flash frequency passed to land model](https://github.com/ESCOMP/CAM/pull/747).  I'm assuming we should be testing this out on the land side. As always... by whom and when? * **Note**, _this may be more appropriate to discuss at a science meeting?_ 
+- [x] Erik: Can I get a subgroup to discuss conda?
   
 ### Longer term issues/decisions:
 
+## Using new surface datasets
+
+Sam L: To use the new surface datasets in CTSM 5.1, you need to make a couple of changes in the code:
+- Fix for nlevurb changes
+- A pft mask that is no longer present on the surface datasets
+
+It sounds like Peter L is regenerating the PFT raw data again.
+
+Sam R can post his changes that were needed.
+
+## Initial conditions for coupled model testing
+
+Keith: for CESM2 runs, we did a spinup with coupled model forcing.
+
+Will: if the point of this is a smoke test to see if we can stop the Lab Sea from freezing, is it necessary to have this full coupled model-based land spinup?
+
+Ndep status:
+- Scientifically, we should have essentially same ndep whether we get it from CAM or internally, if CAM is running without chemistry
+- Currently, for cplhist forcing, datm expects ndep, so CAM would need to provide that, unless we make some changes to turn that off.
+- We think no changes are needed in CTSM to get the ndep in from atm.
+
+## Cloud to ground lightning
+
+See https://github.com/ESCOMP/CTSM/issues/1630 for some discussion on this.
+
+## conda environment
+
+Erik: Two competing requirements:
+- It would be nice to only set the minimum versions needed (so can test with updated versions). But this doesn't guarantee that you're going to get a functional environment.
+- So there's also a rationale for specifying a specific set of versions.
+
+Erik thought that conda lock would help with this. But in practice, this hasn't been working for Erik on either cheyenne or izumi.
+
+Part of the complexity is dask. Erik suggests having a separate environment with dask. We might have to back out the dask stuff from this.
+- Jackie supports taking dask out of this regional subsetting.
+- Dask may be helpful for high-resolution grids, but since we aren't doing that now, it's not clear that dask is needed... even if things take an hour or so, that's probably okay as a one-time thing... and for most cases, it would probably take much less than an hour.
+- YAGNI
+
+The problem with keeping this in is that it seems impractical to set up a working python environment right now.
+
+Jackie has an environment that works currently. So for now we could use Jackie's environment if needed.
+- We wouldn't change the main CTSM python environment; instead, we'd have a note associated with the regional subsetting script about the need to create a particular environment.
+- Erik notes that this would make some testing not work. We could back out those tests temporarily.
+
+Erik will look into how hard it would be to back out the dask stuff in order to determine the best path forward.
 
 # February 2nd, 2023
 ## Agenda
