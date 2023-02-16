@@ -48,7 +48,7 @@
 - LMWG was a big success.  
   - Thanks for your presentations, Jackie, Erik, Ryan, & Sam. 
   - Congrats to Keith for work with CLM-U, really impressive group of students presenting work at the meeting.
-- Erik made dev tag 118!
+- Erik made dev tag 118! (actually that was a small tag that Sam did)
 - Sam L's making progress on merging LULCC datasets for CTSM5.2 
 - Sam R started in SE position
 
@@ -63,6 +63,7 @@
 ### Short term issues/decisions
 - [ ] Will: Next round of coupled model testing will start in March 2023.  Besides using the main ctsm5.1_dev tag are there other features we want to test out (e.g. CTSM5.2 surface dataset)?
 - [ ] Will: I saw that CAM is working on [Cloud to ground lightning flash frequency passed to land model](https://github.com/ESCOMP/CAM/pull/747).  I'm assuming we should be testing this out on the land side. As always... by whom and when? * **Note**, _this may be more appropriate to discuss at a science meeting?_ 
+- [ ] Erik: Can I get a subgroup to discuss conda?
   
 ### Longer term issues/decisions:
 
