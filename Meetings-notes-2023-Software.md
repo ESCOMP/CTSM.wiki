@@ -41,6 +41,10 @@
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
+# February 16th, 2023 - side meeting on how to structure these meetings
+
+See notes here: https://docs.google.com/document/d/1UkC26yS9Ij3iIRbem346wEvo9n14idnQ3XHauRZhEQI/edit#
+
 # February 16th, 2023
 
 ## Agenda
