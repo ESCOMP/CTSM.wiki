@@ -80,7 +80,7 @@ Sam R can post his changes that were needed.
 
 ## Initial conditions for coupled model testing
 
-Keith: for CESM2 runs, we did a spinup with coupled model forcing.
+Keith: for the CESM2 CMIP6 PI control run, we did a spinup with coupled model forcing.
 
 Will: if the point of this is a smoke test to see if we can stop the Lab Sea from freezing, is it necessary to have this full coupled model-based land spinup?
 
