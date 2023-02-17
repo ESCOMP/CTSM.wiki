@@ -41,6 +41,25 @@
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
+# February 22nd, 2023
+
+## Agenda
+### CTSM Software wins for the week
+
+### FATES Update
+
+### Discussion items:
+- We want to have the main part of this meeting an hour, and then a half hour for a given focused topic.
+- Will and I will review the agenda 15 minutes before each week
+- We want to be sure to cover weekly "wins", but be careful of time for meeting efficiency
+- Be careful of FYI type things that could be covered in an email
+- We have to be careful about talking about open positions. We want all qualified candidates to apply, and give them an equitable shot based on their ability. We can't give special preference to anyone, just because we work with them.
+- Please feel free to bring up ethical issues and have us talk about them as a group. If you don't feel comfortable bringing it up with the group, please bring it someone that will get it to Will.
+
+### Short term issues/decisions
+  
+### Longer term issues/decisions:
+
 # February 16th, 2023 - side meeting on how to structure these meetings
 
 See notes here: https://docs.google.com/document/d/1UkC26yS9Ij3iIRbem346wEvo9n14idnQ3XHauRZhEQI/edit#
