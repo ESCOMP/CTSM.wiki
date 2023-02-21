@@ -1,4 +1,34 @@
 # 2023 CTSM science meeting notes
+-----
+# Feb 23
+## Updates and Announcements (10 minutes)
+- Welcome:
+  - Katie Rocci, postdoc at CU and Univ of Michigan
+  - Olga Dombrowski, Forschungszentrum Jülich GmbH
+
+- Wins:
+  - Erik recognized with a CGD _On-the-Spot Award_ for: His steady leadership, dedication, and enthusiasm to the CGD DEI activities, specifically related to creation of and reporting on the 2022 CGD Culture Survey.
+  - LMWG was a big success, thanks for your presentations
+
+- Announcements:
+  - [SE II position posted](https://ucar.wd5.myworkdayjobs.com/en-US/UCAR_Careers/details/CGD-Software-Engineer-II_REQ-2023-61-1?locations=cef0171ed369010207e5f42357670000&locations=b8854078213e013e307b8c7453053873).  
+  - CESM workshop
+    - Jun. 12 to Jun. 15, 2023
+    - Nominations for awards, plenary speakers & cross CESM sessions.
+
+## 2023 LMWG reflections (15 minutes):
+- New science: 
+  - CLM Fruit Tree, Olga
+  - [Soil NOx emissions](https://github.com/ESCOMP/CTSM/issues/1952), not presented at meeting.
+- Hybrid format?
+
+
+## MizuRoute updates, issues & disucssion (30 minutes):
+
+
+## Continue discussion on plans for enabling new single point simulations with NEON infrastructure:
+
+
 
 -----
 # Jan 26
