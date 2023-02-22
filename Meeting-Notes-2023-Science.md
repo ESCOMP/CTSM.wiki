@@ -24,13 +24,7 @@
   - [Soil NOx emissions](https://github.com/ESCOMP/CTSM/issues/1952), not presented at meeting.
 - Hybrid format?
 
-
-## MizuRoute updates, issues & disucssion (30 minutes):
-
-
-## Continue discussion on plans for enabling new single point simulations with NEON infrastructure:
-
-
+## MizuRoute updates, issues & discussion (30 minutes):
 
 -----
 # Jan 26
