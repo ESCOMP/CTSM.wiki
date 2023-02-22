@@ -12,6 +12,7 @@
 
 - Announcements:
   - [SE II position posted](https://ucar.wd5.myworkdayjobs.com/en-US/UCAR_Careers/details/CGD-Software-Engineer-II_REQ-2023-61-1?locations=cef0171ed369010207e5f42357670000&locations=b8854078213e013e307b8c7453053873).  
+  - [CLM-CET group](https://xoyondo.com/dp/yjuCaBn0J3YAedU/Ps5dH0FPiG) starting up (meeting 16:00 or 16:30 CET, 8:00 hour Mountain)
   - CESM workshop
     - Jun. 12 to Jun. 15, 2023
     - Nominations for awards, plenary speakers & cross CESM sessions.
