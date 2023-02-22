@@ -57,6 +57,7 @@
 - Please feel free to bring up ethical issues and have us talk about them as a group. If you don't feel comfortable bringing it up with the group, please bring it someone that will get it to Will.
 
 ### Short term issues/decisions
+- We have 91 open bugs.  Let's make a concerted effort to address this.  Can we do this in the next few months?
   
 ### Longer term issues/decisions:
 
