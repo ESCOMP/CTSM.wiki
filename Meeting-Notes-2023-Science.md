@@ -7,7 +7,8 @@
   - Olga Dombrowski, Forschungszentrum Jülich GmbH
 
 - Wins:
-  - Erik recognized with a CGD _On-the-Spot Award_ for: His steady leadership, dedication, and enthusiasm to the CGD DEI activities, specifically related to creation of and reporting on the 2022 CGD Culture Survey.
+  - Erik recognized with a CGD _On-the-Spot Award_ TWICE! for: His steady leadership, dedication, and enthusiasm to the CGD DEI activities, specifically related to creation of and reporting on the 2022 CGD Culture Survey.
+  - Erik was also recognized with an _On-the-Spot Award_ for his leadership of the CTSM-SE team. 
   - LMWG was a big success, thanks for your presentations
 
 - Announcements:
@@ -17,6 +18,9 @@
   - CESM workshop
     - Jun. 12 to Jun. 15, 2023
     - Nominations for awards, plenary speakers & cross CESM sessions.
+  - TSS / LMWG community events:
+    - CTSM Bug squashing party, April 3-14.
+    - Similar effort to update CTSM User's Guide is TBD.
 
 ## 2023 LMWG reflections (15 minutes):
 - New science: 
