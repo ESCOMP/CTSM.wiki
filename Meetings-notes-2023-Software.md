@@ -47,6 +47,7 @@
 ### CTSM Software wins for the week
 -- Sam L. was able to get the GULU branch updated to the latest and should be next tag!
 -- CGD Culture survey general report was released! Get back to us on questions/concerns...
+-- CGD "On the Spot" recognition https://docs.google.com/forms/d/e/1FAIpQLSdyb485HYb_fmhpnwrWMfddI_OTxOt10AngFR7kmd157aGBnA/viewform
 
 ### FATES Update
 
