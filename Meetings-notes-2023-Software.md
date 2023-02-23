@@ -50,6 +50,7 @@
 -- CGD "On the Spot" recognition https://docs.google.com/forms/d/e/1FAIpQLSdyb485HYb_fmhpnwrWMfddI_OTxOt10AngFR7kmd157aGBnA/viewform
 
 ### FATES Update
+- C balance checking at the column-scale on the FATES side? (grid-scale on the CTSM side)
 
 ### Discussion items:
 - We want to have the main part of this meeting an hour, and then a half hour for a given focused topic.
