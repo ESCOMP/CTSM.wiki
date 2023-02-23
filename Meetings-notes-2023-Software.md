@@ -54,7 +54,7 @@
 
 ### Discussion items: (15 minutes)
 - We want to have the main part of this meeting an hour, and then a half hour for a given focused topic.
-- Will and I will review the agenda 15 minutes before each week
+- Will and Erik will review the agenda 15 minutes before each week
 - We want to be sure to cover weekly "wins", but be careful of time for meeting efficiency
 - Be careful of FYI type things that could be covered in an email
 - We have to be careful about talking about open positions. We want all qualified candidates to apply, and give them an equitable shot based on their ability. We can't give special preference to anyone, just because we work with them.
@@ -70,6 +70,46 @@
 
 ### Focussed discussion (on conda) (15 to 30 minutes...)
 - Erik will show what he's setup in py_env_create at this point
+
+## Structure of meetings
+
+The last half-hour (10:30 - 11:00) can be used either for a pre-determined topic or set aside as a time that can be used if anything comes up that needs some longer discussion (especially if not everyone needs to be there).
+
+## Addressing open bugs
+
+Suggestion of a bug-squashing party: take 2 weeks for a few of us to try to get through as many bugs as possible.
+
+Some thoughts on this:
+- Consider having a daily stand-up during this period
+- Try to drop other things from our schedule (including user support) for this period
+- Good opportunity for pair programming, especially with newer SEs
+- Probably start the two-week period with a group triage
+
+Keith: it would also be good to have a similar User's Guide update party... maybe not as fun, but needed.
+- Pair writing can also work well here: more fun, and gives essentially real-time review / editing.
+
+Tentative scheduling: Do one of these in the first two weeks of April, and maybe another in July.
+
+## Regional subsetting & dask
+
+Erik wasn't able to identify a single commit that could be backed out to remove dask.
+
+Adrianna suggested that you can probably just swap out use of dask arrays for numpy arrays in a couple of places: Dask arrays are just numpy arrays with overhead.
+
+Plan is still to remove the Dask stuff as long as Erik can find an easy way to do that.
+
+What Erik has done so far is to make Dask optional in the conda environment. But we could just remove Dask entirely... feeling is that we should.
+
+It seemed to Erik like the conda issues were coming not just from Dask but also from some plotting stuff for plotting meshes (matplotlib and cartopy). That plotting of meshes is really nice, but it adds some complexity to the python environment, so Erik is making this plotting optional.
+
+We could put the plotting functionality in tools/contrib, and then not worry about supporting it.
+- We could have a plotting environment as a separate environment, or let users use their own python environment. Feeling is probably do the latter.
+
+For some packages, we want / need to specify specific versions. e.g., for black, we want to be sure everyone is using the same version. For others, there can be some practical benefit to specifying a specific version.
+
+Erik also proposes having a version of requirements that lists specific versions.
+- Bill's concern is that, if we're not testing it regularly, it could be a pain to maintain.
+- Erik wants to try adding it and see if it becomes painful or not.
 
 # February 16th, 2023 - side meeting on how to structure these meetings
 
