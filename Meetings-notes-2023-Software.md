@@ -68,7 +68,7 @@
 
 ### Upcoming tags/Next issues: (20 minutes)
 
-### Focussed discussion (on conda) (15 minutes...)
+### Focussed discussion (on conda) (15 to 30 minutes...)
 - Erik will show what he's setup in py_env_create at this point
 
 # February 16th, 2023 - side meeting on how to structure these meetings
