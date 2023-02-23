@@ -60,6 +60,7 @@
 
 ### Short term issues/decisions
 - We have 91 open bugs.  Let's make a concerted effort to address this.  Can we do this in the next few months?
+- I'd like to meet with Adrianna and Jackie to talk about the conda setup I've made. Anyone else want to join?
   
 ### Longer term issues/decisions:
 
