@@ -18,6 +18,8 @@
   - CESM workshop
     - Jun. 12 to Jun. 15, 2023
     - Nominations for awards, plenary speakers & cross CESM sessions.
+       - Linnia will contact Gokhan re. cross-WG session on parameter estimation. Katie & Yifan were also interested.
+       - Peter and Will were interested in cross-WG session on novel model applications (e.g. GCR projects, Innovators projects).  Will will contact Gokhan on this too.
   - TSS / LMWG community events:
     - CTSM Bug squashing party, April 3-14.
     - Similar effort to update CTSM User's Guide is TBD.
