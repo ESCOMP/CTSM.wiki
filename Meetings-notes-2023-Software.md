@@ -44,15 +44,15 @@
 # February 23rd, 2023
 
 ## Agenda
-### CTSM Software wins for the week
+### CTSM Software wins for the week (5 minutes)
 -- Sam L. was able to get the GULU branch updated to the latest and should be next tag!
 -- CGD Culture survey general report was released! Get back to us on questions/concerns...
 -- CGD "On the Spot" recognition https://docs.google.com/forms/d/e/1FAIpQLSdyb485HYb_fmhpnwrWMfddI_OTxOt10AngFR7kmd157aGBnA/viewform
 
-### FATES Update
+### FATES Update (10 minutes)
 - C balance checking at the column-scale on the FATES side? (grid-scale on the CTSM side)
 
-### Discussion items:
+### Discussion items: (15 minutes)
 - We want to have the main part of this meeting an hour, and then a half hour for a given focused topic.
 - Will and I will review the agenda 15 minutes before each week
 - We want to be sure to cover weekly "wins", but be careful of time for meeting efficiency
@@ -60,13 +60,16 @@
 - We have to be careful about talking about open positions. We want all qualified candidates to apply, and give them an equitable shot based on their ability. We can't give special preference to anyone, just because we work with them.
 - Please feel free to bring up ethical issues and have us talk about them as a group. If you don't feel comfortable bringing it up with the group, please bring it someone that will get it to Will.
 
-### Short term issues/decisions
-- I'd like to meet with Adrianna and Jackie to talk about the conda setup I've made. Anyone else want to join?
+### Short term issues/decisions (1 minute)
+- Focussed discussion will be on conda (see below), who wants to join? Adrianna and Jackie?
   
-### Longer term issues/decisions:
+### Longer term issues/decisions: (9 minutes)
 - We have 91 open bugs.  Let's make a concerted effort to address this.  Can we do this in the next few months?
 
-### Focussed discussion (on conda)
+### Upcoming tags/Next issues: (20 minutes)
+
+### Focussed discussion (on conda) (15 minutes...)
+- Erik will show what he's setup in py_env_create at this point
 
 # February 16th, 2023 - side meeting on how to structure these meetings
 
