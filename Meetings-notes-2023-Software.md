@@ -45,6 +45,8 @@
 
 ## Agenda
 ### CTSM Software wins for the week
+-- Sam L. was able to get the GULU branch updated to the latest and should be next tag!
+-- CGD Culture survey general report was released! Get back to us on questions/concerns...
 
 ### FATES Update
 
