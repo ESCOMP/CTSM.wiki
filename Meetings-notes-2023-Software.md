@@ -61,10 +61,12 @@
 - Please feel free to bring up ethical issues and have us talk about them as a group. If you don't feel comfortable bringing it up with the group, please bring it someone that will get it to Will.
 
 ### Short term issues/decisions
-- We have 91 open bugs.  Let's make a concerted effort to address this.  Can we do this in the next few months?
 - I'd like to meet with Adrianna and Jackie to talk about the conda setup I've made. Anyone else want to join?
   
 ### Longer term issues/decisions:
+- We have 91 open bugs.  Let's make a concerted effort to address this.  Can we do this in the next few months?
+
+### Focussed discussion (on conda)
 
 # February 16th, 2023 - side meeting on how to structure these meetings
 
