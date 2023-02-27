@@ -63,7 +63,7 @@
 ### Upcoming tags/Next issues: (20 minutes)
 - xxx
 
-### Focussed discussion (on conda) (15 to 30 minutes...)
+### Focussed discussion (15 to 30 minutes...)
 - xxx
 
 # February 23rd, 2023
