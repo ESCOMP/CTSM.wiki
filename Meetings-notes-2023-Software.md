@@ -48,23 +48,23 @@
 -- xxx
 
 ### FATES Update (10 minutes)
--- [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931):(Charlie, Ryan) in testing. update to C4 to C3 value (same as CLM5). [986 (fates-sp issue)](https://github.com/NGEET/fates/issues/986) and [987 (SP memory)](https://github.com/NGEET/fates/issues/987) fixing overallocation to cohort array. in testing with large number grid cells. [988 (canopy spread issues)](https://github.com/NGEET/fates/discussions/990). discussion to update this to data driven (Tallo, BAAD, TRY)
--- Calibration: Adrianna and Jessie working together to confirm common configuration. Adrianna - try tame albedo bias. 
+- [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931):(Charlie, Ryan) in testing. update to C4 to C3 value (same as CLM5). [986 (fates-sp issue)](https://github.com/NGEET/fates/issues/986) and [987 (SP memory)](https://github.com/NGEET/fates/issues/987) fixing overallocation to cohort array. in testing with large number grid cells. [988 (canopy spread issues)](https://github.com/NGEET/fates/discussions/990). discussion to update this to data driven (Tallo, BAAD, TRY)
+- Calibration: Adrianna and Jessie working together to confirm common configuration. Adrianna - try tame albedo bias. 
 
 ### Discussion items: (15 minutes)
--- xxx
+- xxx
 
 ### Short term issues/decisions (1 minute)
--- xxx
+- xxx
 
 ### Longer term issues/decisions: (9 minutes)
--- xxx
+- xxx
 
 ### Upcoming tags/Next issues: (20 minutes)
--- xxx
+- xxx
 
 ### Focussed discussion (on conda) (15 to 30 minutes...)
--- xxx
+- xxx
 
 # February 23rd, 2023
 
