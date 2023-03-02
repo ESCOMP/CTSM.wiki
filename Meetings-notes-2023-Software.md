@@ -45,7 +45,7 @@
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
--- xxx
+-- Our testing caught a change in answers in a diagnostic field in the GULU branch. By the way the GULU branch is a PR that was outstanding for 5 years.
 
 ### FATES Update (10 minutes)
 - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931):(Charlie, Ryan) in testing. update to C4 to C3 value (same as CLM5). [986 (fates-sp issue)](https://github.com/NGEET/fates/issues/986) and [987 (SP memory)](https://github.com/NGEET/fates/issues/987): (Ryan) fixing overallocation to cohort array. in testing with large number grid cells. [988 (canopy spread issues)](https://github.com/NGEET/fates/discussions/990): discussion to update this to data driven (Tallo, BAAD, TRY)
