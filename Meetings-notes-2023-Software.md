@@ -53,6 +53,7 @@
 
 ### Discussion items: (15 minutes)
 - Will: CESM3 planning
+- https://github.com/ESCOMP/CTSM/discussions/1951
 - Erik: Have some actions for automatic python testing working now. I can show this later if people like.
 
 ### Short term issues/decisions (1 minute)
