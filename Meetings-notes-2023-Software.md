@@ -52,7 +52,8 @@
 - Calibration: Adrianna and Jessie working together to confirm common configuration. Adrianna - tackling albedo bias. 
 
 ### Discussion items: (15 minutes)
--Erik: Have some actions for automatic python testing working now. I can show this later if people like.
+- Will: CESM3 planning
+- Erik: Have some actions for automatic python testing working now. I can show this later if people like.
 
 ### Short term issues/decisions (1 minute)
 - xxx
