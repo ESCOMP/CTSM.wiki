@@ -50,7 +50,7 @@
 ### FATES Update (10 minutes)
 - [994 (bareground establishment)](https://github.com/NGEET/fates/issues/994): Increasing soil moisture and start with larger trees fixes initial mortality of trees. Charlie to open issue on CTSM. Here on CLM side (Ryan will do this update) https://github.com/ESCOMP/CTSM/blob/master/src/biogeophys/WaterStateType.F90#L351-L355. Check w/ Sean Swenson on implications of initialized higher soil moist. 
 - [CTSM 1959 (nutrient coupling](https://github.com/ESCOMP/CTSM/pull/1959#issuecomment-1456726988)): use native calls in CTSM
-More heterotrophic resp leads to big soil C losses at BCI tropics site. New BGC sequence makes sense - tropics do not have much soil C
+More heterotrophic resp leads to big soil C losses at BCI tropics site. New BGC sequence makes sense - tropics do not have much soil C.
 Needs more attention and review.
 - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Implemented variable name and C4 updates. In testing.
 [958 Drought Phenology](https://github.com/NGEET/fates/pull/958) (Marcos) looks good. being integrated.
