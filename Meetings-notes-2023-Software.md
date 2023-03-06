@@ -53,7 +53,7 @@
 More heterotrophic resp leads to big soil C losses at BCI tropics site. New BGC sequence makes sense - tropics do not have much soil C.
 Needs more attention and review.
 - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Implemented variable name and C4 updates. In testing.
-[958 Drought Phenology](https://github.com/NGEET/fates/pull/958) (Marcos) looks good. being integrated.
+[958 Drought Phenology](https://github.com/NGEET/fates/pull/958) (Marcos) looks good. being integrated. [Acclimation](https://github.com/NGEET/fates/pull/984) (Charlie, Ryan) add after 931 Atkin.
 - Calibration: Jessie having hard time getting Trendy data to run w/ FATES. Reading a different date than file name. 
 
 ### Discussion items: (15 minutes)
