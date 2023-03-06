@@ -41,6 +41,37 @@
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
+# March 9th, 2023
+
+## Agenda
+### CTSM Software wins for the week (5 minutes)
+-- xxx
+
+### FATES Update (10 minutes)
+- [994 (bareground establishment)](https://github.com/NGEET/fates/issues/994): Increasing soil moisture and start with larger trees fixes initial mortality of trees.Here on CLM side (Ryan will do this update) https://github.com/ESCOMP/CTSM/blob/master/src/biogeophys/WaterStateType.F90#L351-L355. Check w/ Sean Swenson on implications of initialized higher soil moist.Charlie to open issue on CTSM.
+- [CTSM 1959 (nutrient coupling](https://github.com/ESCOMP/CTSM/pull/1959#issuecomment-1456726988)): use native calls in CTSM
+More heterotrophic resp leads to big soil C losses at BCI tropics site. New BGC sequence makes sense - tropics do not have much soil C
+Needs more attention and review.
+- [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Implemented variable name and C4 updates. In testing.
+[958 Drought Phenology](https://github.com/NGEET/fates/pull/958) (Marcos) looks good. being integrated.
+- Calibration: Jessie having hard time getting Trendy data to run w/ FATES. Reading a different date than file name. 
+
+### Discussion items: (15 minutes)
+- xxx
+
+### Short term issues/decisions (1 minute)
+- xxx
+
+### Longer term issues/decisions: (9 minutes)
+- xxx
+
+### Upcoming tags/Next issues: (20 minutes)
+- xxx
+
+### Focussed discussion (15 to 30 minutes...)
+- xxx
+
+
 # March 2nd, 2023
 
 ## Agenda
