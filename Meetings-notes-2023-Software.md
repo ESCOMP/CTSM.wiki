@@ -68,7 +68,7 @@ Needs more attention and review.
 ### Upcoming tags/Next issues: (20 minutes)
 - xxx
 
-### Focussed discussion (15 to 30 minutes...)
+### Focused discussion (15 to 30 minutes...)
 - xxx
 
 
@@ -96,7 +96,7 @@ Needs more attention and review.
 ### Upcoming tags/Next issues: (20 minutes)
 - xxx
 
-### Focussed discussion (15 to 30 minutes...)
+### Focused discussion (15 to 30 minutes...)
 - xxx
 
 # February 23rd, 2023
