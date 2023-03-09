@@ -49,27 +49,20 @@
 
 ### FATES Update (10 minutes)
 - [994 (bareground establishment)](https://github.com/NGEET/fates/issues/994): Increasing soil moisture and start with larger trees fixes initial mortality of trees. Charlie to open issue on CTSM. Here on CLM side (Ryan will do this update) https://github.com/ESCOMP/CTSM/blob/master/src/biogeophys/WaterStateType.F90#L351-L355. Check w/ Sean Swenson on implications of initialized higher soil moist. 
-- [CTSM 1959 (nutrient coupling](https://github.com/ESCOMP/CTSM/pull/1959#issuecomment-1456726988)): use native calls in CTSM
+- [CTSM 1959 (nutrient coupling)](https://github.com/ESCOMP/CTSM/pull/1959#issuecomment-1456726988): use native calls in CTSM
 More heterotrophic resp leads to big soil C losses at BCI tropics site. New BGC sequence makes sense - tropics do not have much soil C.
 Needs more attention and review.
 - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Implemented variable name and C4 updates. In testing.
-[958 Drought Phenology](https://github.com/NGEET/fates/pull/958) (Marcos) looks good. being integrated. [984 Acclimation](https://github.com/NGEET/fates/pull/984) (Charlie, Ryan) add after 931 Atkin.
+- [958 Drought Phenology](https://github.com/NGEET/fates/pull/958) (Marcos) looks good. being integrated. [984 Acclimation](https://github.com/NGEET/fates/pull/984) (Charlie, Ryan) add after 931 Atkin.
 - Calibration: Demographic benchmarking (Jessie): having [hard time getting FATES to run w/ Trendy data](https://github.com/JessicaNeedham/FATES-DBEN/issues/1). Reading a different date than file name. 
 
-### Discussion items: (15 minutes)
-- xxx
-
 ### Short term issues/decisions (1 minute)
-- Erik: ctsm5.1.dev119 -- Peter is reviewing the code to make sure it makes sense with the changes that have happened.
-I highly support doing this, but think we should do the tag as is now. If Peter finds issues we can still make those changes
-on the ctsm5.2 branch.
-- [ ] Erik: Sent a meeting invite for Friday to talk about github actions to Greg and Sam R.
+- [x] Erik: ctsm5.1.dev119 -- Peter is reviewing the code to make sure it makes sense with the changes that have happened. I highly support doing this, but think we should do the tag as is now. If Peter finds issues we can still make those changes on the ctsm5.2 branch.
+- [x] Erik: Sent a meeting invite for Friday to talk about github actions to Greg and Sam R.
 
 ### Longer term issues/decisions: (9 minutes)
-- [ ] Erik: Bringing up issue for Bill that Naoki is using OCGIS for creating mesh files for mizuRoute. Since Ben is long
-gone this is a real problem for us long term.
-- [ ] Ryan/Will: Hardcode nitrif_denitrif flags to .true.? This is problematic for a smallville test. Was an issue for FATES, but
-that's been changed.
+- [x] Erik: Bringing up issue for Bill that Naoki is using OCGIS for creating mesh files for mizuRoute. Since Ben is long gone this is a real problem for us long term.
+- [x] Ryan/Will: Hardcode nitrif_denitrif flags to .true.? This is problematic for a smallville test. Was an issue for FATES, but that's been changed.
 
 ### Upcoming tags/Next issues: (20 minutes)
 - xxx
@@ -77,6 +70,44 @@ that's been changed.
 ### Focused discussion (15 to 30 minutes...)
 - xxx
 
+## Soil moisture initialization with FATES
+
+To get more reasonable results with FATES, it seems we need higher initial soil moisture. The current implementation involves having different initial values for FATES vs. non-FATES.
+
+Some of us feel that we should try to avoid having arbitrary differences like this: it can throw things off for users who – e.g. – are doing comparison studies of FATES vs non-FATES. A solution could be to increase the initial soil moisture for non-FATES as well as FATES.
+
+Sam: if it isn't possible to use the same initial soil moisture for non-FATES, one possibility would be to require an explicit flag to turn on this difference.
+- Erik: or have a namelist-settable initial soil moisture value.
+- Bill: feels it would be better to just change things consistently for non-FATES and FATES... then just consider one of these namelist options if that causes problems.
+  - This will probably require a run to ensure that this doesn't break things.
+
+Next steps: Discuss this in a more science-focused meeting so we have the right people in the room.
+
+## ctsm5.1.dev119 - gross unrepresented land use
+
+Plan is to bring this into master with some small test cases. Then with the 5.2 integration it will be more heavily exercised.
+
+Will plan to bring this in as is, then make any changes needed on the 5.2 branch or directly on master.
+
+Agreement that this makes sense. Probably wait until Monday-ish and then move ahead.
+
+## OCGIS
+
+Erik: Bringing up issue for Bill that Naoki is using OCGIS for creating mesh files for mizuRoute. Since Ben is long gone this is a real problem for us long term.
+
+There is currently a problem with how multi-polygons is done; talking with Bob about this. It seems like OCGIS may have problems with how it creates multi-polygons from the shape files.
+
+mizuRoute starts with a shape file and converts it to a mesh; OCGIS does this.
+
+Bill: the unfortunate reality is that the ESMF team has lost its python developers, so it's hard to promise any significant support for this package. There is some hope that this could change long-term – once we get an ESMF core team manager – but for now things are uncertain.
+
+Sam: can the GDAL tools handle this? Erik will point this out to Naoki.
+
+## Taking out nitrif_denitrif
+
+This is no longer an issue for FATES.
+
+This is still set to false for a smallville test... but it looks like it may have been removed... or if it's still there, it might have only been done so we'd have a test of this configuration... so can just change / remove the test.
 
 # March 2nd, 2023
 
