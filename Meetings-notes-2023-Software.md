@@ -45,7 +45,7 @@
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
--- xxx
+-- Dave's back!
 
 ### FATES Update (10 minutes)
 - [994 (bareground establishment)](https://github.com/NGEET/fates/issues/994): Increasing soil moisture and start with larger trees fixes initial mortality of trees. Charlie to open issue on CTSM. Here on CLM side (Ryan will do this update) https://github.com/ESCOMP/CTSM/blob/master/src/biogeophys/WaterStateType.F90#L351-L355. Check w/ Sean Swenson on implications of initialized higher soil moist. 
@@ -67,6 +67,7 @@ on the ctsm5.2 branch.
 ### Longer term issues/decisions: (9 minutes)
 - Erik: Bringing up issue for Bill that Naoki is using OCGIS for creating mesh files for mizuRoute. Since Ben is long
 gone this is a real problem for us long term.
+-- Ryan/Will: Hardcode nitrif_denitrif flags to .true.
 
 ### Upcoming tags/Next issues: (20 minutes)
 - xxx
