@@ -60,10 +60,13 @@ Needs more attention and review.
 - xxx
 
 ### Short term issues/decisions (1 minute)
-- xxx
+- Erik: ctsm5.1.dev119 -- Peter is reviewing the code to make sure it makes sense with the changes that have happened.
+I highly support doing this, but think we should do the tag as is now. If Peter finds issues we can still make those changes
+on the ctsm5.2 branch.
 
 ### Longer term issues/decisions: (9 minutes)
-- xxx
+- Erik: Bringing up issue for Bill that Naoki is using OCGIS for creating mesh files for mizuRoute. Since Ben is long
+gone this is a real problem for us long term.
 
 ### Upcoming tags/Next issues: (20 minutes)
 - xxx
