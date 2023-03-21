@@ -41,7 +41,7 @@
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
-# March 16th, 2023
+# March 23rd, 2023
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
