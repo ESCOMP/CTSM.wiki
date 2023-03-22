@@ -41,7 +41,7 @@
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
-# March 23rd, 2023
+# March 30th, 2023
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
@@ -55,6 +55,31 @@
 
 ### Longer term issues/decisions: (9 minutes)
 - xxx
+
+### Upcoming tags/Next issues: (20 minutes)
+- xxx
+
+### Focused discussion (15 to 30 minutes...)
+- xxx
+
+# March 23rd, 2023
+
+## Agenda
+### CTSM Software wins for the week (5 minutes)
+- xxx
+
+### FATES Update (10 minutes)
+- initialization problems - nocomp with large trees ([FATES PR#995](https://github.com/NGEET/fates/pull/995), more water ([PR#1962](https://github.com/ESCOMP/CTSM/pull/1962))
+  - needs more discussion on CTSM side?
+
+- FATES to use BGC call sequence [PR#1959](https://github.com/ESCOMP/CTSM/pull/1959)
+  - in testing, needs reviewers
+
+### Short term issues/decisions (1 minute)
+- xxx
+
+### Longer term issues/decisions: (9 minutes)
+- graph and nodes for CTSM refactoring (Adrianna & Erik)
 
 ### Upcoming tags/Next issues: (20 minutes)
 - Sam's next steps for [Olga's FruitTree PR (#1966)](https://github.com/ESCOMP/CTSM/pull/1966)
