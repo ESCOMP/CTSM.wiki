@@ -68,7 +68,7 @@
 ### CTSM Software wins for the week (5 minutes)
 - Not, a win, but Jackie is moving on to another great opportunity for her. We will miss her though and her contributions.
 - Adrianna helped me get to the next step
-- Great candidates for the next CGD director. SE and DEI groups both recommended Yaga.
+- Great candidates for the next CGD director.
 - We are 99% sure we figured out the mapping issue with mizuRoute
 
 ### FATES Update (10 minutes)
@@ -78,17 +78,45 @@
 - FATES to use BGC call sequence [PR#1959](https://github.com/ESCOMP/CTSM/pull/1959)
   - in testing, needs reviewers
 
-### Short term issues/decisions (1 minute)
-- xxx
-
 ### Longer term issues/decisions: (9 minutes)
-- graph and nodes for CTSM refactoring (Adrianna & Erik)
+- [x] graph and nodes for CTSM refactoring (Adrianna & Erik)
 
 ### Upcoming tags/Next issues: (20 minutes)
-- Sam's next steps for [Olga's FruitTree PR (#1966)](https://github.com/ESCOMP/CTSM/pull/1966)
+- [ ] Sam's next steps for [Olga's FruitTree PR (#1966)](https://github.com/ESCOMP/CTSM/pull/1966)
 
-### Focused discussion (15 to 30 minutes...)
-- xxx
+## Ryan's FATES PR (1959)
+
+Small diffs in TOTN and TOTC. Feeling is: as long as this stays near roundoff (verifiable with summarize_cprnc_diffs), this is fine, since this is expected due to a change in order of operations.
+
+## FATES change in initial soil water (1962)
+
+Feeling is: for now, we can let this stay as is, with different initialization for FATES. We'll open a CTSM Discussion to decide what we want to do long-term.
+- Actually, let's use an issue to ensure that this doesn't get forgotten, and because we will likely want some code changes to emerge from this.
+
+Greg will bring this home.
+
+## Graph and nodes for CTSM refactoring
+
+Context: Gordon has been talking about bringing in the multi-layer canopy, but it requires some refactoring: currently, fluxes are calculated in different places, etc. In addition, Adrianna has been thinking about reworking things like albedo calculations to have them shared between CTSM and FATES.
+
+This has led Adrianna to look into possible solutions for generating graphs showing relationships between subroutine calls as well as variables: how they're set, where they're used, etc. Is there some way to use the abstract syntax tree for this?
+
+Some ideas:
+- Things built in to editor (LSP - e.g., VSCode... but not sure if it does more than just a call tree, and maybe not even that for Fortran)
+- https://graphlytic.biz/blog/code-refactoring-using-graphs
+- Doxygen
+- Something that was created by ORNL
+- gprof
+
+Adrianna will look into this more.
+
+## Compiler warnings
+
+Ryan wonders if there would be value in creating a count of warnings in each PR so we can keep track of whether this is going up or down.
+
+Ideally we'd clean them all up, but that would be a big project.
+
+Erik: used to use FLINT for this.
 
 # March 9th, 2023
 
