@@ -68,6 +68,7 @@
 ### CTSM Software wins for the week (5 minutes)
 - Not, a win, but Jackie is moving on to another great opportunity for her. We will miss her though and her contributions.
 - Adrianna helped me get to the next step
+- Great candidates for the next CGD director. SE and DEI groups both recommended Yaga.
 
 ### FATES Update (10 minutes)
 - initialization problems - nocomp with large trees ([FATES PR#995](https://github.com/NGEET/fates/pull/995), more water ([PR#1962](https://github.com/ESCOMP/CTSM/pull/1962))
