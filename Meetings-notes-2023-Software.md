@@ -50,6 +50,9 @@
 ### FATES Update (10 minutes)
 - xxx
 
+### Housekeeping, meeting discussion
+- Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
+
 ### Short term issues/decisions (1 minute)
 - xxx
 
