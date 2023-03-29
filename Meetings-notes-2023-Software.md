@@ -54,7 +54,7 @@
 - Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
 
 ### Short term issues/decisions (1 minute)
-- xxx
+- Sam: How to set up a custom single-point run with `release-clm5.0`?
 
 ### Longer term issues/decisions: (9 minutes)
 - xxx
