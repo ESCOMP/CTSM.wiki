@@ -63,7 +63,7 @@
 - xxx
 
 ### Focused discussion (15 to 30 minutes...)
-- xxx
+- Conda environment issues: [#1974](https://github.com/ESCOMP/CTSM/issues/1974). Do we need to develop ways to prevent this, or force checks in ctsm_pylib?
 
 # March 23rd, 2023
 
