@@ -1,13 +1,14 @@
 # General outline of agenda's:
 
-- ## CTSM Software wins for the week
-- ## FATES Update
-- ## Short term issues/decisions
-- ## Longer term issues/decisions
-- ## Information gathering that's needed
-- ## Brainstorming on new ideas
-- ## Go through issues: next, high priority
-- ## Go through upcoming tags
+- ### CTSM Software wins for the week
+- ### FATES Update
+- ### Questions and issues: *quick things that people need help with* 
+- ### Short term issues/decisions
+- ### Longer term issues/decisions
+- ### Information gathering that's needed
+- ### Brainstorming on new ideas
+- ### Go through issues: next, high priority
+- ### Go through upcoming tags
 
 # Future events for the year:
 
