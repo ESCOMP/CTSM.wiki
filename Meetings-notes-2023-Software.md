@@ -1,5 +1,6 @@
 # General outline of agenda's:
 
+- Assign timekeeper
 - ### CTSM Software wins for the week
 - ### FATES Update
 - ### Questions and issues: *quick things that people need help with* 
@@ -66,7 +67,8 @@
   - Raising hand could be a good way to do this?
 - [x] Sam: Can we designate an agenda item to space for "Here's a question/issue I've run into; can someone help me with it later?" (I put mine in "Short term issues/decisions" but it doesn't feel right there.)
    - Add heading for Questions/issues to raise (similar to the standup's meeting).
-- [ ] Erik: Next week at 10 is an SEA general interest meeting, can we run a short meeting next week? 
+- [x] Erik: Next week at 10 is an SEA general interest meeting, can we run a short meeting next week? 
+  - Yes.
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
 - Sam: How to set up a custom single-point run with `release-clm5.0`?
