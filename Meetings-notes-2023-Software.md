@@ -51,8 +51,9 @@
 - xxx
 
 ### Housekeeping, meeting discussion
-- Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
-- Sam: Can we designate an agenda item to space for "Here's a question/issue I've run into; can someone help me with it later?" (I put mine in "Short term issues/decisions" but it doesn't feel right there.)
+- [ ] Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
+- [ ] Sam: Can we designate an agenda item to space for "Here's a question/issue I've run into; can someone help me with it later?" (I put mine in "Short term issues/decisions" but it doesn't feel right there.)
+- [ ] Erik: Next week at 10 is an SEA general interest meeting, can we run a short meeting next week? 
 
 ### Short term issues/decisions (1 minute)
 - Sam: How to set up a custom single-point run with `release-clm5.0`?
