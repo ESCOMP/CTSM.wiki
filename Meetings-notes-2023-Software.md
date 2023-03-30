@@ -42,32 +42,51 @@
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
 # March 30th, 2023
+- Timekeeper: Sam R.
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
-- Bill's tag with a difficult externals update is in!
-- Dust work is close
-- mizuRoute is close to being able to come in
+- Bill's tag with a difficult externals update is in, Dev_120!
+- Dust work is close, will be meeting next week with CAM-Chem team.
+- mizuRoute is close to being able to come in.
 
 ### FATES Update (10 minutes)
-- Who is going to do the FATES updates with Jackie out of the picture?
+- Who is going to do the FATES updates with Jackie out of the picture?  Likely Adrianna, but Greg/Ryan can fill in.
+  - Adrianna also planning to play (even more of) a leadership role CTSM-FATES development (both science and SE).
+- Little to report out, lots of travel and absences on the FATES team.
+- Soil moisture initialization changes with FATES are close to coming in for CTSM #1962.
 
-### Housekeeping, meeting discussion 10 minutes
-- [ ] Erik: Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
-- [ ] Sam: Can we designate an agenda item to space for "Here's a question/issue I've run into; can someone help me with it later?" (I put mine in "Short term issues/decisions" but it doesn't feel right there.)
+### Housekeeping (10 minutes)
+- [ ] Erik: To send out website re. GitHub ssh changes.
+- [x] Erik: Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
+  - Rotate responsibility around the group (similar to note taking), We'll add this to the agenda, rotating alphabetically.
+  - Visual and auditory cue are helpful (although maybe too formal for this situation.
+  - Adding a countdown clock to desktop so everyone sees it.
+  - Raising hand could be a good way to do this?
+- [x] Sam: Can we designate an agenda item to space for "Here's a question/issue I've run into; can someone help me with it later?" (I put mine in "Short term issues/decisions" but it doesn't feel right there.)
+   - Add heading for Questions/issues to raise (similar to the standup's meeting).
 - [ ] Erik: Next week at 10 is an SEA general interest meeting, can we run a short meeting next week? 
 
-### Short term issues/decisions (1 minute)
+### Questions and issues: *quick things that people need help with* (1 minute)
 - Sam: How to set up a custom single-point run with `release-clm5.0`?
+  - Keith [posted this](https://escomp.github.io/ctsm-docs/versions/release-clm5.0/html/users_guide/running-single-points/index.html), which Sam said he tried, but ran into issues.
+
+### Short term issues/decisions (NA)
 
 ### Longer term issues/decisions: (3 minutes)
 - Conda environment issues: [#1974](https://github.com/ESCOMP/CTSM/issues/1974). Do we need to develop ways to prevent this, or force checks in ctsm_pylib?
+  - Negin had some suggestions on this issue thread.
+  - Keith and Erik are going to meet on this.
 
 ### Upcoming tags/Next issues: (20 minutes)
-- xxx
+  - FATES soil moisture will be coming in next, 
+  - Regional subsetting to follow (Erik said it's close)
 
 ### Focused discussion (15 to 30 minutes...)
-
+- Quick updates on coupled model simulations with [CPL_HIST, #1951](https://github.com/ESCOMP/CTSM/discussions/1951)
+  - Resolving issues related to solar zenith angle.
+  - Air density being written over by CTSM (not cpl_hist), Keith has a hack.
+  - Keith has a number of code mods that need to be brought into main to ctsm, cmeps, etc. Keith will work with Bill regarding timing of when this comes in for spinup and running latest CESM tests.
 
 # March 23rd, 2023
 
