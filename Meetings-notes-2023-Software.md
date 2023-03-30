@@ -45,27 +45,29 @@
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
-- xxx
+- Bill's tag with a difficult externals update is in!
+- Dust work is close
+- mizuRoute is close to being able to come in
 
 ### FATES Update (10 minutes)
-- xxx
+- Who is going to do the FATES updates with Jackie out of the picture?
 
-### Housekeeping, meeting discussion
-- [ ] Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
+### Housekeeping, meeting discussion 10 minutes
+- [ ] Erik: Talk about how to signal moving on for time-keeping in our meetings. How do we signal in a way that is comfortable to everyone? How do we make sure we aren't cutting people off? Or being inequitable in checking time?
 - [ ] Sam: Can we designate an agenda item to space for "Here's a question/issue I've run into; can someone help me with it later?" (I put mine in "Short term issues/decisions" but it doesn't feel right there.)
 - [ ] Erik: Next week at 10 is an SEA general interest meeting, can we run a short meeting next week? 
 
 ### Short term issues/decisions (1 minute)
 - Sam: How to set up a custom single-point run with `release-clm5.0`?
 
-### Longer term issues/decisions: (9 minutes)
-- xxx
+### Longer term issues/decisions: (3 minutes)
+- Conda environment issues: [#1974](https://github.com/ESCOMP/CTSM/issues/1974). Do we need to develop ways to prevent this, or force checks in ctsm_pylib?
 
 ### Upcoming tags/Next issues: (20 minutes)
 - xxx
 
 ### Focused discussion (15 to 30 minutes...)
-- Conda environment issues: [#1974](https://github.com/ESCOMP/CTSM/issues/1974). Do we need to develop ways to prevent this, or force checks in ctsm_pylib?
+
 
 # March 23rd, 2023
 
