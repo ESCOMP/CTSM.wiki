@@ -1,5 +1,27 @@
 # 2023 CTSM science meeting notes
 -----
+
+# April 6
+## Updates and Announcements (10 minutes)
+- Welcome:
+
+- Wins: Adrianna helping Katya and Will start on FATES calibration at Niwot Ridge
+
+- Announcements: 
+  - CESM Workshop June 12-14.
+    - Request for presentation opens soon, closes May 8, agenda posted mid-late May.
+    - Cross-WG sessions (Monday) on *Actionable science, Intersection of CESM components (10 m atmosphere), Parameter estimation, Ultra-high resolution* 
+    - $200 fee for in person participation, covered for staff.
+  - Coupled model status and CESM3 timeline (Fall '24 target).
+
+
+## Cenlin He provides updates on snow albedo work.  [See also #1861](https://github.com/ESCOMP/CTSM/pull/1861)
+
+-----
+# March 23
+## Manoj Hari presents work comparing NEON site simulations and observations of GPP with a few different remote sensing proxies
+
+-----
 # Feb 23
 ## Updates and Announcements (10 minutes)
 - Welcome:
