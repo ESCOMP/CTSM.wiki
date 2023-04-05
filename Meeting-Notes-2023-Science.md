@@ -2,7 +2,7 @@
 -----
 
 # April 6
-## Updates and Announcements (10 minutes)
+## Updates and Announcements (15 minutes)
 - Welcome:
 
 - Wins: Adrianna helping Katya and Will start on FATES calibration at Niwot Ridge
@@ -14,8 +14,10 @@
     - $200 fee for in person participation, covered for staff.
   - Coupled model status and CESM3 timeline (Fall '24 target).
 
+- Review: CTSM6 project board
 
-## Cenlin He provides updates on snow albedo work.  [See also #1861](https://github.com/ESCOMP/CTSM/pull/1861)
+## Cenlin He provides updates on snow albedo work.  (40 minutes)
+  - [See also #1861](https://github.com/ESCOMP/CTSM/pull/1861)
 
 -----
 # March 23
