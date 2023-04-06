@@ -5,7 +5,9 @@
 ## Updates and Announcements (15 minutes)
 - Welcome:
 
-- Wins: Adrianna helping Katya and Will start on FATES calibration at Niwot Ridge
+- Wins: 
+  - Adrianna helping Katya and Will start on FATES calibration at US-NR1 tower, Niwot Ridge.
+  - Sean helped Will run 'big hillslope' simulation with US-NR1 forcing across Front Range (show movie if able).
 
 - Announcements: 
   - CESM Workshop June 12-14.
@@ -13,8 +15,9 @@
     - Cross-WG sessions (Monday) on *Actionable science, Intersection of CESM components (10 m atmosphere), Parameter estimation, Ultra-high resolution* 
     - $200 fee for in person participation, covered for staff.
   - Coupled model status and CESM3 timeline (Fall '24 target).
+  - Keith suggesting CTSM6-CESM3 project board, repository, or other organizational mechanism.  Interested? contact Will 
 
-- Review: CTSM6 project board
+- Review: [CTSM6 project board](https://github.com/ESCOMP/CTSM/projects/40)
 
 ## Cenlin He provides updates on snow albedo work.  (40 minutes)
   - [See also #1861](https://github.com/ESCOMP/CTSM/pull/1861)
