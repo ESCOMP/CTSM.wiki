@@ -70,6 +70,9 @@
 - FATES tag and FUNITCTSM test working
 
 ### FATES Update (10 minutes)
+- Split associate statement to avoid NAG compiler line continuation problem (FATES [#1009](https://github.com/NGEET/fates/pull/1009))
+- Migrate FATES to use BGC call sequence [#1959](https://github.com/ESCOMP/CTSM/pull/1959)
+- The Great Refactoring 
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
 - Sam: Should I attend the SEA Improving Scientific Software conference?
