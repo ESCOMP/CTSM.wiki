@@ -44,7 +44,7 @@
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
 # April 13th, 2023
-- Timekeeper: ???
+- Timekeeper: Adrianna
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
@@ -63,7 +63,7 @@
 ### Focused discussion (15 to 30 minutes...)
 
 # April 6th, 2023
-- Timekeeper: ???
+- Timekeeper: Will
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
