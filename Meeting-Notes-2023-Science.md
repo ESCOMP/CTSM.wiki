@@ -15,7 +15,7 @@
     - Cross-WG sessions (Monday) on *Actionable science, Intersection of CESM components (10 m atmosphere), Parameter estimation, Ultra-high resolution* 
     - $200 fee for in person participation, covered for staff.
   - Coupled model status and CESM3 timeline (Fall '24 target).
-  - Keith suggesting CTSM6-CESM3 project board, repository, or other organizational mechanism.  Interested? contact Will 
+  - Keith suggesting CTSM6-CESM3 project board, repository (e.g. [amgw_dev](https://github.com/NCAR/amwg_dev)), or other organizational mechanism.  Interested? contact Will 
 
 - Review: [CTSM6 project board](https://github.com/ESCOMP/CTSM/projects/40)
 
