@@ -55,6 +55,7 @@
 - Sam: Should I attend the SEA Improving Scientific Software conference?
 
 ### Short term issues/decisions (?? minutes)
+- Keith: Do we need a project board for CESM3 Development simulations?
 
 ### Longer term issues/decisions: (3 minutes)
 
