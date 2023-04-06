@@ -76,9 +76,7 @@
 
 ### Questions and issues: *quick things that people need help with* (5 minute)
 - Sam: Should I attend the SEA Improving Scientific Software conference?
-- Keith: Do we need a project board for CESM3 Development simulations? Larger
-discussion, we'll decide on a subgroup to start, and then present to both
-CTSM software and CTSM science.
+- Keith: Do we need a project board for CESM3 Development simulations? Larger discussion, we'll decide on a subgroup to start, and then present to both CTSM software and CTSM science.
 
 ### Short term issues/decisions (?? minutes)
 
