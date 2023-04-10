@@ -54,6 +54,7 @@
 ### Questions and issues: *quick things that people need help with* (1 minute)
 
 ### Short term issues/decisions (?? minutes)
+- Next steps for SNICAR updates [PR #1861](https://github.com/ESCOMP/CTSM/pull/1861)
 
 ### Longer term issues/decisions: (3 minutes)
 - CESM support by offsite people
@@ -61,7 +62,8 @@
 ### Upcoming tags/Next issues: (20 minutes)
 
 ### Focused discussion (15 to 30 minutes...)
-
+- FATES use the normal BGC call sequence [#1959](https://github.com/ESCOMP/CTSM/pull/1959)
+ 
 # April 6th, 2023
 - Timekeeper: Will
 
