@@ -20,7 +20,9 @@
 - Review: [CTSM6 project board](https://github.com/ESCOMP/CTSM/projects/40)
 
 ## Cenlin He provides updates on snow albedo work.  (40 minutes)
-  - [See also #1861](https://github.com/ESCOMP/CTSM/pull/1861)
+  - [Updated slides are here](https://drive.google.com/file/d/1E-S5S25H3iWiFNvh28x91hYRM4cFUutj/view?usp=share_link)
+  - See also [#1861](https://github.com/ESCOMP/CTSM/pull/1861)
+  - This work seems like a significant improvement in the physics of how we're handling snow albedo that should be brought to main.
 
 -----
 # March 23
