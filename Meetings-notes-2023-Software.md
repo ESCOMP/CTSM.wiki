@@ -55,16 +55,13 @@
 - FATES refactoring - all B4B so far, figured out how to add netcdf to CMake!
 
 ### Meeting Housekeeping: How to improve these meetings? (5-10 minutes)
-- Use an app for timing? So we can see how well and what we follow?
-- Agenda in google doc -- so can co write? This wiki could point to a
-different doc for each meeting or to meeting notes for the entire year.
-The google doc could be open for editing from the group that normally attends
-and global read-only for anyone with the link.
+- [x] Use an app for timing? So we can see how well and what we follow?
+- [ ] Agenda in google doc -- so can co write? This wiki could point to a different doc for each meeting or to meeting notes for the entire year. The google doc could be open for editing from the group that normally attends and global read-only for anyone with the link.
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
 
 ### Short term issues/decisions (5 minutes)
-- Next steps for SNICAR updates [PR #1861](https://github.com/ESCOMP/CTSM/pull/1861)
+- [x] Next steps for SNICAR updates [PR #1861](https://github.com/ESCOMP/CTSM/pull/1861)
 
 ### Longer term issues/decisions: (0 minutes)
 
@@ -74,6 +71,39 @@ and global read-only for anyone with the link.
 
 ### Focused discussion (15 to 30 minutes...)
 - FATES use the normal BGC call sequence [#1959](https://github.com/ESCOMP/CTSM/pull/1959)
+ 
+## Meeting housekeeping
+
+Would it be good to use an app for timing (visible to everyone)?
+- Could be worth trying
+- Sam: it feels like the most important thing is to see how much time we *should* allot to each section – e.g., what tends to take longer / shorter than the allotted time so we can make better time allotments moving forward.
+  - Sam's sense is that FATES updates could often use more time
+  - Will's sense is that short-term issues often take longer than allotted
+
+Short-term vs long-term:
+- Idea was that short-term things need input this week; long-term could be deferred until there's time in a meeting to cover it.
+
+Sam suggests: Throughout the week, people can add items they want to discuss; indicate how long they think it will take and the priority; then it can be put in the appropriate section.
+
+Using a google doc for meeting notes:
+- Sam suggests having a google drive folder with a separate document for each week's meeting.
+- Advantages would be that everyone can view and edit this at once
+- A disadvantage could be searchability
+- Pros and cons to having a separate document per week or one per year
+ 
+## Review of Ryan's PR
+
+https://github.com/ESCOMP/CTSM/pull/1959
+
+Ryan feels like the main question points on this have already been addressed by email, etc.
+
+High-level: There are things that CTSM does in terms of tracking C & N that, up until now, FATES has not participated in. Instead, there were conditionals leading to a subset of things being done with FATES. This PR changes it so that previous conditionals on use_cn now check use_cn or use_fates_bgc.
+
+Movement of summary variables (like totc_col) into the soil biogeochemistry type: This was needed because the type that initially contained these variables isn't allocated when running with FATES. We had discussed the possibility of creating a type just to have these summary variables, but Ryan's sense at the time was that people were okay with having these in the soil type.
+
+Regarding CNVegetationFacade: Previously, FATES wasn't using this. Now FATES is using at least parts of it.
+- Bill: the initial vision for this was that FATES might have its own version of this module, in an object-oriented sense. We had a bit more discussion of this as a longer-term thing; not clear if that would make sense or not.
+- Ryan points out that this is entangled with CNDriver calls... this would need to be disentangled if we wanted to go the object-oriented route.
  
 # April 6th, 2023
 - Timekeeper: Will
