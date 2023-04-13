@@ -43,6 +43,37 @@
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
 
+# April 20th, 2023
+- Timekeeper: Bill
+
+## Agenda
+### CTSM Software wins for the week (5 minutes)
+
+### FATES Update (10 minutes)
+
+### Meeting Housekeeping: How to improve these meetings? (5-10 minutes)
+
+### Questions and issues: *quick things that people need help with* (1 minute)
+
+### Short term issues/decisions (5 minutes)
+
+### Longer term issues/decisions: (0 minutes)
+- List for new people of things we need:
+- Login to cheyenne/izumi
+- github handle
+- Add github to ESCOMP and CTSM groups
+- Add to github externals they will work on
+- Add to cseg and cgdcsm on cheyenne/izumi
+- How to use rimport and standards for datafiles in inputdata
+- svn password for inputdata
+
+### Upcoming tags/Next issues: (20 minutes)
+- [Upcoming tags](https://github.com/ESCOMP/CTSM/projects/6)
+- [Next](https://github.com/ESCOMP/CTSM/labels/tag%3A%20next)
+
+### Focused discussion (15 to 30 minutes...)
+
+
 # April 13th, 2023
 - Timekeeper: Adrianna
 
