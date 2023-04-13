@@ -51,6 +51,13 @@
 
 ### FATES Update (10 minutes)
 
+### Meeting Housekeeping: How to improve these meetings?
+- Use an app for timing? So we can see how well and what we follow?
+- Agenda in google doc -- so can co write? This wiki could point to a
+different doc for each meeting or to meeting notes for the entire year.
+The google doc could be open for editing from the group that normally attends
+and global read-only for anyone with the link.
+
 ### Questions and issues: *quick things that people need help with* (1 minute)
 
 ### Short term issues/decisions (?? minutes)
