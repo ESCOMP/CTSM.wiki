@@ -89,7 +89,7 @@ Using a google doc for meeting notes:
 - Sam suggests having a google drive folder with a separate document for each week's meeting.
 - Advantages would be that everyone can view and edit this at once
 - A disadvantage could be searchability
-- Pros and cons to having a separate document per week or one per year
+- Pros and cons to having a separate document per week or one per year (separate documents for each week can make it easier to find the week when we discussed some particular thing based on a search for multiple words; one document per year can make it easier to quickly scroll / search through)
  
 ## Review of Ryan's PR
 
@@ -104,6 +104,8 @@ Movement of summary variables (like totc_col) into the soil biogeochemistry type
 Regarding CNVegetationFacade: Previously, FATES wasn't using this. Now FATES is using at least parts of it.
 - Bill: the initial vision for this was that FATES might have its own version of this module, in an object-oriented sense. We had a bit more discussion of this as a longer-term thing; not clear if that would make sense or not.
 - Ryan points out that this is entangled with CNDriver calls... this would need to be disentangled if we wanted to go the object-oriented route.
+
+Summary: Both C & N code is in place, though N won't do much yet. Harvesting code is also written to accommodate FATES harvesting fluxes and run harvesting code - specifically referring to the product pools; currently FATES is passing 0 fluxes, but now the hooks are in place to allow non-zero values.
  
 # April 6th, 2023
 - Timekeeper: Will
