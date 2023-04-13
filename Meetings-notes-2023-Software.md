@@ -69,9 +69,8 @@ and global read-only for anyone with the link.
 ### Longer term issues/decisions: (0 minutes)
 
 ### Upcoming tags/Next issues: (20 minutes)
-- Upcoming https://github.com/ESCOMP/CTSM/projects/6
-- https://github.com/ESCOMP/CTSM/wiki/Issue-Labels-and-Issue-Management
-- Next: https://github.com/ESCOMP/CTSM/labels/tag%3A%20next
+- [Upcoming tags](https://github.com/ESCOMP/CTSM/projects/6)
+- [Next](https://github.com/ESCOMP/CTSM/labels/tag%3A%20next)
 
 ### Focused discussion (15 to 30 minutes...)
 - FATES use the normal BGC call sequence [#1959](https://github.com/ESCOMP/CTSM/pull/1959)
