@@ -50,6 +50,9 @@
 ### CTSM Software wins for the week (5 minutes)
 
 ### FATES Update (10 minutes)
+- Restart memory reduction updates (FATES#991), no answer changes
+- Still need reviewers for [#1959](https://github.com/ESCOMP/CTSM/pull/1959)?
+- FATES refactoring - all B4B so far, figured out how to add netcdf to CMake!
 
 ### Meeting Housekeeping: How to improve these meetings?
 - Use an app for timing? So we can see how well and what we follow?
