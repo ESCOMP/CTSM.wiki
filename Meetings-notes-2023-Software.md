@@ -54,7 +54,7 @@
 - Still need reviewers for [#1959](https://github.com/ESCOMP/CTSM/pull/1959)?
 - FATES refactoring - all B4B so far, figured out how to add netcdf to CMake!
 
-### Meeting Housekeeping: How to improve these meetings?
+### Meeting Housekeeping: How to improve these meetings? (5-10 minutes)
 - Use an app for timing? So we can see how well and what we follow?
 - Agenda in google doc -- so can co write? This wiki could point to a
 different doc for each meeting or to meeting notes for the entire year.
@@ -63,11 +63,10 @@ and global read-only for anyone with the link.
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
 
-### Short term issues/decisions (?? minutes)
+### Short term issues/decisions (5 minutes)
 - Next steps for SNICAR updates [PR #1861](https://github.com/ESCOMP/CTSM/pull/1861)
 
-### Longer term issues/decisions: (3 minutes)
-- CESM support by offsite people
+### Longer term issues/decisions: (0 minutes)
 
 ### Upcoming tags/Next issues: (20 minutes)
 
