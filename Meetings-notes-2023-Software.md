@@ -56,6 +56,7 @@
 ### Questions and issues: *quick things that people need help with* (1 minute)
 
 ### Short term issues/decisions (5 minutes)
+- [ ] Bill: run_sys_tests verbosity (https://github.com/ESCOMP/CTSM/issues/1508) (5 minutes)
 
 ### Longer term issues/decisions: (0 minutes)
 - List for new people of things we need:
@@ -66,6 +67,7 @@
 - Add to cseg and cgdcsm on cheyenne/izumi
 - How to use rimport and standards for datafiles in inputdata
 - svn password for inputdata
+- Bill: see https://docs.google.com/document/d/1zAOcFWrXCDJoubUXrpqLGH_9qPDOpic7zV88fkGGK9U/edit
 
 ### Upcoming tags/Next issues: (20 minutes)
 - [Upcoming tags](https://github.com/ESCOMP/CTSM/projects/6)
