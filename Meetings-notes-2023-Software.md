@@ -51,6 +51,9 @@
 
 ### FATES Update (10 minutes)
 
+- [ ] Still working on [#1959](https://github.com/ESCOMP/CTSM/pull/1959) (update to use BGC call sequence)
+- [ ] FATES refactoring - still B4B, working on unit testing. For later - how should these kinds of non pass/fail tests get called?
+
 ### Meeting Housekeeping: How to improve these meetings? (5-10 minutes)
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
