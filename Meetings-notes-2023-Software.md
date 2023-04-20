@@ -58,6 +58,7 @@
 ### Meeting Housekeeping: How to improve these meetings? (5-10 minutes)
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
+- [ ] Keith: What's the best way to make a domain file for an atmospheric forcing dataset?
 
 ### Short term issues/decisions (5 minutes)
 - [ ] Bill: run_sys_tests verbosity (https://github.com/ESCOMP/CTSM/issues/1508) (5 minutes)
