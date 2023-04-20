@@ -52,15 +52,15 @@
 
 ### FATES Update (10 minutes)
 
-- [ ] Still working on [#1959](https://github.com/ESCOMP/CTSM/pull/1959) (update to use BGC call sequence)
+- [x] Still working on [#1959](https://github.com/ESCOMP/CTSM/pull/1959) (update to use BGC call sequence)
 - [ ] FATES refactoring - still B4B, working on unit testing. For later - how should these kinds of non pass/fail tests get called?
   - sub-question: FATES parameter file read-in subroutine is in the [CLM codebase](https://github.com/ESCOMP/CTSM/blob/master/src/utils/clmfates_paraminterfaceMod.F90). This seems odd to me. Feels like FATES should have a parameter read-in subroutine that CLM calls. Ultimately, just makes unit-testing a bit more annoying the way it's set up now.
 
 ### Meeting Housekeeping: How to improve these meetings? (10 minutes)
-- - Sam R. -- sample Google agenda. Lead us through how this works
+- [x] Sam R. -- sample Google agenda. Lead us through how this works
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
-- [ ] Keith: What's the best way to make a domain file for an atmospheric forcing dataset?
+- [x] Keith: What's the best way to make a domain file for an atmospheric forcing dataset?
 
 ### Short term issues/decisions (5 minutes)
 - [ ] Bill: run_sys_tests verbosity (https://github.com/ESCOMP/CTSM/issues/1508) (5 minutes)
@@ -82,6 +82,12 @@
 
 ### Focused discussion (15 to 30 minutes...)
 - Ryan's BGC call sequence PR
+
+## Making a domain file for an atmospheric forcing dataset
+
+Keith: a user on the forum has their own atmospheric forcing dataset; how can they create a domain file?
+
+If you use mknoocn, it will set the land mask to 1 everywhere. Erik thinks that may be what's done for current atm forcing datasets, so that makes sense as long as the dataset defines data everywhere. So can use that process together with other pieces of the process when creating lnd domain files.
 
 # April 13th, 2023
 - Timekeeper: Adrianna
