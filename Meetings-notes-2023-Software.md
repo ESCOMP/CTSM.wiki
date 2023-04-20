@@ -48,6 +48,7 @@
 
 ## Agenda
 ### CTSM Software wins for the week (5 minutes)
+- Ryan's PR with BGC call sequence
 
 ### FATES Update (10 minutes)
 
@@ -55,7 +56,7 @@
 - [ ] FATES refactoring - still B4B, working on unit testing. For later - how should these kinds of non pass/fail tests get called?
   - sub-question: FATES parameter file read-in subroutine is in the [CLM codebase](https://github.com/ESCOMP/CTSM/blob/master/src/utils/clmfates_paraminterfaceMod.F90). This seems odd to me. Feels like FATES should have a parameter read-in subroutine that CLM calls. Ultimately, just makes unit-testing a bit more annoying the way it's set up now.
 
-### Meeting Housekeeping: How to improve these meetings? (5-10 minutes)
+### Meeting Housekeeping: How to improve these meetings? (10 minutes)
 - - Sam R. -- sample Google agenda. Lead us through how this works
 
 ### Questions and issues: *quick things that people need help with* (1 minute)
