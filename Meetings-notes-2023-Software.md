@@ -65,7 +65,7 @@
 ### Short term issues/decisions (5 minutes)
 - [ ] Bill: run_sys_tests verbosity (https://github.com/ESCOMP/CTSM/issues/1508) (5 minutes)
 
-### Longer term issues/decisions: (0 minutes)
+### Longer term issues/decisions: (5 minutes)
 - List for new people of things we need:
 - Login to cheyenne/izumi
 - github handle
@@ -81,7 +81,7 @@
 - [Next](https://github.com/ESCOMP/CTSM/labels/tag%3A%20next)
 
 ### Focused discussion (15 to 30 minutes...)
-
+- Ryan's BGC call sequence PR
 
 # April 13th, 2023
 - Timekeeper: Adrianna
