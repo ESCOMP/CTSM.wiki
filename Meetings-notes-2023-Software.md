@@ -53,6 +53,7 @@
 
 - [ ] Still working on [#1959](https://github.com/ESCOMP/CTSM/pull/1959) (update to use BGC call sequence)
 - [ ] FATES refactoring - still B4B, working on unit testing. For later - how should these kinds of non pass/fail tests get called?
+  - sub-question: FATES parameter file read-in subroutine is in the [CLM codebase](https://github.com/ESCOMP/CTSM/blob/master/src/utils/clmfates_paraminterfaceMod.F90). This seems odd to me. Feels like FATES should have a parameter read-in subroutine that CLM calls. Ultimately, just makes unit-testing a bit more annoying the way it's set up now.
 
 ### Meeting Housekeeping: How to improve these meetings? (5-10 minutes)
 
