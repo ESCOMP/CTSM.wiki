@@ -1,5 +1,21 @@
 # 2023 CTSM science meeting notes
 -----
+# April 20
+## Updates and Announcements (5 minutes)
+- Welcome:
+  - Martin
+- Wins: 
+
+- Announcements: 
+  - CESM Workshop June 12-14 [Registration open](https://www.cesm.ucar.edu/events/workshops).
+    - $200 fee for in person participation, covered for staff.
+
+## Coupled model status and CESM3 timeline (Fall '24 target). Review:  (35 minutes)
+- Set LWMG priorities on [CTSM6 project board](https://github.com/ESCOMP/CTSM/projects/40).
+- [Coupled model project board](https://github.com/orgs/ESCOMP/projects/12)
+
+## [Tutorial needs](https://github.com/NCAR/CTSM-Tutorial-2022/issues/26) for the NCAR-NEON workshop May 31-June 2. (20 minutes)
+
 
 # April 6
 ## Updates and Announcements (15 minutes)
