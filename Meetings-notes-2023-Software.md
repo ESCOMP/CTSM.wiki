@@ -1,4 +1,4 @@
-# General outline of agenda's:
+# General outline of agendas:
 
 - Assign timekeeper
 - ### CTSM Software wins for the week
@@ -42,6 +42,9 @@
 - Dec 28th, 2023 -- Cancelled Christmas
 - Jan 4th, 2023 -- First meeting of the new year
 - Jan 11th, 2023 -- What needs to be done by the LMWG meeting?
+
+# Meetings after April 20th
+See Google Doc: [CTSM Software Engineering Meetings 2023](https://docs.google.com/document/d/1Qn9c7NiGxYMN3p47Fpa0QINLwwxzRpGXG61GsuGjVM0/edit?usp=share_link)
 
 # April 20th, 2023
 - Timekeeper: Bill
