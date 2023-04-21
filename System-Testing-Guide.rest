@@ -720,10 +720,10 @@ an already-run test suite. Some reasons this may happen are:
 
 There are two complementary tools for doing this:
 
-* ``cime/scripts/Tools/bless_test_results``: after-the-fact baseline
+* ``cime/CIME/Tools/bless_test_results``: after-the-fact baseline
   generation
 
-* ``cime/scripts/Tools/compare_test_results``: after-the-fact baseline
+* ``cime/CIME/Tools/compare_test_results``: after-the-fact baseline
   comparison
 
 The usage messages for these are a bit confusing, due to the different
