@@ -841,6 +841,8 @@ Both versions also include expected failure integration, as described in `Expect
 
 Here are some general tips for running test suites:
 
+* It is very important to **not** change anything in your CTSM directory (i.e., your git clone) once you start the test suite, until all tests in the test suite finish running.
+
 * On cheyenne, set the ``PROJECT`` environment variable in your shell startup file, or use
   some other mechanism to specify a default project / account code to cime. This way, you
   won't need to add the ``--project`` argument every time you run ``create_test``,
