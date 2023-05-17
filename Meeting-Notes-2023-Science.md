@@ -10,6 +10,7 @@
 - Announcements: 
   - CESM Workshop June 12-14 [Registration open](https://www.cesm.ucar.edu/events/workshops).
   - LMWG highlights.  Send a slide or two to wwieder@ucar.edu for the workshop.
+  - Niwot Ridge field trip, June 30.
 
 ## C4 grass response to one at a time and combined forcings: James King  (25 minutes)
 
