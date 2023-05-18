@@ -1,7 +1,8 @@
 # 2023 CTSM science meeting notes
 -----
 # May 18
-## Updates and Announcements (5 minutes)
+## Updates and Announcements 
+(5 minutes)
 - Welcome:
 - Wins: 
   - Yui Li starting faculty position in Geography at UCLA in Nov.
@@ -14,9 +15,11 @@
   - LMWG highlights.  Send a slide or two to wwieder@ucar.edu for the workshop.
   - Niwot Ridge field trip, June 30.
 
-## C4 grass response to one at a time and combined forcings: James King  (25 minutes)
+## C4 grass response to one at a time and combined forcings: 
+- James King  (25 minutes)
 
-## Integrating CLM and [IM3](https://im3.pnnl.gov/): Ning Sun, PNNL  (30 minutes)
+## Integrating CLM and [IM3](https://im3.pnnl.gov/) 
+- Ning Sun, PNNL  (30 minutes)
 
 -----
 # April 20
