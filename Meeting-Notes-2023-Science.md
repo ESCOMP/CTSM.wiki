@@ -6,6 +6,8 @@
 - Wins: 
   - Yui Li starting faculty position in Geography at UCLA in Nov.
   - Katie R led a productive writing retreat in Estes Park.
+  - John, a google developer, made a PR that's been merged into main CTSM repository.
+  - Sam R offered SE II position, working through HR now.
 
 - Announcements: 
   - CESM Workshop June 12-14 [Registration open](https://www.cesm.ucar.edu/events/workshops).
