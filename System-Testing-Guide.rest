@@ -865,10 +865,15 @@ Pre-merge system testing
 ========================
 
 To ensure that the Python system tests included in the system testing pass, we recommend the following steps in your ctsm directory in the same terminal where you will run run_sys_tests:
+
 > ./py_env_create  # you may not need to rerun if you have run this before
+
 > module unload python
+
 > module load conda
+
 > conda activate ctsm_pylib
+
 > module load nco
 
 The following tests should be run:
