@@ -811,6 +811,8 @@ This can also be used to run tests listed in a text file (via the ``-f`` / ``--t
 argument), or tests listed individually on the command line (via the ``-t`` /
 ``--testname`` argument).
 
+For any SUITE_NAME that runs the Python system tests, see an additional requirement in `Pre-merge system testing`_.
+
 After running the ``run_sys_tests`` command, you will see output describing a variety of git information about your current directory, ending with the ``manage_externals`` status. Then ``run_sys_tests`` will exit. This is normal, correct operation: Depending on the machine, ``run_sys_tests`` will either submit the ``create_test`` jobs to the batch queue or will run them in the background.
 
 Run ``./run_sys_tests -h`` for more details.
@@ -861,6 +863,13 @@ one of the release branches).
 
 Pre-merge system testing
 ========================
+
+To ensure that the Python system tests included in the system testing pass, we recommend the following steps in your ctsm directory in the same terminal where you will run run_sys_tests:
+> ./py_env_create  # you may not need to rerun if you have run this before
+> module unload python
+> module load conda
+> conda activate ctsm_pylib
+> module load nco
 
 The following tests should be run:
 
