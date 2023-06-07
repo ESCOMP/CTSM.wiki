@@ -16,7 +16,7 @@ handful of diagnostic fields.
 - (2022-03-25) We are now marking a tag as significant even if it just changes answers for clm51 configurations. This changes for tags after ctsm5.1.dev028.
 
 See this landing page for diagnostics noted below:
-http://www.cgd.ucar.edu/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
+http://www2.cgd.ucar.edu/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
 
 ### Tags that have been satisfactorily investigated
 
