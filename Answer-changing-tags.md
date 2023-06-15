@@ -773,5 +773,11 @@ ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 * ctsm5.1.dev095: Turn soil BGC off for FATES-SP mode, externals updates, FatesSP user-mod directory and compset
   * Roundoff diffs in cpl history files from this test: SMS_D_Ld1_Mmpi-serial.f45_f45_mg37.I2000Clm50SpRs.izumi_gnu.clm-ptsROA
 
-* ctsm5.1.dev098: Correct perched water table calculation
+* :bangbang: **ctsm5.1.dev098 [SIGNIFICANT]**: Correct perched water table calculation
   * Larger than roundoff changes to surface climate due to diffs originating in soil moisture in all clm50 and clm51 cases
+
+* ctsm5.1.dev101: Fix winter wheat sowing window bugs
+  * Potentially larger than roundoff/same climate changes in areas with winter wheat
+  * Winter wheat is non-standard and is included only in smallville tests, so these do change answers
+
+* ctsm5.1.dev
