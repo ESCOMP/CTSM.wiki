@@ -780,4 +780,36 @@ ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
   * Potentially larger than roundoff/same climate changes in areas with winter wheat
   * Winter wheat is non-standard and is included only in smallville tests, so these do change answers
 
+* ctsm5.1.dev103: Fix accumulation variables when changing model time step
+  * Changes answers for configurations with a non-standard (i.e. non-30-minute) time step
+  * Nature of change not investigated carefully, though further discussion appears in the ChangeLog
+
+* ctsm5.1.dev104: Update to fates history names and machine configuration
+  * Changes answers due to a correction only for a subset of fates testmods for the fates_levcdam dimension
+
+* :bangbang: **ctsm5.1.dev107 [SIGNIFICANT]**: Update Externals
+  * Larger than roundoff changes in almost all configurations due to major change on CDEPS side to coszen angle time interpolation
+  * Diffs in single-point cases from update to how we set ZBOT
+  * Diffs in NLDAS cases from a fix for zero pressure in nldas2 configurations
+
+* :bangbang: **ctsm5.1.dev108 [SIGNIFICANT]**: Connect ozone from atmosphere
+  * Larger than roundoff changes when o3_veg_stress_method = 'stress_falk' or 'stress_lombardozzi2015
+
+* ctsm5.1.dev111: Fixes for NEON cases
+  * Larger than roundoff for NEON cases only, due to fixes in the leap year handling when there are discrepancies between the model and the DATM forcing data
+  * This involved updates to the share and cdeps externals from Jim Edwards and other fixes for NEON cases from Will Wieder
+
+* ctsm5.1.dev112: Rework fates test definitions and add new fates tests
+  * Changes answers for fates simulations only due to answer-changing updates in multiple fates tags: both bug fixes and science updates
+
+* :bangbang: **ctsm5.1.dev113 [SIGNIFICANT]**: Fix some compsets; add only clauses for ESMF use statements
+  * Larger than roundoff/maybe new climate for cases with I1850Clm51BgcCrop and cases with DATM%CPLHIST
+
+* ctsm5.1.dev114: Some NEON updates fixing AG sites, update MOSART, small fixes
+  * Larger than roundoff diffs for NEON cases or if bypass_routing_option==direct_to_outlet in MOSART
+
+* ctsm5.1.dev115: API compatability with FATES V2 nutrient dynamics
+  * Only FATES cases affected
+  * Carbon-only FATES simulations will not have qualitatively different results since the last API update (but will have bit-for-bit differences). Nutrient enabled FATES simulations (not fully coupled to CLM, only via prognosed plant N,P boundaries), and FATES-Hydro simulations (bug fix) will be different.
+
 * ctsm5.1.dev
