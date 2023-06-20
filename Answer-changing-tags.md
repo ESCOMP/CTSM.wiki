@@ -810,6 +810,37 @@ ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 
 * ctsm5.1.dev115: API compatability with FATES V2 nutrient dynamics
   * Only FATES cases affected
-  * Carbon-only FATES simulations will not have qualitatively different results since the last API update (but will have bit-for-bit differences). Nutrient enabled FATES simulations (not fully coupled to CLM, only via prognosed plant N,P boundaries), and FATES-Hydro simulations (bug fix) will be different.
+  * Carbon-only FATES simulations will not have qualitatively different results since the last API update but will have bitwise differences. Nutrient enabled FATES simulations (not fully coupled to CLM, only via prognosed plant N,P boundaries), and FATES-Hydro simulations (bug fix) will be different.
+
+* :bangbang: **ctsm5.1.dev116 [SIGNIFICANT]**: Small answer changes with bug fixes, zetamaxstable=2 for biomass heat storage, new single-point fsurdat files
+  * Adjusted climate
+    * clm5_1 changes because zetmaxstable = 2. A long enough simulation may hit this max and answers will change; else answers can be identical.
+    * clm5_0 and clm4_5 change if biomass heat storage is turned on
+    * single-point resolutions (i.e. 1x1_smallvilleIA, 1x1_brazil, 1x1_mexicocityMEX) have differences in maintenance respiration
+  * Keith Oleson ran experiments with changing zetamaxstable; some slides showing this are here: https://docs.google.com/presentation/d/1u6ycr7F97QYYRcRfEdD9yIxH75diUx2r
+
+* ctsm5.1.dev117: Updates to facilitate running FATES at NEON sites
+  * Only NEON sites show changes, due to updated fsurdat files
+
+* ctsm5.1.dev119: Allow gross unrepresented land use transitions (PR #309)
+  * Changes answers only when do_grossunrep = .true. and surface dataset includes non-zero gross unrepresented land use transitions; the nature of the changes was not investigated.
+
+* ctsm5.1.dev120: Update externals and minor fixes
+  * Changes answers on certain compilers, though nature of change not investigated:
+    * nvhpc on cheyenne in non-debug cases: can be explained from differences in compilation flags for non-debug cases, and also some module differences
+    * intel on izumi in debug cases: there were updates in ESMF modules, though that's the same for other izumi compilers; not seeing other relevant diffs in ccs_config so not sure why we're getting diffs here. Further investigation failed when trying to compile with the old ccs_config.
+
+* ctsm5.1.dev121: Changes soil moisture initialization logic for FATES
+  * Changes answers in fates suite for all non-hydro fates tests since the soil moisture initialization matches that of fates hydro now
+  * Changes answers for all fates testmods in the aux_clm suite as the science tag has iterated forward by 4 minor version updates
+  * All diffs accounted for with prior fates suite tests
+
+* ctsm5.1.dev122: Rework handling of evaporation constraint in SoilFluxes
+  * Roundoff changes
+  * Two tests had > roundoff diffs and Bill Sacks introduced temporary code that helped verify that these differences were fundamentally no greater than roundoff-level
+
+* ctsm5.1.dev128: Update FATES tests to double precision
+  * Only FATES cases affected
+  * Diffs due to changing hist_ndens to 1 (double precision)
 
 * ctsm5.1.dev
