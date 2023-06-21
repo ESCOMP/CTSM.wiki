@@ -609,8 +609,6 @@ ctsm5.1.dev023 with ctsm5.1.dev014. Results are here:
 ctsm5.1.dev028 with ctsm5.1.dev023. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/clm50_ctsm51d028_2deg_GSWP3V1_hist/lnd/clm50_ctsm51d028_2deg_GSWP3V1_hist.1995_2014-clm50_ctsm51d023_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * ctsm5.1.dev029: Rework domain initialization for nuopc
   * Just changes answers for NUOPC and limited changes for LILAC (note that NUOPC was not yet the default at this point)
   * Roundoff-level changes
@@ -766,6 +764,8 @@ forested regions (due to change to rf_cwdl2_bgc & rf_cwdl2_bgc).
 (2022-04-14) Keith Oleson ran the LMWG diagnostics, comparing
 ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d090_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d090_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d058_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  I don't see much going on here other than some changes in the seasonal cycle of runoff, which presumably is due to the change in ctsm5.1.dev081 where irrigation is no longer subtracted from runoff (e.g., apparent in crop-intensive India).  I don't see any changes in the seasonal cycle of LAI in crop-intensive areas (such as might be caused by ctsm5.1.dev079).  I do see some increases in fractional burned area - crop in crop-intensive regions (e.g., Central Africa, not sure what the cause of that is).
+
+### Tags that have NOT yet been satisfactorily investigated
 
 * ctsm5.1.dev092: Refactor NutrientCompetition / CNAllocation to provide hooks for AgSys
   * From the test suite Bill Sacks found no differences, though he expects answers to change in the atypical situation of using FUN without FlexibleCN.
