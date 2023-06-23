@@ -847,4 +847,5 @@ ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
   * Only FATES cases affected
   * Diffs due to changing hist_ndens to 1 (double precision)
 
-* ctsm5.1.dev
+* ctsm5.1.dev129: NEON fixes for TOOL and user-mods, add SP for NEON, some history file updates, black refactor for buildlib/buildnml
+  * Diffs appear at NEON TOOL site and other NEON sites with namelist changes, else bit-for-bit
