@@ -765,8 +765,6 @@ forested regions (due to change to rf_cwdl2_bgc & rf_cwdl2_bgc).
 ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d090_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d090_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d058_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.  I don't see much going on here other than some changes in the seasonal cycle of runoff, which presumably is due to the change in ctsm5.1.dev081 where irrigation is no longer subtracted from runoff (e.g., apparent in crop-intensive India).  I don't see any changes in the seasonal cycle of LAI in crop-intensive areas (such as might be caused by ctsm5.1.dev079).  I do see some increases in fractional burned area - crop in crop-intensive regions (e.g., Central Africa, not sure what the cause of that is).
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * ctsm5.1.dev092: Refactor NutrientCompetition / CNAllocation to provide hooks for AgSys
   * From the test suite Bill Sacks found no differences, though he expects answers to change in the atypical situation of using FUN without FlexibleCN.
 
@@ -794,6 +792,12 @@ ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 
 * :bangbang: **ctsm5.1.dev108 [SIGNIFICANT]**: Connect ozone from atmosphere
   * Larger than roundoff changes when o3_veg_stress_method = 'stress_falk' or 'stress_lombardozzi2015
+
+(2023-06-22) Sam Levis ran the LMWG diagnostics, comparing
+ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d110_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d090_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. Nothing of concern stands out for me in this comparison.
+
+### Tags that have NOT yet been satisfactorily investigated
 
 * ctsm5.1.dev111: Fixes for NEON cases
   * Larger than roundoff for NEON cases only, due to fixes in the leap year handling when there are discrepancies between the model and the DATM forcing data
