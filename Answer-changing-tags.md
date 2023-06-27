@@ -19,9 +19,9 @@ See this landing page for diagnostics noted below:
 http://www2.cgd.ucar.edu/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
 
 Some logistics:
-Sam and Keith save model output here /glade/p/cgd/tss/people/$USER/ANSWER_CHANGING_TAGS
-When lmwg diag. pkg has completed all steps, update /web/web-data/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
-Sam's and Keith's scripts for setting up, building, and submitting simulations, here: /glade/work/$USER/Answer_Changing_Tags
+- Sam and Keith save model output here /glade/p/cgd/tss/people/$USER/ANSWER_CHANGING_TAGS
+- When lmwg diag. pkg has completed all steps, update /web/web-data/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
+- Sam's and Keith's scripts for setting up, building, and submitting simulations, here: /glade/work/$USER/Answer_Changing_Tags
 
 ### Tags that have been satisfactorily investigated
 
