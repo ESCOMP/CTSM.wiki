@@ -793,7 +793,7 @@ ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 * :bangbang: **ctsm5.1.dev108 [SIGNIFICANT]**: Connect ozone from atmosphere
   * Larger than roundoff changes when o3_veg_stress_method = 'stress_falk' or 'stress_lombardozzi2015
 
-(2023-06-22) Sam Levis ran the LMWG diagnostics, comparing
+(2023-06-22) slevis ran the LMWG diagnostics, comparing
 ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d110_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d090_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. Nothing of concern stands out for me in this comparison.
 
@@ -822,6 +822,10 @@ ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
     * clm5_0 and clm4_5 change if biomass heat storage is turned on
     * single-point resolutions (i.e. 1x1_smallvilleIA, 1x1_brazil, 1x1_mexicocityMEX) have differences in maintenance respiration
   * Keith Oleson ran experiments with changing zetamaxstable; some slides showing this are here: https://docs.google.com/presentation/d/1u6ycr7F97QYYRcRfEdD9yIxH75diUx2r
+
+(2023-06-26) slevis ran the LMWG diagnostics, comparing
+ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
+<http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d116_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d116_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. COMMENT PENDING
 
 * ctsm5.1.dev117: Updates to facilitate running FATES at NEON sites
   * Only NEON sites show changes, due to updated fsurdat files
