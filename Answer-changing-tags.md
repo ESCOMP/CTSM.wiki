@@ -802,8 +802,6 @@ ctsm5.1.dev090 with ctsm5.1.dev058. Results are here:
 ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d110_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d090_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. Nothing of concern stands out for me in this comparison.
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * ctsm5.1.dev111: Fixes for NEON cases
   * Larger than roundoff for NEON cases only, due to fixes in the leap year handling when there are discrepancies between the model and the DATM forcing data
   * This involved updates to the share and cdeps externals from Jim Edwards and other fixes for NEON cases from Will Wieder
@@ -830,7 +828,9 @@ ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
 
 (2023-06-26) slevis ran the LMWG diagnostics, comparing
 ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
-<http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d116_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d116_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. COMMENT IN PROGRESS: Globally TSA cooler, snow deeper, snow fraction reduced, net radiation increased, FSH increased, carbon pools reduced, soil ice reduced, snow ice up, snow liq down.
+<http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d116_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d116_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. Globally TSA cooler, snow deeper, snow fraction reduced, net radiation increased, FSH increased, carbon pools reduced, soil ice reduced, snow ice up, snow liq down. Keith Oleson saw the same temperature change patterns in a simulation with the zetmaxstable = 2 change in the context of the roughness length PR #1596.
+
+### Tags that have NOT yet been satisfactorily investigated
 
 * ctsm5.1.dev117: Updates to facilitate running FATES at NEON sites
   * Only NEON sites show changes, due to updated fsurdat files
