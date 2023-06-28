@@ -1,5 +1,41 @@
 # 2023 CTSM science meeting notes
 -----
+# June 29
+## Updates and Announcements 
+(10 minutes)
+- Welcome:
+  - Sabine Egerer, MPL
+
+- Wins: 
+  - CESM workshop was successful!  Thoughts or take-aways?
+  - Marius Lambert's second paper on the frost mortality and hardening in fates-hydro was accepted.
+  - Sam L is full time!
+  - Adrianna and Will have received promising news on proposal to DOE with NAU using FATES & MIMICS at East River, CO. 
+  - Danica, Linnia, Adrianna, Katya, Gordon & Will taught at flux course.
+  - Peter and Dave participated in scenarioMIP - update worthy at some point?
+
+- Announcements: 
+  - Niwot Ridge field trip, June 30.
+  - CESM Tutorial July 10-14. 
+
+## Multilayer canopy & FATES:  Opportunities & challenges.
+- Gordon Bonan
+- Ryan Knox
+- Discussion (20 minutes
+
+-----
+# May 18
+## Updates and Announcements 
+(5 minutes)
+- Welcome:
+
+- Wins: 
+  - Jackie's moving to NASA & will be sorely missed
+  - NCAR-NEON workshop / tutorial was wild success.
+
+## Guest presentation:
+- Sonia Seneviratne from ETH will present on "Land management and climate extremes in a changing climate"
+-----
 # May 18
 ## Updates and Announcements 
 (5 minutes)
