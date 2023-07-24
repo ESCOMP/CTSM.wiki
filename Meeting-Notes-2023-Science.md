@@ -1,18 +1,17 @@
 # 2023 CTSM science meeting notes
 # July 27
-## Updates and Announcements 
-(10 minutes)
+## Updates and Announcements (10 minutes)
 - Welcome:
- - Paul, Elanor, Gab, Ian
+  - Eleanor, Gab, Ian, Paul
 
 - Wins: 
- - CTSM5.1 initialized with CAM7 CPL-HIST!
- - Continued NSF support for NEON-NCAR project seems likely
- - CESM Tutorial successful.  Thanks Peter, Adrianna & others who helped with lectures and tutorials.
+  - CTSM5.1 initialized with CAM7 CPL-HIST!
+  - Continued NSF support for NEON-NCAR project seems likely
+  - CESM Tutorial successful.  Thanks Peter, Adrianna & others who helped with lectures and tutorials.
 
 - Announcements: 
- - NEON tutorial coming to ESA short course
- - AGU abstracts are due next week. Who's planning on attending?
+  - NEON tutorial coming to ESA short course
+  - AGU abstracts are due next week. Who's planning on attending?
 
 ## Preliminary results from [CTSM5.1 for CESM3](https://webext.cgd.ucar.edu/I1850/ctsm51_cesm23a14a_ne30pg3ne30pg3mg17_CPLHIST_1850/lnd/ctsm51_cesm23a14a_ne30pg3ne30pg3mg17_CPLHIST_1850.11_30-b.e21.B1850.f09_g17.CMIP6-piControl.001.1080_1099/setsIndex.html) (10 minutes).
   - Spun up with CAM7 coupler history output, compared with results from the CESM2 PI control.
@@ -46,7 +45,7 @@
 ## Multilayer canopy & FATES:  Opportunities & challenges.
 - Gordon Bonan
 - Ryan Knox
-- Discussion (20 minutes
+- Discussion (20 minutes)
 
 -----
 # May 18
