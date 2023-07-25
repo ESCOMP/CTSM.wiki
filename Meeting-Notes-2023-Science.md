@@ -12,6 +12,7 @@
 - Announcements: 
   - NEON tutorial coming to ESA short course
   - AGU abstracts are due next week. Who's planning on attending?
+  - Cheyenne will be down next week.
 
 ## Preliminary results from [CTSM5.1 for CESM3](https://webext.cgd.ucar.edu/I1850/ctsm51_cesm23a14a_ne30pg3ne30pg3mg17_CPLHIST_1850/lnd/ctsm51_cesm23a14a_ne30pg3ne30pg3mg17_CPLHIST_1850.11_30-b.e21.B1850.f09_g17.CMIP6-piControl.001.1080_1099/setsIndex.html) (10 minutes).
   - Spun up with CAM7 coupler history output, compared with results from the CESM2 PI control.
