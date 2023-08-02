@@ -860,3 +860,9 @@ ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
 
 * ctsm5.1.dev129: NEON fixes for TOOL and user-mods, add SP for NEON, some history file updates, black refactor for buildlib/buildnml
   * Diffs appear at NEON TOOL site and other NEON sites with namelist changes, else bit-for-bit
+
+* ctsm5.1.dev130: FATES parameter file and test definition update
+  * Larger than roundoff changes for FATES tests only
+
+* ctsm5.1.dev131: Enable prescribed crop calendars
+  * Roundoff changes for Clm45BgcCrop compsets only, due to order-of-operations changes
