@@ -1,4 +1,19 @@
 # 2023 CTSM science meeting notes
+# Aug 10
+## Updates and Announcements (10 minutes)
+- Welcome:
+
+- Wins: 
+  - Dave's the CESM Chief Scientist!
+  - NEON Tutorial at ESA was successful.  Thanks Teagan, Danica, Linnia, Katya, & Brian.
+  - Sam R's crop calendar PR merged
+  - Excess ice PR merged, thanks Sam, Erik, & Matvey for getting this across the line.
+  
+- Announcements: 
+  
+## Pierre Gentine and Anthony Zhou 
+- ChatGPT to convert CLM photosynthesis code
+
 # July 27
 ## Updates and Announcements (10 minutes)
 - Welcome:
