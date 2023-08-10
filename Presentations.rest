@@ -1,4 +1,9 @@
 .. Selected Presentations::
+LMWG Priorities (Dec 2022)
+
+* `Discussion and Challenges - Will Wieder
+  <https://docs.google.com/presentation/d/1ifMvUJMgQsQfu_F4wrysfxW_rLI6S3jrenjgiIi-VG0/edit?usp=sharing>`__
+
 WRF-LILAC-CTSM Coupling (January 22, 2020)
 
 * `Preliminary WRF-CTSM(NWP) results - Mike Barlage 
