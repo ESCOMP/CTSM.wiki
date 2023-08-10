@@ -10,6 +10,7 @@
   - Excess ice PR merged, thanks Sam, Erik, & Matvey for getting this across the line.
   
 - Announcements: 
+  - [Derecho training](https://arc.ucar.edu/articles/507) opportunities in August.
   
 ## Pierre Gentine and Anthony Zhou 
 - ChatGPT to convert CLM photosynthesis code
