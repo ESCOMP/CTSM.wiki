@@ -7,7 +7,7 @@
 - Wins: 
   - Dave's the CESM Chief Scientist!
   - NEON Tutorial at ESA was successful.  Thanks Teagan, Danica, Linnia, Katya, & Brian.
-    - Check out the new website [neoncollab.ucar.edu](https://neoncollab.ucar.edu/)
+    - Check out the new website [neoncollab.ucar.edu](https://neoncollab.ucar.edu/) and [NEON visualization dashboard](http://ncar.nationalsciencedatafabric.org:10787/neon_dashboard)
   - Crop calendar PR merged. +1 for Sam R's postdoc! 
   - Excess ice PR merged, thanks Sam L, Erik, & Matvey for getting this across the line.
   - FATES refactor merged, thanks Adrianna & Greg.
