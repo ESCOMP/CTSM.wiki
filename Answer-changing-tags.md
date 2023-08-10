@@ -866,3 +866,6 @@ ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
 
 * ctsm5.1.dev131: Enable prescribed crop calendars
   * Roundoff changes for Clm45BgcCrop compsets only, due to order-of-operations changes
+
+* ctsm5.1.dev133: FATES API update to facilitate fates refactor
+  * Changes answers for FATES tests only
