@@ -832,8 +832,6 @@ ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
 ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d116_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d116_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. Globally TSA cooler, snow deeper, snow fraction reduced, net radiation increased, FSH increased, carbon pools reduced, soil ice reduced, snow ice up, snow liq down. Keith Oleson saw the same temperature change patterns in a simulation with the zetmaxstable = 2 change in the context of the roughness length PR #1596.
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * ctsm5.1.dev117: Updates to facilitate running FATES at NEON sites
   * Only NEON sites show changes, due to updated fsurdat files
 
@@ -869,3 +867,7 @@ ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
 
 * ctsm5.1.dev133: FATES API update to facilitate fates refactor
   * Changes answers for FATES tests only
+
+### Tags that have NOT yet been satisfactorily investigated
+
+* ctsm5.1.dev1..
