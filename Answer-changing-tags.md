@@ -868,6 +868,11 @@ ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
 * ctsm5.1.dev133: FATES API update to facilitate fates refactor
   * Changes answers for FATES tests only
 
+* ctsm5.1.dev134: Migration of FATES to share normal soil BGC call sequence and functionality
+  * Roundoff changes in two diagnostic fields (TOTCOLC and TOTCOLN) relative to baseline
+  * The diffs appear in many tests: all non-FATES tests had, at most, roundoff level (<e-12) diffs in TOTCOLC and TOTCOLN
+  * FATES tests have diffs due to the subtle but unavoidable differences in how the models are coupled
+
 ### Tags that have NOT yet been satisfactorily investigated
 
 * ctsm5.1.dev1..
