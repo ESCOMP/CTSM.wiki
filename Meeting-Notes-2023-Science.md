@@ -1,4 +1,17 @@
 # 2023 CTSM science meeting notes
+
+# Aug 24
+## Updates and Announcements (10 minutes)
+- Welcome:
+
+- Wins: 
+  - FATES BGC call sequence updated, opening the door for FATES C-N simulations.
+  
+- Announcements: 
+  
+##  
+
+
 # Aug 10
 ## Updates and Announcements (10 minutes)
 - Welcome:
