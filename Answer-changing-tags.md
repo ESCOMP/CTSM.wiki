@@ -20,7 +20,8 @@ http://www2.cgd.ucar.edu/tss/clm/diagnostics/ctsm_answer_changing_tags/index.htm
 
 Some logistics:
 - Sam and Keith use a script for setting up, building, and submitting simulations; see here: /glade/work/$USER/Answer_Changing_Tags
-- Sam and Keith save model output here: /glade/p/cgd/tss/people/$USER/ANSWER_CHANGING_TAGS
+- Sam and Keith save model output here: /glade/campaign/cgd/tss/people/$USER/ANSWER_CHANGING_TAGS
+(was /glade/p/cgd/tss/people/$USER/ANSWER_CHANGING_TAGS)
 - When lmwg diag. pkg has completed all steps, update /web/web-data/tss/clm/diagnostics/ctsm_answer_changing_tags/index.html
 - When iLamb has completed successfully, do
 `scp -r _build_newscore_<case_identifier> moffatt.cgd.ucar.edu:/project/diagnostics/external/I20TR/<case>/lnd`
