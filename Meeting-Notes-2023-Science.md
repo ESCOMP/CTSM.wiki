@@ -1,16 +1,23 @@
 # 2023 CTSM science meeting notes
 
-# Aug 24
-## Updates and Announcements (10 minutes)
+# Sept 7
+## Updates and Announcements (5 minutes)
 - Welcome:
 
 - Wins: 
   - FATES BGC call sequence updated, opening the door for FATES C-N simulations.
+  - FATES [v1 LULCC becoming a reality](https://github.com/NGEET/fates/pull/1040)
+  - Meier roughness length PR merged (not on by default yet)
+  - NEON overview paper accepted in GMD.
   
 - Announcements: 
   
-##  
+## Discussion on Arctic vegetation - climate feedbacks
+- see [Discussion thread #2011](https://github.com/ESCOMP/CTSM/discussions/2011)
+ 
 
+# Aug 24
+_No meeting, conflict with CGD's Day of Discovery._
 
 # Aug 10
 ## Updates and Announcements (10 minutes)
@@ -28,7 +35,7 @@
 - Announcements: 
   - [Derecho training](https://arc.ucar.edu/articles/507) opportunities in August.
   
-## Pierre Gentine and Anthony Zhou 
+## Anthony Zhou (Columbia)
 - ChatGPT to convert CLM photosynthesis code
 
 # July 27
