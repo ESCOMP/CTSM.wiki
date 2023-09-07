@@ -13,7 +13,8 @@
 - Announcements: 
   
 ## Discussion on Arctic vegetation - climate feedbacks
-- see [Discussion thread #2011](https://github.com/ESCOMP/CTSM/discussions/2011)
+- Introduction to [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
+- Investigating cold soil biases & discussion with [Adrien](https://github.com/ESCOMP/CTSM/discussions/1960#discussioncomment-6923691)
  
 
 # Aug 24
