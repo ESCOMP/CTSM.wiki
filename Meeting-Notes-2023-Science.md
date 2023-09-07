@@ -11,6 +11,7 @@
   - NEON overview paper accepted in GMD.
   
 - Announcements: 
+  - Hackathon next week to add PLUMBER sites to 'supported towers' (Sept 13).
   
 ## Discussion on Arctic vegetation - climate feedbacks
 - Introduction to [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
