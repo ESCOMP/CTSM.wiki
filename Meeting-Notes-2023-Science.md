@@ -9,6 +9,7 @@
   - FATES [v1 LULCC becoming a reality](https://github.com/NGEET/fates/pull/1040)
   - Meier roughness length PR merged (not on by default yet)
   - NEON overview paper accepted in GMD.
+  - Andy, Danica & Will promoted to PS VI vand III's
   
 - Announcements: 
   - Hackathon next week to add PLUMBER sites to 'supported towers' (Sept 13).
