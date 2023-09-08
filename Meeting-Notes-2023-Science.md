@@ -24,7 +24,7 @@
 - Discussion on [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
 - Reviewing effects of snow conductivity change on LAI & more.
 - [PR opened](https://github.com/ESCOMP/CTSM/pull/2148) by Adrien!
-- Additional experiments needed 
+- Additional experiments or evaluation needed? 
 
 # Sept 7
 ## Updates and Announcements (5 minutes)
