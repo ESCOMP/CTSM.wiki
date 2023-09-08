@@ -10,13 +10,13 @@
   
 ## Reschedule TSS meetings [Dave] (5 minutes)
 
-## Discussion on FUN parameter bug (25 minutes)
+## Discussion on FUN parameter bug (30 minutes)
 - See [Issue #2120](https://github.com/ESCOMP/CTSM/issues/2120) and [Discussion #2098](https://github.com/ESCOMP/CTSM/discussions/2098)
 - Background: Kudos to Elin and Rosie
 - Findings: Thanks to Linnia & PPE team
 - Next Steps
 
-## Updates on Dead arctic vegetation (20 minutes)
+## Updates on Dead arctic vegetation (15 minutes)
 - Discussion on [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
 
 # Sept 7
