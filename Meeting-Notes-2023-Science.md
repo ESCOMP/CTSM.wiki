@@ -1,5 +1,24 @@
 # 2023 CTSM science meeting notes
 
+# Sept 14
+## Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins: 
+
+- Announcements: 
+  
+## Reschedule TSS meetings [Dave] (5 minutes)
+
+## Discussion on FUN parameter bug (25 minutes)
+- See [Issue #2120](https://github.com/ESCOMP/CTSM/issues/2120) and [Discussion #2098](https://github.com/ESCOMP/CTSM/discussions/2098)
+- Background: Kudos to Elin and Rosie
+- Findings: Thanks to Linnia & PPE team
+- Next Steps
+
+## Updates on Dead arctic vegetation (20 minutes)
+- Discussion on [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
+
 # Sept 7
 ## Updates and Announcements (5 minutes)
 - Welcome:
@@ -9,7 +28,7 @@
   - FATES [v1 LULCC becoming a reality](https://github.com/NGEET/fates/pull/1040)
   - Meier roughness length PR merged (not on by default yet)
   - NEON overview paper accepted in GMD.
-  - Andy, Danica & Will promoted to PS VI vand III's
+  - Andy, Danica & Will promoted to PS IV vand III's
   
 - Announcements: 
   - Hackathon next week to add PLUMBER sites to 'supported towers' (Sept 13).
