@@ -5,19 +5,26 @@
 - Welcome:
 
 - Wins: 
+  - Awesome github collaboration!
 
 - Announcements: 
   
 ## Reschedule TSS meetings [Dave] (5 minutes)
 
-## Discussion on FUN parameter bug (30 minutes)
+## Discussion on FUN parameter bug (25 minutes)
 - See [Issue #2120](https://github.com/ESCOMP/CTSM/issues/2120) and [Discussion #2098](https://github.com/ESCOMP/CTSM/discussions/2098)
 - Background: Kudos to Elin and Rosie
 - Findings: Thanks to Linnia & PPE team
-- Next Steps
+- Next Steps: 
+  - Evaluate spatial implications, 
+  - PR with updated parameter file, 
+  - PPE needs? 
 
-## Updates on Dead arctic vegetation (15 minutes)
+## Updates on Dead arctic vegetation (20 minutes)
 - Discussion on [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
+- Reviewing effects of snow conductivity change on LAI & more.
+- PR opened by 
+- Additional experiments needed 
 
 # Sept 7
 ## Updates and Announcements (5 minutes)
