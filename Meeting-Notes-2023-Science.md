@@ -20,10 +20,10 @@
   - PR with updated parameter file, 
   - PPE needs? 
 
-## Updates on Dead arctic vegetation (20 minutes)
+## Updates on dead Arctic vegetation (20 minutes)
 - Discussion on [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
 - Reviewing effects of snow conductivity change on LAI & more.
-- PR opened by 
+- [PR opened](https://github.com/ESCOMP/CTSM/pull/2148) by Adrien!
 - Additional experiments needed 
 
 # Sept 7
