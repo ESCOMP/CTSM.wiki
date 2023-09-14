@@ -8,9 +8,9 @@
   - Awesome github collaboration!
 
 - Announcements: 
-  - CLM / TSS web site content
+  - CLM / TSS web site content [Thanks to Sam L & Monica]
   
-## Reschedule TSS meetings [Dave] (5 minutes)
+## Reschedule TSS meetings? [Dave] (5 minutes)
 
 ## Discussion on FUN parameter bug (25 minutes)
 - See [Issue #2120](https://github.com/ESCOMP/CTSM/issues/2120) and [Discussion #2098](https://github.com/ESCOMP/CTSM/discussions/2098)
