@@ -877,6 +877,10 @@ ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
 * ctsm5.1.dev135: Rename hist fields to track them down more easily
   * Field lists differ. In some tests, the namelists differ.
 
+* ctsm5.1.dev141: Change small snocan to zero
+  * Answer changes are roundoff-level because because we now truncate roundoff-level greater-than-zero snocan states to exactly zero that most likely needed to be zero anyway.
+  * Answer changes grow to greater than roundoff, but the cprnc.out file from a 20-year izumi test-suite case does not contain differences of concerning magnitude.
+
 ### Tags that have NOT yet been satisfactorily investigated
 
-* ctsm5.1.dev1...
+* ctsm5.1.dev...
