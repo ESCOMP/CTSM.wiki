@@ -8,6 +8,7 @@
   - Awesome github collaboration!
 
 - Announcements: 
+  - CLM / TSS web site content
   
 ## Reschedule TSS meetings [Dave] (5 minutes)
 
