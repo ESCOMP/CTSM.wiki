@@ -878,7 +878,7 @@ ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
   * Field lists differ. In some tests, the namelists differ.
 
 * ctsm5.1.dev141: Change small snocan to zero
-  * Answer changes are roundoff-level because because we now truncate roundoff-level greater-than-zero snocan states to exactly zero that most likely needed to be zero anyway.
+  * Answer changes are roundoff-level because we now truncate roundoff-level greater-than-zero snocan states to exactly zero that most likely needed to be zero anyway.
   * Answer changes grow to greater than roundoff, but the cprnc.out file from a 20-year izumi test-suite case does not contain differences of concerning magnitude.
 
 ### Tags that have NOT yet been satisfactorily investigated
