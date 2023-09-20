@@ -691,8 +691,8 @@ failed baseline comparisons are put in a file named ``*.nc.cprnc.out``
 If you expect differences in just a small number of tests or a small
 number of diagnostic fields, you can confirm that the differences in the
 baseline comparisons are just what you expected. The tool
-``cime/tools/cprnc/summarize_cprnc_diffs`` facilitates this; run
-``cime/tools/cprnc/summarize_cprnc_diffs -h`` for details.
+``cime/CIME/non_py/cprnc/summarize_cprnc_diffs`` facilitates this; run
+``cime/CIME/non_py/cprnc/summarize_cprnc_diffs -h`` for details.
 
 In addition to the baseline comparisons of history files, comparisons
 are also performed for:
