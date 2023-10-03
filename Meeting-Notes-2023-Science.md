@@ -1,41 +1,41 @@
 # 2023 CTSM science meeting notes
 
 # Oct 5
-## Updates and Announcements (15 minutes)
+### Updates and Announcements (15 minutes)
 - Welcome:
 
 - Wins: 
   - CGD Strategy and engagement day, thanks to EC who planned and facilitated.
   - Baby Zoey. Congratulations to Guoqiang & Xiaomei!
   - Papers accepted: Danica (NEON); Katya (Hillslope @ Niwot); Emma (flexible foliar C:N)
+  - PLUMBER2 capabilities being merged into supported towers infrastructure
 
 - Announcements:   
   - LMWG winter meeting.  
-      Suggested week of Feb 5 or Feb 26.
-      Coordinate with BGCWG?
-      Seminar speaker suggestions.
+      - Suggested either week of Feb 12 or Feb 26.
+      - Coordinate with BGCWG?
+      - Seminar speaker suggestions.
 
   - Diagnostics activity headed by ESDS
       Looking for WG participants / leads
-
  
-## Initial FATES-sp results with 2-stream radiation (10 minutes)
+### Initial FATES-sp results with 2-stream radiation (10 minutes)
 
-## [DATM inputs for CLM6](https://docs.google.com/presentation/d/1TjJyMnaOAjUlRfMqov3n0IvO5q8GrC8_2eVjn-4PsxM/edit?usp=sharing) calibration & simulations (20 minutes)
+### [DATM inputs for CLM6](https://docs.google.com/presentation/d/1TjJyMnaOAjUlRfMqov3n0IvO5q8GrC8_2eVjn-4PsxM/edit?usp=sharing) calibration & simulations (20 minutes)
   - What should we be testing now?
 
-## [Dead arctic vegetation](https://github.com/NCAR/LMWG_dev/discussions/3) continued (10 minutes):
+### [Dead arctic vegetation](https://github.com/NCAR/LMWG_dev/discussions/3) continued (10 minutes):
   - Review & plan for next simulations.
 
 
 # Sept 21
-## Updates and Announcements (5 minutes)
+### Updates and Announcements (5 minutes)
 - Welcome:
 - Wins: 
   Katya joining NEON at 0.5 FTE.
 - Announcements:   
 
-## Discussion FATES priorities (50 minutes)
+### Discussion FATES priorities (50 minutes)
 - Infrastructure for LULCC
   V1: reading in LUH transition matrix
   V2: enable LULCC with noComp setup
@@ -46,7 +46,7 @@
   Sam R. to join USFS with aim of FATES calibration in Colorado watersheds 
 
 # Sept 14
-## Updates and Announcements (5 minutes)
+### Updates and Announcements (5 minutes)
 - Welcome:
 
 - Wins: 
@@ -55,9 +55,9 @@
 - Announcements: 
   - CLM / TSS web site content [Thanks to Sam L & Monica]
   
-## Reschedule TSS meetings? [Dave] (5 minutes)
+### Reschedule TSS meetings? [Dave] (5 minutes)
 
-## Discussion on FUN parameter bug (25 minutes)
+### Discussion on FUN parameter bug (25 minutes)
 - See [Issue #2120](https://github.com/ESCOMP/CTSM/issues/2120) and [Discussion #2098](https://github.com/ESCOMP/CTSM/discussions/2098)
 - Background: Kudos to Elin and Rosie
 - Findings: Thanks to Linnia & PPE team
@@ -66,14 +66,14 @@
   - PR with updated parameter file, 
   - PPE needs? 
 
-## Updates on dead Arctic vegetation (20 minutes)
+### Updates on dead Arctic vegetation (20 minutes)
 - Discussion on [NCAR/LMWG_dev](https://github.com/NCAR/LMWG_dev)
 - Reviewing effects of snow conductivity change on LAI & more.
 - [PR opened](https://github.com/ESCOMP/CTSM/pull/2148) by Adrien!
 - Additional experiments or evaluation needed? 
 
 # Sept 7
-## Updates and Announcements (5 minutes)
+### Updates and Announcements (5 minutes)
 - Welcome:
 
 - Wins: 
