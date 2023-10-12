@@ -1,5 +1,28 @@
 # 2023 CTSM science meeting notes
 
+
+# Nov 2
+### Updates and Announcements (15 minutes)
+- Welcome:
+
+- Wins: 
+
+- Announcements:   
+
+### High resolution soil moisture forecasts
+- John Bradford, Daniel Schlaepfer (USGS Southwest Climate Adaptation Center); along with Imtiaz Rangwala discuss project with a goal to provide actionable science information related to soil moisture forecast and projections at a very high resolution ~ 1km for conterminous US.
+
+
+# Oct 19
+### Updates and Announcements 
+- Welcome:
+
+- Wins: 
+
+- Announcements:   
+
+### 
+
 # Oct 5
 ### Updates and Announcements (15 minutes)
 - Welcome:
