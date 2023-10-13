@@ -21,7 +21,9 @@
 
 - Announcements:   
 
-### 
+### Cold arctic soil biases & snow thermal conductivity
+- Adrien Damseaux presents on observational synthesis and implementation of Sturm snow thermal conductivity
+- Look at additional runs from land-only and coupled simulations.
 
 # Oct 5
 ### Updates and Announcements (15 minutes)
