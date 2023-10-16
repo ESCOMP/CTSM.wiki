@@ -881,6 +881,10 @@ ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
   * Answer changes are roundoff-level because we now truncate roundoff-level greater-than-zero snocan states to exactly zero that most likely needed to be zero anyway.
   * Answer changes grow to greater than roundoff, but the cprnc.out file from a 20-year izumi test-suite case does not contain differences of concerning magnitude.
 
+* ctsm5.1.dev143: Zeroing of wood product fluxes on fates columns
+  * Answer changes only on FATES tests, and only on the specific wood product fluxes modified. These values
+are now zeros, instead of being uninitialized. Everything else is b4b.
+
 ### Tags that have NOT yet been satisfactorily investigated
 
 * ctsm5.1.dev...
