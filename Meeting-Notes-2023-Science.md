@@ -20,6 +20,7 @@
 - Wins: 
 
 - Announcements:   
+  - Tentative CESM science code freeze June 2024. Let's talk priorities over the next few weeks.
 
 ### Cold arctic soil biases & snow thermal conductivity
 - Adrien Damseaux presents on observational synthesis and implementation of Sturm snow thermal conductivity
