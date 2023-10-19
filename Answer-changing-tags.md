@@ -829,8 +829,7 @@ ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
     * single-point resolutions (i.e. 1x1_smallvilleIA, 1x1_brazil, 1x1_mexicocityMEX) have differences in maintenance respiration
   * Keith Oleson ran experiments with changing zetamaxstable; some slides showing this are here: https://docs.google.com/presentation/d/1u6ycr7F97QYYRcRfEdD9yIxH75diUx2r
 
-(2023-06-26) slevis ran the LMWG diagnostics, comparing
-ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
+(2023-06-26) slevis ran the LMWG diagnostics, comparing ctsm5.1.dev116 with ctsm5.1.dev110. Results are here:
 <http://webext.cgd.ucar.edu/I20TR/ctsm51_ctsm51d116_2deg_GSWP3V1_hist/lnd/ctsm51_ctsm51d116_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d110_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>. Globally TSA cooler, snow deeper, snow fraction reduced, net radiation increased, FSH increased, carbon pools reduced, soil ice reduced, snow ice up, snow liq down. Keith Oleson saw the same temperature change patterns in a simulation with the zetmaxstable = 2 change in the context of the roughness length PR #1596.
 
 * ctsm5.1.dev117: Updates to facilitate running FATES at NEON sites
@@ -887,4 +886,8 @@ are now zeros, instead of being uninitialized. Everything else is b4b.
 
 ### Tags that have NOT yet been satisfactorily investigated
 
-* ctsm5.1.dev...
+* :bangbang: **ctsm5.1.dev145 [SIGNIFICANT]**: SNICAR snow albedo scheme updates
+  * Namelist defaults are such that phys="clm5.0" and phys="clm4.5" give different answers only due to the changed fsnowoptics file.
+  * Namelist defaults are such that phys="clm5.1" changes answers as a result of new parameterizations.
+
+(2023-10-19) slevis will run the LMWG diagnostics, comparing ctsm5.1.dev145 with ctsm5.1.dev116.
