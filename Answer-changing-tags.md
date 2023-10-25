@@ -890,5 +890,5 @@ are now zeros, instead of being uninitialized. Everything else is b4b.
   * Namelist defaults are such that phys="clm5.0" and phys="clm4.5" give different answers only due to the changed fsnowoptics file.
   * Namelist defaults are such that phys="clm5.1" changes answers as a result of new parameterizations.
 
-(2023-10-22) slevis ran the LMWG diagnostics, comparing ctsm5.1.dev145 with ctsm5.1.dev116. Results are here:
-<https://webext.cgd.ucar.edu/I20TR/ctsm51d145_2deg_GSWP3V1_hist/lnd/ctsm51d145_2deg_GSWP3V1_hist.1995_2014-ctsm51_ctsm51d116_2deg_GSWP3V1_hist.1995_2014/setsIndex.html>.
+(2023-10-25) slevis ran the LMWG diagnostics, comparing ctsm5.1.dev145 with ctsm5.1.dev116. Simulation description and results are here:
+<https://github.com/NCAR/LMWG_dev/issues/28>.
