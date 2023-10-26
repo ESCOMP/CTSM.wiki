@@ -127,6 +127,32 @@ correct place in the driver loop. (i.e., make sure that there aren't
 subroutines called later in the driver that update the quantity that
 you're using on the right-hand side of the equation.)
 
+## Possible sources of answer changes with changing processor count (PEM test failures)
+
+### Processor count dependence of a parallel algorithm
+
+An obvious source of answer changes with changing processor count is processor count dependence of a parallel algorithm. A common issue here is an MPI reduction that depends on the processor count – e.g., a sum across multiple processors, which could depend on the order in which the sum is taken.
+
+However, we do not have many parallel algorithms in CTSM; these would mainly apply in cases where there is communication between grid cells.
+
+### Missing or incorrect broadcast for a namelist variable
+
+Namelist variables are read on the master proc and then should be broadcast to all other processors. If a broadcast statement is missing or incorrect for a namelist variable, then the namelist value could be wrong on all other processors. This will lead to answer changes with changing processor count because changing processor count will change which grid cells are on the master proc (with the correct namelist value) vs. other processors.
+
+### Scalar variable used before it is set in a given loop iteration
+
+A common cause of answer changes with changing processor counts is a scalar variable being used before it is set in a given loop iteration. This means that its value depends on a previous loop iteration, or possibly the value that was set in an earlier loop in this subroutine. Changing processor counts changes which grid cell is operated on first in a loop for a given processor, and also which grid cell is the previous loop iteration for a given grid cell.
+
+There are a few common specific ways that this appears in CTSM code, as noted below:
+
+#### Missing setting of `c`, `l` or `g` in a loop
+
+Often, a loop over one subgrid level will access variables in arrays at a coarser subgrid level. For example, a loop over patches will access column and gridcell-level variables. This requires settings like `c = patch%column(p)`. Sometimes there is a bug where a given loop is missing one of these needed settings; instead its setting comes from the previous loop in that subroutine. In this case, all patches – on all grid cells – will use the same `c` value.
+
+#### Scalar variable set in a conditional but accessed outside that conditional
+
+Sometimes a scalar variable is set inside a conditional but is accessed outside that conditional. There may be multiple branches of the conditional with the intent that the scalar is set for all cases, but there may be a missing branch, so in some situations the scalar doesn't end up getting set for a particular point. The value will then be taken from the previous loop iteration.
+
 ## Possible sources of threading bugs
 
 ### Whole-array assignment
