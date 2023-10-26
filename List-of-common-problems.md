@@ -156,6 +156,8 @@ git grep -i '_lun *( *[gcp] *)'
 git grep -i '_grc *( *[lcp] *)'
 ```
 
+However, since we often strip the suffix in associate statements, you cannot rely on these grep commands to detect this issue.
+
 ### Scalar variable used before it is set in a given loop iteration
 
 Another common cause of answer changes with changing processor counts is a scalar variable being used before it is set in a given loop iteration. This means that its value depends on a previous loop iteration, or possibly the value that was set in an earlier loop in this subroutine. Changing processor counts changes which grid cell is operated on first in a loop for a given processor, and also which grid cell is the previous loop iteration for a given grid cell.
