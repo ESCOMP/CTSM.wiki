@@ -127,21 +127,38 @@ correct place in the driver loop. (i.e., make sure that there aren't
 subroutines called later in the driver that update the quantity that
 you're using on the right-hand side of the equation.)
 
-## Possible sources of answer changes with changing processor count (PEM test failures)
+## Possible sources of answer changes with changing processor count (PEM test failures, also seen in ERP tests)
 
-### Processor count dependence of a parallel algorithm
+### Problems specific to parallelization
+
+PEM and ERP tests are designed to catch problems specific to parallelization. In CTSM, these aren't the most common sources of errors with these tests, but we'll start with a few parallel-specific reasons that these tests could fail.
+
+#### Missing or incorrect broadcast for a namelist variable
+
+Namelist variables are read on the master proc and then should be broadcast to all other processors. If a broadcast statement is missing or incorrect for a namelist variable, then the namelist value could be wrong on all other processors. This will lead to answer changes with changing processor count because changing processor count will change which grid cells are on the master proc (with the correct namelist value) vs. other processors.
+
+#### Processor count dependence of a parallel algorithm
 
 An obvious source of answer changes with changing processor count is processor count dependence of a parallel algorithm. A common issue here is an MPI reduction that depends on the processor count – e.g., a sum across multiple processors, which could depend on the order in which the sum is taken.
 
 However, we do not have many parallel algorithms in CTSM; these would mainly apply in cases where there is communication between grid cells.
 
-### Missing or incorrect broadcast for a namelist variable
+### Incorrect indexing of a subgrid variable
 
-Namelist variables are read on the master proc and then should be broadcast to all other processors. If a broadcast statement is missing or incorrect for a namelist variable, then the namelist value could be wrong on all other processors. This will lead to answer changes with changing processor count because changing processor count will change which grid cells are on the master proc (with the correct namelist value) vs. other processors.
+One common cause of processor count dependence is the incorrect indexing of a subgrid variable. For example, if a patch variable is indexed by `g` instead of `p`, then it will access the wrong index. This will be picked up in a PEM (or ERP) test because exactly which point it accesses is processor count-dependent.
+
+Here are some `git grep` commands that can help find this problem:
+
+``` shell
+git grep -i '_patch *( *[glc] *)'
+git grep -i '_col *( *[glp] *)'
+git grep -i '_lun *( *[gcp] *)'
+git grep -i '_grc *( *[lcp] *)'
+```
 
 ### Scalar variable used before it is set in a given loop iteration
 
-A common cause of answer changes with changing processor counts is a scalar variable being used before it is set in a given loop iteration. This means that its value depends on a previous loop iteration, or possibly the value that was set in an earlier loop in this subroutine. Changing processor counts changes which grid cell is operated on first in a loop for a given processor, and also which grid cell is the previous loop iteration for a given grid cell.
+Another common cause of answer changes with changing processor counts is a scalar variable being used before it is set in a given loop iteration. This means that its value depends on a previous loop iteration, or possibly the value that was set in an earlier loop in this subroutine. Changing processor counts changes which grid cell is operated on first in a loop for a given processor, and also which grid cell is the previous loop iteration for a given grid cell.
 
 There are a few common specific ways that this appears in CTSM code, as noted below:
 
