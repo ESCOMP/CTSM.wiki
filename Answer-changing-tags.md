@@ -896,6 +896,4 @@ are now zeros, instead of being uninitialized. Everything else is b4b.
 * ctsm5.1.dev146: FATES cross-grid seed dispersal
   * Only fates testmods in aux_clm are answer changing due to science updates associated with externals update
 
-* ctsm5.1.dev147: Add sowing window input files
-  * Previously, one could run crops with either (a) sowing windows defined by the hemisphere-specific start and end dates on the paramfile or (b) prescribed sowing dates specified by input file stream_fldFileName_sdate. This PR replaces the latter with two new input files, stream_fldFileName_swindow_start and stream_fldFileName_swindow_end.
-  * Expect diffs in case (b). ChangeLog does not document size of diffs.
+* ctsm5.1.dev1..
