@@ -9,6 +9,7 @@
   - Bunch of new science tags including SNICAR, crop sowing windows, & FATES cross grid seed dispersal.
   - NEON paper led by Danica published in [GMD](https://gmd.copernicus.org/articles/16/5979/2023/).
   - Hillslope paper at Niwot led by Katya published in [JGR-B](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2023JG007664).
+  - Peter and Dave back from safari (and WCRP).
   
 
 - Announcements:   
