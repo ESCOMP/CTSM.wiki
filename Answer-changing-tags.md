@@ -896,4 +896,6 @@ are now zeros, instead of being uninitialized. Everything else is b4b.
 * ctsm5.1.dev146: FATES cross-grid seed dispersal
   * Only fates testmods in aux_clm are answer changing due to science updates associated with externals update
 
-* ctsm5.1.dev1..
+* ctsm5.1.dev149: Rearrange leaf/stem "harvest" and fix soil gas diffusivity
+  * Roundoff-level differences were observed for the rearrangement of leaf/stem "harvest" code.
+  * Notable differences were observed for the soil gas diffusivity bugfix, but only for output variable diffus.
