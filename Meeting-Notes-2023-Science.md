@@ -1,6 +1,29 @@
 # 2023 CTSM science meeting notes
 
 
+# Nov 16
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:   
+  - CESM3 dev054 looks good!  
+    - Thanks Keith for [running diagnostics](https://webext.cgd.ucar.edu/BLT1850/b.e23_alpha16b.BLT1850.ne30_t232.054/lnd/b.e23_alpha16b.BLT1850.ne30_t232.054.35_54-b.e21.B1850.f09_g17.CMIP6-piControl.001.1080_1099/set1/set1.html)
+- Announcements:   
+  - TSS is [hiring a postdoc](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Mesa-Lab-Building/TSS-Postdoctoral-Fellow_REQ-2023-402-1) to work on FATES.
+  - LMWG and BGCWG mailing lists migrating to Google groups
+
+### For the next agenda items [see slides](https://docs.google.com/presentation/d/1OBdiZup4uM1gRpkcUj8lY2a--0iqxfqlS-f3EDTkSBA/edit?usp=sharing)
+
+#### Move to Derecho (10 minutes)
+- 45 days until retirement!
+
+#### CESM3 / CLM6 Timeline & Discussion(20 minutes)
+- Targeting code freeze by CESM Workshop in June!
+
+#### Dead Arctic Vegetation
+- See also [LMWG_dev discussion](https://github.com/NCAR/LMWG_dev/discussions/3)
+
+
 # Nov 2
 ### Updates and Announcements (10 minutes)
 - Welcome:
