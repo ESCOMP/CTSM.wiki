@@ -900,7 +900,7 @@ are now zeros, instead of being uninitialized. Everything else is b4b.
 
 * ctsm5.1.dev152: Mv tools to /python and add tests; add snow_thermal_cond_method; a few fixes / refactors
   * Answers differ in these two NEON tests due to the one-line bug-fix in
-cime_config/usermods_dirs/NEON/defaults/shell_commands in #2044
+cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESCOMP/CTSM/pull/2044
   * SMS_Ld10_D_Mmpi-serial.CLM_USRDAT.I1PtClm51Bgc.izumi_nag.clm-default--clm-NEON-NIWO BASELINE ctsm5.1.dev151: DIFF
   * SMS_Ld10_D_Mmpi-serial.CLM_USRDAT.I1PtClm51Bgc.izumi_nag.clm-NEON-MOAB--clm-PRISM BASELINE ctsm5.1.dev151: DIFF
 
