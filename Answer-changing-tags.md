@@ -884,14 +884,12 @@ ctsm5.1.dev110 with ctsm5.1.dev090. Results are here:
   * Answer changes only on FATES tests, and only on the specific wood product fluxes modified. These values
 are now zeros, instead of being uninitialized. Everything else is b4b.
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * :bangbang: **ctsm5.1.dev145 [SIGNIFICANT]**: SNICAR snow albedo scheme updates
   * Namelist defaults are such that phys="clm5.0" and phys="clm4.5" give different answers only due to the changed fsnowoptics file.
   * Namelist defaults are such that phys="clm5.1" changes answers as a result of new parameterizations.
 
 (2023-10-25) slevis ran the LMWG diagnostics, comparing ctsm5.1.dev145 with ctsm5.1.dev116. Simulation description and results are here:
-<https://github.com/NCAR/LMWG_dev/issues/28>.
+<https://github.com/NCAR/LMWG_dev/issues/28>. In summary, Cenlin He finds the simulation consistent with his expectations.
 
 * ctsm5.1.dev146: FATES cross-grid seed dispersal
   * Only fates testmods in aux_clm are answer changing due to science updates associated with externals update
@@ -899,3 +897,14 @@ are now zeros, instead of being uninitialized. Everything else is b4b.
 * ctsm5.1.dev149: Rearrange leaf/stem "harvest" and fix soil gas diffusivity
   * Roundoff-level differences were observed for the rearrangement of leaf/stem "harvest" code.
   * Notable differences were observed for the soil gas diffusivity bugfix, but only for output variable diffus.
+
+* ctsm5.1.dev152: Mv tools to /python and add tests; add snow_thermal_cond_method; a few fixes / refactors
+  * Answers differ in these two NEON tests due to the one-line bug-fix in
+cime_config/usermods_dirs/NEON/defaults/shell_commands in #2044
+SMS_Ld10_D_Mmpi-serial.CLM_USRDAT.I1PtClm51Bgc.izumi_nag.clm-default--clm-NEON-NIWO BASELINE ctsm5.1.dev151: DIFF
+SMS_Ld10_D_Mmpi-serial.CLM_USRDAT.I1PtClm51Bgc.izumi_nag.clm-NEON-MOAB--clm-PRISM BASELINE ctsm5.1.dev151: DIFF
+
+### Tags that have NOT yet been satisfactorily investigated
+
+* ctsm5.1.dev1
+  *
