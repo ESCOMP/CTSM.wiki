@@ -906,4 +906,13 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 
 ### Tags that have NOT yet been satisfactorily investigated
 
-* ctsm5.1.dev1
+* :bangbang: **ctsm5.1.dev154 [SIGNIFICANT]**: New params files for Meier roughness, MIMICS, and SNICAR, and changes to leafcn and k*_nonmyc
+  * Cumulatively, answers change more than roundoff for all three CLMs (see PR2258). Issues addressed:
+  * Start using existing new params file for Meier roughness, include bug-fix 2219, update forcing heights per 2071.
+  * Update params file for MIMICS per 1845.
+  * Make leafcn for pfts 15 and 16 the same per 2184.
+  * Switch the values of params kc_nonmyc and kn_nonmyc per 2120.
+  * Move SNICAR parameters to ctsm51, clm50, and clm45 params files per 2247.
+
+(2023-11-22) slevis submitted simulation and will subsequently run the LMWG diagnostics, comparing ctsm5.1.dev154 with ctsm5.1.dev145. Simulation description and results are here:
+<https://github.com/NCAR/LMWG_dev/issues/38>.
