@@ -1,5 +1,34 @@
 # 2023 CTSM science meeting notes
 
+# Dec 7
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:
+
+- Announcements:
+
+### 
+
+# Nov 30
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:
+  - Keith has ILAMB running on Casper (glade/campaign/cesm/community/lmwg/diag/ILAMB)
+  - Erik moved datm input data moved from /glade/p onto /glade/campaign
+  - Sam L updated the parameter file (turns on Meier roughness, fixes FUN bug, more 
+- Announcements:
+  - Cheyenne is running in a depreciated state. CISL is encouraging move to Derecho
+
+### Sanjiv Shares (10 minutes)
+- ChatGPT experience
+- ILAMB requests
+
+### CLM6 updates (40 minutes, [slides here](https://docs.google.com/presentation/d/1Y2uYNcWb1RcSY30I6E8J0AboTC0nG6HD9Jtlssu0_Bs/edit?usp=sharing))
+- Dead arctic vegetation updates
+- DATM options
+
 
 # Nov 16
 ### Updates and Announcements (5 minutes)
