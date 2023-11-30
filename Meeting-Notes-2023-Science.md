@@ -21,12 +21,12 @@
 - Announcements:
   - Cheyenne is running in a depreciated state. CISL is encouraging move to Derecho
 
-### Sanjiv Shares (10 minutes)
+### Sanjiv Shares (15 minutes)
 - ChatGPT experience
 - ILAMB requests
 
-### CLM6 updates (40 minutes, [slides here](https://docs.google.com/presentation/d/1Y2uYNcWb1RcSY30I6E8J0AboTC0nG6HD9Jtlssu0_Bs/edit?usp=sharing))
-- Dead arctic vegetation updates
+### CLM6 updates (35 minutes)
+- Dead arctic vegetation: Snow albedo
 - DATM options
 
 
