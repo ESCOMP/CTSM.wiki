@@ -17,7 +17,7 @@
 - Wins:
   - Keith has ILAMB running on Casper (glade/campaign/cesm/community/lmwg/diag/ILAMB)
   - Erik moved datm input data moved from /glade/p onto /glade/campaign
-  - Sam L updated the parameter file (turns on Meier roughness, fixes FUN bug, more) 
+  - Sam L updated the parameter file (turns on Meier roughness, fixes FUN bug, more- it also causes problems so now we're turning Meier2022 off). 
 - Announcements:
   - Cheyenne is running in a depreciated state. CISL is encouraging move to Derecho.
     - Branches need to migrate to Derecho
