@@ -920,5 +920,5 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 
 * ctsm5.1.dev156: Do not use Meier roughness by default
   * Changes ctsm51 only: more than roundoff, possibly new climate
-  * Reverts to the pre-dev154 default, so does not require investigation
+  * Reverts to the pre-dev154 default, so not labeling as "significant", but we will compare to dev154 to isolate the effect of Meier2022
 
