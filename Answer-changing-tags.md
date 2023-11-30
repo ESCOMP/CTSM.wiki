@@ -917,3 +917,8 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 (2023-11-22) slevis submitted simulation and ran the LMWG diagnostics, comparing ctsm5.1.dev154 with ctsm5.1.dev145. Simulation description/results:
 <https://github.com/NCAR/LMWG_dev/issues/38>. An assessment of the results:
 <https://github.com/NCAR/LMWG_dev/issues/38#issuecomment-1834003149>.
+
+* ctsm5.1.dev156: Do not use Meier roughness by default
+  * Changes ctsm51 only: more than roundoff, possibly new climate
+  * Reverts to the pre-dev154 default, so does not require investigation
+
