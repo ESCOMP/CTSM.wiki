@@ -11,15 +11,20 @@
 ### 
 
 # Nov 30
-### Updates and Announcements (5 minutes)
+### Updates and Announcements (10 minutes)
 - Welcome:
 
 - Wins:
   - Keith has ILAMB running on Casper (glade/campaign/cesm/community/lmwg/diag/ILAMB)
   - Erik moved datm input data moved from /glade/p onto /glade/campaign
-  - Sam L updated the parameter file (turns on Meier roughness, fixes FUN bug, more 
+  - Sam L updated the parameter file (turns on Meier roughness, fixes FUN bug, more) 
 - Announcements:
-  - Cheyenne is running in a depreciated state. CISL is encouraging move to Derecho
+  - Cheyenne is running in a depreciated state. CISL is encouraging move to Derecho.
+    - Branches need to migrate to Derecho
+    - Solution will be enabled by new externals update tag (by Friday w/ announcement Monday).
+    - Supporting release version of code with Derecho move
+    - Older tags dev will be vulnerable (can't easily update externals)
+
 
 ### Sanjiv Shares (15 minutes)
 - ChatGPT experience
