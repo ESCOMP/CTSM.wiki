@@ -212,7 +212,7 @@ For example a subroutine with a loop like this...
 
 ### Incorrect list of private variables in threaded loops
 
-For threading each processor thread needs to have it's own version of temporary or loop indexing variables.
+For threading each processor thread needs to have its own version of temporary or loop indexing variables.
 For longer loops the list needed can be quite long, if you don't have the right list of variables in the private
 list, different threads will share these variables and result in strange behavior.
 
