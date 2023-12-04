@@ -194,6 +194,23 @@ a loop over bounds%begc to bounds%endc, ideally subset by active points.
 
 See [this page on the old wiki](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions#CLMCodingConventions-ArgumentPassingargPass)
 
+### Identify specific loops with issues by turning off threading for loops
+
+One way to identify threaded loops with issues is to turn off more and more loops until you
+identify ones with issues.
+
+For example a subroutine with a loop like this...
+
+`    !$OMP PARALLEL DO PRIVATE (nc,bounds_clump)`
+    `do nc = 1,nclumps`
+       `call get_clump_bounds(nc, bounds_clump)`
+`.`
+`.`
+`.   end do`
+    `!$OMP END PARALLEL DO`
+
+Turn off OpenMP parallelism by removing the first line or adding an extra comment character (!) to comment it out.
+
 ## Possible sources of performance problems
 
 ### Doing an operation on all array elements rather than just active points
