@@ -904,20 +904,21 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * SMS_Ld10_D_Mmpi-serial.CLM_USRDAT.I1PtClm51Bgc.izumi_nag.clm-default--clm-NEON-NIWO
   * SMS_Ld10_D_Mmpi-serial.CLM_USRDAT.I1PtClm51Bgc.izumi_nag.clm-NEON-MOAB--clm-PRISM
 
-### Tags that have NOT yet been satisfactorily investigated
-
 * :bangbang: **ctsm5.1.dev154 [SIGNIFICANT]**: New params files for Meier roughness, MIMICS, and SNICAR, and changes to leafcn and k*_nonmyc
   * Cumulatively, answers change more than roundoff for all three CLMs (see PR2258). Issues addressed:
   * Start using existing new params file for Meier roughness, include bug-fix 2219, update forcing heights per 2071.
   * Update params file for MIMICS per 1845.
   * Make leafcn for pfts 15 and 16 the same per 2184.
-  * Switch the values of params kc_nonmyc and kn_nonmyc per 2120.
+  * Switch the values of params kc_nonmyc and kn_nonmyc per 2120 (FUN bug-fix).
   * Move SNICAR parameters to ctsm51, clm50, and clm45 params files per 2247.
 
-(2023-11-22) slevis ran simulations and LMWG diagnostics comparing (a) ctsm5.1.dev154 with dev145 and (b) with dev156 that turns Meier2022 back off: dev154 vs. dev145 includes the FUN bug-fix plus Meier2022, which results in bigger LAI diffs and confuses the source of the diffs; dev154 vs. dev156 diffs are as expected, mostly in the partitioning of SH and LH fluxes. Simulation descriptions/results/discussion:
+(2023-11-22 to 2023-12-06) slevis ran simulations and LMWG diagnostics comparing (a) ctsm5.1.dev154 with dev145 and (b) with dev156 that turns Meier2022 back off: dev154 vs. dev145 includes the FUN bug-fix plus Meier2022, which results in bigger LAI diffs and confuses the source of the diffs; dev154 vs. dev156 diffs are as expected, mostly in the partitioning of SH and LH fluxes. Simulation descriptions/results/discussion:
 <https://github.com/NCAR/LMWG_dev/issues/38>.
 
 * ctsm5.1.dev156: Do not use Meier roughness by default
   * Changes ctsm51 only: more than roundoff, possibly new climate
   * Reverts to the pre-dev154 default, so not labeling as "significant", but we will compare to dev154 to isolate the effect of Meier2022
 
+### Tags that have NOT yet been satisfactorily investigated
+
+* ctsm5.1.dev...
