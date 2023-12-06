@@ -914,9 +914,8 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Switch the values of params kc_nonmyc and kn_nonmyc per 2120.
   * Move SNICAR parameters to ctsm51, clm50, and clm45 params files per 2247.
 
-(2023-11-22) slevis submitted simulation and ran the LMWG diagnostics, comparing ctsm5.1.dev154 with ctsm5.1.dev145. Simulation description/results:
-<https://github.com/NCAR/LMWG_dev/issues/38>. An assessment of the results:
-<https://github.com/NCAR/LMWG_dev/issues/38#issuecomment-1834003149>.
+(2023-11-22) slevis ran simulations and LMWG diagnostics comparing (a) ctsm5.1.dev154 with dev145 and (b) with dev156 that turns Meier2022 back off: dev154 vs. dev145 includes the FUN bug-fix plus Meier2022, which results in bigger LAI diffs and confuses the source of the diffs; dev154 vs. dev156 diffs are as expected, mostly in the partitioning of SH and LH fluxes. Simulation descriptions/results/discussion:
+<https://github.com/NCAR/LMWG_dev/issues/38>.
 
 * ctsm5.1.dev156: Do not use Meier roughness by default
   * Changes ctsm51 only: more than roundoff, possibly new climate
