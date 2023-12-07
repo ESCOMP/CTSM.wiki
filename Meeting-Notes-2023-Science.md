@@ -18,7 +18,7 @@
 
 ### Daniel shares SSP PPE work 
 
-### LMWG_Dev updates
+### [LMWG_Dev updates](https://github.com/NCAR/LMWG_dev)
   - Meier roughness looks appropriate ([evaporative fraction](https://webext.cgd.ucar.edu//I20TR/ctsm51d154_2deg_GSWP3V1_hist/lnd/ctsm51d154_2deg_GSWP3V1_hist.1995_2014-ctsm51d154like156_2deg_GSWP3V1_hist.1995_2014/set2/set2_ANN_EVAPFRAC.png)) 
   - Spinning up BGC case using CRUJRA w/ LW
   - ERA5 data should be coming soon.
