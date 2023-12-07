@@ -3,12 +3,22 @@
 # Dec 7
 ### Updates and Announcements (5 minutes)
 - Welcome:
+  - Ulises Marconato, visiting Danica at CSU
 
 - Wins:
+  - Able to run with latest tag on Derecho
+  - Sparse grid PE layout working on Derecho
 
 - Announcements:
+  - Instructions for updating tags and running on Derecho coming...
+  - Not porting mksurfdata_map to Derecho now, meaning we won't be able to make surface datasets for CLM4.5-CTSM5.1
 
-### 
+### Ulises presents ideas for his work
+
+### Daniel shares SSP PPE work 
+
+### Dead Arctic and datm updates.
+
 
 # Nov 30
 ### Updates and Announcements (10 minutes)
