@@ -13,6 +13,7 @@
   - CESM tutorial Aug 5-9 2024, [registration open](https://www.cesm.ucar.edu/events/tutorials/cesm) through Feb 15.
   - Instructions for updating tags and running on Derecho coming...
   - Not porting mksurfdata_map to Derecho now, meaning we won't be able to make surface datasets for CLM4.5-CTSM5.1
+  - ESIIL forest C project.
 
 ### Ulises presents ideas for his work
 
