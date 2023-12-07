@@ -18,7 +18,10 @@
 
 ### Daniel shares SSP PPE work 
 
-### Dead Arctic and datm updates.
+### LMWG_Dev updates
+  - Meier roughness looks appropriate ([evaporative fraction](https://webext.cgd.ucar.edu//I20TR/ctsm51d154_2deg_GSWP3V1_hist/lnd/ctsm51d154_2deg_GSWP3V1_hist.1995_2014-ctsm51d154like156_2deg_GSWP3V1_hist.1995_2014/set2/set2_ANN_EVAPFRAC.png)) 
+  - Spinning up BGC case using CRUJRA w/ LW
+  - ERA5 data should be coming soon.
 
 
 # Nov 30
