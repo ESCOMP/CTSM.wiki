@@ -919,6 +919,9 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Changes ctsm51 only: more than roundoff, possibly new climate
   * Reverts to the pre-dev154 default, so not labeling as "significant", but we will compare to dev154 to isolate the effect of Meier2022
 
+* ctsm5.1.dev160: FATES landuse version 1
+  * All FATES configurations, more than roundoff, explained as follows: The fates tag update incorporates bug fixes and hydraulic mortality fixes, as well as the restructured disturbance code necessary to accommodate the new landuse transitions capability. As such, small differences were observed in testmods that engaged specific disturbance modes or were long enough to trigger other default disturbances (e.g. fire).
+
 ### Tags that have NOT yet been satisfactorily investigated
 
 * ctsm5.1.dev...
