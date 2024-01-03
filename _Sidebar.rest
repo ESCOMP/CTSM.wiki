@@ -79,6 +79,8 @@
 
 * Meetings
 
+  * `2024 CTSM software engineering meeting notes <https://docs.google.com/document/d/1tgDRocjAFF1svWjt0mvjjPaPLFuDZEHLpf4vlGIQs5o>`_
+
   * `2023 CTSM science meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2023-Science>`_
 
