@@ -11,7 +11,8 @@
   - Functional global transient hillslope runs (Sean)
 
 - Announcements:
- - LMWG and BGCWG [registration open](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
+  - LMWG and BGCWG [registration open](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
+  - CESM [tutorial applications](https://www.cesm.ucar.edu/events/tutorials/cesm/apply) open until Feb 4.
 
 - Agenda organization / formatting.  Github vs. Google
 
