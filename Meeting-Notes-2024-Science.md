@@ -5,10 +5,10 @@
 - Welcome:
 
 - Wins:
- - Tillage and residue removal on main (Sam R, Mike G, Danica L)
- - MatrixCN up to dev159 (Sam L, Chris, Erik & more)
- - FATES-LULCC v1 on main (Greg, Charlie)
- - Functional global transient hillslope runs (Sean)
+  - Tillage and residue removal on main (Sam R, Mike G, Danica L)
+  - MatrixCN up to dev159 (Sam L, Chris, Erik & more)
+  - FATES-LULCC v1 on main (Greg, Charlie)
+  - Functional global transient hillslope runs (Sean)
 
 - Announcements:
  - LMWG and BGCWG [registration open](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
