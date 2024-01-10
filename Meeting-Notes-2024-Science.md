@@ -8,6 +8,7 @@
   - Tillage and residue removal on main (Sam R, Mike G, Danica L)
   - MatrixCN up to dev159 (Sam L, Chris, Erik & more)
   - FATES-LULCC v1 on main (Greg, Charlie)
+  - FATES 2-stream radiation (nearly) on main (Ryan)
   - Functional global transient hillslope runs (Sean)
 
 - Announcements:
