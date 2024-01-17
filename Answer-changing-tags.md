@@ -927,3 +927,8 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * :bangbang: **ctsm5.1.dev161 [SIGNIFICANT]**: Refactor 20-year running means of crop GDD accumulation
   * Answers change (larger than roundoff/same climate) for all crop configurations.
   * GDD020, GDD820, and GDD1020 differ most strongly in the first few years after a crop becomes active, with downstream effects on many variables, since the GDD variables help determine sowing date and maturity requirements.
+
+* ctsm5.1.dev164: Compatibility and tests for FATES 2-Stream
+  * One fates variable is not BFB with baselines (expected): FATES_RAD_ERROR.
+  * This variable was changed to report the maximum of VIS and NIR, instead of just VIS. 
+  * In a follow-up we will change the dimension of this variable.
