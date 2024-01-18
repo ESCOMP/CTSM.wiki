@@ -1,5 +1,21 @@
 # 2024 CTSM science meeting notes
 
+# Jan 25
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:
+
+- Announcements:
+
+### CLM6 / CESM3 timeline and milestones
+  - [Project board #40](https://github.com/ESCOMP/CTSM/projects/40)
+  - Slides or a jamboard will be here soon
+
+#### Questions: 
+  - Anyone using SSP1-1.9, SSP4-6.0, SSP5-3.4 surface data for >CTSM5.2 tags?
+  - 
+
 # Jan 11
 ### Updates and Announcements (5 minutes)
 - Welcome:
