@@ -932,3 +932,8 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * One fates variable is not BFB with baselines (expected): FATES_RAD_ERROR.
   * This variable was changed to report the maximum of VIS and NIR, instead of just VIS. 
   * In a follow-up we will change the dimension of this variable.
+
+* :bangbang: **ctsm5.1.dev165 [SIGNIFICANT]**: Turn Meier2022, tillage, and residue removal on for ctsm5.1, fix #2212
+  * Possibly climate changes for ctsm5.1 cases by setting Meier2022 to on, tillage to low, and residue removal to 0.5
+  * More than roundoff changes for clm45/clm50 by including the #2212 fix
+
