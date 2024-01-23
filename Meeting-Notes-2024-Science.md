@@ -5,8 +5,11 @@
 - Welcome:
 
 - Wins:
+  - Isla's [VPD trend paper published in PNAS](https://doi.org/10.1073/pnas.2302480120)
 
 - Announcements:
+  - [Register for LMWG and BGCWG](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
+
 
 ### CLM6 / CESM3 timeline and milestones
   - [Project board #40](https://github.com/ESCOMP/CTSM/projects/40)
