@@ -10,14 +10,13 @@
 - Announcements:
   - [Register for LMWG and BGCWG](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
 
+- Questions: 
+  - Anyone using SSP1-1.9, SSP4-6.0, SSP5-3.4 surface data for >CTSM5.2 tags?
 
 ### CLM6 / CESM3 timeline and milestones
   - [Project board #40](https://github.com/ESCOMP/CTSM/projects/40)
-  - Slides or a jamboard will be here soon
+  - [Slides for discussion can be seen here](https://docs.google.com/presentation/d/1YKVfOVrLpy1l8gcGJN98COx3ZkePwBPtNzHXwL8oDwo/edit?usp=sharing).
 
-#### Questions: 
-  - Anyone using SSP1-1.9, SSP4-6.0, SSP5-3.4 surface data for >CTSM5.2 tags?
-  - 
 
 # Jan 11
 ### Updates and Announcements (5 minutes)
