@@ -1,5 +1,20 @@
 # 2024 CTSM science meeting notes
 
+# Feb 22
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+
+- Wins: 
+  - Cenlin's [CLM5-SNICAR paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023MS003861) published.
+  
+### Working Group Meeting (5 minutes)
+- [Register for LMWG and BGCWG](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
+- ~120 registered WG meetings next week, 40 in person + Tony asked for our agenda.
+- [Moderators discussion](https://docs.google.com/document/d/13TuQrvfpeC-mmilBfbjo09Ts6CdKtf56/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true).
+
+### FATES-SP calibration: Preliminary results (40 minutes)
+
 # Jan 25
 ### Updates and Announcements (5 minutes)
 - Welcome:
