@@ -937,4 +937,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Possibly climate changes for ctsm5.1 cases by setting Meier2022 to on, tillage to low, and residue removal to 0.5
   * More than roundoff changes for clm45/clm50 by including the #2212 fix
 
+* ctsm5.1.dev168: Remove a source of negative snocan in CanopyFluxesMod
+  * Roundoff in short tests, diffs grow in longer tests
+
 Wait for new spin-up before running new Answer-changing test.
