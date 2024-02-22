@@ -7,12 +7,16 @@
 
 - Wins: 
   - Cenlin's [CLM5-SNICAR paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023MS003861) published.
+
+- Announcements:
+  - Check for softlinks to /glade/p in your working directories.
   
 ### Working Group Meeting (5 minutes)
 - [Register for LMWG and BGCWG](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
 - ~120 registered WG meetings next week, 40 in person + Tony asked for our agenda.
 - [Moderators discussion](https://docs.google.com/document/d/13TuQrvfpeC-mmilBfbjo09Ts6CdKtf56/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true).
   - [Resources](https://static1.squarespace.com/static/582cce42bebafbfc47a82b04/t/63b5bfe84d90036456a062aa/1672855534277/Inclusive+Scientific+Meeting+Guide+2023.pdf)
+  - Discuss strategies for encouraging remote participation / engagement.
 
 ### FATES-SP calibration: Preliminary results (40 minutes)
 
