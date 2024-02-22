@@ -19,6 +19,7 @@
   - Discuss strategies for encouraging remote participation / engagement.
 
 ### FATES-SP calibration: Preliminary results (40 minutes)
+  - [Slides here](https://docs.google.com/presentation/d/19AvxvRW92VbbIuiF_7b03Ik7ct7bIqnoeXkakXCi_-0/edit?usp=sharing)
 
 # Jan 25
 ### Updates and Announcements (5 minutes)
