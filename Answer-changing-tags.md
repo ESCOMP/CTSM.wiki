@@ -940,4 +940,8 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.1.dev168: Remove a source of negative snocan in CanopyFluxesMod
   * Roundoff in short tests, diffs grow in longer tests
 
+* ctsm5.1.dev170: Add hillslope hydrology
+  * FSDS answers change due to rounding differences, since the history field now uses a column-level variable instead of a gridcell-level one. Note that this is JUST the history field that's affected, which is why there are no diffs in any other variable. (Confirmed using branch at https://github.com/samsrabin/CTSM/tree/hillslope-revert-fsds-diffs.)
+  * The origflag parameter (used to reproduce CLM4 behavior) was removed, so anything using that will break. This includes the oldhyd test.
+
 Wait for new spin-up before running new Answer-changing test.
