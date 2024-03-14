@@ -948,6 +948,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Diffs are larger than roundoff but not climate-changing
   * The original diagnostics for this change, ran by Keith Oleson, are here: https://webext.cgd.ucar.edu/I2000/ctsm51c6_PPEn08ctsm51d023_2deg_GSWP3V1_Sparse400_cs_ts_tsoisno272_2000AD/lnd/ctsm51c6_PPEn08ctsm51d023_2deg_GSWP3V1_Sparse400_cs_ts_tsoisno272_2000AD.381_400-ctsm51c6_PPEn08ctsm51d023_2deg_GSWP3V1_Sparse400_cs_ts_2000AD.381_400/setsIndex.html
 
-* ctsm5.1.dev...
+* ctsm5.1.dev173: New FATES namelist variable, fates_history_dimlevel
+  * Answer changes for FATES tests were detected. All diffs were small enough to be consistent with order of operations changes, with the exception of some variables that were updated to have ignore values used for non-vegetated patches instead of zero.
 
 Wait for new spin-up before running new Answer-changing test.
