@@ -951,4 +951,9 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.1.dev173: New FATES namelist variable, fates_history_dimlevel
   * Answer changes for FATES tests were detected. All diffs were small enough to be consistent with order of operations changes, with the exception of some variables that were updated to have ignore values used for non-vegetated patches instead of zero.
 
+* :bangbang: **ctsm5.1.dev174 [SIGNIFICANT]**: Improve vegetation health at high latitudes
+  * Changes answers relative to baseline for clm51
+  * New climate at high latitudes
+  * See LMWG_dev discussion #3 and simulations discussed therein, including (though possibly not limited to) LMWG_dev issues #51, 52, 54, 57
+
 Wait for new spin-up before running new Answer-changing test.
