@@ -7,12 +7,14 @@
 - Wins: 
   - CTSM 5.2 nearly to main.
   - Katie's teaching at DU this quarter
+  - Kristen Krumhardt is the new BGCWG internal co-chair
 
 - Announcements:
   - < 70 days until the CESM Workshop, June 10-12
   - manage_externals to sunset before long
 
 ### Working Group Meeting Reflection (5 minutes)
+- 150 registered, 41 presentation, > 50% grad student and postdoc
 - Reflections & suggestions.
 - Should we move to biennial winter WG meeting?
 
