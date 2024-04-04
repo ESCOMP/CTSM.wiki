@@ -11,17 +11,19 @@
 
 - Announcements:
   - < 70 days until the CESM Workshop, June 10-12
-  - manage_externals to sunset before long
+  - manage_externals to sunset before long, SE team will work to communicate this to the community
 
 ### Working Group Meeting Reflection (5 minutes)
 - 150 registered, 41 presentation, > 50% grad student and postdoc
 - Reflections & suggestions.
 - Should we move to biennial winter WG meeting?
+  - No, helpful for students, important for collaborators, helps set a deadline for community & opportunity to share / gather.
 
 ### CTSM tutorial: Energy and scheduling (5 minutes)
 
 ### ESM simulations,  Peter Lawrence 
 - Interactive fire emissions and BVOC that's part of an NSF Growing Convergence Research project.
+- [Slides here](https://docs.google.com/presentation/d/1HHTjEeZEeo0E5g20gbRdZLORyUmzafq4/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
 
 
 # Feb 22
