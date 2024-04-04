@@ -1,5 +1,27 @@
 # 2024 CTSM science meeting notes
 
+# April 4
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+- Wins: 
+  - CTSM 5.2 nearly to main.
+  - Katie's teaching at DU this quarter
+
+- Announcements:
+  - < 70 days until the CESM Workshop, June 10-12
+  - manage_externals to sunset before long
+
+### Working Group Meeting Reflection (5 minutes)
+- Reflections & suggestions.
+- Should we move to biennial winter WG meeting?
+
+### CTSM tutorial: Energy and scheduling (5 minutes)
+
+### ESM simulations,  Peter Lawrence 
+- Interactive fire emissions and BVOC that's part of an NSF Growing Convergence Research project.
+
+
 # Feb 22
 ### Updates and Announcements (5 minutes)
 
