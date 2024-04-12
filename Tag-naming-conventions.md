@@ -1,10 +1,10 @@
 # Tag naming conventions
 
 - [Development Tags](#development-tags)
+- [Major update Tags](#major-version-update-tags)
 - [Release Tags](#release-tags)
 - [Alpha Tags](#alpha-branches-and-tags)
 - [Branch Tags](#branch-tags)
-
 
 ## Conventions in this document
 
@@ -15,18 +15,41 @@ two-digit number, `YYY` a three-digit number, etc.
 
 ## Development tags
 
-Development tags will be named like `ctsmX.Y.devZZZ`
+Development tags will be named like `ctsmX.Y.ZZZ`
 
 where:
-- `X` is the major version number, corresponding to a major release
-- `Y` is incremented when there are big changes (e.g., introducing
-  FATES)
+- `X` is the major version number (not changed for dev tags)
+- `Y` is the minor version number (not changed for dev tags)
 - `ZZZ` is incremented for each tag
 
-Example: `ctsm1.0.dev020`
+Example: `ctsm6.0.020`
 
 We do **not** add release notes via the GitHub interface for development
-tags.
+tags. Also the major and minor version numbers are NOT changed for development
+tags, those can ONLY be changed for a major version update tag.
+
+Standard testing is done for development tags.
+
+## Major version update tags
+
+Major versions end a development series of tags with some important or major updates.
+Incrementing the first digit major version number means a major version with updated
+simulations, and is usually associated with a CESM major release. When incrementing
+the major version number the minor version gets reset to zero.
+
+Major version update tags will be named like `ctsmX.Y.0`
+
+where:
+- `X` is the major version number, corresponding to a major release and incremented for that release
+- `Y` the minor version number, is incremented when there are big changes (e.g., introducing
+  FATES)
+
+Example: `ctsm6.0.0`
+
+Release testing is done for major version tags. Tags that update the first digit (the major version)
+will also have a set of scientific vetted simulations that go along with it.
+
+Major version update tags can be labeled as a release on GitHub, with appropriate release notes.
 
 ## Release tags
 
@@ -34,7 +57,7 @@ Release branches will be named like `release-NAMEX.Y`
 
 where:
 - `NAME` is the name of the model for which the release is being made
-  (typically `CTSM` or `CLM`; can be something like `CESM` for a release
+  (typically `CTSM`; can be something like `CESM` for a release
   of CTSM that is just being made for the sake of a CESM version)
 - `X.Y` is the major and minor version of that model (note that, for a
   `release-cesmX.Y` branch, `X.Y` will give the CESM version for which
@@ -44,10 +67,12 @@ Tags will then be named like `release-NAMEX.Y.ZZ`
 
 where `ZZ` is incremented for each tag.
 
-Example: `release-clm5.0.15`
+Example: `release-ctsm6.0.15`
 
 All tags on the release branch should be labeled as a release on GitHub,
 with appropriate release notes.
+
+Release testing will be done for release tags.
 
 ## Alpha Branches and tags
 
@@ -73,17 +98,19 @@ where:
 
 Example: `ctsm5.2.mksurfdata`
 
-Alpha branch tags will be named like: `alpha-ctsmX.Y.SNAME.ZZ_ctsmX.A.devBBB`
+Alpha branch tags will be named like: `alpha-ctsmX.Y.SNAME.ZZ_ctsmX.A.BBB`
 
 where:
 - `SNAME` is the short name of the branch (for example mksrf for the mksurfdata alpha branch)
 - `ZZ` is the incremental tag along the branch
 - Note: `Y` will be the increment of `A`
-The development `BASELINETAG` that the tag corresponds to is ctsmX.A.devBBB
+The development `BASELINETAG` that the tag corresponds to is ctsmX.A.BBB
 
-Example: `alpha-ctsm5.2.mksrf.002_ctsm5.1.dev099`
+Example: `alpha-ctsm5.2.mksrf.002_ctsm5.1.099`
 
-Branch tags will include the prefix "alpha", the development version going towards, and "dev" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end of the name it will also include the exact base development version that the tag is based off of.
+Branch tags will include the prefix "alpha", the development version going towards, and "branchname" replaced with a shortened descriptor of the branch. So for mksurfdata changes it would be "mksrf". At the end of the name it will also include the exact base development version that the tag is based off of.
+
+Standard or limited testing are done for most alpha tags (until just before it comes in as a major tag update).
 
 ## Branch tags
 
@@ -108,8 +135,10 @@ where:
   commit along this branch)
 - `BASELINETAG` is the baseline tag on a release branch or main-dev that
   this tag is up-to-date with. For example, this could be
-  `release-clm5.0.15` or `ctsm1.0.dev020`.
+  `release-ctsm6.0.15` or `ctsm6.0.020`.
 
-Example: `branch_tags/ismip6.n02_release-clm5.0.15`
+Example: `branch_tags/ismip7.n02_release-ctsm6.0.15`
 
 Normally branch tags do not update the ChangeLog until and unless it comes to CTSM main-dev.
+
+Testing for branch_tags is up to the discretion of the developers of that branch.
