@@ -1,5 +1,26 @@
 # 2024 CTSM science meeting notes
 
+# April 18
+
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+- Wins: 
+  - CGR meeting in Arizona
+
+- Announcements:
+  - CESM workshop June 10-13 [request for talks open](https://www.cesm.ucar.edu/events/workshops/cesm)
+
+### Touching base on several topics, [slides here](https://docs.google.com/presentation/d/17-_LdOARIGnBxiEs4pEAWd2SVpaFdy73hdlh8xISNDo/edit?usp=sharing)
+  - Updates on SE progress for CESM3 (5 minutes)
+  - CTSM5.2:  What you should know (5 minutes)
+  - Tag naming conventions: drop ‘dev’ (5 minutes)
+
+### PFT interactions in the PPE (30 minutes)
+
+### ESP, role of the LWMG? (if time allows, likely to be continued...)
+
+
 # April 4
 ### Updates and Announcements (5 minutes)
 
