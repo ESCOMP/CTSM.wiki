@@ -956,4 +956,11 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * New climate at high latitudes
   * See LMWG_dev discussion #3 and simulations discussed therein, including (though possibly not limited to) LMWG_dev issues #51, 52, 54, 57
 
+* :bangbang: **ctsm5.2.0 [SIGNIFICANT]**: New surface datasets and new mksurfdata_esmf tool to create them
+  * Platforms, compilers, and code configurations affected: All
+  * Nature of change: new climate
+  * Discussion on the new datasets and new results, including a case comparison, are here: https://github.com/ESCOMP/CTSM/discussions/1868
+
+* ctsm5.2...
+
 Wait for new spin-up before running new Answer-changing test.
