@@ -11,7 +11,8 @@
 - Announcements:
   - CESM workshop June 10-13 [request for talks open](https://www.cesm.ucar.edu/events/workshops/cesm)
 
-### ESPAT, role of the LWMG? [Slides here](https://docs.google.com/presentation/d/1_3T6peJWe-AHVUWg-lFlqJMTcIaW9gqwlT7H7Q-4VFs/edit?usp=sharing)
+### ESPAT, role of the LWMG? 
+- [Slides here](https://docs.google.com/presentation/d/1_3T6peJWe-AHVUWg-lFlqJMTcIaW9gqwlT7H7Q-4VFs/edit?usp=sharing)
 
 # April 18
 
