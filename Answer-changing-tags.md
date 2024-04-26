@@ -961,6 +961,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Nature of change: new climate
   * Discussion on the new datasets and new results, including a case comparison, are here: https://github.com/ESCOMP/CTSM/discussions/1868
 
-* ctsm5.2...
+* ctsm5.2.002: FATES default allometry parameter file update
+  * The FATES externals update incorporates a number of bug fixes and the new allometry default parameters result in a new scientific baseline (diffs larger than roundoff) for FATES cases only
 
 Wait for new spin-up before running new Answer-changing test.
