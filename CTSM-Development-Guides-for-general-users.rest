@@ -1,0 +1,22 @@
+CTSM Development Guides for general users
+
+For users making changes to CTSM. Both general guidelines on making changes to the code
+as well as guidelines on the standards required to bring in changes to the standard model.
+
+  * `Quick start to CTSM development with git
+    <https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git>`_
+
+  * `Recommended git setup
+    <https://github.com/ESCOMP/CTSM/wiki/Recommended-git-setup>`_
+
+  * `Pull request expectations
+    <https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations>`_
+
+  * `Coding guidelines
+    <https://github.com/ESCOMP/CTSM/wiki/CTSM-coding-guidelines>`_
+
+  * `List of common problems to watch out for when developing / reviewing code
+    <https://github.com/ESCOMP/CTSM/wiki/List-of-common-problems>`_
+
+  * `Updating FATES for FATES developers 
+    <https://github.com/ESCOMP/CTSM/wiki/Protocols-on-updating-FATES-within-CTSM#fates-user>`_
