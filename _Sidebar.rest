@@ -34,7 +34,8 @@
 
   CTSM Users:
 
-
+  * `For general users/scientists
+    <https://github.com/ESCOMP/CTSM/wiki/CTSM-Development-Guides-for-general-users>`_
 
   CTSM Developer Team
 
