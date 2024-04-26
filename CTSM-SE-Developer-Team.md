@@ -1,31 +1,32 @@
 # CTSM Software Engineering Developer Team Guidelines
 
-  * `Issue labels and issue management
-    <https://github.com/ESCOMP/CTSM/wiki/Issue-Labels-and-Issue-Management>`_
+Guidelines for the CTSM Software Engineering team that bring developments into the main-line development of CTSM. Primarily this is for the team in the ctsm-software@ucar.edu email group and recognized in the markdown README shown in the opening CTSM github page. It includes both scientific and software engineering staff working at NSF-NCAR as well as critical external collaborators working on CTSM.
 
-  * `PR labels <https://github.com/ESCOMP/CTSM/wiki/PR-Labels>`_
+  * [Issue labels and issue management](<https://github.com/ESCOMP/CTSM/wiki/Issue-Labels-and-Issue-Management>)
 
-  * `System testing guide
-    <https://github.com/ESCOMP/CTSM/wiki/System-Testing-Guide>`_
+  * [PR labels ](<https://github.com/ESCOMP/CTSM/wiki/PR-Labels>)
 
-  * `Pull request review workflow
-    <https://github.com/ESCOMP/CTSM/wiki/Pull-request-review-workflow>`_
+  * [System testing guide
+    ](<https://github.com/ESCOMP/CTSM/wiki/System-Testing-Guide>)
 
-  * `Tag naming conventions
-    <https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions>`_
+  * [Pull request review workflow
+    ](<https://github.com/ESCOMP/CTSM/wiki/Pull-request-review-workflow>)
 
-  * `Development workflow (work in progress)
-    <https://github.com/ESCOMP/CTSM/wiki/CTSM-development-workflow>`_
+  * [Tag naming conventions
+    ](<https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions>)
 
-  * `Testing and PR high-level workflow
-    <https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-high-level-workflow>`_
+  * [Development workflow (work in progress)
+    ](<https://github.com/ESCOMP/CTSM/wiki/CTSM-development-workflow>)
 
-  * `Testing and PR complex workflows
-    <https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-complex-workflows>`_
+  * [Testing and PR high-level workflow
+    ](<https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-high-level-workflow>)
 
-  * `Protocols for updating FATES
-    <https://github.com/ESCOMP/CTSM/wiki/Protocols-on-updating-FATES-within-CTSM>`_
+  * [Testing and PR complex workflows
+    ](<https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-complex-workflows>)
 
-  * `LILAC developer info <https://github.com/ESCOMP/CTSM/wiki/LILAC-developer-info>`_
+  * [Protocols for updating FATES
+    ](<https://github.com/ESCOMP/CTSM/wiki/Protocols-on-updating-FATES-within-CTSM>)
 
-  * `Moving a parameter to the params file <https://github.com/ESCOMP/CTSM/wiki/Moving-a-parameter-to-the-params-file>`_
+  * [LILAC developer info ](<https://github.com/ESCOMP/CTSM/wiki/LILAC-developer-info>)
+
+  * [Moving a parameter to the params file ](<https://github.com/ESCOMP/CTSM/wiki/Moving-a-parameter-to-the-params-file>)
