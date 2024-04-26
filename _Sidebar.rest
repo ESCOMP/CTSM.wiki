@@ -47,6 +47,9 @@
   * `List of common problems to watch out for when developing / reviewing code
     <https://github.com/ESCOMP/CTSM/wiki/List-of-common-problems>`_
 
+  * `Developer Team Guidelines
+    <https://github.com/ESCOMP/CTSM/wiki/CTSM-SE-Developer-Team>`_
+
   * `Issue labels and issue management
     <https://github.com/ESCOMP/CTSM/wiki/Issue-Labels-and-Issue-Management>`_
 
