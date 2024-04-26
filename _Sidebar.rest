@@ -32,6 +32,8 @@
 
 * Development guides
 
+  CTSM Users:
+
   * `Quick start to CTSM development with git
     <https://github.com/ESCOMP/CTSM/wiki/Quick-start-to-CTSM-development-with-git>`_
 
@@ -46,6 +48,11 @@
 
   * `List of common problems to watch out for when developing / reviewing code
     <https://github.com/ESCOMP/CTSM/wiki/List-of-common-problems>`_
+
+  * `Updating FATES for FATES developers 
+    <https://github.com/ESCOMP/CTSM/wiki/Protocols-on-updating-FATES-within-CTSM#fates-user>`_
+
+  CTSM Developer Team
 
   * `Developer Team Guidelines
     <https://github.com/ESCOMP/CTSM/wiki/CTSM-SE-Developer-Team>`_
