@@ -1,4 +1,7 @@
-Planning documents and reports
+**Planning documents and reports**
+
+* `CESM Working Group Reports for CGD Advisory Panel (March, 2024)
+  <https://docs.google.com/document/d/1rF8eUfICN0IWB9JIifl8EXFUNMz9q-9jnPZdpuP02Rc/edit?usp=sharing>`_
 
 * `LMWG Strategic Plan (2021)
   <https://docs.google.com/document/d/1cQLdod-lEcwd5hDpcKOiC0Ic7HIxrtsd/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true>`_
