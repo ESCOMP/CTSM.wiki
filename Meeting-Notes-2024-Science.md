@@ -1,5 +1,17 @@
 # 2024 CTSM science meeting notes
 
+# May 2
+
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+- Wins: 
+- Announcements:
+  - CESM workshop June 10-13 [request for talks open through Monday](https://www.cesm.ucar.edu/events/workshops/cesm)
+
+### CESM3 Metrics
+- [Slides with suggested metrics ](https://docs.google.com/presentation/d/1gWMiYikz3npQobWuptl70i2yntvdVtdV5rFGjt-g-I0/edit?usp=sharing)for evaluating CESM3 simulations. 
+
 # April 25
 
 ### Updates and Announcements (5 minutes)
