@@ -5,7 +5,10 @@
 ### Updates and Announcements (5 minutes)
 
 - Welcome:
+
 - Wins: 
+  - Linnia hired by LEAP!
+
 - Announcements:
   - CESM workshop June 10-13 [request for talks open through Monday](https://www.cesm.ucar.edu/events/workshops/cesm)
 
