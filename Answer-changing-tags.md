@@ -954,7 +954,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * :bangbang: **ctsm5.1.dev174 [SIGNIFICANT]**: Improve vegetation health at high latitudes
   * Changes answers relative to baseline for clm51
   * New climate at high latitudes
-  * See LMWG_dev discussion #3 and simulations discussed therein, including (though possibly not limited to) LMWG_dev issues #51, 52, 54, 57
+  * See LMWG_dev discussion #3 and simulations discussed therein, including (though possibly not limited to) [LMWG_dev](https://github.com/NCAR/LMWG_dev/issues)issues #51, 52, 54, 57
 
 * :bangbang: **ctsm5.2.0 [SIGNIFICANT]**: New surface datasets and new mksurfdata_esmf tool to create them
   * Platforms, compilers, and code configurations affected: All
