@@ -5,6 +5,7 @@
 ### Updates and Announcements (5 minutes)
 
 - Welcome:
+  - Ingrid Petry, visiting through AGU
 
 - Wins: 
   - Linnia hired by LEAP!
