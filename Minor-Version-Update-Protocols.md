@@ -30,6 +30,8 @@ Make sure that the changes appear as expected.
 
 ### When a new physics version option is added
 
+Compare the ctsm_sci tests by making sure all the new tests are run in the older version (with the previous physics version)
+Create softlinks to the new version in the previous ctsm_sci test baseline that have the new version in it
 Compare the new namelists to the older one to make sure the changes are as expected
 
 ``` shell
