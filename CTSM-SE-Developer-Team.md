@@ -34,7 +34,7 @@ Guidelines for the CTSM Software Engineering team that bring developments into t
     ](<https://github.com/ESCOMP/CTSM/wiki/Protocols-on-updating-FATES-within-CTSM>)
 
   * [Minor Version update Protocols
-   ](<#Minor_Version_Update_Protocols>)
+   ](<Minor-Version-Update-Protocols>)
 
   * [LILAC developer info ](<https://github.com/ESCOMP/CTSM/wiki/LILAC-developer-info>)
 
