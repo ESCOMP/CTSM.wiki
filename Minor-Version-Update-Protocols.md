@@ -9,15 +9,14 @@ Minor version updates are when the second number in the tag changes (i.e. ctsm6.
 
 - Compare namelists between the previous tag and what will become the new minor version update
 
-```
-cd $SCRATCH
-git clone --origin escomp -b <previous_tag> <giturl>/ESCOMP/CTSM.git <previous_tag> 
-cd bld/unit_testers
-./build-namelist_test.pl --generate
-cd <location_of_clone_for_new_tag>
-cd bld/unit_testers
-./build-namelist_test.pl --generate
-./compare_namelists --physicsA <old_physics_version> --physicsB <new_physics_version>```
+`cd $SCRATCH`
+`git clone --origin escomp -b <previous_tag> <giturl>/ESCOMP/CTSM.git <previous_tag> `
+`cd bld/unit_testers`
+`./build-namelist_test.pl --generate`
+`cd <location_of_clone_for_new_tag>`
+`cd bld/unit_testers`
+`./build-namelist_test.pl --generate`
+`./compare_namelists --physicsA <old_physics_version> --physicsB <new_physics_version>`
 
 Make sure that the changes appear as expected.
 
@@ -25,9 +24,9 @@ Make sure that the changes appear as expected.
 
 Compare the new namelists to the older one to make sure the changes are as expected
 
-```cd bld/unit_testers
-./build-namelist_test.pl
-./compare_namelists --physicsA <old_physics_version> --physicsB <new_physics_version>```
+`cd bld/unit_testers`
+`./build-namelist_test.pl`
+`./compare_namelists --physicsA <old_physics_version> --physicsB <new_physics_version>`
 
 ## Required review
 
