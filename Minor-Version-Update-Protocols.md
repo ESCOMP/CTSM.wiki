@@ -15,13 +15,13 @@ Minor version updates are when the second number in the tag changes (i.e. ctsm6.
 
 ``` shell
 cd bld/unit_tests
-/compare_namelists <previous_tag> <new_tag>
+./cmp_baseline_lnd_in_files.sh <previous_tag> <new_tag>
 ```
 
 - Compare namelists between the previous tag and what will become the new minor version update
 ``` shell
 cd $SCRATCH
-git clone --origin escomp -b <previous_tag> <giturl>/ESCOMP/CTSM.git <previous_tag>
+git clone --origin escomp -b <previous_tag> https://github.com/ESCOMP/CTSM.git <previous_tag>
 cd bld/unit_testers
 ./build-namelist_test.pl --generate
 cd <location_of_clone_for_new_tag>
