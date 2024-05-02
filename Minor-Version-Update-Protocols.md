@@ -11,17 +11,23 @@ Minor version updates are when the second number in the tag changes (i.e. ctsm6.
 - rtm baselines have the rtm version as a prefix
 - Simulations should be performed and verified at least working up to the final version (normally spinup and transient for standard resolution)
 
-- Compare namelists between the previous tag and what will become the new minor version update
+- Compare baseline test namelists between previous ctsm_sci testrun and new tag (make sure differences are expected)
 
+``` shell
+cd bld/unit_tests
+/compare_namelists <previous_tag> <new_tag>
+```
+
+- Compare namelists between the previous tag and what will become the new minor version update
 ``` shell
 cd $SCRATCH
 git clone --origin escomp -b <previous_tag> <giturl>/ESCOMP/CTSM.git <previous_tag>
-cd bld/unit_testers`
+cd bld/unit_testers
 ./build-namelist_test.pl --generate
 cd <location_of_clone_for_new_tag>
 cd bld/unit_testers
-./build-namelist_test.pl --generate
-./compare_namelists --physicsA <old_physics_version> --physicsB <new_physics_version>
+./build-namelist_test.pl --compare $SCRATCH/bld/unit_testers
+./compare_namelists $SCRATCH/bld/unit_testers
 ```
 - Similarly compare namelists between the previous tag that had ctsm_sci testing on it and what will become the new minor version update
 - Similarly compare namelists between the previous minor version tag and what will become the new minor version update
