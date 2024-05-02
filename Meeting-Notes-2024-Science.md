@@ -13,6 +13,10 @@
 - Announcements:
   - CESM workshop June 10-13 [request for talks open through Monday](https://www.cesm.ucar.edu/events/workshops/cesm)
 
+### Data Nugget (< 10 min)
+  - Introducing a new feature for our meetings
+  - Quick opportunity to informally share work in progress.
+
 ### CESM3 Metrics
 - [Slides with suggested metrics ](https://docs.google.com/presentation/d/1gWMiYikz3npQobWuptl70i2yntvdVtdV5rFGjt-g-I0/edit?usp=sharing)for evaluating CESM3 simulations. 
 
