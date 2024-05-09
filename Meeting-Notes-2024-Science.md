@@ -6,7 +6,7 @@
 - Welcome:
 
 - Wins: 
-  [mizuRoute-Lake paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032400) out in WRR
+  -[mizuRoute-Lake paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032400) out in WRR
 
 - Announcements:
 
