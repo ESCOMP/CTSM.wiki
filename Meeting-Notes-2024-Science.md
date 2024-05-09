@@ -9,7 +9,7 @@
 
 - Announcements:
 
-### Data Nugget
+### Data Nugget (< 10 minutes)
 - Daniel Kennedy
 
 ### Kachinga Silwimba 
