@@ -1,5 +1,21 @@
 # 2024 CTSM science meeting notes
 
+# May 16
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+
+- Wins: 
+
+- Announcements:
+
+### Data Nugget
+- Daniel Kennedy
+
+### Kachinga Silwimba 
+- PhD student at Boise State Univ., ASP GVP visitor through end of May presents his work on 
+- "History Matching with Gaussian Processes and Evidential Deep Neural Networks to Improve Total Water Storage Simulations in the Community Land Model"
+
 # May 2
 
 ### Updates and Announcements (5 minutes)
