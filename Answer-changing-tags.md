@@ -958,13 +958,13 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 
 * :bangbang: **ctsm5.2.0 [SIGNIFICANT]**: New surface datasets and new mksurfdata_esmf tool to create them
   * Platforms, compilers, and code configurations affected: All
-  * Nature of change: new climate
+  * Nature of change: new climate, but clm5_1-->clm6_0 namelists are incorrect; this was discovered later (see explanation in ctsm5.2.005)
   * Discussion on the new datasets and new results, including a case comparison, are here: https://github.com/ESCOMP/CTSM/discussions/1868
 
 * ctsm5.2.002: FATES default allometry parameter file update
   * The FATES externals update incorporates a number of bug fixes and the new allometry default parameters result in a new scientific baseline (diffs larger than roundoff) for FATES cases only
 
-* ctsm5.2.005: Fix clm6_0 defaults and CESM testing issues, add tests to detect these problems
+* :bangbang: **ctsm5.2.005 [SIGNIFICANT]**: Fix clm6_0 defaults and CESM testing issues, add tests to detect these problems
   * Expect new climate relative to ctsm5.2.004 by reinstating agreement with the clm5_1 namelists; also fixes irrigate for clm4_5
 
 Wait for new spin-up before running new Answer-changing test.
