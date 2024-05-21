@@ -1,5 +1,26 @@
 # 2024 CTSM science meeting notes
 
+# May 23
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+  - Hatim Geli, NMSU
+
+- Wins: 
+  - Katie's soil paper accepted, JGR-B
+  - Will's MIMICS-CN paper accepted, JAMES
+  - Latest coupled model is running, and [Arctic veg](https://github.com/ESCOMP/CTSM/discussions/2011#discussioncomment-9509168) seems OK
+
+- Announcements:
+  - [CESM Workshop registration](https://www.cesm.ucar.edu/events/workshops/cesm), all need to register!
+  - Science highlights, please send slides to Will & Dave, email to come.
+
+### Data Nugget (< 10 minutes)
+- Katya Jay
+
+### Brett and Xueli 
+- Discuss land initialization and DART.
+
 # May 16
 ### Updates and Announcements (5 minutes)
 
