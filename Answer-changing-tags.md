@@ -967,4 +967,4 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * :bangbang: **ctsm5.2.005 [SIGNIFICANT]**: Fix clm6_0 defaults and CESM testing issues, add tests to detect these problems
   * Expect new climate relative to ctsm5.2.004 by reinstating agreement with the clm5_1 namelists; also fixes irrigate for clm4_5
 
-Wait for new spin-up before running new Answer-changing test.
+Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
