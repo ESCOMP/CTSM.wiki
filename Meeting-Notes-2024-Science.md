@@ -7,6 +7,7 @@
   - Hatim Geli, NMSU
 
 - Wins: 
+  - Stars over Avs in 6, go Meg!
   - Katie's soil paper accepted, JGR-B
   - Will's MIMICS-CN paper accepted, JAMES
   - Latest coupled model is running, and [Arctic veg](https://github.com/ESCOMP/CTSM/discussions/2011#discussioncomment-9509168) seems OK
