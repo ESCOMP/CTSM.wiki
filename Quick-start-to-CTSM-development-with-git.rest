@@ -124,9 +124,9 @@ Then create a new branch for your work::
 
   git checkout -b MYBRANCH master
 
-Finally, get the externals you'll need to run a case::
+Finally, to get the externals you'll need to run::
 
-  ./manage_externals/checkout_externals
+  ./bin/git-fleximod update
 
 **The above** ``git checkout`` **command assumes that you want to create your branch
 starting from the latest version of the master branch. The master branch contains the
@@ -250,7 +250,7 @@ If the merge went smoothly, your editor should pop up, letting you type a commit
 (or just use the default commit message, which describes the merge you just did). When you
 save and close your editor, the merge is complete; you can confirm this by rerunning ``git
 describe``, which should now show you as being up-to-date with the latest tag from
-``escomp/master``. **You should then rerun** ``checkout_externals`` **in case
+``escomp/master``. **You should then rerun** ``git-fleximod`` **in case
 Externals.cfg, Externals_CLM.cfg or Externals_cime.cfg changed in the merge.**
 
 However, it's also possible that there were conflicts that git couldn't resolve. Git will
@@ -282,10 +282,10 @@ you were in before starting the merge with::
        can still follow all of the instructions here.
 
 
-Rerunning ``checkout_externals``
+Rerunning ``git-fleximod``
 ================================
 
-**You need to rerun** ``checkout_externals`` **whenever Externals.cfg, Externals_CLM.cfg
+**You need to rerun** ``git-fleximod`` **whenever Externals.cfg, Externals_CLM.cfg
 or Externals_cime.cfg have changed** (unless you have already manually updated the
 relevant external(s) to have the correct branch/tag checked out). Common times when this
 is needed are:
