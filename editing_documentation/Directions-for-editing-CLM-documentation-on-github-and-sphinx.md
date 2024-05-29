@@ -108,7 +108,7 @@ pull escomp/base`.
 Then (if you haven't already done so), clone the CTSM repository (this
 example assumes that it appears in a path like this:
 `~/ctsm-repos/ctsm`). Check out the branch from which you want to build
-the documentation, then run `./manage_externals/checkout_externals -o`.
+the documentation, then run `./bin/git-fleximod update --optional`.
 
 Then build the documentation like this:
 
@@ -296,11 +296,10 @@ out at the branch from which you want to build documentation.
 
 Before building the documentation, you need to do the following:
 
-First, run `./manage_externals/checkout_externals -o` to update your
+First, run `./bin/git-fleximod update --optional` to update your
 externals; this is needed both to get `PTCLM` (which has some files
 referenced by the documentation build) and to get the `doc-builder`
-external that is used to do the build. **Note the use of the** `-o`
-(`--optional`) **flag here; this is needed because** `doc-builder` **is
+external that is used to do the build. **Note the use of the** `--optional` **flag here; this is needed because** `doc-builder` **is
 an optional external.**
 
 Next, if it's not already running, launch the Docker desktop
