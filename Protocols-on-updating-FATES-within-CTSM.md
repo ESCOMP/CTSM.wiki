@@ -6,11 +6,11 @@
 
 The FATES code is an external to CTSM and an optional configuration. The version of FATES that CTSM points to is a version under the standard NGEET repository. FATES users and developers however, may have need to update the default version of FATES pointed to in CTSM tags and will need to update their FATES external pointed to in CTSM to a different tag or branch, as well as their own fork of FATES. Some of the core CTSM developers are also responsible to update the version of FATES pointed to by default CTSM as well as do the needed testing with the new version of FATES for CTSM. So this guide is divided into those two functions. Updating the FATES version for one's own use, and update FATES for CTSM tags.
 
-**NOTE REGARDING MANAGE_EXTERNALS:** The philosophy of the manage_externals tool is to provide an easy way to checkout all of the externals needed that go along with a CTSM tag, and to checkout specific versions that a given tag was tested with. It's expected that your real version control work will be done using git. With that philosophy manage_externals tries to stay out of your way and not do too much. It does exactly what you ask it to do, and then stops, and that means pointing to a known frozen version. So it might not do what you *want* it to do, and in that case you should do what you are actually trying to do in git rather than with manage_externals. In general when you run manage_externals, you want to have "clean" directories in your clone, where any changes you have made have been committed. And you want the externals that are pointed to in Externals_CLM.cfg for manage_externals to be the repository and tag or branch to be in agreement with what the FATES git clone is pointing to. You don't want manage_externals to needlessly clobber over your work.
+**NOTE REGARDING git-fleximod:** The philosophy of the git-fleximod tool is to provide an easy way to checkout all of the externals needed that go along with a CTSM tag, and to checkout specific versions that a given tag was tested with. It's expected that your real version control work will be done using git. With that philosophy git-fleximod tries to stay out of your way and not do too much. It does exactly what you ask it to do, and then stops, and that means pointing to a known frozen version. So it might not do what you *want* it to do, and in that case you should do what you are actually trying to do in git rather than with git-fleximod. In general when you run git-fleximod, you want to have "clean" directories in your clone, where any changes you have made have been committed. And you want the externals that are pointed to in Externals_CLM.cfg for git-fleximod to be the repository and tag or branch to be in agreement with what the FATES git clone is pointing to. You don't want git-fleximod to needlessly clobber over your work.
 
 # FATES user
 
-What we will show here treats FATES differently from other externals in CTSM, because in this case FATES users are very likely to mostly do all of their work within FATES. You could use manage_extnerals to point to the FATES branch you are working on, but in general this workflow is easier and more intuitive to most FATES users.
+What we will show here treats FATES differently from other externals in CTSM, because in this case FATES users are very likely to mostly do all of their work within FATES. You could use git-fleximod to point to the FATES branch you are working on, but in general this workflow is easier and more intuitive to most FATES users.
 
 ## Updating FATES for your own use
 
@@ -18,9 +18,9 @@ In general we are keeping the version of FATES that CTSM points to close to the 
 
 When a FATES user wants to point to a different version of FATES than CTSM is pointing to. The following steps are taken. The first list are the steps you do to update your CTSM clone to point to a different NGEET FATES version.
 
-1. `./manage_externals/checkout_externals -S # Just to check that your externals are updated`
+1. `./bin/git-fleximod status  # Just to check that your externals are updated`
 (Should show that externals listed are correct without a "s", "M" or "e" prefix in front of them, nor does it call the externals "dirty".)
-(If externals are NOT correct run `manage_externals/checkout_externals` to get the correct versions of everything)
+(If externals are NOT correct run `./bin/git-fleximod update` to get the correct versions of everything)
 1. `cd src/fates`
 1. `git checkout <fates_tag>`
 
@@ -37,7 +37,7 @@ i.e. `git checkout -b <newbranch> origin/master`
 1. Send the new branch to your fork
 i.e. `git push -u $GITUSER <newbranch>  # Note, assumes step 2 above`
 1. `cd ../..`
-1. `./manage_externals/checkout_externals -S` # Run status on manage-externals and it will show that fates is modified (i.e. M src/fates)
+1. `./bin/git-fleximod status`  # Run status on git-fleximod and it will show that fates is modified (i.e. M src/fates)
 
 Then make changes and commit to your clone as normal.
 
@@ -55,18 +55,18 @@ i.e. `git status # make sure the branch is up to date and there are no modified 
 1. `git fetch --all`
 1. `git checkout <ctsm-tag>`
 1. Check if externals were updated:
-i.e. `manage_externals/checkout_externals -S` You will only need to proceed if externals outside of FATES were updated
+i.e. `./bin/git-fleximod status` You will only need to proceed if externals outside of FATES were updated
 If FATES was updated you'll need to check if your branch is compatible with the new version of FATES that CTSM is using.
 If not you'll need to either update your branch or go back to a previous version of CTSM.
-1. `./manage_externals/checkout_externals` 
+1. `./bin/git-fleximod update` 
 1. `cd src/fates`
 1. `git checkout -b <yourbranch> $GITUSER/<yourbranch>`
-NOTE: In some cases you might have to delete your src/fates version (with \rm -rf src/fates) in order to make manage_externals
+NOTE: In some cases you might have to delete your src/fates version (with \rm -rf src/fates) in order to make `./bin/git-fleximod update`
 happy. In that case do the above steps and then repeat the [steps above](#updating-fates-for-your-own-use) to point to your branch.
 
 # CTSM/FATES Developer
 
-When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen. For most of this the same process for creating CTSM tags is done, mostly below are outlined the additional steps that need to happen. Note, also that in contrast to FATES Users manage_externals is used to point to the FATES version.
+When new FATES tags have gone into NGEET and we want to bring those changes into CTSM, the following steps need to happen. For most of this the same process for creating CTSM tags is done, mostly below are outlined the additional steps that need to happen. Note, also that in contrast to FATES Users git-fleximod is used to point to the FATES version.
 
 ## General notes about FATES testing
 
@@ -91,7 +91,7 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 1. Create a branch in CTSM that includes any updates within the CTSM repository
 1. Update Externals_CLM.cfg to point to the FATES branch (or latest hash on that branch), then commit that change to the CTSM branch
    - Using a hash ensures that you will use the same, fixed version for all clones; to do this, change the `tag = ...` line to `hash = ...`.
-   - Using a branch allows you to fetch the latest version of the branch each time you run `manage_externals/checkout_externals`; to do this, change the `tag = ...` line to `branch = ...`
+   - Using a branch allows you to fetch the latest version of the branch each time you run `./bin/git-fleximod update`; to do this, change the `tag = ...` line to `branch = ...`
    - In either case, change the `repo_url` to point to your fork
    - See `README_EXTERNALS.rst` at the top level of CTSM for more details
 1. Create a PR in FATES for the update
@@ -109,7 +109,7 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 1. As in the above section (step 4.) also run the fates test list, but now compare against the baselines you just created
 1. Once the testing is complete and satisfactory, have the FATES admin create the new FATES tag
 1. Update the Externals_CLM.cfg to point to the new tag, commit and push that change to your branch in the CTSM PR.
-1. Run `manage_externals/checkout_externals` to get the new FATES tag
+1. Run `./bin/git-fleximod update` to get the new FATES tag
 1. Make sure the version of FATES you actually ran with (in `src/fates`) and the new tag are identical (by doing a `git diff` of the new tag against the hash you used for testing)
 1. Complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
 
