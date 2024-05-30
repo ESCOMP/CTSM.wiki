@@ -1,5 +1,26 @@
 # 2024 CTSM science meeting notes
 
+
+
+# May 30
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+
+- Wins: 
+  - Naoki started making MOSART diagnostics for CUPiD!
+  - Abby received funding for Coupled model PPE work!
+
+- Announcements:
+  - [CESM Workshop registration](https://www.cesm.ucar.edu/events/workshops/cesm), all need to register!
+  - Science highlights, please [add slides here](https://docs.google.com/presentation/d/1dPORqLgfbqEuqEYF18q6HpVzg-_54C2BcNHecveK2nY/edit?usp=sharing) 
+
+### Data Nugget (< 10 minutes)
+- Felix Jäger
+
+### Updates and compset conversation
+- [Slides here](https://docs.google.com/presentation/d/1Wkx6U0xMqM5qgU527h0Pn2mfKgmbldnfTwZC1rbLQoQ/edit?usp=sharing)
+
 # May 23
 ### Updates and Announcements (5 minutes)
 
