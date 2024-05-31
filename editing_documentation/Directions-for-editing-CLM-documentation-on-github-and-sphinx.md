@@ -297,10 +297,10 @@ out at the branch from which you want to build documentation.
 Before building the documentation, you need to do the following:
 
 First, run `./bin/git-fleximod update --optional` to update your
-externals; this is needed both to get `PTCLM` (which has some files
+submodules; this is needed both to get `PTCLM` (which has some files
 referenced by the documentation build) and to get the `doc-builder`
-external that is used to do the build. **Note the use of the** `--optional` **flag here; this is needed because** `doc-builder` **is
-an optional external.**
+submodule that is used to do the build. **Note the use of the** `--optional` **flag here; this is needed because** `doc-builder` **is
+an optional submodule.**
 
 Next, if it's not already running, launch the Docker desktop
 application.
