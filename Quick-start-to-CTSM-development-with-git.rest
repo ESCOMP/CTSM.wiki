@@ -124,7 +124,7 @@ Then create a new branch for your work::
 
   git checkout -b MYBRANCH master
 
-Finally, to get the externals you'll need to run::
+Finally, to get the submodules you'll need to run::
 
   ./bin/git-fleximod update
 
@@ -251,7 +251,7 @@ If the merge went smoothly, your editor should pop up, letting you type a commit
 save and close your editor, the merge is complete; you can confirm this by rerunning ``git
 describe``, which should now show you as being up-to-date with the latest tag from
 ``escomp/master``. **You should then rerun** ``git-fleximod`` **in case
-Externals.cfg, Externals_CLM.cfg or Externals_cime.cfg changed in the merge.**
+.gitmodules changed in the merge.**
 
 However, it's also possible that there were conflicts that git couldn't resolve. Git will
 give you a message about this, and will leave the merge in an uncommitted state. The `Pro
@@ -285,9 +285,8 @@ you were in before starting the merge with::
 Rerunning ``git-fleximod``
 ================================
 
-**You need to rerun** ``git-fleximod`` **whenever Externals.cfg, Externals_CLM.cfg
-or Externals_cime.cfg have changed** (unless you have already manually updated the
-relevant external(s) to have the correct branch/tag checked out). Common times when this
+**You need to rerun** ``git-fleximod`` **whenever .gitmodules has changed** (unless you have already manually updated the
+relevant submodule(s) to have the correct branch/tag checked out). Common times when this
 is needed are:
 
 * After checking out a new CTSM branch/tag
