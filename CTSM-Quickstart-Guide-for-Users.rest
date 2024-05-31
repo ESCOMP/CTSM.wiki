@@ -17,7 +17,7 @@ using the main development branch rather than the release branch we show here.*
 **If you later switch the version you have checked out by running**
 ``git checkout``, **be sure to rerun**
 ``./bin/git-fleximod update`` **in order to obtain the
-correct versions of the external components.**
+correct versions of the submodules.**
 
 For further documentation, quickstart guides, diagnostics, model output and
 references, see
@@ -46,8 +46,8 @@ scientific production runs. After cloning the code, you can also run
 out. However, note that tags prior to ``clm4_5_18_r273`` will not run
 (they are included only for historical reference).
 
-The ``git-fleximod`` command downloads the external components
+The ``git-fleximod`` command downloads the submodules
 needed to build and run CTSM: CIME, MOSART, FATES, etc. For more details
 on this tool, including instructions for changing the versions of these
-externals, see the file ``README_EXTERNALS.rst`` at the top level of
+submodules, see the file ``README_GITFLEXIMOD.rst`` at the top level of
 your CTSM directory.
