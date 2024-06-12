@@ -39,3 +39,5 @@ Guidelines for the CTSM Software Engineering team that bring developments into t
   * [LILAC developer info ](<https://github.com/ESCOMP/CTSM/wiki/LILAC-developer-info>)
 
   * [Moving a parameter to the params file ](<https://github.com/ESCOMP/CTSM/wiki/Moving-a-parameter-to-the-params-file>)
+
+  * [Adding namelist items to CTSM](<https://wiki.ucar.edu/display/ccsm/Adding+New+Namelist+Items+to+CLM>)
