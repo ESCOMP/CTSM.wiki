@@ -1,6 +1,26 @@
 # 2024 CTSM science meeting notes
 
 
+# June 27
+### Updates and Announcements (5 minutes)
+
+- Welcome:
+
+- Wins: 
+  - Heather's [radiocarbon paper](https://www.science.org/doi/10.1126/science.adl4443) published in Science
+  - Katie's baby born!
+
+- Announcements:
+  - LMWG development account (*641) overspent.  Migrate to Section or LMWG-production, check https://sam.ucar.edu/
+ 
+
+### Data Nugget (< 10 minutes)
+- Keith and Sam L share preliminary CESM3-hist results
+  - [ILAMB results](https://webext.cgd.ucar.edu/BLTHIST/b.e23_alpha17f.BLTHIST.ne30_t232.092/lnd/_build_092Hist/) with 092
+  - [Diagnostics](https://webext.cgd.ucar.edu/BLTHIST/b.e23_alpha17f.BLTHIST.ne30_t232.092/lnd/b.e23_alpha17f.BLTHIST.ne30_t232.092_1995_2012-b.e21.BHIST.f09_g17.CMIP6-historical.001.1995-2014/setsIndex.html)
+
+### Martin Beland presents
+
 
 # May 30
 ### Updates and Announcements (5 minutes)
