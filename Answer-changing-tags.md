@@ -967,4 +967,14 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * :bangbang: **ctsm5.2.005 [SIGNIFICANT]**: Fix clm6_0 defaults and CESM testing issues, add tests to detect these problems
   * Expect new climate relative to ctsm5.2.004 by reinstating agreement with the clm5_1 namelists; also fixes irrigate for clm4_5
 
+* ctsm5.2.006: Update externals to cesm2_3_beta17, remove mct, retire /test/tools
+  * Changes answers for two derecho_nvhpc tests due to an update to the nvhpc compiler as documented in the PR #2539.
+
+* tmp-240620.n03.ctsm5.2.007: Set upland hillslope column fsat values to zero
+  * Changes answers for hillslope tests.
+
+* ctsm5.2.009: Allow for CAM7 in lnd_tuning_mode and handle C or E in long compset names
+  * Changes answers for lnd_tuning_mode ending with _cam4.0 or _cam5.0 suffix with zender_soil_erod_source='lnd'
+  * Nature of change: New dust emissions
+
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
