@@ -977,4 +977,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Changes answers for lnd_tuning_mode ending with _cam4.0 or _cam5.0 suffix with zender_soil_erod_source='lnd'
   * Nature of change: New dust emissions
 
+* ctsm5.2.012: Relax tolerance for truncating small snocan values in CanopyFluxes
+  * Changes start as roundoff and grow over time
+
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
