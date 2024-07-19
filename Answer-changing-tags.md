@@ -980,4 +980,12 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.2.012: Relax tolerance for truncating small snocan values in CanopyFluxes
   * Changes start as roundoff and grow over time
 
+* ctsm5.2.013: FATES Land Use V2
+  * Changes answers for FATES test mods, otherwise bit-for-bit
+
+* ctsm5.2.014: use_matrixcn, use_soil_matrixcn come in as default .false.
+  * use_matrixcn and use_soil_matrixcn are default .false.. We get roundoff diffs due to order-of-operation changes in a few sections of code, which improve readability and streamlining of the code in the presence of matrix.
+  * PR #640 explains how answers are expected to change from non-matrix to matrix simulations.
+  * Testing with the non-default use_matrixcn and use_soil_matrixcn = .true. appears here: https://github.com/NCAR/LMWG_dev/issues/58
+
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
