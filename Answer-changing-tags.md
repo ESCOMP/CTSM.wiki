@@ -988,4 +988,9 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * PR #640 explains how answers are expected to change from non-matrix to matrix simulations.
   * Testing with the non-default use_matrixcn and use_soil_matrixcn = .true. appears here: https://github.com/NCAR/LMWG_dev/issues/58
 
+* ctsm5.2.015: Update submodule tags to pass runoff from cism to rof
+  * Changes answers for mosart and rtm
+  * Roundoff for MOSART and larger than roundoff for RTM due to bug fix; the latter (RTM) also changes answers for bgc variables
+  * We are ignoring strange diffs from baseline in two tests in variable FATES_TRANSITION_MATRIX_LULU as explained in issue #2656
+
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
