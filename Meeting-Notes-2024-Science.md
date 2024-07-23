@@ -1,5 +1,39 @@
 # 2024 CTSM science meeting notes
 
+# July 25
+### Updates and Announcements (10 minutes)
+
+- Welcome:
+
+- Wins: 
+  - FATES-LUH2v2 on main
+  - MatrixCN tag made, closing out a PR from Feb 2019
+  - Updated crop calendar work on main, needs calibration.
+  - Will and Liz have been married 20 years, family survived the 4 pass loop 
+
+- Announcements:
+  - CMEPS has capability to run land and atmosphere on different grids
+    - NorESM will likely use this capability
+    - Suggesting CESM will not, which means we need to support post processing tools for CESM3 in CUPiD
+
+### Planning and coordination for the rest of summer and fall (10 minutes) 
+- Upcoming tags for _code chill_, [summarized in this doc](https://docs.google.com/document/d/10dBRgJQz7bDGvojL6XFRDCI0aQqTnFK8gexEVPvv22Y/edit?usp=sharing), with more details in [upcoming tags project board](https://github.com/ESCOMP/CTSM/projects/6)
+
+### Data Nugget (< 10 minutes) 
+- Peter presents updates on CTSM5.3 surface data & 
+- Discussion on new TRENDY datasets and content/timing with 5.3 tag (discussion may require extra time). 
+
+### Coupled model simulation (15 minutes)
+- [Diagnostics](https://webext.cgd.ucar.edu/BLTHIST/b.e23_alpha17f.BLTHIST.ne30_t232.098b/lnd/b.e23_alpha17f.BLTHIST.ne30_t232.098b_1995_2012-b.e21.BHISTcmip6.f09_g17.LE2-1001.001.1995-2014/setsIndex.html) of historical 098b vs. CESM2-LE member
+- [ILAMB results](https://webext.cgd.ucar.edu/BLTHIST/b.e23_alpha17f.BLTHIST.ne30_t232.098b/lnd/_build_092Hist/), including 092, 098b, CESM2-LE & CESM2-CMIP6
+- Notable features include: 
+  - [high LAI](https://webext.cgd.ucar.edu/BLTHIST/b.e23_alpha17f.BLTHIST.ne30_t232.098b/lnd/_build_092Hist/EcosystemandCarbonCycle/LeafAreaIndex/AVHRR/AVHRR.html#AllModels) biases & 
+  - [low permafrost extent](https://webext.cgd.ucar.edu/BLTHIST/b.e23_alpha17f.BLTHIST.ne30_t232.098b/lnd/_build_092Hist/HydrologyCycle/Permafrost/Brown2002/Brown2002.html#AllModels).
+
+### Discussion, ideas, concerns (10-15 minutes)
+  - Use of CRU-JRA as our 'default' datm dataset?  
+    - which version?
+  - Next steps, tuning!
 
 # June 27
 ### Updates and Announcements (5 minutes)
