@@ -12,6 +12,7 @@
   - Will and Liz have been married 20 years, family survived the 4 pass loop. 
 
 - Announcements:
+  - Aleya is hiring a postdoc with the NOAA Global Monitoring Lab, [posting here](https://jobs.colorado.edu/jobs/JobDetail/CIRES-NOAA-Global-Monitoring-Laboratory-Carbon-Cycle-Modeling-Post-Doctoral-Associate/58006)
   - CMEPS has capability to run land and atmosphere on different grids
     - NorESM will likely use this capability
     - Suggesting CESM will not, which means we need to support post processing tools for CESM3 in CUPiD
