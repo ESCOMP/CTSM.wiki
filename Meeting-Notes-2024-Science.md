@@ -20,6 +20,7 @@
 
 ### Planning and coordination for the rest of summer and fall (10 minutes) 
 - Upcoming tags for _code chill_, [summarized in this doc](https://docs.google.com/document/d/10dBRgJQz7bDGvojL6XFRDCI0aQqTnFK8gexEVPvv22Y/edit?usp=sharing), with more details in [upcoming tags project board](https://github.com/ESCOMP/CTSM/projects/6)
+- Dave, please clarify what is needed for science features after Aug 1?
 
 ### Data Nugget (< 10 minutes) 
 - Peter presents updates on CTSM5.3 surface data & 
