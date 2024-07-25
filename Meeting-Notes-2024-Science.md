@@ -6,6 +6,7 @@
 - Welcome:
 
 - Wins: 
+  - Yifan got a job an SUNY-Buffalo
   - FATES-LUH2v2 on main, allowing for transient FATES cases.
   - MatrixCN tag made, closing out a PR from Feb 2019!!! (Yay, queue Hallelujah chorus... led by Erik)
   - Will and Liz have been married 20 years, family survived the 4 pass loop!
