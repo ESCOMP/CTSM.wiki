@@ -7,7 +7,7 @@
 
 - Wins: 
   - FATES-LUH2v2 on main, allowing for transient FATES cases.
-  - MatrixCN tag made, closing out a PR from Feb 2019!!! (Yay, queue Hallelujah chorus...)
+  - MatrixCN tag made, closing out a PR from Feb 2019!!! (Yay, queue Hallelujah chorus... led by Erik)
   - Updated crop calendar work on main, needs calibration.
   - Will and Liz have been married 20 years, family survived the 4 pass loop!
    (Erik added exclamation points!)
