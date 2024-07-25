@@ -7,15 +7,17 @@
 
 - Wins: 
   - FATES-LUH2v2 on main, allowing for transient FATES cases.
-  - MatrixCN tag made, closing out a PR from Feb 2019.
+  - MatrixCN tag made, closing out a PR from Feb 2019!!! (Yay, queue Hallelujah chorus...)
   - Updated crop calendar work on main, needs calibration.
-  - Will and Liz have been married 20 years, family survived the 4 pass loop. 
+  - Will and Liz have been married 20 years, family survived the 4 pass loop!
+   (Erik added exclamation points!)
 
 - Announcements:
   - Aleya is hiring a postdoc with the NOAA Global Monitoring Lab, [posting here](https://jobs.colorado.edu/jobs/JobDetail/CIRES-NOAA-Global-Monitoring-Laboratory-Carbon-Cycle-Modeling-Post-Doctoral-Associate/58006)
   - CMEPS has capability to run land and atmosphere on different grids
     - NorESM will likely use this capability
     - Suggesting CESM will not, which means we need to support post processing tools for CESM3 in CUPiD
+    - Erik Note: although this capability exists we have NOT used nor tested it in CESM in quite some time there aren't grids for it now
 
 ### Planning and coordination for the rest of summer and fall (10 minutes) 
 - Upcoming tags for _code chill_, [summarized in this doc](https://docs.google.com/document/d/10dBRgJQz7bDGvojL6XFRDCI0aQqTnFK8gexEVPvv22Y/edit?usp=sharing), with more details in [upcoming tags project board](https://github.com/ESCOMP/CTSM/projects/6)
