@@ -24,7 +24,7 @@
 - Dave, please clarify what is needed for science features after Aug 1?
 
 ### Data Nugget (< 10 minutes) 
-- Peter presents updates on CTSM5.3 surface data & 
+- [Peter presents updates on CTSM5.3](https://docs.google.com/presentation/d/1v4vsEnamYqIwdJCW_H1MQCUC7VAM-1lY/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true) surface data & 
 - Discussion on new TRENDY datasets and content/timing with 5.3 tag (discussion may require extra time). 
 
 ### Coupled model simulation (15 minutes)
