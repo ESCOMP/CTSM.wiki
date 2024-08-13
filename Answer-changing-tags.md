@@ -991,7 +991,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.2.015: Update submodule tags to pass runoff from cism to rof
   * Changes answers for mosart and rtm
   * Roundoff for MOSART and larger than roundoff for RTM due to bug fix; the latter (RTM) also changes answers for bgc variables
-  * We are ignoring strange diffs from baseline in two tests in variable FATES_TRANSITION_MATRIX_LULU as explained in issue #2656
+  * We are ignoring strange diffs from baseline in two tests in variable FATES_TRANSITION_MATRIX_LULU as explained in issue #2656 (fixed in ctsm5.2.021)
 
 * ctsm5.2.016: Enable new crop calendars for clm60 compsets
   * Likely new climate due to large regional shifts in crop growing season. Results are similar to those for the Prescribed Calendars setup in Rabin et al. (2023; https://gmd.copernicus.org/articles/16/7253/2023/gmd-16-7253-2023.html).
