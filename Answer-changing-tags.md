@@ -993,4 +993,17 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Roundoff for MOSART and larger than roundoff for RTM due to bug fix; the latter (RTM) also changes answers for bgc variables
   * We are ignoring strange diffs from baseline in two tests in variable FATES_TRANSITION_MATRIX_LULU as explained in issue #2656
 
+* ctsm5.2.016: Enable new crop calendars for clm60 compsets
+  * Likely new climate due to large regional shifts in crop growing season. Results are similar to those for the Prescribed Calendars setup in Rabin et al. (2023; https://gmd.copernicus.org/articles/16/7253/2023/gmd-16-7253-2023.html).
+  * Affects crop-enabled compsets with clm60.
+
+* ctsm5.2.018: Fix/excess ice cold start
+  * Changes answers when excess ice on (not default at this time), with coldstart or with finidat file interpolation.
+  * Different at startup for cold-start and can be different for a few points where the cold-start values are still used on interpolation of an existing finidat file.
+  * Tests that differ from baseline: ERS_D.f10_f10_mg37.I1850Clm60Sp.izumi_nag.clm-ExcessIceStreams failed baseline comparison (though answers for default physics configurations remain unchanged).
+
+* ctsm5.2.020: MEGAN updates (MEGAN-CLM6)
+  * Changes answers for configurations that calculate BVOCs, only in BVOC output and specifically limited to MEG_ and _voc variables.
+  * Greater than roundoff.
+
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
