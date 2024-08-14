@@ -1,5 +1,28 @@
 # 2024 CTSM science meeting notes
 
+# Aug 15
+### Updates and Announcements (10 minutes)
+- Welcome:
+- Wins: 
+  - Crop Calendar, Dust, MEGAN, and FATES tags all made
+  - TRENDY and CTSM5.3 spinups and historical runs under way! ([see LMWG-dev](https://github.com/NCAR/LMWG_dev/issues))
+- Announcements:
+  - CSL proposal due soon.  What experiments do we want to support with LMWG allocation?
+
+### Data Nugget (< 10 minutes) 
+- Guoqiang Tang shares some of his recent hydrological calibration work
+
+### Authorship discussion, expectations, and norms
+- [Slides here](https://docs.google.com/presentation/d/18kzLeIHSPha-wWGzNrRlrW03_LIlp12yijly2nch-Ok/edit?usp=sharing)
+
+# Aug 8
+### Joint with PPE meeting
+- Linnia [walked through these slides](https://docs.google.com/presentation/d/1tk45tE5X1U1rL8K_fDmOiEssgeF-zutKY50zKDWNhI0/edit?usp=drive_link) 
+- Emphasized there will be more opportunities to provide input on the experimental design, parameters, tuning targets, etc.
+
+# Aug 1
+### Felix Jaeger gives an update on his work. 
+
 # July 25
 ### Updates and Announcements (10 minutes)
 
