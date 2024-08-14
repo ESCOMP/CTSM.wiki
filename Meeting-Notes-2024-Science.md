@@ -8,6 +8,7 @@
   - TRENDY and CTSM5.3 spinups and historical runs under way! ([see LMWG-dev](https://github.com/NCAR/LMWG_dev/issues))
 - Announcements:
   - CSL proposal due soon.  What experiments do we want to support with LMWG allocation?
+  - NSF [Dear Colleague Letter](https://www.nsf.gov/pubs/2023/nsf23151/nsf23151.jsp) on climate intervention and [upcoming workshop application](https://apply.knowinnovation.com/climateintervention/).
 
 ### Data Nugget (< 10 minutes) 
 - Guoqiang Tang shares some of his recent hydrological calibration work
