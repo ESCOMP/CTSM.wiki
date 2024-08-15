@@ -4,7 +4,7 @@ Minor version updates are when the second number in the tag changes (i.e. ctsm6.
 
 ## Required testing
 
-- Run the following tests: namelist, python, aux_clm, ctsm_sci, fates, mosart, rtm, tools
+- Run the following tests: namelist, python, aux_clm, ctsm_sci, fates, mosart, rtm
 - ctsm_sci baselines have a ctsm_sci- prefix to the tag name
 - FATES baselines have the normal fates- prefix with the FATES version and then the CTSM version
 - mosart baselines have the mosart version as a prefix
@@ -15,7 +15,7 @@ Minor version updates are when the second number in the tag changes (i.e. ctsm6.
 
 ``` shell
 cd bld/unit_tests
-./cmp_baseline_lnd_in_files.sh <previous_tag> <new_tag>
+./cmp_baseline_lnd_in_files <previous_tag> <new_tag>
 ```
 
 - Compare namelists between the previous tag and what will become the new minor version update
@@ -27,7 +27,9 @@ cd bld/unit_testers
 cd <location_of_clone_for_new_tag>
 cd bld/unit_testers
 ./build-namelist_test.pl --compare $SCRATCH/bld/unit_testers
-./compare_namelists $SCRATCH/bld/unit_testers
+./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm4_5 -pb clm4_5
+./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm5_0 -pb clm5_0
+./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm6_0 -pb clm6_0
 ```
 - Similarly compare namelists between the previous tag that had ctsm_sci testing on it and what will become the new minor version update
 - Similarly compare namelists between the previous minor version tag and what will become the new minor version update
