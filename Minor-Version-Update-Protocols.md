@@ -2,6 +2,19 @@
 
 Minor version updates are when the second number in the tag changes (i.e. ctsm6.0.176 to ctsm6.1.0). Major version updates are when the first number changes (i.e. ctsm6.5.176 to ctsm7.0.0). Major version updates follow this as well and just add additional requirements.
 
+## Planning for next minor version
+
+After completion of a minor version update, we start planning for the next one.
+Things to decide in the planning phase:
+* Version name it will be called
+* Requirements -- List of features desired to bring in (include priority level)
+* Additional test requirements (if any besides below)
+* Simulation requirements (simulations to go along with the updated version) (if any)
+* Finishing criteria -- is the deadline when the list of requirements done? Or at a fixed date? Or some compromise between the two?
+* Estimated deadline
+
+A workplan of assignments for people to accomplish the list of requirements should also be done, with issues created and tasks figured out. A milestone is created in github.
+
 ## Required testing
 
 - Run the following tests: namelist, python, aux_clm, ctsm_sci, fates, mosart, rtm
