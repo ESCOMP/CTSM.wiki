@@ -52,13 +52,15 @@ cd bld/unit_testers
 
 - Review the final version before it comes in as a tag.
 - Review the README files to make sure they are still accurate
+- ChangeLog for the final minor version update tag include a summary of changes from the last minor version
+- Have several people review what will become the new minor version
 
 ## Additional tasks
 
-- Mark new tag as pre-release
-- Run standard simulations with the final tag
-- Mark as a release-tag if simulations are good
-- Mark updated version as release once simulations are good
+- Upgrade new tag as a pre-release (in github tags)
+- Run standard simulations with the final tag (f09 1850-spinup, transient-historical)
+- Upgrade to a release (on github under tag) if simulations are good
+- Upgrade updated version to a release once simulations are good in a follow on tag
 
 # Major Version Update Additions
 
