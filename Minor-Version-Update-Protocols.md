@@ -53,6 +53,13 @@ cd bld/unit_testers
 - Review the final version before it comes in as a tag.
 - Review the README files to make sure they are still accurate
 
+## Additional tasks
+
+- Mark new tag as pre-release
+- Run standard simulations with the final tag
+- Mark as a release-tag if simulations are good
+- Mark updated version as release once simulations are good
+
 # Major Version Update Additions
 
 - Simulations are required to go along with a major version update
