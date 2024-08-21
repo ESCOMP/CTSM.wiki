@@ -119,8 +119,8 @@ If integrator didn't do the testing:
 1. Double check that the fates version used for the baselines is the same as in .gitmodules for the PR
 1. Make sure the testing baselines were run and have standard names and are on: izumi, and Derecho for both aux_clm and fates tests
 1. OPTIONAL: Double check test results are as expected (looking at the their test cases, found either by them giving the directory names in the PR or by looking at the tail of CaseDocs/lnd_in for the directory name in the a test for the baseline)
-Review the ChangeLog (maybe do simple updates for clarity or have author update if really needed)
-Update the date in the ChangeLog if a day or more has passed (commit and push it to the PR branch)
+1. Review the ChangeLog (maybe do simple updates for clarity or have author update if really needed)
+1. Update the date in the ChangeLog if a day or more has passed (commit and push it to the PR branch)
 
 Finally, complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
 
