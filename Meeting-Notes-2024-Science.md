@@ -7,7 +7,9 @@
   - Linnia provided suggested parameter files updates to reduce biases with CRUJRA
 
 - Announcements:
-  - Last push before code freeze with initial conditions for CTSM5.3 tag to be made soon, [see LMWG-dev](https://github.com/NCAR/LMWG_dev/issues). Integrates new fire code + parameterizations informed by CLM5 PPE.
+  - Last push before code freeze with initial conditions for CTSM5.3 tag to be made soon, [see LMWG-dev](https://github.com/NCAR/LMWG_dev/issues). 
+    - Integrates minor updates to surface datasets with new fire code + parameterizations informed by CLM5 PPE.
+    - Will not be compatible with CLM5.2 tags.
   - Developing an "online textbook" for running different flavors of single point cases.  Talk to Will & Danica if you want to learn more, contribute or test this out.
 
 ### CSL proposal
