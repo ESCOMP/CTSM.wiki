@@ -1,5 +1,28 @@
 # 2024 CTSM science meeting notes
 
+# Aug 22
+### Updates and Announcements (10 minutes)
+- Welcome:
+- Wins: 
+  - Linnia provided suggested parameter files updates to reduce biases with CRUJRA
+
+- Announcements:
+  - Last push before code freeze with initial conditions for CTSM5.3 tag to be made soon, [see LMWG-dev](https://github.com/NCAR/LMWG_dev/issues). Integrates new fire code + parameterizations informed by CLM5 PPE.
+  - Developing an "online textbook" for running different flavors of single point cases.  Talk to Will & Danica if you want to learn more, contribute or test this out.
+
+### CSL proposal
+- LMWG allocation: 23 M core hours / year, 46 M hours total
+- Current costs for CESM3 are [estimated here](https://cseg.cgd.ucar.edu/timing/timings/#hide-all).  Briefly costs range wildly between:
+  - Coupled model (Mid-top with ne30 grid and ocean BGC) 14000 PE-hrs/yr (12 y/day)
+  - Land only spinup (1 degree, f09 grid BGC-Crop) 280 PE-hr/yr (160 yr/day).
+  - Land only historical (1 degree, f09 grid BGC-Crop) 640 PE-hr/yr (72 yr/day). Hopefully this gets better...
+
+- For round numbers, the means that for a 300 year simulation (without spinup) we're looking at: 
+  - 4.2M PE hours for a fully coupled model and 
+  - 200K PE hours for a land only simulation
+
+Let's [fill out this sheet](https://docs.google.com/spreadsheets/d/1qy-fWd_g7QJ72epdSGDgoFJox_isahGVDm1jdVd9ii8/edit?usp=sharing) with experiments we think we'd like to request
+
 # Aug 15
 ### Updates and Announcements (10 minutes)
 - Welcome:
