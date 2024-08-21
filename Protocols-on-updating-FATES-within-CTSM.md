@@ -111,5 +111,16 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 1. Update the .gitmodules to point to the new tag, commit and push that change to your branch in the CTSM PR.
 1. Run `./bin/git-fleximod update` to get the new FATES tag
 1. Make sure the version of FATES you actually ran with (in `src/fates`) and the new tag are identical (by doing a `git diff` of the new tag against the hash you used for testing)
-1. Complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
+
+### Integrator
+If integrator didn't do the testing:
+1. Review the PR, if needed
+1. Make sure .gitmodules is pointing to a NGEET FATES tag and not a personal branch/hash
+1. Double check that the fates version used for the baselines is the same as in .gitmodules for the PR
+1. Make sure the testing baselines were run and have standard names and are on: izumi, and Derecho for both aux_clm and fates tests
+1. OPTIONAL: Double check test results are as expected (looking at the their test cases, found either by them giving the directory names in the PR or by looking at the tail of CaseDocs/lnd_in for the directory name in the a test for the baseline)
+Review the ChangeLog (maybe do simple updates for clarity or have author update if really needed)
+Update the date in the ChangeLog if a day or more has passed (commit and push it to the PR branch)
+
+Finally, complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
 
