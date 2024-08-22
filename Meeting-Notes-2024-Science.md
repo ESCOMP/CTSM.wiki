@@ -14,6 +14,8 @@
 
 ### CSL proposal
 - LMWG allocation: 23 M core hours / year, 46 M hours total
+- CMIP7 DECK experiments covered by CESM.
+- Additional MIPS need to be covered by WGs
 - Current costs for CESM3 are [estimated here](https://cseg.cgd.ucar.edu/timing/timings/#hide-all).  Briefly costs range wildly between:
   - Coupled model (Mid-top with ne30 grid and ocean BGC) 14000 PE-hrs/yr (12 y/day)
   - Land only spinup (1 degree, f09 grid BGC-Crop) 280 PE-hr/yr (160 yr/day).
