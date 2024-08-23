@@ -1,5 +1,11 @@
 # 2024 CTSM science meeting notes
 
+# Sept 5
+### Updates and Announcements (10 minutes)
+- Welcome:
+- Wins: 
+  - :star: 300 :star: on the CTSM repo!
+
 # Aug 22
 ### Updates and Announcements (10 minutes)
 - Welcome:
