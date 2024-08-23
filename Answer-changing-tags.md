@@ -1006,7 +1006,8 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Changes answers for configurations that calculate BVOCs, only in BVOC output and specifically limited to MEG_ and _voc variables.
   * Greater than roundoff.
 
-* ctsm5.2.024: Improve li2024 fire methods
+* ctsm5.2.024/025: Improve li2024 fire methods
   * Possibly climate changing, but only with optional fire_method li2024gswpfrc
+  * ctsm5.2.024/025 ARE BIT-FOR-BIT against each other EXCEPT FOR A BUG-FIX NEEDED BY FIRE
 
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
