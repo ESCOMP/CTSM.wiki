@@ -1010,4 +1010,9 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Possibly climate changing, but only with optional fire_method li2024gswpfrc
   * ctsm5.2.024/025 ARE BIT-FOR-BIT against each other EXCEPT FOR A BUG-FIX NEEDED BY FIRE
 
+* ctsm5.2.026: Turn on excess ice, explicit AC, Leung_2023 for clm6
+  * Changes answers for clm6 and clm51
+  * Greater than roundoff
+  * Leung_2023 does not change answers unless we run coupled to CAM
+
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
