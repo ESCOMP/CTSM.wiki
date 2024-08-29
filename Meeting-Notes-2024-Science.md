@@ -16,8 +16,7 @@
 
 ### CTSM5.3
 - Evaluate transient runs.  Does LULCC seem OK?
-- [Diagnostics here](https://webext.cgd.ucar.edu/I20TR/TRENDY2024_f09_clm60_S3.2004_2023-TRENDY2024_f09_ctsm52_1700-2023_20240813.2004_2023/setsIndex.html](https://www.google.com/url?q=https://webext.cgd.ucar.edu/I20TR/TRENDY2024_f09_clm60_S3.2004_2023-TRENDY2024_f09_ctsm52_1700-2023_20240813.2004_2023/setsIndex.html&sa=D&source=calendar&ust=1725389700028857&usg=AOvVaw064-5aq2lO_7od5DMdN7dv) 
-
+- [Diagnostics here](https://webext.cgd.ucar.edu/I20TR/TRENDY2024_f09_clm60_S3.2004_2023-TRENDY2024_f09_ctsm52_1700-2023_20240813.2004_2023/setsIndex.html)
 
 # Aug 22
 ### Updates and Announcements (10 minutes)
