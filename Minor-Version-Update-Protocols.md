@@ -70,7 +70,6 @@ cd bld/unit_testers
 
 ## Additional tasks
 
-- Upgrade new tag as a pre-release (in github tags)
 - Run standard simulations with the final tag (f09 1850-spinup, transient-historical)
 - Upgrade to a release (on github under tag) if simulations are good
 - Upgrade updated version to a release once simulations are good in a follow on tag
@@ -78,4 +77,4 @@ cd bld/unit_testers
 # Major Version Update Additions
 
 - Simulations are required to go along with a major version update
-- User's Guide and Technical note need to be updated
+- User's Guide and Technical note need to be extensively updated
