@@ -7,9 +7,10 @@
   - Mahsa Khaneghahi, visiting Rachel McCrary
 
 - Wins: 
-  - CTSM5.3 tag nearly ready, still shooting for Friday
+  - CTSM5.3 tag nearly ready, now shooting for Monday
 
-- Announcements:
+- Announcements & questions:
+  - we should have long options for aerosols, ndep, etc for CRU-JRA forced runs that now go through 2022. Should we now extend (for a full year) or use SSP data?
 
 ### Data Nugget (> 10 minutes):
 - [CTSM 5.3 initial conditions](https://github.com/NCAR/LMWG_dev/issues/65), thanks Sam L, Keith, Linnia, Sam R, Fang, & Erik.  Transient results next week.
