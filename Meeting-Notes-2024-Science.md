@@ -1,6 +1,24 @@
 # 2024 CTSM science meeting notes
 
-# Sept 29
+# Sept 5
+### Updates and Announcements (10 minutes)
+- Welcome:
+  - Betty Wörner, visiting TSS through November
+  - Mahsa Khaneghahi, visiting Rachel McCrary
+
+- Wins: 
+  - CTSM5.3 tag nearly ready, still shooting for Friday
+
+- Announcements:
+
+### Data Nugget (> 10 minutes):
+- [CTSM 5.3 initial conditions](https://github.com/NCAR/LMWG_dev/issues/65), thanks Sam L, Keith, Linnia, Sam R, Fang, & Erik.  Transient results next week.
+
+### Mahsa Khaneghahi (40 minutes):
+- Presents on work on snow and soil temperatures in NoahNP
+
+
+# Aug 29
 ### Updates and Announcements (10 minutes)
 - Welcome:
 - Wins: 
