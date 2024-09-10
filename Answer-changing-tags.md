@@ -1015,4 +1015,9 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Greater than roundoff
   * Leung_2023 does not change answers unless we run coupled to CAM
 
+* ctsm5.2.028: FATES history flushing update
+  * Changes answers relative to baseline for FATES tests only, consistent with differences in FATES_EFFECT_WSPEED due to NGEET/fates#1215
+
+* ctsm5.2.029: 
+
 Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
