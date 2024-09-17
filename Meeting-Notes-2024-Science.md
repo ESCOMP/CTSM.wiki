@@ -1,5 +1,21 @@
 # 2024 CTSM science meeting notes
 
+# Sept 19
+### Updates and Announcements (10 minutes)
+- Welcome:
+- Wins: 
+  - Xueli, Andy, & Brett have a paper in JGR-B on [CLM-DART NASA ABoVE project](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024JG008004).
+- Announcements & questions:
+
+### Data Nugget (> 10 minutes):
+- Peter Lawrence with an update on CESM2.1.5 HOPE experiments
+
+### FATES Calibration Cascade Coordination (40 minutes):
+[LINK to slides](https://docs.google.com/presentation/d/1tFdZSN8Qi2yFiBjM4mnaF1oXdNxlNaZ5TaBSSFi_xSc/edit?usp=sharing)
+- Revisit Aspirational Plans
+- Review Progress to Date
+- Coordinate Activities for CLM6 release (or decide not to?)
+
 # Sept 5
 ### Updates and Announcements (10 minutes)
 - Welcome:
@@ -14,6 +30,7 @@
 
 ### Data Nugget (> 10 minutes):
 - [CTSM 5.3 initial conditions](https://github.com/NCAR/LMWG_dev/issues/65), thanks Sam L, Keith, Linnia, Sam R, Fang, & Erik.  Transient results next week.
+
 
 ### Mahsa Khaneghahi (40 minutes):
 - Presents on work on snow and soil temperatures in NoahNP
