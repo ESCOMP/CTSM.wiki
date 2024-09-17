@@ -5,6 +5,11 @@
 - Welcome:
 - Wins: 
   - Xueli, Andy, & Brett have a paper in JGR-B on [CLM-DART NASA ABoVE project](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024JG008004).
+  - Adrianna submitted TRENDY2024 simulations
+  - "_Hand Calibrated, PPE informed_" parameterization [reduced biases in CLM5.3-CRUJRA](https://github.com/NCAR/LMWG_dev/issues/65) 
+  - Two continents saved (nearly): 
+    - [Soil properties in Africa](https://github.com/ESCOMP/CTSM/issues/2744)
+    - [Antartica in CRUJRA runs](https://github.com/ESCOMP/CTSM/issues/2403#issuecomment-2352935148)
 - Announcements & questions:
 
 ### Data Nugget (> 10 minutes):
