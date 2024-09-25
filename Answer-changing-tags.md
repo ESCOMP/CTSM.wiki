@@ -1023,7 +1023,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Fix an important bug on soil fields that was there since ctsm5.2.0.
   * Updated "PPE informed, hand-tuned" parameter file.
   * Turn on Li2024 fire method.
-  * Update the fire emissions factor dataset for the fire emissions testing in CTSM.
+  * Update the fire emissions factor dataset for the fire emissions testing in CTSM (affects cases coupled to atm, not I-cases).
   * Changes answers more than roundoff (possibly new climate) in ALL code configurations and on ALL platforms.
   * Relevant simulations with diagnostics appear in https://github.com/NCAR/LMWG_dev/issues, including #60, 65, 66, 68, 69
 
