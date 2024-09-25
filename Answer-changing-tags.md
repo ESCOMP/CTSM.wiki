@@ -1018,6 +1018,13 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.2.028: FATES history flushing update
   * Changes answers relative to baseline for FATES tests only, consistent with differences in FATES_EFFECT_WSPEED due to NGEET/fates#1215
 
-* ctsm5.2.029: 
+* :bangbang: **ctsm5.2.029 [SIGNIFICANT]**: Update surface datasets: double tag of ctsm5.3.0
+  * New surface datasets because of updates in the PFT/LAI/soil-color raw datasets, as well as in two fire datasets (AG fire, peatland) and the glacier behavior dataset.
+  * Fix an important bug on soil fields that was there since ctsm5.2.0.
+  * Updated "PPE informed, hand-tuned" parameter file.
+  * Turn on Li2024 fire method.
+  * Update the fire emissions factor dataset for the fire emissions testing in CTSM.
+  * Changes answers more than roundoff (possibly new climate) in ALL code configurations and on ALL platforms.
+  * Relevant simulations with diagnostics appear in https://github.com/NCAR/LMWG_dev/issues, including #60, 65, 66, 68, 69
 
-Wait for new spin-up (possibly for the science freeze) before running new Answer-changing test.
+(When to use Answer-changing test process?)
