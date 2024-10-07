@@ -1027,4 +1027,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Changes answers more than roundoff (possibly new climate) in ALL code configurations and on ALL platforms.
   * Relevant simulations with diagnostics appear in https://github.com/NCAR/LMWG_dev/issues, including #60, 65, 66, 68, 69
 
+* ctsm5.3.003: FATES default parameter file update
+  * Larger than roundoff changes ONLY in FATES mode
+
 (When to use Answer-changing test process?)
