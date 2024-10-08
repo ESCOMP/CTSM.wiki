@@ -39,7 +39,7 @@
 
   CTSM Developer Team
 
-  * `Developer Team Guidelines
+  * `Developer Team Guidelines and Tips
     <https://github.com/ESCOMP/CTSM/wiki/CTSM-SE-Developer-Team>`_
 
 * Meetings
