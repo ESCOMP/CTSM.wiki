@@ -1030,4 +1030,8 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.3.003: FATES default parameter file update
   * Larger than roundoff changes ONLY in FATES mode
 
+* ctsm5.3.004: Move hillslope data off surface datasets
+  * Larger than roundoff changes ONLY in hillslope mode and only in the test-suites
+  * Due to changes to the test setup for compatibility: includes changing mesh file and hillslope data for some tests/testmods
+
 (When to use Answer-changing test process?)
