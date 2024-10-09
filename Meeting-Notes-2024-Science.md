@@ -13,11 +13,11 @@
 ### Data Nugget (< 10 minutes):
 
 ### CTSM 5.3 historical simulations (40 minutes):
+This discussion will lean heavily on results from the [latest historical run](https://github.com/NCAR/LMWG_dev/issues/69) and this [discussion thread on LMWG-dev](https://github.com/NCAR/LMWG_dev/discussions/71).  We can go over:
 - Known issues
 - Additional considerations
 - Plan for PPE work and LWMG coordination
 
-This discussion will lean heavily on results from the [latest historical run](https://github.com/NCAR/LMWG_dev/issues/69) and this [discussion thread on LMWG-dev](https://github.com/NCAR/LMWG_dev/discussions/71)
 
 
 # Sept 19
