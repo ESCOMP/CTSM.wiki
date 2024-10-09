@@ -1,5 +1,24 @@
 # 2024 CTSM science meeting notes
 
+# Oct 9
+### Updates and Announcements (10 minutes)
+- Welcome:
+- Wins: 
+  - CTSM 5.3 tag made!
+  - Dust calibration and new land initial condition coming into CESM_beta04 tag 
+  - Rosie part of 7 successful proposal teams!
+
+- Announcements & questions:
+
+### Data Nugget (> 10 minutes):
+
+### CTSM 5.3 historical simulations (40 minutes):
+- Known issues
+- Additional considerations
+- Plan for PPE work and LWMG coordination
+This discussion will lean heavily on results from the [latest historical run](https://github.com/NCAR/LMWG_dev/issues/69) and this [discussion thread on LMWG-dev](https://github.com/NCAR/LMWG_dev/discussions/71)
+
+
 # Sept 19
 ### Updates and Announcements (10 minutes)
 - Welcome:
