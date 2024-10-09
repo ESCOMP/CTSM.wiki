@@ -10,7 +10,7 @@
 
 - Announcements & questions:
 
-### Data Nugget (> 10 minutes):
+### Data Nugget (< 10 minutes):
 
 ### CTSM 5.3 historical simulations (40 minutes):
 - Known issues
@@ -32,7 +32,7 @@ This discussion will lean heavily on results from the [latest historical run](ht
     - [Antartica in CRUJRA runs](https://github.com/ESCOMP/CTSM/issues/2403#issuecomment-2352935148)
 - Announcements & questions:
 
-### Data Nugget (> 10 minutes):
+### Data Nugget (< 10 minutes):
 - Peter Lawrence with an update on CESM2.1.5 HOPE experiments
 
 ### FATES Calibration Cascade Coordination (40 minutes):
@@ -53,7 +53,7 @@ This discussion will lean heavily on results from the [latest historical run](ht
 - Announcements & questions:
   - we should have long options for aerosols, ndep, etc for CRU-JRA forced runs that now go through 2022. Should we now extend (for a full year) or use SSP data?
 
-### Data Nugget (> 10 minutes):
+### Data Nugget (< 10 minutes):
 - [CTSM 5.3 initial conditions](https://github.com/NCAR/LMWG_dev/issues/65), thanks Sam L, Keith, Linnia, Sam R, Fang, & Erik.  Transient results next week.
 
 
