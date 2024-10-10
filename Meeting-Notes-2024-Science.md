@@ -11,6 +11,7 @@
 - Announcements & questions:
 
 ### Data Nugget (< 10 minutes):
+- Danny Leung: Roughness, friction velocity and Z0MG diagnostic
 
 ### CTSM 5.3 historical simulations (40 minutes):
 This discussion will lean heavily on results from the [latest historical run](https://github.com/NCAR/LMWG_dev/issues/69) that includes [diagnostics](https://webext.cgd.ucar.edu/I20TR/ctsm53n04ctsm52028_f09_hist/lnd/ctsm53n04ctsm52028_f09_hist_2004_2023-ctsm52026_f09_hist_2004_2023/setsIndex.html) 
