@@ -22,6 +22,10 @@ On [this LMWG-dev discussion thread](https://github.com/NCAR/LMWG_dev/discussion
 - Known issues
 - Additional considerations
 - Plan for PPE work and LWMG coordination
+PPE team is now standing up two public github repositories under the NCAR organization to house PPE related code:
+  - [ctsm6_ppe](https://github.com/NCAR/ctsm6_ppe) will be used for ensemble generating code, similar to the existing [CLM5PPE](https://github.com/djk2120/CLM5PPE) repo
+  - [ctsm_ppe_analysis](https://github.com/NCAR/ctsm_ppe_analysis) will be used for tools to analyze PPE output, similar to the existing [ppe_tools](https://github.com/djk2120/ppe_tools)
+PPE team will work on migrating and consolidating code to these new repos over the next few months.
 
 
 # Sept 19
