@@ -7,6 +7,7 @@
   - CTSM 5.3 tag made!
   - Dust calibration and new land initial condition coming into CESM_beta04 tag 
   - Rosie part of 7 successful proposal teams!
+  - Strategy Day seemed productive, Thanks Meg for organizing.
 
 - Announcements & questions:
 
