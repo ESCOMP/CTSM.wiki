@@ -1034,4 +1034,9 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Larger than roundoff changes ONLY in hillslope mode and only in the test-suites
   * Due to changes to the test setup for compatibility: includes changing mesh file and hillslope data for some tests/testmods
 
+* ctsm5.3.005: Hardcoded tuning adjustments for Leung_2024 dust emissions
+  * Larger than roundoff changes to the dust emission fields, all other fields remain untouched
+  * Code configurations affected on all platforms and compilers: clm6_0 when using the Leung_2024 method
+
+
 (When to use Answer-changing test process?)
