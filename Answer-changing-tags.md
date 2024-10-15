@@ -1038,5 +1038,12 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * Larger than roundoff changes to the dust emission fields, all other fields remain untouched
   * Code configurations affected on all platforms and compilers: clm6_0 when using the Leung_2024 method
 
+* ctsm5.3.007: Clm60 finidat updates for ne30, f09, f19 grids
+  * Answer changes are larger than roundoff/same climate for clm6/clm51 cases (clm51 is going away soon)
+
+* ctsm5.3.008: PPE change to sa_leaf in CanopyFluxesMod.F90
+  * Answer changes are larger than roundoff/same climate as explained in this post
+    https://github.com/ESCOMP/CTSM/issues/2777#issuecomment-2371697380
+  * Diagnostics: https://webext.cgd.ucar.edu/I2000/ctsm53n04ctsm52028_f09_saleaf/lnd/ctsm53n04ctsm52028_f09_saleaf_2000_2001_2004-ctsm53n04ctsm52028_f09_2000_2001_2004/setsIndex.html
 
 (When to use Answer-changing test process?)
