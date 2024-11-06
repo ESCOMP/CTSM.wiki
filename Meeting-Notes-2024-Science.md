@@ -1,5 +1,22 @@
 # 2024 CTSM science meeting notes
 
+# Nov 7
+### Updates and Announcements (5 minutes)
+- Welcome:
+- Wins: 
+  - Bill with > 15 years at NCAR! [Bill's bio on sundog here](https://sundog.ucar.edu/page/9269)
+  - Keith with > 25 years at NCAR!  [Keith's bio here](https://sundog.ucar.edu/page/9230)
+  - Gordon with > 35 years at NCAR!  [Gordon's bio here](https://sundog.ucar.edu/page/9250)
+
+### CLM6 updates, information sharing and idea exchange [Slides](https://docs.google.com/presentation/d/1LFDrnd9tDD1i8JMNp01YPP6Jbmv4q0l8QH3jaBsfsx0/edit?usp=sharing)
+- CLM6 PPE
+  - Github: [NCAR/ctsm6_ppe](https://github.com/NCAR/ctsm6_ppe)
+  - Wiki: [Documentation](https://docs.google.com/document/d/1eLkpUUczugLLXmo9_NleE310kFDhN7xiUZpo19xBoWI/edit?usp=sharing)
+  - [History tapes](https://docs.google.com/spreadsheets/d/1yyv_GCZW5rLhyamLEzFPo79yft9yBqS4fqQKeXDhUvw/edit?usp=drive_link)
+- Crop model improvements
+- CLM-FATES SP calibration
+- CLM6 timeline for CESM3
+
 # Oct 9
 ### Updates and Announcements (10 minutes)
 - Welcome:
