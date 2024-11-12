@@ -1046,4 +1046,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
     https://github.com/ESCOMP/CTSM/issues/2777#issuecomment-2371697380
   * Diagnostics: https://webext.cgd.ucar.edu/I2000/ctsm53n04ctsm52028_f09_saleaf/lnd/ctsm53n04ctsm52028_f09_saleaf_2000_2001_2004-ctsm53n04ctsm52028_f09_2000_2001_2004/setsIndex.html
 
+* ctsm5.3.011: Improve handling of cold-start finidat
+  * New climate in FATES cold-start runs with finidat (slevis comment: "cold-start" here may mean "startup")
+
 (When to use Answer-changing test process?)
