@@ -1049,4 +1049,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.3.011: Improve handling of cold-start finidat
   * New climate in FATES cold-start runs with finidat (slevis comment: "cold-start" here may mean "startup")
 
+* ctsm5.3.012: Update fates tag
+  * Round-off differences for FATES compsets where fire is active
+
 (When to use Answer-changing test process?)
