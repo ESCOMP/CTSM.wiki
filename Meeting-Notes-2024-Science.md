@@ -1,5 +1,17 @@
 # 2024 CTSM science meeting notes
 
+# Nov 14
+### Updates and Announcements (5 minutes)
+- Welcome:
+- Wins: 
+
+### Data nugget (15 minutes)
+- slightly longer, as I'd appreciate feedback on nitrogen fixation experiment [LMWG-dev discussion](https://github.com/NCAR/LMWG_dev/discussions/73) and [draft PR](https://github.com/ESCOMP/CTSM/pull/2869)
+
+### Land model calibration: effects on the coupled system [Slides](https://docs.google.com/presentation/d/1emmbYYKIHJboW-j5M-loQiVv1dsqGuw_trgAVCJsBcc/edit?usp=sharing)
+- See also [Claire's paper](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL108372).
+
+
 # Nov 7
 ### Updates and Announcements (5 minutes)
 - Welcome:
