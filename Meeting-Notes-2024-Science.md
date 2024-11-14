@@ -7,6 +7,7 @@
 - Announcements: 
   - Continue spending on P93300641 project account through end of Nov., _we have some 'free' hours on derecho._
   - Starting Dec 1 all charges should go to P93300041, (the 641 account won't work)
+  - Ideas for 1-slide highlight(s) from TSS for CGD Town Hall on Monday
 
 ### Data nugget (15 minutes)
 - slightly longer, as I'd appreciate feedback on nitrogen fixation experiment [LMWG-dev discussion](https://github.com/NCAR/LMWG_dev/discussions/73) and [draft PR](https://github.com/ESCOMP/CTSM/pull/2869)
