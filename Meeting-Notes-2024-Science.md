@@ -3,7 +3,11 @@
 # Nov 14
 ### Updates and Announcements (5 minutes)
 - Welcome:
+  - Tom B, Univ of FL (maybe joining)
+
 - Wins: 
+  - Samar gave a nice presentation at the CGD exchange.
+
 - Announcements: 
   - Continue spending on P93300641 project account through end of Nov., _we have some 'free' hours on derecho._
   - Starting Dec 1 all charges should go to P93300041, (the 641 account won't work)
