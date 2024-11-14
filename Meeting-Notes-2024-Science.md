@@ -4,6 +4,9 @@
 ### Updates and Announcements (5 minutes)
 - Welcome:
 - Wins: 
+- Announcements: 
+  - Continue spending on P93300641 project account through end of Nov., _we have some 'free' hours on derecho._
+  - Starting Dec 1 all charges should go to P93300041, (the 641 account won't work)
 
 ### Data nugget (15 minutes)
 - slightly longer, as I'd appreciate feedback on nitrogen fixation experiment [LMWG-dev discussion](https://github.com/NCAR/LMWG_dev/discussions/73) and [draft PR](https://github.com/ESCOMP/CTSM/pull/2869)
