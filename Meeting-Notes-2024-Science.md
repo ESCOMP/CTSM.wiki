@@ -1,5 +1,21 @@
 # 2024 CTSM science meeting notes
 
+# Dec 5
+### Updates and Announcements (15 minutes)
+- Welcome:
+
+- Wins: 
+  - Guoqiang got a job at Wuhan University, China.  Starting Feb 2025!
+
+- Announcements: 
+  - All charges should go to P93300041, (the 641 account won't work)
+  - Update on land parameterization & more.
+  - Coupled model updates, if needed?
+
+### Data nugget (40 minutes)
+- [Share 1-slide](https://docs.google.com/presentation/d/1nl1xB4dlV-FUGAjwFKoeXU0Cw_ryoBYiQ6caKxnVdfg/edit?usp=sharing) about what you'll be doing at AGU.
+
+
 # Nov 14
 ### Updates and Announcements (5 minutes)
 - Welcome:
