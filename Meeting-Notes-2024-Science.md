@@ -5,11 +5,12 @@
 - Welcome:
 
 - Wins: 
-  - Guoqiang got a job at Wuhan University, China.  Starting Feb 2025!
+  - Guoqiang got a job at Wuhan University, China.  Starting Feb 2025
+  - Linnia completed the Latin hypercube experiment for CLM6 parameterization (3 M hours & >14 TB data)
 
 - Announcements: 
   - All charges should go to P93300041, (the 641 account won't work)
-  - Update on land parameterization & more.
+  - Update on land parameterization & more
   - Coupled model updates, if needed?
 
 ### Data nugget (40 minutes)
