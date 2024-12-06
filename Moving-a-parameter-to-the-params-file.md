@@ -40,6 +40,8 @@ work, you only need to do this for that version of the file. However, if
 you are using multiple physics versions (e.g., CLM45 and CLM50), then
 you will need to repeat this process for each version.**
 
+UPDATE: Execute "conda activate ctsm_pylib" before the ncdump to get the file that you expect.
+
 Next, dump the full contents of this file to a text file. In the
 following, `-p 9,17` is important to ensure that you write full
 precision of real-valued values (otherwise, the new parameter file will
