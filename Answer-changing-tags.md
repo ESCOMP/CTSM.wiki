@@ -1052,4 +1052,7 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.3.012: Update fates tag
   * Round-off differences for FATES compsets where fire is active
 
+* ctsm5.3.015: Update cdeps with cam7 nextsw cday changes
+  * Larger than roundoff/same climate DIFFs relative to baseline for compsets with DATM^CPLHIST
+
 (When to use Answer-changing test process?)
