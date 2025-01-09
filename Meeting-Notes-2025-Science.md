@@ -1,0 +1,23 @@
+# 2025 CTSM science meeting notes
+
+# Jan 9
+### Updates and Announcements (10 minutes)
+- Welcome:
+
+- Wins: 
+  - Baby Enzo joined Danica, Jon & Tiko on Saturday
+  - Gordon's analysis of [trends in CESM2-LE](https://www.nature.com/articles/s41612-024-00878-w) published
+  - CLM-Urban team published [paper transient urban extent and properties](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024MS004380), led by Yuan Sun
+
+- Announcements: 
+  - Land & BGC Winter working group February 24-26
+    - [registration is open](https://www.cesm.ucar.edu/events/working-groups/2025), talks requested by February 7
+  - [CESM Tutorial application](https://www.cesm.ucar.edu/events/tutorials/cesm/apply) open, due Feb 3
+
+### Data nugget (10 minutes)
+
+### Latest simulations & diagnostics (40 minutes)
+See issues and discussion on:
+- [LMWG_dev](https://github.com/NCAR/LMWG_dev)
+- [CESM_dev](https://github.com/NCAR/CESM_dev) 
+- [AMGW_dev](https://github.com/NCAR/AMWG_dev)
