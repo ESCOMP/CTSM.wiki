@@ -21,3 +21,5 @@ See issues and discussion on:
 - [LMWG_dev](https://github.com/NCAR/LMWG_dev)
 - [CESM_dev](https://github.com/NCAR/CESM_dev) 
 - [AMGW_dev](https://github.com/NCAR/AMWG_dev)
+
+[Slides to share](https://docs.google.com/presentation/d/1OauQGev47tdaZQZKwtECCnw0y23HzzY4s7hWZFTZSfY/edit?usp=sharing)
