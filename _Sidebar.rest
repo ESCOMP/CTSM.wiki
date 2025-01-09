@@ -45,6 +45,9 @@
 * Meetings
 
   * `2024 CTSM science meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2025-Science>`_
+
+  * `2024 CTSM science meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2024-Science>`_
 
   * `2024 CTSM software engineering meeting notes 
