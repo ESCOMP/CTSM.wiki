@@ -1055,4 +1055,9 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 * ctsm5.3.015: Update cdeps with cam7 nextsw cday changes
   * Larger than roundoff/same climate DIFFs relative to baseline for compsets with DATM^CPLHIST
 
+* ctsm5.3.017: Merge tmp-241219 branch to master (includes three tmp-241219 branch tags)
+  * Of the three tags, the second (a FATES tag update) includes science and bug fix updates since the last fates tag update
+  * This results in non-B4B changes that differ as expected
+  * Also see b4b caveat in the CTSM ChangeLog under Answer changes for tag tmp-241219.n01.ctsm5.3.016
+
 (When to use Answer-changing test process?)
