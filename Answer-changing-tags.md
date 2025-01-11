@@ -1060,4 +1060,10 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
   * This results in non-B4B changes that differ as expected
   * Also see b4b caveat in the CTSM ChangeLog under Answer changes for tag tmp-241219.n01.ctsm5.3.016
 
+* ctsm5.3.018: Change history time to be the middle of the time bounds
+  * Changes answers only for the time variable
+  * BUT we see diffs in mosart and cpl output that will be eliminated later in the series of "history" tags (expect ctsm5.3.020) that are discussed here:
+https://github.com/ESCOMP/CTSM/pull/2838#issuecomment-2477608383
+https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
+
 (When to use Answer-changing test process?)
