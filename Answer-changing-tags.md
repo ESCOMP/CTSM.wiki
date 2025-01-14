@@ -1062,8 +1062,11 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 
 * ctsm5.3.018: Change history time to be the middle of the time bounds
   * Changes answers only for the time variable
-  * BUT we see diffs in mosart and cpl output that will be eliminated later in the series of "history" tags (expect ctsm5.3.020) that are discussed here:
+  * BUT we see diffs in mosart and cpl output that will be eliminated later in the series of "history" tags (expect ctsm5.3.021) that are discussed here:
 https://github.com/ESCOMP/CTSM/pull/2838#issuecomment-2477608383
 https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
+
+* ctsm5.3.019: Stop running 0th time step
+  * Startup and hybrid simulations, both of which used the 0th time step until ctsm5.3.018, show changes greater than roundoff, same climate
 
 (When to use Answer-changing test process?)
