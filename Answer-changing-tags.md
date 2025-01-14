@@ -1068,5 +1068,6 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 
 * ctsm5.3.019: Stop running 0th time step
   * Startup and hybrid simulations, both of which used the 0th time step until ctsm5.3.018, show changes greater than roundoff, same climate
+  * Also read second bullet in ctsm5.3.018
 
 (When to use Answer-changing test process?)
