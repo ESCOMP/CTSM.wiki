@@ -3,10 +3,12 @@
 # Jan 16
 ### Updates and Announcements (10 minutes)
 - Welcome:
-  - Ben B at Univ of WA
-  - 
+  - Ben Buchovecky @ Univ of WA
+  - Shuyue Li @ Univ of ID
 
 - Wins: 
+  - Guoqiang send off gathering tonight at S. Sun
+  - Regridding ne30 output to f09 grid using tools developed by Marit at NorESM. Thanks Rosie!
 
 - Announcements: 
   - Land & BGC Winter working group February 24-26
