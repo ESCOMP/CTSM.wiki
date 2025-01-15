@@ -19,6 +19,8 @@
   - Sam Levis: time updates in latest CTSM5.3 tags & what it means for your workflows (preliminary)
   - [Slides on google drive](https://docs.google.com/presentation/d/1a1G0b3bBP9doKc4iAa7N73RdQu0bZ75p28JXMt_KJ-E/edit?usp=sharing)
 
+### Amy Liu (& UW team)
+ - Photosynthesis response to perturbed Medlyn slope parameter in land-only and land-atm runs
 
 # Jan 9
 ### Updates and Announcements (10 minutes)
