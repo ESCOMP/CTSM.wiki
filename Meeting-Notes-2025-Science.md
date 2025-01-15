@@ -1,5 +1,23 @@
 # 2025 CTSM science meeting notes
 
+# Jan 16
+### Updates and Announcements (10 minutes)
+- Welcome:
+  - Ben B at Univ of WA
+  - 
+
+- Wins: 
+
+- Announcements: 
+  - Land & BGC Winter working group February 24-26
+    - [registration is open](https://www.cesm.ucar.edu/events/working-groups/2025), talks requested by February 7
+  - [CESM Tutorial application](https://www.cesm.ucar.edu/events/tutorials/cesm/apply) open, due Feb 3
+
+### Data nugget (10 minutes)
+  - Sam Levis: time updates in latest CTSM5.3 tags & what it means for your workflows (preliminary)
+  - [Slides on google drive](https://docs.google.com/presentation/d/1a1G0b3bBP9doKc4iAa7N73RdQu0bZ75p28JXMt_KJ-E/edit?usp=sharing)
+
+
 # Jan 9
 ### Updates and Announcements (10 minutes)
 - Welcome:
