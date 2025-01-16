@@ -9,7 +9,7 @@
 - Wins: 
   - Guoqiang send off gathering tonight at S. Sun
   - Regridding ne30 output to f09 grid using tools developed by Marit at NorESM. Thanks Rosie!
-  - Yifan's paper using CLM in RASM over Alaska [published in JGR-A](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2024JD041185)
+  - Yifan's paper using CTSM in RASM over Alaska [published in JGR-A](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2024JD041185)
 
 - Announcements: 
   - Land & BGC Winter working group February 24-26
