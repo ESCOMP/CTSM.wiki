@@ -44,10 +44,13 @@ cd bld/unit_testers
 ./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm5_0 -pb clm5_0
 ./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm6_0 -pb clm6_0
 ```
+It may help to send these comparisons to files and to use grep or other tools to filter out expected changes to help unexpected changes stand out.
 - Similarly compare namelists between the previous tag that had ctsm_sci testing on it and what will become the new minor version update
 - Similarly compare namelists between the previous minor version tag and what will become the new minor version update
 
 Make sure that the changes appear as expected.
+
+- Compare new versus old parameter files using "cprnc -m" to see if fields were changed as expected.
 
 ### When a new physics version option is added
 
