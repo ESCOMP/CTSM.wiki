@@ -27,7 +27,7 @@ A workplan of assignments for people to accomplish the list of requirements shou
 - Compare baseline test namelists between previous ctsm_sci testrun and new tag (make sure differences are expected)
 
 ``` shell
-cd bld/unit_tests
+cd bld/unit_testers
 ./cmp_baseline_lnd_in_files <previous_tag> <new_tag>
 ```
 
