@@ -16,10 +16,10 @@
 ### Data nugget (10 minutes)
   - 
 
-### ISIMIP
+### ISIMIP (< 20 minutes)
   - Sam Rabin: Introduction and questions from the steering committee
 
-### Latest land only parameterization
+### Latest land only parameterization (20 minutes)
   - Sam Levis, Linnia & Will - looking at historical results from our [latest PPE informed land parameterization](https://github.com/NCAR/LMWG_dev/issues/89)
 
 # Jan 16
