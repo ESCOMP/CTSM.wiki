@@ -1,5 +1,27 @@
 # 2025 CTSM science meeting notes
 
+# Feb 6
+### Updates and Announcements (10 minutes)
+- Welcome:
+
+- Wins:
+  - CTSM5.3 release tag made, see [new features in this latest model update](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.3.021)
+  - Skeleton of an end-to-end workflow for python based Land Diagnostics using ADF.  Look for opportunities to contribute!
+
+- Announcements: 
+  - Land & BGC Winter working group February 24-26
+    - [registration is open](https://www.cesm.ucar.edu/events/working-groups/2025), talks requested by February 7
+  - [CESM Tutorial application](https://www.cesm.ucar.edu/events/tutorials/cesm/apply) open, due Feb 7
+
+### Data nugget (10 minutes)
+  - 
+
+### ISIMIP
+  - Sam Rabin: Introduction and questions from the steering committee
+
+### Latest land only parameterization
+  - Sam Levis, Linnia & Will - looking at historical results from our [latest PPE informed land parameterization](https://github.com/NCAR/LMWG_dev/issues/89)
+
 # Jan 16
 ### Updates and Announcements (10 minutes)
 - Welcome:
