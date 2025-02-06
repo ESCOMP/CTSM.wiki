@@ -1062,12 +1062,16 @@ cime_config/usermods_dirs/NEON/defaults/shell_commands in https://github.com/ESC
 
 * ctsm5.3.018: Change history time to be the middle of the time bounds
   * Changes answers only for the time variable
-  * BUT we see diffs in mosart and cpl output that will be eliminated later in the series of "history" tags (expect ctsm5.3.021) that are discussed here:
+  * BUT we see diffs in mosart and cpl output that get eliminated in the last of the series of "history" tags (ctsm5.3.021: new/standardized metadata in history) and are discussed here:
 https://github.com/ESCOMP/CTSM/pull/2838#issuecomment-2477608383
 https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 
 * ctsm5.3.019: Stop running 0th time step
   * Startup and hybrid simulations, both of which used the 0th time step until ctsm5.3.018, show changes greater than roundoff, same climate
   * Also read second bullet in ctsm5.3.018
+
+* ctsm5.3.022: Update FATES namelist build to avoid Meier2022
+  * Changes answers relative to baseline for some FATES tests. The FATES tag has been updated from sci.1.80.4_api.37.0.0 to sci.1.80.11_api.37.0.0,
+  which includes a number of bug fixes, some of which result in changes to some baselines. Also all tests using Clm60Fates-based compsets have DIFFs due to the roughness method update.
 
 (When to use Answer-changing test process?)
