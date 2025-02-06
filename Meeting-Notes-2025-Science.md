@@ -7,6 +7,7 @@
 - Wins:
   - CTSM5.3 release tag made, see [new features in this latest model update](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.3.021)
   - Skeleton of an end-to-end workflow for [python based Land Diagnostics using ADF](https://github.com/NCAR/ADF/pull/354).  Thanks to the SEWG Hackathon, look for opportunities to contribute!
+  - Sam R has a draft pull request to CUPiD for crop model analysis.
 
 - Announcements: 
   - Land & BGC Winter working group February 24-26
