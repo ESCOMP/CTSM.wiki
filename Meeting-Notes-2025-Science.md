@@ -14,14 +14,11 @@
     - [registration is open](https://www.cesm.ucar.edu/events/working-groups/2025), talks requested by February 7
   - [CESM Tutorial application](https://www.cesm.ucar.edu/events/tutorials/cesm/apply) open, due Feb 7
 
-### Data nugget (10 minutes)
-  - 
-
 ### ISIMIP (< 20 minutes)
   - Sam Rabin: Introduction and questions from the steering committee
   - [Link to ISIMIP slides](https://docs.google.com/presentation/d/1ulzibEnL-tG45tMwH4PMxPIJzaYeLpmSS3qzPe4SqB8/edit?usp=sharing)
 
-### Latest land only parameterization (20 minutes)
+### Latest land only parameterization (30 minutes)
   - Sam Levis, Linnia & Will - looking at historical results from our [latest PPE informed land parameterization](https://github.com/NCAR/LMWG_dev/issues/89)
   - [Intro slides here](https://docs.google.com/presentation/d/18rdAEn-ueuQz5IFOExHLflDUmAJM6Ypt0RLgI2HvUx4/edit?usp=sharing)
 
