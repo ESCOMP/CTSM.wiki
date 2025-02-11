@@ -1074,4 +1074,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Changes answers relative to baseline for some FATES tests. The FATES tag has been updated from sci.1.80.4_api.37.0.0 to sci.1.80.11_api.37.0.0,
   which includes a number of bug fixes, some of which result in changes to some baselines. Also all tests using Clm60Fates-based compsets have DIFFs due to the roughness method update.
 
+* ctsm5.3.024: Change choice of pressure in CLMU building energy model
+  * Some urban variables such as urban 2m air temperature, 2m relative humidity, urban air-conditioning and heating energy fluxes will change slightly. See issue #2755 for details.
+  * slevis from running aux_clm: I see larger differences that seem justified as simulations typically diverge from small initial differences.
+
+
 (When to use Answer-changing test process?)
