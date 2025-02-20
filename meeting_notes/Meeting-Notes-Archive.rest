@@ -1,3 +1,15 @@
+* `2024 CTSM science meeting notes
+  <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2024-Science>`_
+
+* `2024 CTSM software engineering meeting notes 
+  <https://docs.google.com/document/d/1tgDRocjAFF1svWjt0mvjjPaPLFuDZEHLpf4vlGIQs5o>`_
+
+* `2023 CTSM science meeting notes
+  <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2023-Science>`_
+
+* `2023 CTSM software engineering meeting notes
+  <https://github.com/ESCOMP/CTSM/wiki/Meetings-notes-2023-Software>`_
+
 * `2022 CTSM science meeting notes
   <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2022-Science>`_
 
