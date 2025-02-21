@@ -1078,5 +1078,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Some urban variables such as urban 2m air temperature, 2m relative humidity, urban air-conditioning and heating energy fluxes will change slightly. See issue #2755 for details.
   * slevis from running aux_clm: I see larger differences that seem justified as simulations typically diverge from small initial differences.
 
+* ctsm5.3.025: FATES default parameter file update
+  * Changes answers relative to baseline for FATES tests only
+  * Adds parameters for land use grazing, updates the FATES z0mr turbulence parameters for consistency with CLM, adds FATES pft-dependent btran model switches for a forthcoming update, updates the default hydro solver switch to Picard 2D; also updates the default FATES tag which includes two issue fixes and introduces the aforementioned land use grazing capability
+  * fates submodule update: sci.1.80.11_api.37.0.0 -> sci.1.81.0_api.37.1.0
 
 (When to use Answer-changing test process?)
