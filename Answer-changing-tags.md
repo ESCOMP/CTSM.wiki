@@ -1083,4 +1083,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Adds parameters for land use grazing, updates the FATES z0mr turbulence parameters for consistency with CLM, adds FATES pft-dependent btran model switches for a forthcoming update, updates the default hydro solver switch to Picard 2D; also updates the default FATES tag which includes two issue fixes and introduces the aforementioned land use grazing capability
   * fates submodule update: sci.1.80.11_api.37.0.0 -> sci.1.81.0_api.37.1.0
 
+* ctsm5.3.029: Make Bytnerowicz the default nfix_method for clm6
+  * Clm6 Bgc cases differ more than roundoff, likely same climate
+
+*
+
 (When to use Answer-changing test process?)
