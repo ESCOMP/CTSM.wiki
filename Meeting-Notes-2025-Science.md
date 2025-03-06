@@ -4,7 +4,7 @@
 I'd like to have a somewhat more technical discussion on the following topics during our meeting time tomorrow:
 - Reflections on the LWMG and BGCWG meetings last week
 - Roadmap for our next 3 months:
-  - Supported LWMG compsets for the CESM3/CLM6 release
+  - Supported LWMG compsets for the CESM3/CLM6 release: https://github.com/ESCOMP/CTSM/issues/2954
   - Diagnostic and post processing goals we'd also like to provide
   - Preliminary documentation discussion
   - Additional considerations?
