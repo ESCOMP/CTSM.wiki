@@ -12,6 +12,7 @@
 - PFT plots (h1) from unstructured grid are simple!
 
 ### Science and SE Roadmap for our next 3 months:
+[slides](https://docs.google.com/presentation/d/1lEjPEn0tgwHjrg96oYohZkfOSQGE2dAGe8Y1HNqqjQA/edit?usp=sharing)
 - **Supported LWMG compsets** for the CESM3/CLM6 release https://github.com/ESCOMP/CTSM/issues/2954
   - Matvey: there will be scientifically supported compsets for NorESM.  Calibration with GSWP3 or Cru.  See Rosie for more details.
   - also compsets for testing 
