@@ -1,14 +1,25 @@
 # 2025 CTSM science meeting notes
 
-# Mar 6
-I'd like to have a somewhat more technical discussion on the following topics during our meeting time tomorrow:
-- Reflections on the LWMG and BGCWG meetings last week
-- Roadmap for our next 3 months:
-  - Supported LWMG compsets for the CESM3/CLM6 release: https://github.com/ESCOMP/CTSM/issues/2954
-  - Diagnostic and post processing goals we'd also like to provide
-  - Preliminary documentation discussion
-  - Additional considerations?
-  - Plan focused time (sprints, hack-a-thon, etc) for making progress on these goals
+# March 6
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:
+
+- Announcements:
+
+### Data nugget (5 minutes, Will)
+- PFT plots (h1) from unstructured grid are simple!
+
+### Science and SE Roadmap for our next 3 months:
+- **Supported LWMG compsets** for the CESM3/CLM6 release https://github.com/ESCOMP/CTSM/issues/2954
+  - Matvey: there will be scientifically supported compsets for NorESM.  Calibration with GSWP3 or Cru.  See Rosie for more details.
+  - also compsets for testing 
+- **Diagnostic and post processing** goals we'd also like to provide through CUPiD / ADF for Land
+- **Documentation**: Preliminary discussion
+  - [Issue #2113: Documentation of new features needed](https://github.com/ESCOMP/CTSM/issues/2113)
+  - [All open documentation Issues (not devops)](https://github.com/ESCOMP/CTSM/issues?q=is%3Aissue%20state%3Aopen%20label%3Adocumentation%20-label%3Adevops)
+- Assign roles to plan focused time (sprints, hack-a-thon, etc) for making progress on these goals
 
 # Feb 6
 ### Updates and Announcements (10 minutes)
