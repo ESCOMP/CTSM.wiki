@@ -1,5 +1,15 @@
 # 2025 CTSM science meeting notes
 
+# Mar 6
+I'd like to have a somewhat more technical discussion on the following topics during our meeting time tomorrow:
+- Reflections on the LWMG and BGCWG meetings last week
+- Roadmap for our next 3 months:
+  - Supported LWMG compsets for the CESM3/CLM6 release
+  - Diagnostic and post processing goals we'd also like to provide
+  - Preliminary documentation discussion
+  - Additional considerations?
+  - Plan focused time (sprints, hack-a-thon, etc) for making progress on these goals
+
 # Feb 6
 ### Updates and Announcements (10 minutes)
 - Welcome:
