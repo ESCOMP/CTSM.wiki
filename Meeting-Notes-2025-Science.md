@@ -1,4 +1,15 @@
 # 2025 CTSM science meeting notes
+# March 13
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:
+  - CRUJRA default datm for CLM6 physics options (tag CTSM5.3.031)
+
+- Announcements:
+
+### Data Nugget & Discussion (30 minutes+)
+- Sean illustrates new flexibility in handling PFT definitions
 
 # March 6
 ### Updates and Announcements (5 minutes)
