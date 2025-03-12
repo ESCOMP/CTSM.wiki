@@ -5,6 +5,8 @@
 
 - Wins:
   - CRUJRA default datm for CLM6 physics options (tag CTSM5.3.031)
+  - [S2S soil moisture forecast](https://www.nature.com/articles/s41612-025-00987-0) paper published by Duan, Kumar, Maruf, Kavoo et al.
+  - [Fertilization effects on emission driven CESM2](https://www.nature.com/articles/s41467-025-56730-z) simulations published by Lombardozzi, et al.
 
 - Announcements:
 
