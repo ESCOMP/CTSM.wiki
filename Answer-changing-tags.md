@@ -1086,6 +1086,8 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.029: Make Bytnerowicz the default nfix_method for clm6
   * Clm6 Bgc cases differ more than roundoff, likely same climate
 
-*
+* ctsm5.3.033: Add new mimics_fi param = frac of litter inputs bypassing litter pools
+  * Soil C stocks will change - larger than roundoff - in mimics cases with these code and parameter updates
+  * Also, three ciso_cwd_hr tests show diffs because the most recent previous ciso paramfile had roundoff diffs from the rest of the paramfiles for no reason that wwieder and slevis could identify; the new ciso paramfile does not have such diffs
 
 (When to use Answer-changing test process?)
