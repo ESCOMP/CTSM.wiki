@@ -1090,4 +1090,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Soil C stocks will change - larger than roundoff - in mimics cases with these code and parameter updates
   * Also, three ciso_cwd_hr tests show diffs because the most recent previous ciso paramfile had roundoff diffs from the rest of the paramfiles for no reason that wwieder and slevis could identify; the new ciso paramfile does not have such diffs
 
+* ctsm5.3.034: Fixes to enable passing FATES two-stream ERS and ERI restart tests
+  * Answers change for FATES cases only
+  * Answers change trivially due to zenith angle coupling changes and updates to the FATES tag
+
+
 (When to use Answer-changing test process?)
