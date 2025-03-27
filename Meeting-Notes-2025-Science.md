@@ -1,4 +1,23 @@
 # 2025 CTSM science meeting notes
+# March 26
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:
+  - CRUJRA datm option (tag CTSM5.3.032)
+
+- Announcement:
+  - Land Diagnostics Codefest (Thurs April 10, 1:00-4:30 Mountain?)
+    - Introduce, familiarize, improve the Land Diagnostics Framework.
+    - Please reply to the calendar invite if you're interested in contributing.
+
+### Data nugget (15 minutes)
+- Sam Rabin shares update on crop model parameterization.
+
+### CESM Potpourri
+Discussion about land related issues, biases, features in CESM development
+- [Slides here](https://docs.google.com/presentation/d/13-C8NZpoVFXE1D57vuBoiFD_gFQd5SDGchJJC-hXA-U/edit?usp=sharing)
+
 # March 13
 ### Updates and Announcements (5 minutes)
 - Welcome:
