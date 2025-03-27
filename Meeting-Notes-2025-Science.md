@@ -7,6 +7,7 @@
   - CRUJRA datm option (tag CTSM5.3.032)
 
 - Announcement:
+  - [June ESPAT Workshop is open](https://ncarprojects.ucar.edu/S2S-workshop-2025), focusing on land-atmosphere interactions and their role on S2S predictability. Please join if interested
   - Land Diagnostics Codefest (Thurs April 10, 1:00-4:30 Mountain?)
     - Introduce, familiarize, improve the Land Diagnostics Framework.
     - Please reply to the calendar invite if you're interested in contributing.
