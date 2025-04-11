@@ -1094,5 +1094,8 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Answers change for FATES cases only
   * Answers change trivially due to zenith angle coupling changes and updates to the FATES tag
 
+* ctsm5.3.037: Add calculations for GSSUN and GSSHA at night in subroutines Photosynthesis and PhotosynthesisHydraulicStress
+  * Answers change in non-FATES cases for two diagnostic variables: GSSUN and GSSHA
+
 
 (When to use Answer-changing test process?)
