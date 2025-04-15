@@ -1,4 +1,20 @@
 # 2025 CTSM science meeting notes
+
+# April 17
+### Updates and Announcements (5 minutes)
+- Welcome:
+
+- Wins:
+  - LMWG Code fest was both fun and productive with three PRs merged.  Thanks to everyone who joined.
+  - [Adrien's paper](https://tc.copernicus.org/articles/19/1539/2025/) on Sturm snow thermal properties published
+
+- Announcements
+  - [CESM workshop: Call for abstracts](https://www.cesm.ucar.edu/events/workshops/cesm) open & 52 days away.
+
+### Data Nugget?
+
+### PPE updates & discussion
+
 # March 27
 ### Updates and Announcements (5 minutes)
 - Welcome:
