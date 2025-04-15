@@ -15,6 +15,9 @@
 
 ### PPE updates & discussion
 
+# April 10
+- no meeting, Land Diagnostics Codefest scheduled instead
+
 # March 27
 ### Updates and Announcements (5 minutes)
 - Welcome:
