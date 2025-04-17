@@ -30,6 +30,8 @@
   
   * `CTSM, CLM, FATES <https://github.com/ESCOMP/CTSM/wiki/Model-Tutorials>`_
 
+  * `CTSM's custom Python environment <https://github.com/ESCOMP/CTSM/wiki/CTSM's-custom-Python-environment>`_
+
 * Development guides
 
   CTSM Users:
