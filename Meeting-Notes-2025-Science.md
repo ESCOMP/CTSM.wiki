@@ -1,7 +1,7 @@
 # 2025 CTSM science meeting notes
 
 # April 17
-### Updates and Announcements (5 minutes)
+### Updates and Announcements (10 minutes)
 - Welcome:
   - Aya Lalou 
   - Maoya Bassiouni 
@@ -16,10 +16,10 @@
   - Sam Rabin made updates to ctsm_pylib conda environment.  See [this wiki page](https://github.com/ESCOMP/CTSM/wiki/CTSM%27s-custom-Python-environment), also basic docs on [CTSM Users Guide](https://escomp.github.io/ctsm-docs/versions/master/html/users_guide/using-clm-tools/using-ctsm-pylib.html?highlight=conda).
   - [CESM workshop: Call for abstracts](https://www.cesm.ucar.edu/events/workshops/cesm) open & 52 days away.
 
-### Data Nugget?
+### Data Nugget (10 minutes)
   - Andy and hydrology PPE
 
-### PPE updates & discussion
+### PPE updates & discussion (40 minutes)
   - [Slides here](https://docs.google.com/presentation/d/1eDLAyt6iBMyYFh42j_A_c8Zubl-i2ktVdoXEDXByKCI/edit?pli=1#slide=id.g34eb668dfdb_0_110)
 
 # April 10
