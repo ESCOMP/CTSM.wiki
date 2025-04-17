@@ -6,13 +6,14 @@
   - Aya Lalou 
   - Maoya Bassiouni 
 - Wins:
+  - [Adrien's paper](https://tc.copernicus.org/articles/19/1539/2025/) on Sturm snow thermal properties published
+  - Jinmu Luo ran a full historical case with his NO3 changes with the latest CTSM dev tag.
   - CESM3 simulation #147 hasn't had a Lab Sea freeze, working on Greenland melt bias.
   - Peter (nearly) has data processed for CMIP7 land use getting us ready for CTSM5.4 minor release tag.
-  - [Adrien's paper](https://tc.copernicus.org/articles/19/1539/2025/) on Sturm snow thermal properties published
-  - LMWG Code fest was both fun and productive with four PRs opened and two merged.  Thanks to everyone who joined.
+  - Land Diagnostics Code Fest was both fun and productive with four PRs opened and two merged.  Thanks to everyone who joined.
 
 - Announcements
-  - Updates to ctsm_py conda environment, thanks Sam Rabin!  See Sam's email, also basic docs on [CTSM Users Guide](https://escomp.github.io/ctsm-docs/versions/master/html/users_guide/using-clm-tools/using-ctsm-pylib.html?highlight=conda).
+  - Sam Rabin made updates to ctsm_pylib conda environment.  See [this wiki page](https://github.com/ESCOMP/CTSM/wiki/CTSM%27s-custom-Python-environment), also basic docs on [CTSM Users Guide](https://escomp.github.io/ctsm-docs/versions/master/html/users_guide/using-clm-tools/using-ctsm-pylib.html?highlight=conda).
   - [CESM workshop: Call for abstracts](https://www.cesm.ucar.edu/events/workshops/cesm) open & 52 days away.
 
 ### Data Nugget?
