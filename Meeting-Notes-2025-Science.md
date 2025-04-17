@@ -3,17 +3,23 @@
 # April 17
 ### Updates and Announcements (5 minutes)
 - Welcome:
-
+  - Aya Lalou 
+  - Maoya Bassiouni 
 - Wins:
-  - LMWG Code fest was both fun and productive with three PRs merged.  Thanks to everyone who joined.
+  - CESM3 simulation #147 hasn't had a Lab Sea freeze, working on Greenland melt bias.
+  - Peter (nearly) has data processed for CMIP7 land use getting us ready for CTSM5.4 minor release tag.
   - [Adrien's paper](https://tc.copernicus.org/articles/19/1539/2025/) on Sturm snow thermal properties published
+  - LMWG Code fest was both fun and productive with four PRs opened and two merged.  Thanks to everyone who joined.
 
 - Announcements
+  - Updates to ctsm_py conda environment, thanks Sam Rabin!  See Sam's email, also basic docs on [CTSM Users Guide](https://escomp.github.io/ctsm-docs/versions/master/html/users_guide/using-clm-tools/using-ctsm-pylib.html?highlight=conda).
   - [CESM workshop: Call for abstracts](https://www.cesm.ucar.edu/events/workshops/cesm) open & 52 days away.
 
 ### Data Nugget?
+  - Andy and hydrology PPE
 
 ### PPE updates & discussion
+  - [Slides here](https://docs.google.com/presentation/d/1eDLAyt6iBMyYFh42j_A_c8Zubl-i2ktVdoXEDXByKCI/edit?pli=1#slide=id.g34eb668dfdb_0_110)
 
 # April 10
 - no meeting, Land Diagnostics Codefest scheduled instead
