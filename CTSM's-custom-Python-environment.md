@@ -6,7 +6,7 @@ The new `ctsm_pylib` conda environment will be incompatible with our tools from 
 ./py_env_create -r ctsm_pylib_old
 ```
 
-This will first rename your existing `ctsm_pylib` to `ctsm_pylib_old`, then install the Python 3.13.2 version as `ctsm_pylib`. (If you’re not sure whether you already have `ctsm_pylib` installed, you can still use that command—it will just skip the rename step.)
+This will first rename your existing `ctsm_pylib` to `ctsm_pylib_old`, then install the Python 3.13.2 version as `ctsm_pylib`. (If you’re not sure whether you already have `ctsm_pylib` installed, you can still use that command—it will just stop if you do, and otherwise will install as usual.)
 
 Information about additional `py_env_create` options—including how to install a fresh copy of the old conda environment—can be found like so:
 
