@@ -17,7 +17,7 @@
   - [CESM workshop: Call for abstracts](https://www.cesm.ucar.edu/events/workshops/cesm) open & 52 days away.
 
 ### Data Nugget (10 minutes)
-  - Andy and hydrology PPE
+  - Andy and hydrology PPE [Slides here](https://docs.google.com/presentation/d/1Lab2SY02O2_H78Fnhpn-1-kRitMt8rbf/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
 
 ### PPE updates & discussion (40 minutes)
   - [Slides here](https://docs.google.com/presentation/d/1eDLAyt6iBMyYFh42j_A_c8Zubl-i2ktVdoXEDXByKCI/edit?pli=1#slide=id.g34eb668dfdb_0_110)
