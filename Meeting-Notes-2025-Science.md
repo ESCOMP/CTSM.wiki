@@ -1,5 +1,8 @@
 # 2025 CTSM science meeting notes
 
+# April 24
+- quick check in to plan upcoming simulations for CTSM5.4 datasets
+
 # April 17
 ### Updates and Announcements (10 minutes)
 - Welcome:
