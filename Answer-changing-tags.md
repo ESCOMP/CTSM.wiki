@@ -1097,5 +1097,8 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.037: Add calculations for GSSUN and GSSHA at night in subroutines Photosynthesis and PhotosynthesisHydraulicStress
   * Answers change in non-FATES cases for two diagnostic variables: GSSUN and GSSHA
 
+* ctsm5.3.039: Create driver data structure for SP mode
+  * All FATES SP cases (FATES-SP on) give greater than round-off DIFF in TLAI, TSAI, and HTOP, as well as a number of variables related to dust and those that used TLAI, TSAI, and HTOP for physics calculations in CTSM. Notably, no vegetation-related variables (i.e. FATES_GPP, EFLX_LH_TOT etc.) changed.
+
 
 (When to use Answer-changing test process?)
