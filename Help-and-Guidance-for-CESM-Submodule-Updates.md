@@ -35,7 +35,7 @@ As part of looking at the testdb from above, look to see which alpha tags docume
 
 # Suggestion 3 -- look at CESM nightly testing with latest submodules
 
-Nightly tests appear on Derecho here:
+Nightly tests appear on Derecho here (it runs the aux_cime_baselines testlist):
 
 /glade/derecho/scratch/fischer/nightly
 
