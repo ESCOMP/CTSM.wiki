@@ -32,3 +32,15 @@ For completed tags, this shows you the submodules that were tested together.
 # Suggestion 2 -- look for dependencies in the testdb
 
 As part of looking at the testdb from above, look to see which alpha tags document dependencies between submodules.
+
+# Suggestion 3 -- look at CESM nightly testing with latest submodules
+
+Nightly tests appear on Derecho here:
+
+/glade/derecho/scratch/fischer/nightly
+
+With the date of the test as MMDDYYY and with the tests run
+
+The code being tested is here:
+
+/glade/u/home/fischer/code/cesm3_nightly_tests
