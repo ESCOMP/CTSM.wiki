@@ -1100,5 +1100,7 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.039: Create driver data structure for SP mode
   * All FATES SP cases (FATES-SP on) give greater than round-off DIFF in TLAI, TSAI, and HTOP, as well as a number of variables related to dust and those that used TLAI, TSAI, and HTOP for physics calculations in CTSM. Notably, no vegetation-related variables (i.e. FATES_GPP, EFLX_LH_TOT etc.) changed.
 
+* ctsm5.3.042: Update FATES tag, tests and address namelist option bug
+  * Only FATES tests show changes in answers due to updating the fates tag which includes bug fixes and science updates
 
 (When to use Answer-changing test process?)
