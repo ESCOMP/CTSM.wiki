@@ -25,7 +25,7 @@ Guidelines for the CTSM Software Engineering team that bring developments into t
     ](<https://github.com/ESCOMP/CTSM/wiki/CTSM-development-workflow>)
 
   * [Help and recommendations for updating CESM submodules
-    ](<https://github.com/ESCOMP/CTSM/wiki/cesm_submodule_update_guidelines>)
+    ](<https://github.com/ESCOMP/CTSM/wiki/Help-and-Guidance-for-CESM-Submodule-Updates>)
 
   * [Testing and PR high-level workflow
     ](<https://github.com/ESCOMP/CTSM/wiki/CTSM-Testing-and-PR-high-level-workflow>)
