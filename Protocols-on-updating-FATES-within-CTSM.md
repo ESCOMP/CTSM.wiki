@@ -115,7 +115,7 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 ### Integrator
 If integrator didn't do the testing:
 1. Review the PR, if needed
-1. Make sure .gitmodules is pointing to a NGEET FATES tag and not a personal branch/hash
+1. The git-fleximod workflow will already have checked that no personal repositories are pointed to
 1. Double check that the fates version used for the baselines is the same as in .gitmodules for the PR
 1. Make sure the testing baselines were run and have standard names and are on: izumi, and Derecho for both aux_clm and fates tests
 1. OPTIONAL: Double check test results are as expected (looking at the their test cases, found either by them giving the directory names in the PR or by looking at the tail of CaseDocs/lnd_in for the directory name in the a test for the baseline)
