@@ -1,5 +1,17 @@
 # 2025 CTSM science meeting notes
 
+## May 
+
+### Updates and Announcements (10 minutes)
+- Welcome:
+- Wins:
+- Announcements
+
+### Data Nugget (10 minutes)
+  - Maoya shares some research interests
+
+### Aya shares here phenology ML work (40 minutes)
+
 # April 24
 - quick check in to plan upcoming simulations for CTSM5.4 datasets
 
