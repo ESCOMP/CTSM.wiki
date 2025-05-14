@@ -8,7 +8,7 @@
 - Announcements
 
 ### Data Nugget (10 minutes)
-  - Maoya shares some research interests
+  - Maoya Bassiouni will present on the FLUXNET ART project she is leading: FLUXNET is blending art and science to empower society to feel and understand ecosystem dynamics and environmental change.  See: https://fluxnetart.github.io/ and https://www.instagram.com/fluxnet.art/
 
 ### Aya shares here phenology ML work (40 minutes)
 
