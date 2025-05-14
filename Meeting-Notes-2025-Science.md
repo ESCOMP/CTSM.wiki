@@ -13,7 +13,7 @@
 ### Data Nugget (10 minutes)
   - Maoya Bassiouni will present on the FLUXNET ART project she is leading: FLUXNET is blending art and science to empower society to feel and understand ecosystem dynamics and environmental change.  See: https://fluxnetart.github.io/ and https://www.instagram.com/fluxnet.art/
 
-### Aya shares here phenology ML work (40 minutes)
+### Aya Lahlou will share on her phenology ML work that she's doing as part of LEAP. (40 minutes)
 
 ## April 24
 - quick check in to plan upcoming simulations for CTSM5.4 datasets
