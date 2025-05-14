@@ -3,16 +3,19 @@
 ## May 15
 
 ### Updates and Announcements (10 minutes)
-- Welcome:
+- Welcome:  
+  - Fang Li is back!
 - Wins:
-- Announcements
+
+- Announcements:
+  - CESM Workshop agenda should be posted soon.  [Please register](https://www.cesm.ucar.edu/events/workshops) if you haven't already
 
 ### Data Nugget (10 minutes)
   - Maoya Bassiouni will present on the FLUXNET ART project she is leading: FLUXNET is blending art and science to empower society to feel and understand ecosystem dynamics and environmental change.  See: https://fluxnetart.github.io/ and https://www.instagram.com/fluxnet.art/
 
 ### Aya shares here phenology ML work (40 minutes)
 
-# April 24
+## April 24
 - quick check in to plan upcoming simulations for CTSM5.4 datasets
 
 # April 17
