@@ -5,7 +5,11 @@
 ### Updates and Announcements (10 minutes)
 - Welcome:  
   - Fang Li is back!
+  - Yifan Cheng visiting ACOM and CGD from UIUC 
+
 - Wins:
+  - LDF PRs from Meg and Naoki enable regional plots and calculating climatologies that != full time series 
+  - CTSM5.4 datasets look good ([CTSM_dev issue](https://github.com/NCAR/LMWG_dev/issues/100), [Diags](https://webext.cgd.ucar.edu/I20TR/ctsm53041_54surfdata_snowTherm_100_HIST/lnd/ctsm53041_54surfdata_snowTherm_100_HIST_2004_2023-ctsm53041_54surfdata_glcMods_099_HIST_2004_2023/setsIndex.html) & [ILAMB](https://webext.cgd.ucar.edu/I20TR/ctsm53041_54surfdata_snowTherm_100_HIST/lnd/_build_snowThermI100/).  We'll talk more about this next week.
 
 - Announcements:
   - CESM Workshop agenda should be posted soon.  [Please register](https://www.cesm.ucar.edu/events/workshops) if you haven't already
