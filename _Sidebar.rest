@@ -67,11 +67,3 @@
 
   * `Overhauling memory allocation and filters
     <https://github.com/ESCOMP/CTSM/wiki/Overhauling-memory-allocation-and-filters>`_
-
-* Editing documentation (tech note, user's guide)
-
-  * `Directions for editing documentation
-    <https://github.com/ESCOMP/CTSM/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx>`_
-
-  * `CLM5 tech note organization and writing assignments <https://github.com/ESCOMP/CTSM/wiki/CLM5-Technical-Note---Organization-and-Writing-Assignments>`_
-
