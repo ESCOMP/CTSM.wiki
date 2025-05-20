@@ -79,8 +79,5 @@
   * `Directions for math
     <https://github.com/ESCOMP/CTSM/wiki/Directions-for-Math>`_
 
-  * `Directions for using an R tool to create simple rst tables
-    <https://github.com/ESCOMP/CTSM/wiki/Using-R-tool-to-generate-simple-rst-tables>`_
-
   * `CLM5 tech note organization and writing assignments <https://github.com/ESCOMP/CTSM/wiki/CLM5-Technical-Note---Organization-and-Writing-Assignments>`_
 
