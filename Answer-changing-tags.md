@@ -1103,4 +1103,8 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.042: Update FATES tag, tests and address namelist option bug
   * Only FATES tests show changes in answers due to updating the fates tag which includes bug fixes and science updates
 
+* ctsm5.3.045: FATES default parameter update for API 40
+  * Answers differ in FATES tests only
+  * FIELDLIST differences due to competetive exclusion parameter update triggering inclusion of a previously inactive history output. Numerical preciscion differences in a subset of carbon flux outputs. Long term tests demonstrate roundoff differences propagated due to competetive exclusion parameter update.
+
 (When to use Answer-changing test process?)
