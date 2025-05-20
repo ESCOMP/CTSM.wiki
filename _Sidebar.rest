@@ -73,8 +73,5 @@
   * `Directions for editing documentation
     <https://github.com/ESCOMP/CTSM/wiki/Directions-for-editing-CLM-documentation-on-github-and-sphinx>`_
 
-  * `Directions for linking between chapters/sections
-    <https://github.com/ESCOMP/CTSM/wiki/Directions-for-linking-between-chapters-sections-and-linking-to-a-reference-in-Restructured-Text>`_
-
   * `CLM5 tech note organization and writing assignments <https://github.com/ESCOMP/CTSM/wiki/CLM5-Technical-Note---Organization-and-Writing-Assignments>`_
 
