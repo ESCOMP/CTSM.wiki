@@ -76,8 +76,5 @@
   * `Directions for linking between chapters/sections
     <https://github.com/ESCOMP/CTSM/wiki/Directions-for-linking-between-chapters-sections-and-linking-to-a-reference-in-Restructured-Text>`_
 
-  * `Directions for math
-    <https://github.com/ESCOMP/CTSM/wiki/Directions-for-Math>`_
-
   * `CLM5 tech note organization and writing assignments <https://github.com/ESCOMP/CTSM/wiki/CLM5-Technical-Note---Organization-and-Writing-Assignments>`_
 
