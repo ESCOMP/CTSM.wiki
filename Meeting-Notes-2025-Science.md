@@ -6,7 +6,7 @@
 - Welcome:  
 
 - Wins:
-  - Will ran a cloud-based CTSM tutorial for the EMBER BII in Idaho, thanks to Brian Dobbins (CGD) and Nick Cote (CISL) for setting up this up.  This is now a resource that's available for the community.
+  - Will ran a cloud-based CTSM tutorial for the EMBER BII in Idaho, thanks to Brian Dobbins (CGD) and Nick Cote (CISL) for setting up this up.  This is a resource that's available for the community!
   - Keith and Sam L have an updated ILAMB installation that's available on Casper.
 
 - Announcements:
