@@ -1,5 +1,24 @@
 # 2025 CTSM science meeting notes
 
+## May 22
+
+### Updates and Announcements (10 minutes)
+- Welcome:  
+
+- Wins:
+  - Will ran a cloud-based CTSM tutorial for the EMBER BII in Idaho, thanks to Brian Dobbins (CGD) and Nick Cote (CISL) for setting up this up.  This is now a resource that's available for the community.
+
+- Announcements:
+  - HPC down week of June 2 [see daily bulletin post](https://arc.ucar.edu/articles/860) 
+  - CESM Workshop agenda posted, [Please register](https://www.cesm.ucar.edu/events/workshops) if you haven't already
+  - 30th Annual Workshop Celebration - Tuesday, June 10th at 3:30 pm, in person and online, available to anyone even if they are not attending the workshop. [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSfnFdrp9KBfaIMNtUulmlPCPsFDYre3AD-7QxNCIN_qVGFgpA/viewform?usp=sharing).
+
+### Data Nugget (10 minutes)
+
+### 5.4 Datasets & Parameter updates (40 minutes)
+  - [Slides here](https://docs.google.com/presentation/d/1FfdF9BfIQ2ALuB_zmNniXU1Nf2IjrN5whKE8TZUOYnk/edit?usp=sharing)
+  - What are the other metrics we should be considering as we evaluate parameter suggestions from the PPE?
+
 ## May 15
 
 ### Updates and Announcements (10 minutes)
