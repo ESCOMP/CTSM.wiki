@@ -8,6 +8,7 @@
 - Wins:
   - Will ran a cloud-based CTSM tutorial for the EMBER BII in Idaho, thanks to Brian Dobbins (CGD) and Nick Cote (CISL) for setting up this up.  This is a resource that's available for the community!
   - Keith and Sam L have an updated ILAMB installation that's available on Casper.
+  - Katie and Will contributed to synthesis effort led by Kat Georgiou on soil C saturation in [_Global Change Biology_](https://onlinelibrary.wiley.com/doi/10.1111/gcb.70197).
 
 - Announcements:
   - HPC down week of June 2 [see daily bulletin post](https://arc.ucar.edu/articles/860) 
