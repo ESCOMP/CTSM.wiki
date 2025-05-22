@@ -17,8 +17,9 @@
   - 30th Annual Workshop Celebration - Tuesday, June 10th at 3:30 pm, in person and online, available to anyone even if they are not attending the workshop. [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSfnFdrp9KBfaIMNtUulmlPCPsFDYre3AD-7QxNCIN_qVGFgpA/viewform?usp=sharing).
 
 ### Data Nugget (10 minutes)
+  - Results from 5.4 Datasets
 
-### 5.4 Datasets & Parameter updates (40 minutes)
+### PPE updates (40 minutes)
   - [Slides here](https://docs.google.com/presentation/d/1FfdF9BfIQ2ALuB_zmNniXU1Nf2IjrN5whKE8TZUOYnk/edit?usp=sharing)
   - What are the other metrics we should be considering as we evaluate parameter suggestions from the PPE?
 
