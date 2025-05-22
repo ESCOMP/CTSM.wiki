@@ -11,6 +11,7 @@
 
 - Announcements:
   - HPC down week of June 2 [see daily bulletin post](https://arc.ucar.edu/articles/860) 
+  - Documentation Hackathon next week, organized by Sam R w/ invite to follow
   - CESM Workshop agenda posted, [Please register](https://www.cesm.ucar.edu/events/workshops) if you haven't already
   - 30th Annual Workshop Celebration - Tuesday, June 10th at 3:30 pm, in person and online, available to anyone even if they are not attending the workshop. [Registration required](https://docs.google.com/forms/d/e/1FAIpQLSfnFdrp9KBfaIMNtUulmlPCPsFDYre3AD-7QxNCIN_qVGFgpA/viewform?usp=sharing).
 
