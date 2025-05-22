@@ -1,5 +1,8 @@
 # 2025 CTSM science meeting notes
 
+## May 29
+- no meeting Documentation hackathon
+
 ## May 22
 
 ### Updates and Announcements (10 minutes)
