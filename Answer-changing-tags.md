@@ -1107,4 +1107,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Answers differ in FATES tests only
   * FIELDLIST differences due to competetive exclusion parameter update triggering inclusion of a previously inactive history output. Numerical preciscion differences in a subset of carbon flux outputs. Long term tests demonstrate roundoff differences propagated due to competetive exclusion parameter update.
 
+* ctsm5.3.051 & .052: (1) Upd. submodules to cesm3_0_beta06 versions & update MEGAN/drydep test namelist (2) Changes to MEGAN needed for coupled cases
+  * (1a) Diffs in MEGAN/drydep namelist and in future scenario SSP cases: answers differ more than roundoff
+  * (1b) Diffs in derecho_intel/dercho_nvhpc compilers: answer diffs should be roundoff
+  * (2) When MEGAN is on, change to climate in MEGAN results so that low emissions are improved (just for VOC field 015 in the coupler)
+
 (When to use Answer-changing test process?)
