@@ -1112,4 +1112,7 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * (1b) Diffs in derecho_intel/dercho_nvhpc compilers: answer diffs should be roundoff
   * (2) When MEGAN is on, change to climate in MEGAN results so that low emissions are improved (just for VOC field 015 in the coupler)
 
+* ctsm5.3.053: Fix and improve anomaly forcings for ISSP cases
+  * Diffs are larger than roundoff/same climate in ISSP cases other than ssp245 with anomaly forcings, if the user didn't manually specify all the anomaly forcing files
+
 (When to use Answer-changing test process?)
