@@ -1,1 +1,1 @@
-This page has been replaced; please see the [User's Guide section on reStructuredText cross-references](https://samsrabin.github.io/docs-deploy-testing/versions/latest/html/users_guide/working-with-documentation/tips-for-working-with-rst.html#restructuredtext-cross-references).
+This page has been replaced; please see the [User's Guide section on reStructuredText cross-references](https://escomp.github.io/CTSM/users_guide/working-with-documentation/tips-for-working-with-rst.html#restructuredtext-cross-references).
