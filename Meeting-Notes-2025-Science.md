@@ -1,6 +1,6 @@
 # 2025 CTSM science meeting notes
 
-## June 26
+## July 17
 ### Updates and Announcements (10 minutes)
 - Welcome:  
 - Wins:
@@ -8,6 +8,13 @@
 
 ### CLM-U updates (40 minutes)
 - Lei Zhao shares CLM Urban model updates
+
+## July 10?
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins:
+- Announcements:
+
 
 ## June 19
 - No meeting to recognize Juneteenth holiday
