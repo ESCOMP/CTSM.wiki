@@ -1118,4 +1118,7 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.054: CDEPS: Allow anomaly forcings with any DATM
   * Roundoff diffs (though not in tests) in configuration CPLHIST; only affects first timestep under lnd_tuning_mode clm6_0_cam7.0
 
+* ctsm5.3.058: Fix clm6 compset aliases
+  * Answers change more than roundoff (same climate) for compsets ISSP245, ISSP370, and ISSP585
+
 (When to use Answer-changing test process?)
