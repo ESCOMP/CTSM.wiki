@@ -1121,4 +1121,10 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.058: Fix clm6 compset aliases
   * Answers change more than roundoff (same climate) for compsets ISSP245, ISSP370, and ISSP585
 
+* ctsm5.3.060: Preliminary update of ctsm54 defaults
+  * Larger than roundoff (same climate) diffs for the following reasons:
+  * Changed the default snow thermal conductivity schemes over lakes and glaciers in clm6 cases
+  * Introduced new paramfile for clm6 cases
+  * Introduced new f09 and ne30 finidat files for 1850 and 2000 clm6 cases
+
 (When to use Answer-changing test process?)
