@@ -6,15 +6,11 @@
 - Wins:
 - Announcements:
 
+### Data nugget (10 minutes)
+- Kyle Nardi shares on a project about an AR driven rain-on-snow event that triggered flooding in Glacier National Park.
+
 ### CLM-U updates (40 minutes)
 - Lei Zhao shares CLM Urban model updates
-
-## July 10?
-### Updates and Announcements (10 minutes)
-- Welcome:  
-- Wins:
-- Announcements:
-
 
 ## June 19
 - No meeting to recognize Juneteenth holiday
