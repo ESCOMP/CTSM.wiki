@@ -3,8 +3,13 @@
 ## July 17
 ### Updates and Announcements (10 minutes)
 - Welcome:  
+  - Max Bouman (DLR)
+  - Sudhanshu Kumar (LEAP momentum fellow, PhD student, Auburn)
+  - Sarah Ryu (LEAP REU, Berkeley)
+  - Isabella Lu (LEAP REU, Columbia)
 - Wins:
 - Announcements:
+  History files for time averaged vs. instantaneous fields are now separate `h0a` vs. `h0i`, as of ctsm5.3.062. Thanks Sam L 
 
 ### Data nugget (10 minutes)
 - Kyle Nardi shares on a project about an AR driven rain-on-snow event that triggered flooding in Glacier National Park.
