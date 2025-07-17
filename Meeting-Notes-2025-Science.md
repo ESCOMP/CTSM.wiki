@@ -7,6 +7,9 @@
   - Sudhanshu Kumar (LEAP momentum fellow, PhD student, Auburn)
   - Sarah Ryu (LEAP REU, Berkeley)
   - Isabella Lu (LEAP REU, Columbia)
+  - Will Selvidge (CSU)
+  - Kyle Nardi (ASP postdoc)
+
 - Wins:
 - Announcements:
   History files for time averaged vs. instantaneous fields are now separate `h0a` vs. `h0i`, as of ctsm5.3.062. Thanks Sam L 
