@@ -9,7 +9,8 @@
 ### Data nugget (10 minutes)
 - Will has a question on winter snowmelt and soil freezing
 
-### Sean Swenson presents progress on ways to allow for regional parameterization of CLM (40 minutes)
+### Presentation and Discussion (40 minutes)
+- Sean Swenson presents progress on ways to allow for regional parameterization of CLM 
 
 ## July 17
 ### Updates and Announcements (10 minutes)
@@ -28,7 +29,7 @@
 ### Data nugget (10 minutes)
 - Kyle Nardi shares on a project about an AR driven rain-on-snow event that triggered flooding in Glacier National Park.
 
-### Lei Zhao shares CLM-U updates (40 minutes)
+### Presentation and Discussion (40 minutes)
 - Lei Zhao shares CLM Urban model updates
 
 ## June 19
