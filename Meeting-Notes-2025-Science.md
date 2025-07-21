@@ -10,7 +10,8 @@
 - Will has a question on winter snowmelt and soil freezing
 
 ### Presentation and Discussion (40 minutes)
-- Sean Swenson presents progress on ways to allow for regional parameterization of CLM 
+- Sean Swenson presents initial implementation that enables the spatially distributed parameters in CLM.
+- Looking for feedback from both science and software perspectives.
 
 ## July 17
 ### Updates and Announcements (10 minutes)
