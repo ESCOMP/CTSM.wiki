@@ -6,12 +6,10 @@
 - Wins:
 - Announcements:
 
-### Data nugget (10 minutes)
+### Data nuggets (~15 minutes each)
 - Will has a question on winter snowmelt and soil freezing
-
-### Presentation and Discussion (40 minutes)
-- Sean Swenson presents initial implementation that enables the spatially distributed parameters in CLM.
-- Looking for feedback from both science and software perspectives.
+- Linnia shares ideas for rescuing soil C stocks, not that we don't have overly productive forests
+- Sean presents initial implementation to enable for spatially distributed parameters in CLM and asks what parameters should be be tuning?
 
 ## July 17
 ### Updates and Announcements (10 minutes)
