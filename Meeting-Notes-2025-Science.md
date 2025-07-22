@@ -7,9 +7,9 @@
 - Announcements:
 
 ### Data nuggets (~15 minutes each)
-- Will has a question on winter snowmelt and soil freezing
-- Linnia shares ideas for rescuing soil C stocks, not that we don't have overly productive forests
-- Sean presents initial implementation to enable for spatially distributed parameters in CLM and asks what parameters should be be tuning?
+- Will with questions on winter snowmelt and freezing soils.
+- Linnia shares ideas for rescuing soil C stocks, now that we don't have overly productive forests
+- Sean presents on an initial implementation to enable for spatially distributed parameters in CLM and asks what parameters should we be tuning?
 
 ## July 17
 ### Updates and Announcements (10 minutes)
