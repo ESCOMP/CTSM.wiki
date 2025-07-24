@@ -1127,4 +1127,8 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Introduced new paramfile for clm6 cases
   * Introduced new f09 and ne30 finidat files for 1850 and 2000 clm6 cases
 
+* ctsm5.3.064: Add time dimension to 1d_wt fields in transient runs
+  * 1d_wt fields with the time dimension will display different answers in transient simulations, though this is diagnostic in nature
+  * Only one test is affected in aux_clm: RXCROPMATURITYSKIPGEN_Ld1097.f10_f10_mg37.IHistClm60BgcCrop.derecho_intel.clm-cropMonthOutput
+
 (When to use Answer-changing test process?)
