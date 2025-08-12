@@ -1131,4 +1131,10 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * 1d_wt fields with the time dimension will display different answers in transient simulations, though this is diagnostic in nature
   * Only one test is affected in aux_clm: RXCROPMATURITYSKIPGEN_Ld1097.f10_f10_mg37.IHistClm60BgcCrop.derecho_intel.clm-cropMonthOutput
 
+* ctsm5.3.068: Change megan_use_gamma_sm to default false
+  * Only tests with MEGAN, larger than roundoff diffs for MEGAN fields only, otherwise bit-for-bit
+
+* ctsm5.3.07x: 
+  * 
+
 (When to use Answer-changing test process?)
