@@ -1,5 +1,30 @@
 # 2025 CTSM science meeting notes
 
+## Aug 14
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+  - Daniel & the PPE team published the [CLM5.1 OAAT](https://doi.org/10.1029/2024MS004715) paper in James
+  - Samar led a NASA proposal that's been deemed 'selectable' for funding, if funds become available by early next year.
+
+- Announcements:
+
+### Data nuggets (10 minutes)
+
+### Adrianna Shares TRENDY2025 results (40 minutes each)
+
+
+## Aug 7
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+- Announcements:
+
+### Data nuggets (10 minutes)
+  - Quick look at LDF plots that will be enabled with CUPiD.
+
+### Steven De Hertog shares ideas for peatlands in CLM-FATES.
+
 ## July 24
 ### Updates and Announcements (10 minutes)
 - Welcome:  
