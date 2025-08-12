@@ -10,6 +10,7 @@
 - Announcements:
 
 ### Data nuggets (10 minutes)
+  - Erik introduces software struggle survey. Please take a minute to [take the survey](https://forms.gle/RBRmHmZ4Y97Uihz18)
 
 ### Adrianna Shares TRENDY2025 results (40 minutes each)
 
