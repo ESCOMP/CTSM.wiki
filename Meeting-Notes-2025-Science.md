@@ -9,8 +9,9 @@
 
 - Announcements:
 
-### Data nuggets (10 minutes)
-  - Erik introduces software struggle survey. Please take a minute to [take the survey](https://forms.gle/RBRmHmZ4Y97Uihz18)
+### Data nugget (10 minutes)
+  - Erik introduces software struggle survey. 
+  - Please take a minute to [take the survey](https://forms.gle/RBRmHmZ4Y97Uihz18)
 
 ### Adrianna Shares TRENDY2025 results (40 minutes each)
 
@@ -21,7 +22,7 @@
 - Wins: 
 - Announcements:
 
-### Data nuggets (10 minutes)
+### Data nugget (10 minutes)
   - Quick look at LDF plots that will be enabled with CUPiD.
 
 ### Steven De Hertog shares ideas for peatlands in CLM-FATES.
