@@ -14,6 +14,7 @@
   - Please take a minute to [take the survey](https://forms.gle/RBRmHmZ4Y97Uihz18)
 
 ### Adrianna Shares TRENDY2025 results (40 minutes each)
+  - [Slides](https://docs.google.com/presentation/d/1G0tqDUVgZwXcuVhRRC_fcQGwbs1Lt5rgKXsLHCTvsvI/edit?usp=sharing)
 
 
 ## Aug 7
