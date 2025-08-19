@@ -1,5 +1,18 @@
 # 2025 CTSM science meeting notes
 
+## Aug 21
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+- Announcements:
+  - Land Model and Biogeochemistry WG meetings
+
+### Aman Shrestha presents on Integrated Mississippi Modeling work (20 minutes)
+
+### Linnia shares the latest PPE calibration work (30 minutes).
+- If time allows, discuss plans for CTSM5.4 tag.
+
+
 ## Aug 14
 ### Updates and Announcements (10 minutes)
 - Welcome:  
