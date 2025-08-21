@@ -13,7 +13,7 @@
 
 ### Aman Shrestha presents on Integrated Mississippi Modeling work (20 minutes)
 
-### Linnia shares the latest PPE calibration work (30 minutes).
+### Linnia shares the [latest PPE calibration work](https://docs.google.com/presentation/d/1MAH444cslWk5QGf81d4DWcOGD2BR9jpF4YuV3Q2xvT0/edit?usp=sharing)(30 minutes).
 - If time allows, discuss plans for CTSM5.4 tag.
 
 
