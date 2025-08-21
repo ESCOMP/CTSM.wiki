@@ -3,9 +3,13 @@
 ## Aug 21
 ### Updates and Announcements (10 minutes)
 - Welcome:  
+
 - Wins: 
+  - PPE calibration #115 look amazing!
+  - Land Diagnostics Framework (LDF) merged into CUPiD.  Thanks Teagan, Sam L, & ADF team.
+
 - Announcements:
-  - Land Model and Biogeochemistry WG meetings
+  - Land Model and Biogeochemistry WG meetings, suggested week of Feb 24-26
 
 ### Aman Shrestha presents on Integrated Mississippi Modeling work (20 minutes)
 
