@@ -9,7 +9,9 @@
   - Land Diagnostics Framework (LDF) merged into CUPiD.  Thanks Teagan, Sam L, & ADF team.
 
 - Announcements:
-  - Land Model and Biogeochemistry WG meetings, suggested week of Feb 24-26
+  - Land Model and Biogeochemistry WG meetings, suggested Feb 24-26
+    - Considering CUPiD tutorial or documentation blitz
+
 
 ### Aman Shrestha presents on Integrated Mississippi Modeling work (20 minutes)
 
