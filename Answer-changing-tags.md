@@ -1134,7 +1134,10 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.068: Change megan_use_gamma_sm to default false
   * Only tests with MEGAN, larger than roundoff diffs for MEGAN fields only, otherwise bit-for-bit
 
-* ctsm5.3.07x: 
+* ctsm5.3.070: Update default FATES parameter file and add FATES managed fire namelist option
+  * Larger than roundoff changes for FATES landuse (LUH2) modes only due to the parameter file fix with FATES pull request 1412
+
+* ctsm5.3.0..: 
   * 
 
 (When to use Answer-changing test process?)
