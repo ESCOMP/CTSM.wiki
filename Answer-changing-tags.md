@@ -1137,7 +1137,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.070: Update default FATES parameter file and add FATES managed fire namelist option
   * Larger than roundoff changes for FATES landuse (LUH2) modes only due to the parameter file fix with FATES pull request 1412
 
-* ctsm5.3.0..: 
-  * 
+* ctsm5.3.073: Update .gitmodules to cesm3_0_alpha07c
+  * Answers change (roundoff level, on the gnu and nvhpc compilers only) due to the following:
+    * ccs_config1.0.49 -- Moves the NVHPC compiler version back a bit on Derecho, which changes answers
+    * ccs_config1.0.52 -- Updates the GNU compiler version on Derecho, which changes answers
 
 (When to use Answer-changing test process?)
