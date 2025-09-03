@@ -1,5 +1,16 @@
 # 2025 CTSM science meeting notes
 
+## Sept 11
+### Updates and Announcements (10 minutes)
+- Welcome:  
+  - Huiqi Wang
+
+- Wins: 
+
+- Announcements:
+  - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
+
+
 ## Aug 21
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -23,7 +34,7 @@
 ### Updates and Announcements (10 minutes)
 - Welcome:  
 - Wins: 
-  - Daniel & the PPE team published the [CLM5.1 OAAT](https://doi.org/10.1029/2024MS004715) paper in James
+  - Daniel & the PPE team published the [CLM5.1 OAAT](https://doi.org/10.1029/2024MS004715) paper in JAMES.
   - Samar led a NASA proposal that's been deemed 'selectable' for funding, if funds become available by early next year.
 
 - Announcements:
