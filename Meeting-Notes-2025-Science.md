@@ -6,24 +6,17 @@
   - Huiqi Wang
 
 - Wins: 
- - [Yifan Cheng's, U-Surf paper published](https://doi.org/10.5194/essd-17-2147-2025)(1 km urban surface dataset) 
+  - [Yifan Cheng's, U-Surf paper published](https://doi.org/10.5194/essd-17-2147-2025)(1 km urban surface dataset) 
 
 - Announcements:
   - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
 
-- Data (software) nugget:
-For CLM6 release we propose to: 
-1. Support CMIP7 historical datasets
-  - [start] deprecating use of CMIP6 datasets except:
-    - Maintain CMIP6 1850 surface datasets and SSP landuse timeseries
-    - Additional input data (CO2, population density, NDep, aerosols) default to CMIP7 when possible, but use CMIP6 as needed.
+### Data (software) nugget (10 minutes)
+- Sam Rabin shares his parameter modification script
 
-2. Maintaining CLM6 and CLM5 physics options
-  - Deprecate CLM4.5
-
-3. Support Bigleaf (default) and FATES configurations
-  - SP + BGC / NoComp-Fixed Biogeography
-
+### CLM6 updates (40 minutes)
+- Will, Linnia, Sam R & others share where we are with the latest CLM6 updates
+- [evolving slide deck](https://docs.google.com/presentation/d/1vvDaPqGiZW8xv1F_070USkXG4yNrq1VwzESOi7xVqz4/edit?usp=sharing)
 
 
 ## Aug 21
