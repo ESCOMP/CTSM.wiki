@@ -1142,4 +1142,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * ccs_config1.0.49 -- Moves the NVHPC compiler version back a bit on Derecho, which changes answers
     * ccs_config1.0.52 -- Updates the GNU compiler version on Derecho, which changes answers
 
+* ctsm5.3.074: Update ctsm6 default paramfile and finidat files
+  * Larger than roundoff/same climate in ctsm6 cases due to updated paramfile and finidat files
+
+* ctsm5.x.xxx: ...
+
 (When to use Answer-changing test process?)
