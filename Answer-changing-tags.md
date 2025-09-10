@@ -1145,6 +1145,8 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.074: Update ctsm6 default paramfile and finidat files
   * Larger than roundoff/same climate in ctsm6 cases due to updated paramfile and finidat files
 
-* ctsm5.x.xxx: ...
+* ctsm5.3.075: Change default glcmec_downscale_longwave from true to false for clm6
+  * Larger than roundoff/same climate in ctsm6 cases due to change to glcmec_downscale_longwave=.false.
+  * Expect reduced melt and runoff as explained in issue #3467
 
 (When to use Answer-changing test process?)
