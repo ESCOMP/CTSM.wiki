@@ -1,8 +1,8 @@
 ## General overview
 
 NB. Before reading further, note that as of ctsm5.3.071 we have the following tools that are recommended over the old process described on this wiki-page:
-tools/param_utils/query_paramfile
-tools/param_utils/set_paramfile
+* tools/param_utils/query_paramfile
+* tools/param_utils/set_paramfile
 
 This page describes the process for adding a new numeric parameter to
 the model, or moving a hard-coded parameter out of the code and onto the
