@@ -7,10 +7,10 @@
 
 - Wins: 
   - [Yifan Cheng's, U-Surf paper published](https://doi.org/10.5194/essd-17-2147-2025)(1 km urban surface dataset) 
+  - New NEON v4 data will be coming soon.
 
 - Announcements:
   - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
-  - New NEON v4 data will be coming soon.
 
 ### Data (software) nugget (10 minutes)
 - Sam Rabin shares his parameter modification script
