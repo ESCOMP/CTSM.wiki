@@ -10,6 +10,7 @@
 
 - Announcements:
   - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
+  - New NEON v4 data will be coming soon.
 
 ### Data (software) nugget (10 minutes)
 - Sam Rabin shares his parameter modification script
