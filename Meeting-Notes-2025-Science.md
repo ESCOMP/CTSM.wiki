@@ -13,7 +13,7 @@
   - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
 
 ### Data (software) nugget (10 minutes)
-- Sam Rabin shares his parameter modification script
+- [Sam Rabin](https://docs.google.com/presentation/d/1SbjJlWZuEl4c6heBjf02QWTddHQMBV4WSwL_EuMwIJ4/edit?slide=id.g37df6b3d1d1_0_9#slide=id.g37df6b3d1d1_0_9) shares his parameter modification script
 
 ### CLM6 updates (40 minutes)
 - Will, Linnia, Sam R & others share where we are with the latest CLM6 updates
