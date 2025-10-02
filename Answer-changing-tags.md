@@ -1149,4 +1149,7 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Larger than roundoff/same climate in ctsm6 cases due to change to glcmec_downscale_longwave=.false.
   * Expect reduced melt and runoff as explained in issue #3467
 
+* ctsm5.3.077: Adjustment of albedo timestep filtering with FATES
+  * For non-SP FATES configurations, some small round-off level changes are introduced due to an update in the FATES tag sci.87.2_api.41.0.0
+
 (When to use Answer-changing test process?)
