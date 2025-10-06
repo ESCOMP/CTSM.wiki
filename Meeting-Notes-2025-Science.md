@@ -7,6 +7,7 @@
 
 - Wins: 
   - Streamflow paper using CESM2-LE [published](https://www.nature.com/articles/s43247-025-02738-8.epdf?sharing_token=aQAIMrZjkMtOJwDbTgoKLNRgN0jAjWel9jnR3ZoTv0OYcYrtlf_azZ7tu5tRMtckp7UmtmlBEcSmPLJVd4LZ6axOxe5mEDjSRvEpqN911sjjWItolG-aYTJijuINIh2BvXrjYrNb0qAsi53Hs4v7EELquaSlj5TgN7LHOrTBeYs%3D) by Jibin Joseph, Sanjiv Kumar & others (see below)
+  - CTSM 5.4 initial conditions finished, minor version tag coming soon
 
 - Announcements:
   - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
