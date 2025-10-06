@@ -1,5 +1,23 @@
 # 2025 CTSM science meeting notes
 
+## Oct 9
+### Updates and Announcements (10 minutes)
+- Welcome:  
+  - Jinmu Luo, visiting Boulder from Cornell
+
+- Wins: 
+  - Streamflow paper using CESM2-LE [published](https://www.nature.com/articles/s43247-025-02738-8.epdf?sharing_token=aQAIMrZjkMtOJwDbTgoKLNRgN0jAjWel9jnR3ZoTv0OYcYrtlf_azZ7tu5tRMtckp7UmtmlBEcSmPLJVd4LZ6axOxe5mEDjSRvEpqN911sjjWItolG-aYTJijuINIh2BvXrjYrNb0qAsi53Hs4v7EELquaSlj5TgN7LHOrTBeYs%3D) by Jibin Joseph, Sanjiv Kumar & others (see below)
+
+- Announcements:
+  - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
+
+### Variability in peak stream flow trends across the United States (20 Minutes)
+  - Jibin & Sanjiv present their paper published in Nature Communications
+
+### C4 photosynthesis in CLM (30 minutes)
+  - Rachel Hallmark shares initial findings
+ 
+
 ## Sept 11
 ### Updates and Announcements (10 minutes)
 - Welcome:  
