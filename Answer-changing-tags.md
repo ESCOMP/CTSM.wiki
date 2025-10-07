@@ -1152,4 +1152,7 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.077: Adjustment of albedo timestep filtering with FATES
   * For non-SP FATES configurations, some small round-off level changes are introduced due to an update in the FATES tag sci.87.2_api.41.0.0
 
+* ctsm5.3.079: Update submodules to match versions in cesm3_0_alpha07e
+  * Larger than roundoff answer changes for clm5 and clm6 compsets without stub glacier model
+
 (When to use Answer-changing test process?)
