@@ -11,6 +11,7 @@
 
 - Announcements:
   - Land Model and Biogeochemistry WG meetings Feb 24-26, 2026
+  - CTSM5.4 surface datasets missing generic crop information (affects SP runs)
 
 ### Variability in peak stream flow trends across the United States (20 Minutes)
   - Jibin & Sanjiv present their paper published in Nature Communications
