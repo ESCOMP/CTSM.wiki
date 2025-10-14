@@ -1,5 +1,19 @@
 # 2025 CTSM science meeting notes
 
+## Oct 16
+### Updates and Announcements (10 minutes)
+- Welcome:  
+
+- Wins: 
+
+- Announcements:
+  - CESM mini tutorial @ AGU Wednesday December 17th, 1-4:30pm CST.
+  - CESM3 Town Hall @ AGU, Thursday, December 18th, 1-2pm CST
+
+### Jinmu Luo shares update on his work on soil N cycling
+
+### Will Wieder and the SE team present plans to have a release and development branch for CLM.
+
 ## Oct 9
 ### Updates and Announcements (10 minutes)
 - Welcome:  
