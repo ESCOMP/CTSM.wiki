@@ -9,6 +9,7 @@
 - Announcements:
   - CESM mini tutorial @ AGU Wednesday December 17th, 1-4:30pm CST.
   - CESM3 Town Hall @ AGU, Thursday, December 18th, 1-2pm CST
+  - Megan's ESPAT email: subgroups  Metrics, Ag, Extremes, Reg Refined Sims, Diurnal Cycle of Precip, Coordinated Experiments
 
 ### Jinmu Luo shares update on his work on soil N cycling
 
