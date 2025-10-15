@@ -15,11 +15,11 @@ Guidelines for the CTSM Software Engineering team that bring developments into t
   * [Tag naming conventions
     ](<https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions>)
 
-  * [Procedure for merging to b4-dev
-    ](<https://docs.google.com/document/d/17quJfi5trKxoNtY-QOkxwfG-iLcKRROy8HOl80SIpJ0/edit#heading=h.xbakd3ac3fq0>)
+  * [Procedure for merging to b4b-dev
+    ](<https://github.com/ESCOMP/CTSM/wiki/b4b%E2%80%90dev-branch-procedures#merging-to-b4b-dev>)
 
-  * [Procedure for merging b4-dev to master
-    ](<https://docs.google.com/document/d/17quJfi5trKxoNtY-QOkxwfG-iLcKRROy8HOl80SIpJ0/edit#heading=h.f7o6tndsgppx0>)
+  * [Procedure for merging b4b-dev to master
+    ](<https://github.com/ESCOMP/CTSM/wiki/b4b%E2%80%90dev-branch-procedures#merging-b4b-dev-to-master>)
 
   * [Development workflow (work in progress)
     ](<https://github.com/ESCOMP/CTSM/wiki/CTSM-development-workflow>)
