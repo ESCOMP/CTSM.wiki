@@ -12,6 +12,7 @@
   - Earth System Predictability Across Timescales (ESPAT) requests participation in Land-Atm interactions subgroups (Meg's email). Would it make sense to coordinate TSS representation? Subgroups: Metrics, Ag, Extremes, Reg Refined Sims, Diurnal Cycle of Precip, Coordinated Experiments. [Intro slides linked](https://docs.google.com/presentation/d/1ZtYWu9GoQdiGpeDbeikPbyCXlVZjJKIVqIo3XMbGVH4/edit?usp=sharing)
 
 ### Jinmu Luo shares update on his work on soil N cycling
+  - [Linked slides](https://docs.google.com/presentation/d/1bpjuuKKCMCKnU3_cQAHjnEVcrARuvAtD/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
 
 ### Will Wieder and the SE team present plans to have a release and development branch for CLM.
   - [Linked slides](https://docs.google.com/presentation/d/1ZtYWu9GoQdiGpeDbeikPbyCXlVZjJKIVqIo3XMbGVH4/edit?usp=sharing)
