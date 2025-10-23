@@ -1,5 +1,23 @@
 # 2025 CTSM science meeting notes
 
+## Oct 23
+[Slides for the meeting](https://docs.google.com/presentation/d/1XhbFYA-9YIfKL-zCsQVGcaINi15Uf0Rc3Vtq1rz0O2s/edit?usp=sharing)
+### Updates and Announcements (10 minutes)
+- Welcome:  
+  - Rebecca Buchholz & Simone Tilmes
+
+- Wins: 
+
+- Announcements:
+  - Considering WIE-MIP participation with CLM6. Interested? Contact Will & Dave
+
+### Data Nugget (15 minutes)
+  - Rebecca and Simone share initial look at coupled fire tests in CESM3
+
+### CLM6 (35 minutes)
+  - Identifying outstanding calibration priorities
+  - Start discussing CLM6 papers
+
 ## Oct 16
 ### Updates and Announcements (10 minutes)
 - Welcome:  
