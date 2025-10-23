@@ -1155,4 +1155,13 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.079: Update submodules to match versions in cesm3_0_alpha07e
   * Larger than roundoff answer changes for clm5 and clm6 compsets without stub glacier model
 
+* ctsm5.3.081: Change defaults for when Carbon isotopes are turned on, and turn on irrigate for Sp/Bgc cases for clm6_0 historical transient cases
+  * Answers change in HistClm60 compsets and tests with the ciso testmod; specifically, code configurations:
+    * HistClm60Sp/HistClm60Bgc now with irrigate on
+    * Cases with use_c13/use_c14 now have c13/c14 isotope timeseries files on
+  * Nature of change:
+    * Carbon Isotopes are diagnostic and only change history fields
+    * Cases that now have C13/C14 isotopes on, use timeseries files rather than the default pre-industrial so change answers for C13/C14 fields
+    * Irrigate turned on for HistClm60Bgc/HistClm60Sp compsets changes answers
+
 (When to use Answer-changing test process?)
