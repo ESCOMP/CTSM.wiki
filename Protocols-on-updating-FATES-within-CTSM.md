@@ -89,10 +89,10 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 
 1. Create a branch in FATES that includes the updates
 1. Create a branch in CTSM that includes any updates within the CTSM repository
-1. Update .gitmodules to point to the FATES branch (or latest hash on that branch), then commit that change to the CTSM branch
-   - Using a hash ensures that you will use the same, fixed version for all clones; to do this, change the `tag = ...` line to `hash = ...`.
-   - Using a branch allows you to fetch the latest version of the branch each time you run `./bin/git-fleximod update`; to do this, change the `tag = ...` line to `branch = ...`
-   - In either case, change the `repo_url` to point to your fork
+1. Update .gitmodules to point to the latest hash on that FATES branch, then commit that change to the CTSM branch
+   - Using a hash ensures that you will use the same, fixed version for all clones; to do this, change the `fxtag = ...` line for FATES to use the hash in place of a FATES tag.
+   - Using a branch in .gitmodules is not supported in git-fleximod nor recommended (in order to make sure the CTSM branch has a fixed version of FATES)
+   - In either case, change the submodule `url = ` line to point to your fork
    - See `README_GITFLEXIMOD.rst` at the top level of CTSM for more details
 1. Create a PR in FATES for the update
 1. Create a PR in CTSM for the update
