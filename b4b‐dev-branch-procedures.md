@@ -80,4 +80,4 @@ All code examples assume your name for the CTSM repo remote is `escomp`.
        `git diff b4b-dev..latest-master-tag-or-hash`
 
 15. Update the ["b4b-dev merge" card in Upcoming Tags](https://github.com/orgs/ESCOMP/projects/46/views/1?pane=issue&itemId=75893529) (date, assignee) and move it down in the queue. (This can be done earlier, if needed.)
-16. Kick off a `fates` test suite with the new master tag, just to generate a baseline. If anything unexpectedly fails, submit a CTSM issue.
+16. Kick off a `fates` test suite with the new master tag, just to generate a baseline (unless the previous fates baseline was b4b with this tag). If anything unexpectedly fails, submit a CTSM issue.
