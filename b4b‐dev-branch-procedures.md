@@ -65,7 +65,7 @@ All code examples assume your name for the CTSM repo remote is `escomp`.
 14. Merge master tag you just made back into b4b-dev.  
     1. Check out your local b4b-dev.  
     2. `git checkout -b merge-master-YYYYMMDD`  
-    3. `git merge --no-ff latest-master-tag`  
+    3. `git merge --no-ff latest-master-tag`
     4. Open a PR to merge `merge-master-YYYYMMDD` into b4b-dev  
        1. For PR description simply note the tag that is being merged back into b4b-dev and remove all other PR template fields.  
        2. Check the box to override the PR approval requirement.
