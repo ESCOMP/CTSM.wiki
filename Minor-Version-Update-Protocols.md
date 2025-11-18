@@ -63,6 +63,29 @@ cd bld/unit_testers
 ./build-namelist_test.pl
 ./compare_namelists --physicsA <old_physics_version> --physicsB <new_physics_version>
 ```
+## When surface datasets are being updated
+
+When surface datasets are being updated, there is additional process
+
+- Create alpha branch for the updates (try to put ONLY the changes that are needed here, put everything that can go to main-dev there)
+- Bring in the needed updates to mksurfdata_esmf and the input datasets
+- Create a few new datasets at standard model resolutions (currently f09 and ne30pg3)
+- Do general validation on them comparing to previous versions
+- Run simulations with the new datasets -- validate that changes to climate are as expected
+- Make sure all datasets can be created
+- Validate that surface datasets are bit-for-bit with different number of processors (at least one resoluton)
+- Create a tag on the alpha branch to create the datasets with
+- Create all the datasets with the alpha tag
+- Add the new datasets to the XML on the branch
+- Bring in updated initial condition datasets
+- Resolve issues with testing
+- Continue with other steps
+
+As one part of validating the new surface datasets, edit and then run the following script
+
+``` shell
+tools/mksurfdata_esmf/validate_fsurdat_files.sh
+```
 
 ## Required review
 
