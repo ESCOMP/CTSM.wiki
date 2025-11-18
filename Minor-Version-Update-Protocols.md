@@ -68,19 +68,19 @@ cd bld/unit_testers
 When surface datasets are being updated, there is additional process
 
 - Create alpha branch for the updates (try to put ONLY the changes that are needed here, put everything that can go to main-dev there)
-- Bring in the needed updates to mksurfdata_esmf and the input datasets
-- Create a few new datasets at standard model resolutions (currently f09 and ne30pg3)
+- Bring in the needed updates to mksurfdata_esmf and the input (also known as raw) datasets
+- Create a few new datasets at standard model resolutions (currently f09 and ne30np4.pg3)
 - Do general validation on them comparing to previous versions
 - Run simulations with the new datasets -- validate that changes to climate are as expected (this is part of the simulations that go with the minor version tag)
-- Work with CAM and CESM to determine what grids are needed to be created (use a similar spreadsheet to this one: https://docs.google.com/spreadsheets/d/1Osq56e423CF107zhoNQ0VS7-iH_JXLF9AtCvBdXyfJ4/edit?gid=0#gid=0)
-- Make sure all datasets can be created
-- Validate that surface datasets are bit-for-bit with different number of processors (at least one resolution)
+- Work with CAM and CESM to determine what grids need to be created (use a similar spreadsheet to this one: https://docs.google.com/spreadsheets/d/1Osq56e423CF107zhoNQ0VS7-iH_JXLF9AtCvBdXyfJ4/edit?gid=0#gid=0)
+- Make sure all datasets can be created using "make all" in the mksurfdata_esmf tool
+- Validate that surface datasets are bit-for-bit with different number of processors (at least one standard resolution)
 - Create a tag on the alpha branch to create the datasets with
 - Create all the datasets with the alpha tag
-- Add the new datasets to the XML on the branch
-- Bring in updated initial condition datasets
+- Add the new datasets to the XML (bld/namelist_files/namelist_defaults_ctsm.xml) on the branch
+- Bring in updated initial condition datasets and update the XML
 - Resolve issues with testing
-- rimport new datasets as usual
+- ./rimport the new datasets, followed by relink.py in /glade/campaign/cesm/cesmdata/cseg/inputdata
 - Continue with other steps
 
 As one part of validating the new surface datasets, edit and then run the following script
