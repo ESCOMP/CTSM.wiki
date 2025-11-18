@@ -71,14 +71,16 @@ When surface datasets are being updated, there is additional process
 - Bring in the needed updates to mksurfdata_esmf and the input datasets
 - Create a few new datasets at standard model resolutions (currently f09 and ne30pg3)
 - Do general validation on them comparing to previous versions
-- Run simulations with the new datasets -- validate that changes to climate are as expected
+- Run simulations with the new datasets -- validate that changes to climate are as expected (this is part of the simulations that go with the minor version tag)
+- Work with CAM and CESM to determine what grids are needed to be created (use a similar spreadsheet to this one: https://docs.google.com/spreadsheets/d/1Osq56e423CF107zhoNQ0VS7-iH_JXLF9AtCvBdXyfJ4/edit?gid=0#gid=0)
 - Make sure all datasets can be created
-- Validate that surface datasets are bit-for-bit with different number of processors (at least one resoluton)
+- Validate that surface datasets are bit-for-bit with different number of processors (at least one resolution)
 - Create a tag on the alpha branch to create the datasets with
 - Create all the datasets with the alpha tag
 - Add the new datasets to the XML on the branch
 - Bring in updated initial condition datasets
 - Resolve issues with testing
+- rimport new datasets as usual
 - Continue with other steps
 
 As one part of validating the new surface datasets, edit and then run the following script
