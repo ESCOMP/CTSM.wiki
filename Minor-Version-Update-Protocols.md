@@ -24,7 +24,7 @@ A workplan of assignments for people to accomplish the list of requirements shou
 - rtm baselines have the rtm version as a prefix
 - Simulations should be performed and verified at least working up to the final version (normally spinup and transient for standard resolution)
 
-- Compare baseline test namelists between previous ctsm_sci testrun and new tag (make sure differences are expected)
+- Compare baseline test namelists between previous ctsm_sci testrun and new tag, all the way back to the ctsm_sci of the last minor version. Make sure differences are expected.
 
 ``` shell
 cd bld/unit_testers
@@ -36,16 +36,16 @@ cd bld/unit_testers
 cd $SCRATCH
 git clone --origin escomp -b <previous_tag> https://github.com/ESCOMP/CTSM.git <previous_tag>
 cd bld/unit_testers
+# Before executing build-namelist_test.pl here and a few lines down, make sure that the respective /unit_testers directories do not contain old lnd_in..., temp_..., and drv_flds_in... files that will likely confuse the comparisons that you are about to initiate.
 ./build-namelist_test.pl --generate
 cd <location_of_clone_for_new_tag>
 cd bld/unit_testers
-./build-namelist_test.pl --compare $SCRATCH/bld/unit_testers
+./build-namelist_test.pl --compare $SCRATCH/<previous_tag>/bld/unit_testers
 ./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm4_5 -pb clm4_5
 ./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm5_0 -pb clm5_0
 ./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm6_0 -pb clm6_0
 ```
-It may help to send these comparisons to files and to use grep or other tools to filter out expected changes to help unexpected changes stand out.
-- Similarly compare namelists between the previous tag that had ctsm_sci testing on it and what will become the new minor version update
+It helps to send these comparisons to files and use grep or other tools to filter out expected changes to make unexpected changes stand out.
 - Similarly compare namelists between the previous minor version tag and what will become the new minor version update
 
 Make sure that the changes appear as expected.
