@@ -51,9 +51,11 @@ cd $SCRATCH
 git clone --origin escomp -b <previous_tag> https://github.com/ESCOMP/CTSM.git <previous_tag>
 cd bld/unit_testers
 # Before executing build-namelist_test.pl here and a few lines down, make sure that the respective /unit_testers directories do not contain old lnd_in..., temp_..., and drv_flds_in... files that will likely confuse the comparisons that you are about to initiate.
+\rm lnd_in.* temp_file.txt.* drv_flds_in.*
 ./build-namelist_test.pl --generate
 cd <location_of_clone_for_new_tag>
 cd bld/unit_testers
+\rm lnd_in.* temp_file.txt.* drv_flds_in.*
 ./build-namelist_test.pl --compare $SCRATCH/<previous_tag>/bld/unit_testers
 ./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm4_5 -pb clm4_5
 ./compare_namelists -b $SCRATCH/bld/unit_testers -pa clm5_0 -pb clm5_0
@@ -72,6 +74,7 @@ Compare the new namelists to the older one to make sure the changes are as expec
 
 ``` shell
 cd bld/unit_testers
+\rm lnd_in.* temp_file.txt.* drv_flds_in.*
 ./build-namelist_test.pl
 ./compare_namelists --physicsA <old_physics_version> --physicsB <new_physics_version>
 ```
