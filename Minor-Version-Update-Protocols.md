@@ -36,7 +36,9 @@ There's two parts for this:
 
 #### Baseline test namelists
 
-- Compare baseline test namelists between previous ctsm_sci testrun and new tag, all the way back to the ctsm_sci of the last minor version. Make sure differences are expected.
+- Compare baseline test namelists between previous ctsm_sci testrun and new tag, all the way back to the ctsm_sci of the last minor version.
+
+Make sure differences are expected. One way to ensure the differences are expected is to save the output to a log file and then to use `grep -v` to filter out the expected differences.
 
 ``` shell
 cd bld/unit_testers
@@ -46,6 +48,7 @@ cd bld/unit_testers
 #### Compare the build-namelist tester namelists
 
 - Compare namelists between the previous tag and what will become the new minor version update
+
 ``` shell
 cd $SCRATCH
 git clone --origin escomp -b <previous_tag> https://github.com/ESCOMP/CTSM.git <previous_tag>
