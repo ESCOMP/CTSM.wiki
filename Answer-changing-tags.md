@@ -1167,4 +1167,15 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.3.082: Update to CMIP7 population density file for non-SSP cases
   * Non-SSP cases can have larger than roundoff/same climate diffs using the CMIP7 popdens file instead of the CMIP7 one.
 
+* ctsm5.4.000: Merge alpha-ctsm5.4.CMIP7 to master
+  * Larger than roundoff/same climate due to switch to CMIP7 datasets, though possibly new climate in clm6 due to
+    * new paramfile
+    * new crop calendar datasets
+    * new popdens stream file
+    * changes to fire parameters along with new fire_method "li2024crujra"
+    * new finidat files
+
+* ctsm5.4.00?: 
+  * 
+
 (When to use Answer-changing test process?)
