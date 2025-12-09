@@ -1,5 +1,35 @@
 # 2025 CTSM science meeting notes
 
+## Dec 11
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+  - Dave's an AGU Fellow, congratulations!
+  - Adrianna gave a nice CGD seminar last week
+  - CTSM5.4.000 tag made!  Thanks Sam L, Erik, Peter
+  - LDF / CUPiD now generates regional timeseries plots [CESM_dev example](https://webext.cgd.ucar.edu/BLT1850/b.e30_alpha07g.B1850C_LTso.ne30_t232_wgx3.261/cupid/lnd/LDF/b.e30_alpha07g.B1850C_LTso.ne30_t232_wgx3.261_1_44_vs_b.e30_alpha07g.B1850C_LTso.ne30_t232_wgx3.259_1_56/website/index.html)
+
+- Announcements:
+  - 5.4 release tag coming soon
+  - Fire, crop, and PPE tunings coming in shortly & will generate new initial conditions
+  - CLM6 will participate in WIEMIP, get ready for 2026.
+  - LMWG Feb 24-26, [registration open](https://www.cesm.ucar.edu/events/working-groups/2026/land-bio)
+
+### Data Nugget (10 minutes)
+- Sam Rabin: Crop parameterization updates
+
+### CLM6 release (40 minutes)
+- Begin discussion on the science we want to do!  Focusing on these questions:
+  1. Are there missing science highlights?
+  2. What simulations do we want to run?
+  3. What companion papers do we want to write?
+
+- Useful links
+  - Skeleton draft of [CLM6 Overview Paper](https://docs.google.com/document/d/1TJHy0jYrpDxRyUBnTb-HXpNmYJp85PHmEas7hv_BwX8/edit?usp=sharing)
+  - Alternative view of [science highlights on CTSM-wiki](https://github.com/ESCOMP/CTSM/wiki/CLM6-development-plans)
+  - CLM5 Overview paper [link](https://doi.org/10.1029/2018MS001583)
+
+
 ## Oct 23
 [Slides for the meeting](https://docs.google.com/presentation/d/1XhbFYA-9YIfKL-zCsQVGcaINi15Uf0Rc3Vtq1rz0O2s/edit?usp=sharing)
 ### Updates and Announcements (10 minutes)
