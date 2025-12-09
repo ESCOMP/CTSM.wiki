@@ -14,11 +14,11 @@ Particularly useful pages for getting started with CTSM use or development:
 
 * `CTSM User's Guide and Technical Description <https://escomp.github.io/ctsm-docs/versions/master/html/index.html>`_
 
-* `Graphical summary of CLM development priorities <https://github.com/ESCOMP/CTSM/wiki/CLM6-development-summary>`_
+* `Graphical summary of CLM6 development plans <https://github.com/ESCOMP/CTSM/wiki/CLM6-development-plans>`_
 
-* `Graphical summary of CTSM5.1 developments, both completed and in progress <https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments>`_
+* `Graphical summary of CLM5.1 developments, both completed and in progress <https://github.com/ESCOMP/CTSM/wiki/CTSM5.1-developments>`_
 
-* `Suggested timeline for CTSM6 development for CESM3 [outdated] <https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing>`_
+* `Suggested timeline for CLM6 development for CESM3 [outdated] <https://drive.google.com/file/d/1cgb9tHqRVN7DJqmbcSvT4HCTSiL0dF9N/view?usp=sharing>`_
 
 
 Two pages helpful for CTSM development are the community forum and the ctsm-dev email list:
