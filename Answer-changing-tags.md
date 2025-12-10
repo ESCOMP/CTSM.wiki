@@ -1175,7 +1175,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * changes to fire parameters along with new fire_method "li2024crujra"
     * new finidat files
 
-* ctsm5.4.00?: 
-  * 
+* ctsm5.4.002: Start using CMIP7 Carbon Isotope datasets
+  * Changes answers for clm4_5, clm5_0, and clm6_0 physics when Carbon Isotopes are on (use_c13/c14 on and use_c13_timeseries/c14_bombspike on, CLM_CMIP_ERA=cmip7)
+  * Doesn't change answers for non C13/C14 fields
+  * Doesn't change answers if CLM_CMIP_ERA=cmip6    
 
 (When to use Answer-changing test process?)
