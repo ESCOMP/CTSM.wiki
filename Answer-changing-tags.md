@@ -1180,4 +1180,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Doesn't change answers for non C13/C14 fields
   * Doesn't change answers if CLM_CMIP_ERA=cmip6    
 
+* ctsm5.4.003: Merge post5.4 branch to master
+  * aux_clm shows that answers changed in Clm60 compsets due to updates to CLM6 and in Clm50*G compsets due to updated cism (see PR #3655)
+  * Answers change more than roundoff, possibly new climate
+  * See casename post-5.4.n02.ctsm5.4.000_HIST_test0 and the corresponding issue including links to diagnostics (https://github.com/NCAR/LMWG_dev/issues/129)
+
 (When to use Answer-changing test process?)
