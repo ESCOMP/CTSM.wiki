@@ -6,12 +6,15 @@
 - Wins: 
   - Dave's an AGU Fellow, congratulations!
   - Adrianna gave a nice CGD seminar last week
-  - CTSM5.4.000 tag made!  Thanks Sam L, Erik, Peter
+  - CTSM5.4.000 tag made w/ CMIP7 datasets,  Thanks Sam L, Erik, Peter
+  - CTSM5.4.001 tag B4B-dev, thanks Sam R
+  - CTSM5.4.002 tag C isotopes, thanks Erik
   - LDF / CUPiD now generates regional timeseries plots [CESM_dev example](https://webext.cgd.ucar.edu/BLT1850/b.e30_alpha07g.B1850C_LTso.ne30_t232_wgx3.261/cupid/lnd/LDF/b.e30_alpha07g.B1850C_LTso.ne30_t232_wgx3.261_1_44_vs_b.e30_alpha07g.B1850C_LTso.ne30_t232_wgx3.259_1_56/website/index.html)
 
 - Announcements:
-  - 5.4 release tag coming soon
-  - Fire, crop, and PPE tunings coming in shortly & will generate new initial conditions
+  - 5.4 release tag coming soon, based on 5.4.002 (see [What's New in 5.4](https://github.com/ESCOMP/CTSM/blob/master/WhatsNewInCTSM5.4.md))
+  - CESM alpha08a tag, based on 5.4.003 (Fire, crop, and PPE tunings)
+  - More crop calibrations coming in shortly & will generate new initial conditions
   - CLM6 will participate in WIEMIP, get ready for 2026.
   - LMWG Feb 24-26, [registration open](https://www.cesm.ucar.edu/events/working-groups/2026/land-bio)
 
