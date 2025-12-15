@@ -1185,4 +1185,10 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Answers change more than roundoff, possibly new climate
   * See casename post-5.4.n02.ctsm5.4.000_HIST_test0 and the corresponding issue including links to diagnostics (https://github.com/NCAR/LMWG_dev/issues/129)
 
+* ctsm5.4.004: Update crop parameters and maturity requirements
+  * New climate in clm6 compsets with crops
+
+* ctsm5.4.0xx: 
+  * 
+
 (When to use Answer-changing test process?)
