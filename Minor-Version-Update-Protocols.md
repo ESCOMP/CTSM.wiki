@@ -111,8 +111,21 @@ tools/mksurfdata_esmf/validate_fsurdat_files.sh
 
 - Review the final version before it comes in as a tag.
 - Review the README files to make sure they are still accurate
+- Make sure the doc/IMPORTANT_NOTES.md file is updated in terms of things that are: experimental, deprecated, or unsupported
 - ChangeLog for the final minor version update tag include a summary of changes from the last minor version
 - Have several people review what will become the new minor version
+
+Examples of README files to go over
+
+README*
+doc/IMPORTANT_NOTES*
+doc/Quickstart.GUIDE*
+doc/README*
+tools/mksurfdata_esmf/README*
+tools/site_and_regional/README*
+tools/contrib/README*
+tools/README*
+python/README*
 
 ## Additional tasks
 
