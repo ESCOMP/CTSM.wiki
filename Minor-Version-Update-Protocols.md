@@ -117,15 +117,15 @@ tools/mksurfdata_esmf/validate_fsurdat_files.sh
 
 Examples of README files to go over
 
-README*
-doc/IMPORTANT_NOTES*
-doc/Quickstart.GUIDE*
-doc/README*
-tools/mksurfdata_esmf/README*
-tools/site_and_regional/README*
-tools/contrib/README*
-tools/README*
-python/README*
+- README*
+- doc/IMPORTANT_NOTES*
+- doc/Quickstart.GUIDE*
+- doc/README*
+- tools/mksurfdata_esmf/README*
+- tools/site_and_regional/README*
+- tools/contrib/README*
+- tools/README*
+- python/README*
 
 ## Additional tasks
 
