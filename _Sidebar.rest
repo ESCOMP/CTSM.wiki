@@ -46,6 +46,9 @@
 
 * Meetings
 
+  * `2026 CTSM science meeting notes
+    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2026-Science>`_
+
   * `2025 CTSM science meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2025-Science>`_
 
