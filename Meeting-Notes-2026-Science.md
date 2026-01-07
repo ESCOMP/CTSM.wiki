@@ -2,6 +2,7 @@
 ### Updates and Announcements (10 minutes)
 - Welcome:  
 - Wins: 
+  - Baby Kate arrived, congrats to Ruth & Daniel!
   - Katie Rocci and Tegan King have both taken new positions
   - 5.4 release tag, based on 5.4.002 (see [What's New in 5.4](https://github.com/ESCOMP/CTSM/blob/master/WhatsNewInCTSM5.4.md))
   - CESM alpha08a tag, based on 5.4.003 (Fire, crop, and PPE tunings)
