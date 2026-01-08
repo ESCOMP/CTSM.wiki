@@ -49,11 +49,8 @@
   * `2026 CTSM science meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2026-Science>`_
 
-  * `2025 CTSM science meeting notes
-    <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2025-Science>`_
-
-  * `2025 CTSM software engineering meeting notes 
-    <https://docs.google.com/document/d/1Hjry2ew_C6SXoRG7ChISbm-V1J5exwcyQJzxPz1prK8>`_
+  * `2026 CTSM software engineering meeting notes 
+    <https://docs.google.com/document/d/1euq06v1pQOoN6NcGwdUqJsfgDNPqXzWB2cdMOJcydI8>`_
 
   * `Previous years' meeting notes
     <https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-Archive>`_
