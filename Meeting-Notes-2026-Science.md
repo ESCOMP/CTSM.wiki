@@ -4,9 +4,11 @@
 - Wins: 
   - Baby Kate arrived, congrats to Ruth & Daniel!
   - Katie Rocci and Teagan King have both taken new positions
+  - Katya's [paper on plant trait uncertainty out in New Phyt](http://dx.doi.org/10.1111/nph.70740)
   - 5.4 release tag, based on 5.4.002 (see [What's New in 5.4](https://github.com/ESCOMP/CTSM/blob/master/WhatsNewInCTSM5.4.md))
   - CESM alpha08a tag, based on 5.4.003 (Fire, crop, and PPE tunings)
   - Historical BGC-Crop simulations based on 5.4.004
+  - FATES JSON parameter files in 5.4.005
 
 - Announcements:
   - LMWG Feb 24-26, [registration open](https://www.cesm.ucar.edu/events/working-groups/2026/land-bio)
