@@ -190,6 +190,9 @@ foo(bounds%begc:bounds%endc) = 0._r8
 or, better, initialize foo within a loop over the appropriate filter, or
 a loop over bounds%begc to bounds%endc, ideally subset by active points.
 
+### Forgetting to index into a variable for assignment
+E.g., `variable_patch = 0._r8` instead of `variable_patch(p) = 0._r8`.
+
 ### Improper argument passing
 
 See [this page on the old wiki](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions#CLMCodingConventions-ArgumentPassingargPass)
