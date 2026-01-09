@@ -1192,4 +1192,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * The FATES JSON updates are b4b in all configurations.
   * FATES tag sci.1.88.6_api.42.0.0, a key bug fix, generated subtle but non-significant answer changes in non-SP and non-st3 FATES configurations: https://github.com/NGEET/fates/releases/tag/sci.1.88.6_api.42.0.0
 
+* ctsm5.4.007: Update (irrigated_)rice grnfill and lfemerg
+  * Clm60 compsets have diffs that are larger than roundoff
+
+* ctsm5.4.xxx
+
 (When to use Answer-changing test process?)
