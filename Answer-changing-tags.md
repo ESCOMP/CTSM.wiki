@@ -1195,6 +1195,11 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.4.007: Update (irrigated_)rice grnfill and lfemerg
   * Clm60 compsets have diffs that are larger than roundoff
 
-* ctsm5.4.xxx
+* ctsm5.4.008: Add a correction for oversaturated soil layers in SoilWaterMovement
+  * Larger than roundoff/same climate changes in most fields
+
+  * Simulation https://github.com/NCAR/LMWG_dev/132
+
+  * Diagnostics https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST/lnd/ctsm5.4.004_bgc_f09_Oversaturation_131b_HIST_1994_2023_vs_ctsm5.4.004_bgc_f09_131_HIST_1994_2023/website/
 
 (When to use Answer-changing test process?)
