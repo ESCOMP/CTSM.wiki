@@ -1,3 +1,13 @@
+## Jan 29
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+- Announcement:
+
+### Data Nugget: Generic crops
+  - see github [issue #3659](https://github.com/ESCOMP/CTSM/issues/3659)
+  - [discussion #3421](https://github.com/ESCOMP/CTSM/discussions/3421)
+
 ## Jan 22
 ### Updates and Announcements (10 minutes)
 - Welcome:  
