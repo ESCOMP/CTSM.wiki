@@ -5,10 +5,14 @@
   - Keith's Dew PR merged
   - Sam L is testing a crop bug fix 
   - Greenland snow hole filled
-  - CUPiD runs both LDF and ILAMB on regular grids [[sample here](https://webext.cgd.ucar.edu/I2000/CUPID_test01/computed_notebooks/_build/html/lnd/LDF.html)].  Tutorial development underway.
+  - CUPiD runs both LDF and ILAMB on regular grids [sample here](https://webext.cgd.ucar.edu/I2000/CUPID_test01/computed_notebooks/_build/html/lnd/LDF.html).  Tutorial development underway.
 
 - Announcements:
   - LMWG Feb 24-26, [registration open](https://www.cesm.ucar.edu/events/working-groups/2026/land-bio)
+
+### Fig 1 discussion
+- [Slide](https://docs.google.com/presentation/d/1kR1MbbmLv-a76bRteZfzS7uRiDFblLpQ/edit?usp=sharing&ouid=110501992574177180138&rtpof=true&sd=true)
+- You can see it in the [original publication.](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018ms001583)
 
 
 ## Jan 8
