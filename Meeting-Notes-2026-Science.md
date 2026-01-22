@@ -1,3 +1,16 @@
+## Jan 22
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+  - Keith's Dew PR merged
+  - Sam L is testing a crop bug fix 
+  - Greenland snow hole filled
+  - CUPiD runs both LDF and ILAMB on regular grids [[sample here](https://webext.cgd.ucar.edu/I2000/CUPID_test01/computed_notebooks/_build/html/lnd/LDF.html)].  Tutorial development underway.
+
+- Announcements:
+  - LMWG Feb 24-26, [registration open](https://www.cesm.ucar.edu/events/working-groups/2026/land-bio)
+
+
 ## Jan 8
 ### Updates and Announcements (10 minutes)
 - Welcome:  
