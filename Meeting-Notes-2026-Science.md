@@ -3,6 +3,7 @@
 - Welcome:  
 - Wins: 
 - Announcement:
+  - Renewed parallel work session Weds Feb 11 2-4
 
 ### Data Nugget: Generic crops
   - see github [issue #3659](https://github.com/ESCOMP/CTSM/issues/3659)
