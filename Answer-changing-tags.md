@@ -1207,4 +1207,13 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * ILAMB: https://webext.cgd.ucar.edu/I2000/Clm60SP_ctsmdew_1deg_Dew_2000/lnd/BUGFIX/_build_DEW/
     * LDF: https://webext.cgd.ucar.edu/I2000/Clm60SP_ctsmdew_1deg_Dew_2000/lnd/BUGFIX/Clm60SP_ctsmdew_1deg_Dew_2000_2005_2019-Clm60SP_ctsmdew_1deg_Control_2000_2005_2019/setsIndex.html
 
+* ctsm5.4.012: Fix C-balance error for partly emerged crops
+  * Four BASELINE tests show DIFFs, potentially larger than roundoff (certainly in B-cases) but same climate and rare. Three derecho_intel, one izumi_nag, all four I2000Clm60BgcCrop:
+    ERP_P64x2_Ld765.f10_f10_mg37.I2000Clm60BgcCrop.derecho_intel.clm-monthly BASELINE ctsm5.4.011: DIFF
+    ERS_Ly3.f10_f10_mg37.I2000Clm60BgcCrop.derecho_intel BASELINE ctsm5.4.011: DIFF
+    SMS_Ly2_PS.f19_g17.I2000Clm60BgcCrop.derecho_intel.clm-cropMonthOutput BASELINE ctsm5.4.011: DIFF
+    SMS_D_Ld65.f10_f10_mg37.I2000Clm60BgcCrop.izumi_nag.clm-FireLi2024GSWP BASELINE ctsm5.4.011: DIFF
+
+* ctsm5.4.0xx: 
+
 (When to use Answer-changing test process?)
