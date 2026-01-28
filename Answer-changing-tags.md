@@ -1214,6 +1214,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     SMS_Ly2_PS.f19_g17.I2000Clm60BgcCrop.derecho_intel.clm-cropMonthOutput BASELINE ctsm5.4.011: DIFF
     SMS_D_Ld65.f10_f10_mg37.I2000Clm60BgcCrop.izumi_nag.clm-FireLi2024GSWP BASELINE ctsm5.4.011: DIFF
 
-* ctsm5.4.0xx: 
+* ctsm5.4.013: Patch the Greenland snow hole with initial conditions for ne30 and tweak the C14 isotope latitudes
+  * Changes answers relative to baseline for f10 ciso cases, and ne30.pg3 cases
+    * Minor for f10 Carbon Isotope C14 (the latitude line is straightened)
+    * New IC for ne30.pg3 cases, so startup is different
 
 (When to use Answer-changing test process?)
