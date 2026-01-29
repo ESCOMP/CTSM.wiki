@@ -1219,4 +1219,11 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * Minor for f10 Carbon Isotope C14 (the latitude line is straightened)
     * New IC for ne30.pg3 cases, so startup is different
 
+* ctsm5.4.014: Fix for xm2 and revise logic for excess ice melt
+  * Answers change when use_excess_ice=.true.
+  * Larger than roundoff changes in the soil thermal and moisture state in gridcells where excess ice is present in the soil at the start of the simulations. Most of the gridcells will have little differences (1e-6); the difference will grow for longer (>10y) runs.
+  * See simulation https://github.com/NCAR/LMWG_dev/140
+
+* ctsm5.4.0xx: 
+
 (When to use Answer-changing test process?)
