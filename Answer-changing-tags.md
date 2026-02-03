@@ -1224,6 +1224,7 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Larger than roundoff changes in the soil thermal and moisture state in gridcells where excess ice is present in the soil at the start of the simulations. Most of the gridcells will have little differences (1e-6); the difference will grow for longer (>10y) runs.
   * See simulation https://github.com/NCAR/LMWG_dev/140
 
-* ctsm5.4.0xx: 
+* ctsm5.4.015: Update CISM to latest version cismwrap_2_2_013
+  * New climate over glaciers for compsets with CISM active (end in G, Ga, or Gag)
 
 (When to use Answer-changing test process?)
