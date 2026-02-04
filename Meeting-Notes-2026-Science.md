@@ -4,6 +4,14 @@
 - Wins: 
 - Announcement:
   - Renewed parallel work session Weds Feb 11 2-4
+  - (Hybrid, join to work on CTSM with others in same space to ask questions of)
+  - (We will try a format of: 
+      - Start with asking what you'll be working on
+      - Everyone works in parallel on their thing
+      - Ask questions of people in the room
+      - Have a room for a small group to work on the same thing together if applicable
+      - At the end talk about any small wins they made in progress for their task 
+  - (Let us know how to make this useful/attractive for you to come)
 
 ### Data Nugget: Generic crop parameters
   - see github [issue #3659](https://github.com/ESCOMP/CTSM/issues/3659)
