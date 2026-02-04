@@ -5,9 +5,13 @@
 - Announcement:
   - Renewed parallel work session Weds Feb 11 2-4
 
-### Data Nugget: Generic crops
+### Data Nugget: Generic crop parameters
   - see github [issue #3659](https://github.com/ESCOMP/CTSM/issues/3659)
   - [discussion #3421](https://github.com/ESCOMP/CTSM/discussions/3421)
+
+### Current status and ideas forward for land C cycle in CESM3
+  - [slides](https://docs.google.com/presentation/d/1kqB6ewP7LINtWGKYQ_hHNABGZv1I0GTHC6Pr5oI1j3A/edit?usp=sharing)
+
 
 ## Jan 22
 ### Updates and Announcements (10 minutes)
