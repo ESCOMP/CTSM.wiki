@@ -1,3 +1,15 @@
+## Feb 12
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+- Announcement:
+
+### Data Nugget:
+
+### CESM fire tunings and parameter discussion
+  - [Slides](https://docs.google.com/presentation/d/1m3SNT_4kCsoeMILAk-h0bR6rkWVRGi41Z6FfbsWBtLQ/edit?usp=sharing)
+
+
 ## Feb 5
 ### Updates and Announcements (10 minutes)
 - Welcome:  
