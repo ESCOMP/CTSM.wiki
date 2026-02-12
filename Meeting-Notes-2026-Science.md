@@ -4,7 +4,7 @@
 - Wins: 
 - Announcement:
 
-### Data Nugget:
+### Data Nugget: Katie Rocci - aligning field and model experiments
 
 ### CESM fire tunings and parameter discussion
   - [Slides](https://docs.google.com/presentation/d/1m3SNT_4kCsoeMILAk-h0bR6rkWVRGi41Z6FfbsWBtLQ/edit?usp=sharing)
