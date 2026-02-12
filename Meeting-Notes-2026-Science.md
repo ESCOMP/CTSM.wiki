@@ -4,7 +4,6 @@
 - Wins: 
    - LMWG and BGCWG > 100 registered and > 40 talks!  [Draft agenda posted](https://www.cesm.ucar.edu/events/working-groups/2026/land-bio) 
    - FATES one at a time paper led by Adrianna accepted in JAMES
-   - Thomas Kavoo  
 - Announcement: 
 
 ### Data Nugget: Katie Rocci - aligning field and model experiments
