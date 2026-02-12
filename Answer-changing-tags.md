@@ -1227,10 +1227,14 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.4.015: Update CISM to latest version cismwrap_2_2_013
   * New climate over glaciers for compsets with CISM active (end in G, Ga, or Gag)
 
-* ctsm5.4.016: Introduce CRUJRA2024b datm option (Greenland snow hole filled)
+* ctsm5.4.017: Introduce CRUJRA2024b datm option (Greenland snow hole filled)
   * New climate over Greenland due to the new datm files
   * cpl output diffs due to submodule updates
 
-* ctsm5.4.0xx
+* ctsm5.4.018: Quick fix so that we can use Nitrogen Deposition sent from the ATM model
+  * Same climate, the change to ndep is a normalized RMS of 1.e-4
+  * Affects only BGC cases when Coupled to CAM or CAM LND_TUNING_MODE
+
+* ctsm5.4.0
 
 (When to use Answer-changing test process?)
