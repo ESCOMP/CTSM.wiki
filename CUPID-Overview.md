@@ -1,0 +1,88 @@
+# CUPiD Overview
+
+# Basic Walkthrough of CUPiD (cupid-diagnostics script and directory structure)
+
+While the CUPiD environments install, let’s talk about how CUPiD works. CUPiD can provide diagnostics for a single run, or compare a single run to a single baseline run. Future development will enable comparison of more than two different runs, but the next exercise in this tutorial will be using CUPiD to create diagnostics for a single CESM case that has already been run. This will be done by running the cupid-diagnostics command from the (cupid-infrastructure) environment.
+
+``` shell
+(cupid-infrastructure) $ cupid-diagnostics --help
+Usage: cupid-diagnostics [OPTIONS] [CONFIG_PATH]
+
+  Main engine to set up running all the notebooks.
+
+  Args:     CONFIG_PATH: str, path to configuration file (default config.yml)
+
+  Returns:     None
+
+  Called by ``cupid-diagnostics``.
+
+Options:
+  -s, --serial          Do not use LocalCluster objects
+  -atm, --atmosphere    Run atmosphere component diagnostics
+  -ocn, --ocean         Run ocean component diagnostics
+  -lnd, --land          Run land component diagnostics
+  -ice, --seaice        Run sea ice component diagnostics
+  -glc, --landice       Run land ice component diagnostics
+  -rof, --river-runoff  Run river runoff component diagnostics
+  -h, --help            Show this message and exit.
+```
+
+Notice that cupid-diagnostics has a few options to allow you to run a subset of the default diagnostics, but the CONFIG_PATH argument (which defaults to config.yml) is the important argument. CUPiD provides a set of examples (found in the examples/ directory), each with its own config.yml file.
+
+The [Configuration File](https://ncar.github.io/CUPiD/config.html) page of the CUPiD website goes into more detail looking at the key_metrics example, but in the here we will look at the [config.yml](https://github.com/NCAR/CUPiD/blob/main/examples/land_only/config.yml) file associated with the land_only example.
+
+## Directory Structure of CUPiD
+
+Before we dive into the details of how CUPiD works, let’s take a broader view of the CUPiD directory structure. As you can see in the [CUPiD github repository](https://github.com/NCAR/CUPiD), CUPiD has a bunch of subdirectories. For this walkthrough, we’ll talk about on just four of them:
+
+A list of 11 directories; cupid, environments, examples, and nblibrary are circled
+
+### cupid/
+
+This is the guts of the CUPiD python package that is installed in (cupid-infrastructure) (e.g. cupid-diagnostics runs cupid/run_diagnostics.py). Some of the more complex scripts are broken across multiple files: cupid-timeseries runs cupid/run_timeseries.py, which imports functions from cupid/timeseries.py.
+
+### environments/
+
+The environments/ directory contains conda environment files for three different environments. You are currently installing two of them:
+
+environments/cupid-infrastructure.yml: builds (cupid-infrastructure), which provides the actual CUPiD functions, and
+
+environments/cupid-analysis.yml: builds (cupid-analysis), which provides an environment for CUPiD to use to run diagnostics notebooks.
+
+There is also
+
+environments/docs.yml, which builds (cupid-docs) (used to create the CUPiD website). It is not needed for most CUPiD users.
+
+### examples/
+
+The examples/ directory contains subdirectories, each with its own config.yml file:
+
+A list of 4 directories: additional_metrics, external_diag_packages, key_metrics, land_only, and regional_ocean
+
+The directory names give a hint as to what the configuration file will provide:
+
+key_metrics/ is the workhorse example; it aims to give a brief summary of a fully coupled CESM run (and comparisons to a baseline case).
+
+additional_metrics/ goes into more detail than key_metrics. As you might imagine, it takes longer to run.
+
+external_diag_packages/ pulls some key tables and figures from the output of the AMWG Diagnostic Framework (ADF), the land equivalent (LDF), and the International Land Model Benchmarking (ILAMB) project, and also links to the full output of those packages. Note that cupid-diagnostics does not run those packages directly, it expects the user to do so manually.
+
+regional_ocean/ contains four notebooks that look at output from a regional MOM6 CESM case.
+
+**land_only/ contains the LDF and ILAMB notebooks to be used when running CTSM cases.**
+
+Spoiler alert: you’ll learn a lot more about land_only on the next page.
+
+### nblibrary/
+
+CUPiD curates a library of notebooks that can be run by cupid-diagnostics if the config.yml file requests it. It contains subdirectories for each component of CESM:
+
+A list of 7 directories: atm, glc, ice, infrastructure, lnd, ocn, rof
+
+And then each subdirectory contains one or more notebooks. For example, the lnd/ directory has:
+
+A list of 4 files: Global_Land_Compare_Two_Cases.ipynb  Global_TerrestrialCouplingIndex_VisualCompareObs.ipynb  ILAMB.ipynb  LDF.ipynb
+
+Spoiler alert: you’re going to run the LDF and ILAMB notebooks.
+
+If you want to create your own diagnostic notebook, you would add it to the repository in the appropriate subdirectory.
