@@ -88,7 +88,9 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l w
 ## 4) Run LDF
 
 - NOTE 1: If an LDF_output dir already exists in `CUPiD/examples/land_only`, remove or rename it 
-- NOTE 2: LDF will generate it's own single variable timeseries and climatology plots in your scratch directory. If you've already run LDF for a case with the same time periods as you're analyzing here it will reuse those files. If you're running over a different time period here, however, LDF will get confused by the old files so it's better to remover them.
+- NOTE 2: LDF will generate it's own single variable timeseries and climatology plots in your scratch directory. 
+  - If you've already run LDF for a case with the same time periods as you're analyzing here it will reuse those files. 
+  - If you're running over a different time period here, however, LDF will get confused by the old files so it's better to remove them.
 
 ```
 conda activate cupid-analysis
