@@ -44,8 +44,10 @@ ln -s config_full.yml config.yml
 
 ### 1c) Modify the `config.yml` file
 You can customize your post processing by modifying the cases or time period being analyzed, variables being plotted and more.  **This is not needed** for the purposed of this tutorial, but it's helpful to see what's in your CUPID config file, so have a look 
+
 ---
 ## 2) Generate LDF configuration files
+
 - This step uses `CUPiD/helper_scripts/generate_ldf_config_file.py` that automatically pulls information from the CUPID `config.yml`  
 - And points to an LDF template that we've provided (for plotting on structured or unstructured grids)
 - The output will be an ldf_config.yml that we can use to run LDF. 
@@ -55,18 +57,40 @@ You can customize your post processing by modifying the cases or time period bei
 ../../helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ../../externals/LDF/config_clm_structured_plots.yaml --out-file ldf_config.yml
 
 ```
-   > Alternatively, for the full LDF output on a BGC case
+
+   > This example will run LDF on unstructured cases (ne30 grid)
 ```
-ln -s config_full.yml config.yml
-```
+../../helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ../../externals/LDF/config_clm_unstructured_plots.yaml --out-file ldf_config.ymlAlternatively, for the full LDF output on a BGC case```
+
 ---
-## 3) Launch an interactive job
+## 3) Launch an interactive job on casper
+TODO point to the tutorial queue
+```
+export PBS_ACCOUNT=P93300041
+qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l walltime=02:00:00 -A $PBS_ACCOUNT 
+```
 
 ---
 ## 4) Run LDF
+- NOTE 1: If an LDF_output dir already exists in `CUPiD/examples/land_only`, remove or rename it 
+- NOTE 2: LDF will generate it's own single variable timeseries and climatology plots in your scratch directory. If you've already run LDF for a case with the same time periods as you're analyzing here it will reuse those files. If you're running over a different time period here, however, LDF will get confused by the old files so it's better to remover them.
+
+```
+conda activate cupid-analysis
+module load nco
+../../externals/LDF/run_adf_diag ldf_config.yml
+```
 
 ---
 ## 5) Run CUPID diagnostics and webpage
+After LDF has finished you can use dia
+
+```
+conda activate cupid-infrastructure
+cupid-diagnostics -lnd
+cupid-webpage
+```
+**Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun ILAMB later
 
 ---
 ## 6) View the LDF webpage
