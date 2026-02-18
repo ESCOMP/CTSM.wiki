@@ -1,12 +1,19 @@
-# Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) (Land Diagnostics Framework) with CUPiD for an existing case.
+# Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) with CUPiD for an existing case.
 
 ## Background:
-Land diagnostics were shamelessly developed on work from the CAM group who built the Atmosphere Diagnostics Framework (ADF).  The implementation and development of LDF is very much a work in progress and contributions to improve the workflow, usability, and capabilities are welcome. [A sample output from LDF is in this link](https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST/lnd/computed_notebooks/_build/html/infrastructure/index.html).  
+The Land Diagnostics Framework (LDF) was shamelessly built on top of work in CAM to built the Atmosphere Diagnostics Framework (ADF).  The implementation and development of LDF is very much a work in progress and contributions to improve the workflow, usability, and capabilities are welcome. 
+
+The LDF:
+- Creates single variable timeseries and monthly climatological means for a defined periods 
+- Calculates tables with global sums (or means) for requested variables from climatological means
+- Plots mean annual timeseries for requested variables
+- Plots annual and seasonal mean contour plots (from climatological means)
+- Plots regional climatologies and time series for defined regions and quantities.
+- [A sample output from LDF is in this link](https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST/lnd/computed_notebooks/_build/html/infrastructure/index.html).  
 
 NOTE: LDF compares two cases and currently has limited observations available in regional climatology plots. It works when comparing two structured (e.g. f09) or unstructured (ne30) cases. No regridding is required for comparisons of unstructured cases!
 
 LDF is included as an external to CUPiD in `CUPiD/externals/LDF`
-
 
 In this tutorial you will:
   1) Set up the CUPID configuration file
@@ -18,11 +25,13 @@ In this tutorial you will:
 
 ----
 LDF can be run in CUPiD via the following process
-**NOTE** This tutorial assumes that you've already cloned CTSM with CUPID enabled and have conda environments installed.
+
+**NOTE** This tutorial assumes that you've already cloned CTSM with CUPID enabled and have the CUPID conda environments installed.
 
 ## 1) Set up the CUPID configuration file
 
 ### 1a) Migrate to your CTSM checkout with CUPID and the land_only example 
+
 ```
 cd /glade/work/$USER/ctsm_cupid_2026/tools/CUPiD
 cd examples/land_only
@@ -43,6 +52,7 @@ ln -s config_full.yml config.yml
 ```
 
 ### 1c) Modify the `config.yml` file
+
 You can customize your post processing by modifying the cases or time period being analyzed, variables being plotted and more.  **This is not needed** for the purposed of this tutorial, but it's helpful to see what's in your CUPID config file, so have a look 
 
 ---
