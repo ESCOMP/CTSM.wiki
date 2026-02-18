@@ -93,8 +93,9 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l w
   - If you're running over a different time period here, however, LDF will get confused by the old files so it's better to remove them.
 
 ```
-conda activate cupid-analysis
+module load conda
 module load nco
+conda activate cupid-analysis
 ../../externals/LDF/run_adf_diag ldf_config.yml
 ```
 
