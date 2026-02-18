@@ -84,4 +84,7 @@ qstat -u $USER
 After you case completes successfully, it should automatically kick off the short term achiever and CUPID diagnostics.
 
 
-[BACK](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main CTSM-CUPiD Tutorial 
+---
+---
+
+### [BACK](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main CTSM-CUPiD Tutorial 
