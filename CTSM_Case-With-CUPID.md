@@ -8,14 +8,18 @@ In this tutorial you will:
 
 ----
 ## 1) Log onto derecho
+
 **NOTE:** This tutorial assumes that you've already cloned CTSM with CUPID enabled and have conda environments installed.
 
 ### 1a) Log onto derecho
+
 You can do this through jupyter hub or directly on a derecho login node
+
 ----
 ## 2) Create and customize your case
 
 ### 2a) Create a new case
+
 I like to keep my case directories in a common location (here in work)
 
 ```
@@ -44,24 +48,26 @@ echo "finidat = '/glade/campaign/cesm/development/cross-wg/diagnostic_framework/
 ```
 
 ### 2c) Add CUPID modifications here
+```
+
+```
 
 ### 2d) Run in our special tutorial queue
 ```
 
 ```
-### 2e) Setup and build your case
 
+### 2e) Setup and build your case
 ```
 ./case.setup  
 qcmd -- ./case.build 
 ```
+
   - _**Check:** does this case look like you'd expect?_
   - **HINT:** You can compare lnd_in files with the baseline case.
 
 ----
-
 ## 3) Submit your case
-
 ``` 
 ./case.submit 
 ```
