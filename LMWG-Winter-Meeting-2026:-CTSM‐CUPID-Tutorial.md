@@ -18,7 +18,7 @@ The outline of what we will go through is:
 - [CUPiD Overview](CUPID-Overview)
 - Running [CUPiD/LDF](CUPID-LDF) for existing case
 - Running [CUPiD/ILAMB](CUPID_ILAMB) for existing case
-- Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) on
+- Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) post processing turned on
 
 
 
