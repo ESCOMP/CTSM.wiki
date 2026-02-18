@@ -8,9 +8,20 @@ ctsm6.0 will include the CESM Unified Postprocessing and Diagnostics ([CUPiD](ht
 
 Development of CUPiD is guided by its vision statement:
 
-CUPiD is a “one stop shop” that enables and integrates timeseries file generation, data standardization, diagnostics, and metrics from all CESM components.
+```CUPiD is a “one stop shop” that enables and integrates timeseries file generation, data standardization, diagnostics, and metrics from all CESM components.```
 
 This collaborative effort aims to simplify the user experience of running diagnostics by calling post-processing tools directly from CUPiD, running all component diagnostics from the same tool as either part of the CIME workflow or independently, and sharing python code and a standard conda environment across components.
+
+## Learning objectives:
+- Learn how to use to use CUPiD to run both LDF and ILAMB diagnostics
+- Learn how to run CUPiD from a CTSM case
+- Learn how to setup CTSM and CUPiD to run diagnostics
+
+## Technical skills that are needed (or you will learn):
+- Using the Linux OS for command line operation (using bash or another shell)
+- Some familiarity with running Python scripts
+- Using conda environments for Python scripts
+- Familiarity with creating/building/running CTSM I compset cases
 
 The outline of what we will go through is:
 
@@ -19,6 +30,7 @@ The outline of what we will go through is:
 - Running [CUPiD/LDF](CUPID-LDF) for existing case
 - Running [CUPiD/ILAMB](CUPID_ILAMB) for existing case
 - Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) post processing turned on
+- [Conclusion](CTSM-CUPID-Conclusion) and next steps
 
 
 
