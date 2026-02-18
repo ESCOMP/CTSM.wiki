@@ -89,8 +89,9 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l w
 ### 4a) Activate the conda environment
 
 ```
-export ILAMB_ROOT=../../ilamb_aux
+module load conda
 conda activate cupid-analysis
+export ILAMB_ROOT=../../ilamb_aux
 ```
 
 ### 4b Run ILAMB
