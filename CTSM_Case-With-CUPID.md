@@ -16,11 +16,12 @@ Tutorial example requires that you have an updated branch of CTSM. The example b
 ```
 cd ~
 git clone https://github.com/ESCOMP/CTSM.git ctsm5.4 
+cd ctsm5.4 
 git describe
 ````
-  - What tag did you checkout?  It needs to be later than 5.4.021 for CUPID to work.
+  - _What tag did you checkout?  It needs to be later than 5.4.021 for CUPID to work._
 
-### 1c) create a branch and update submodules
+### 1c) Create a branch and update submodules
 ```
 git checkout -b ctsm_cupid_tutorial
 ./bin/git-fleximod update
@@ -41,8 +42,8 @@ export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000
 
 cd /glade/work/$USER/ctsm5.4/$CASE
 ```
-- What kind of compset is this?
-- What resolution are you running?
+  - _What kind of compset is this?_
+  - _What resolution are you running?_
 
 ### 2b) Customize your case
 ```
@@ -67,8 +68,8 @@ echo "finidat = '/glade/campaign/cesm/development/cross-wg/diagnostic_framework/
 ./case.setup  
 qcmd -- ./case.build 
 ```
-Check: does this case look like you'd expect?
-HINT: You can compare lnd_in files with the baseline case.
+  - _**Check:** does this case look like you'd expect?_
+  - **HINT:** You can compare lnd_in files with the baseline case.
 
 ----
 
