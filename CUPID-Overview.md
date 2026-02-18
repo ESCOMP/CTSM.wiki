@@ -86,3 +86,10 @@ A list of 4 files: Global_Land_Compare_Two_Cases.ipynb  Global_TerrestrialCoupli
 Spoiler alert: you’re going to run the LDF and ILAMB notebooks.
 
 If you want to create your own diagnostic notebook, you would add it to the repository in the appropriate subdirectory.
+
+
+---
+---
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-LDF) running Land Diagnostics Framework (LDF) in CUPiD
+
+### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026) to the Main LWMG-CUPiD Tutorial Page
