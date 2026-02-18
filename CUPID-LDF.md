@@ -1,2 +1,2 @@
-# Running LDF (Land Diagnostics Framework) wtih CUPiD for an existing case
+# Running LDF ([Land Diagnostics Framework](https://github.com/NCAR/ADF/tree/clm-diags)) with CUPiD for an existing case
 
