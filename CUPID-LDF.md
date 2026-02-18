@@ -128,4 +128,6 @@ scp -r $USER@derecho.hpc.ucar.edu:/glade/work/$USER/ctsm_cupid_2026/tools/CUPiD/
 ---
 ---
 
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID_ILAMB) running ILAMB in CUPiD 
+
 ### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial) to the Main LWMG-CUPiD Tutorial Page
