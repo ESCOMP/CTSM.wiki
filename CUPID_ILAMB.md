@@ -136,3 +136,9 @@ You can also copy it to your local machine
 export USER=username
 scp -r $USER@derecho.hpc.ucar.edu:/glade/work/$USER/ctsm_cupid_2026/tools/CUPiD/examples/land_only/computed_notebooks .
 ```
+
+
+---
+---
+
+### [BACK](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main CTSM-CUPiD Tutorial Page
