@@ -2,7 +2,9 @@
 
 This page follows the [CUPiD Installation Documentation](https://ncar.github.io/CUPiD/#installing), with some tweaks specific to the NCAR super computer.
 
-## Checkout CTSM with CUPiD
+TOC
+
+## 1.) Checkout CTSM with CUPiD
 
 ``` shell
 cd /work/$USER
@@ -11,23 +13,7 @@ cd ctsm_cupid_2026
 ./bin/git-fleximod update
 ```
 
-## Checkpoint #1
-At this point you should have a running JupyterHub instance.
-
-### Task 0: Open a Terminal in JupyterHub for this Activity
-0.1 Navigate to your ctsm_cupid_2026 directory 
-Go to the directory you created above. The full path to this should be: /glade/work/${USER}/ctsm_cupid_2026. To access this directory:
-
-Click File in the top left and select Open from Path…
-
-In the pop-up field enter: /work/${USER}/ctsm_cupid_2026
-
-Note that JupyterHub references the filesystem relative to /glade, so we don’t need include that part of the path in step 2 above.
-
-0.2 Open a terminal
-Open a Terminal instance by scrolling all the way down in the launcher tab and selecting Terminal. Jupyter Terminal This will open a terminal with the following prompt: USERNAME@crhtcXX:/glade/work/USERNAME/ctsm_cupid_2026>
-
-### Task 1: Install CUPiD Environments
+### 2.): Install CUPiD Environments
 CUPiD is available from the NCAR organization on [github.com](https://github.com/NCAR/CUPiD). And comes with the version of CTSM that you checked out above (in the tools/CUPiD subdirectory). It requires conda to manage a few different python environments. The NCAR system administrators provide conda through a module, which you can access by running
 
 ```
