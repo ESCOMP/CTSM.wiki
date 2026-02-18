@@ -64,4 +64,4 @@ If you remove the --yes flag, mamba will ask you to confirm the installation aft
 ---
 ### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-Overview) to the CUPiD overview page
 
-### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main CTSM-CUPiD Tutorial Page
+### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main LMWG-CUPiD Tutorial Page
