@@ -92,4 +92,4 @@ If you want to create your own diagnostic notebook, you would add it to the repo
 ---
 ### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-LDF) running Land Diagnostics Framework (LDF) in CUPiD
 
-### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026) to the Main LWMG-CUPiD Tutorial Page
+### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main LWMG-CUPiD Tutorial Page
