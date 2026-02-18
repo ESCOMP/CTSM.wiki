@@ -58,3 +58,10 @@ This is two separate commands separated by &&; the second command (installing (c
 
 If you remove the --yes flag, mamba will ask you to confirm the installation after it determines what packages will be installed.
 
+
+
+---
+---
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-Overview) to the CUPiD overview page
+
+### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main CTSM-CUPiD Tutorial Page
