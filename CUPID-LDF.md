@@ -1,4 +1,4 @@
-# Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) with CUPiD for an existing case.
+# Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) with CUPiD for an existing case
 
 ## Background:
 The Land Diagnostics Framework (LDF) was shamelessly built on top of work in CAM to built the Atmosphere Diagnostics Framework (ADF).  The implementation and development of LDF is very much a work in progress and contributions to improve the workflow, usability, and capabilities are welcome. 
@@ -15,6 +15,9 @@ NOTE: LDF compares two cases and currently has limited observations available in
 
 LDF is included as an external to CUPiD in `CUPiD/externals/LDF`
 
+---
+## LDF can be run in CUPiD via the following steps
+
 In this tutorial you will:
   1) Set up the CUPID configuration file
   2) Generate LDF configuration files
@@ -23,11 +26,9 @@ In this tutorial you will:
   5) Run CUPID diagnostics and webpage
   6) View the LDF webpage
 
-----
-LDF can be run in CUPiD via the following process
-
 **NOTE** This tutorial assumes that you've already cloned CTSM with CUPID enabled and have the CUPID conda environments installed.
 
+----
 ## 1) Set up the CUPID configuration file
 
 ### 1a) Migrate to your CTSM checkout with CUPID and the land_only example 
