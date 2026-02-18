@@ -87,4 +87,6 @@ After you case completes successfully, it should automatically kick off the shor
 ---
 ---
 
-### [BACK](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main CTSM-CUPiD Tutorial Page
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CTSM-CUPID-Conclusion) conclusions and next steps 
+
+### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial#welcome-to-the-ctsm-cupid-tutorial) to the Main CTSM-CUPiD Tutorial Page
