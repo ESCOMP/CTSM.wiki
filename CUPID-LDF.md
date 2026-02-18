@@ -51,6 +51,7 @@ You can customize your post processing by modifying the cases or time period bei
 - This step uses `CUPiD/helper_scripts/generate_ldf_config_file.py` that automatically pulls information from the CUPID `config.yml`  
 - And points to an LDF template that we've provided (for plotting on structured or unstructured grids)
 - The output will be an ldf_config.yml that we can use to run LDF. 
+
    > This example will run LDF on structured cases (e.g. f09 or 4x5 grid)
    > **DO THIS for the tutorial**
 ```
@@ -60,10 +61,12 @@ You can customize your post processing by modifying the cases or time period bei
 
    > This example will run LDF on unstructured cases (ne30 grid)
 ```
-../../helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ../../externals/LDF/config_clm_unstructured_plots.yaml --out-file ldf_config.ymlAlternatively, for the full LDF output on a BGC case```
+../../helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ../../externals/LDF/config_clm_unstructured_plots.yaml --out-file ldf_config.yml
+```
 
 ---
 ## 3) Launch an interactive job on casper
+
 TODO point to the tutorial queue
 ```
 export PBS_ACCOUNT=P93300041
@@ -72,6 +75,7 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l w
 
 ---
 ## 4) Run LDF
+
 - NOTE 1: If an LDF_output dir already exists in `CUPiD/examples/land_only`, remove or rename it 
 - NOTE 2: LDF will generate it's own single variable timeseries and climatology plots in your scratch directory. If you've already run LDF for a case with the same time periods as you're analyzing here it will reuse those files. If you're running over a different time period here, however, LDF will get confused by the old files so it's better to remover them.
 
@@ -83,14 +87,26 @@ module load nco
 
 ---
 ## 5) Run CUPID diagnostics and webpage
-After LDF has finished you can use dia
+
+After LDF has finished you can build CUPID web pages
 
 ```
+conda deactivate 
 conda activate cupid-infrastructure
 cupid-diagnostics -lnd
 cupid-webpage
 ```
+
 **Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun ILAMB later
 
 ---
 ## 6) View the LDF webpage
+
+You can also copy it to your local machine
+- Open a terminal locally
+- Move to your Desktop
+- Set your username on derecho in the _export_ command, below. 
+```
+export USER=username
+scp -r $USER@derecho.hpc.ucar.edu:/glade/work/$USER/ctsm_cupid_2026/tools/CUPiD/examples/land_only/computed_notebooks .
+```
