@@ -13,15 +13,21 @@ Development of CUPiD is guided by its vision statement:
 This collaborative effort aims to simplify the user experience of running diagnostics by calling post-processing tools directly from CUPiD, running all component diagnostics from the same tool as either part of the CIME workflow or independently, and sharing python code and a standard conda environment across components.
 
 ## Learning objectives:
-- Learn how to use to use CUPiD to run both LDF and ILAMB diagnostics
-- Learn how to run CUPiD from a CTSM case
+- Learn how to checkout CTSM and CUPiD
 - Learn how to setup CTSM and CUPiD to run diagnostics
+- Learn how to use to use CUPiD to run both the LDF and ILAMB diagnostics
+- Learn how to run CUPiD from a CTSM case
 
-## Technical skills that are needed (or you will learn):
-- Using the Linux OS for command line operation (using bash or another shell)
+## Technical skills that are needed:
+- Able to use Linux OS for command line operation (using bash)
 - Some familiarity with running Python scripts
-- Using conda environments for Python scripts
+- Familiarity with using conda environments for Python scripts
+
+## Technical skills that will help, but you will learn something about:
 - Familiarity with creating/building/running CTSM I compset cases
+- Familiarity with NSF-NCAR JupyterHub
+- Familiarity with git commands
+- Running/modifying Jupyter notebooks will be an optional thing you can do on your own
 
 The outline of what we will go through is:
 
