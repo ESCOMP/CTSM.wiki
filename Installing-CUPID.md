@@ -44,7 +44,7 @@ CUPiD is available from the NCAR organization on [github.com](https://github.com
 module load conda
 ```
 
-## Checkpoint #2
+### Checkpoint #1
 
 At this point you should have an open terminal in JupyterHub and the current working directory should be your ctsm_cupid_2026 workshop directory.
 
@@ -53,8 +53,6 @@ The rest of this tutorial will refer to the location with CUPiD in the CTSM chec
 Most of you are using bash or zsh, which have been the default shell on Linux and Unix computers for a while now. To set the environment variable run
 
 ``` shell
-cd /glade/work/$USER
-cd ctsm_cupid_2026
 cd tools/CUPiD
 export CUPID_ROOT=`pwd -P`
 ```
@@ -63,7 +61,7 @@ Note: This environment variable only exists in this specific terminal. It will n
 
 ### Using a different shell?
 
-1.2: Install two conda environments
+### 2.2) Install two conda environments for CUPiD 
 CUPiD needs a python environment with specific packages installed to run the CUPiD tools, while the diagnostic notebooks provided with CUPiD need a different set of packages.
 
 To run CUPiD itself we use the (cupid-infrastructure) environment, then CUPiD runs the diagnostics notebooks with (cupid-analysis). We will use mamba to install these environments and the --yes option to avoid mamba waiting for approval before continuing with the install:
