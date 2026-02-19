@@ -4,7 +4,7 @@ This page follows the [CUPiD Installation Documentation](https://ncar.github.io/
 
 TOC
 
-## 1.) Checkout CTSM with CUPiD
+## 1) Checkout CTSM with CUPiD
 
 ``` shell
 cd /glade/work/$USER
@@ -37,7 +37,7 @@ Recursively checking out submodules of fates
 Recursively checking out submodules of cime
 ```
 
-### 2.): Install CUPiD Environments
+## 2) Install CUPiD Environments
 CUPiD is available from the NCAR organization on [github.com](https://github.com/NCAR/CUPiD). And comes with the version of CTSM that you checked out above (in the tools/CUPiD subdirectory). It requires conda to manage a few different python environments. The NCAR system administrators provide conda through a module, which you can access by running
 
 ```
