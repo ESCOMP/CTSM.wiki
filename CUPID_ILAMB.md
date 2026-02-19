@@ -61,15 +61,21 @@ You can customize your post processing by modifying the cases or time period bei
 - The output needed to run ILAMB will be generated in the current `CUPiD/examples/land_only` directory.
 
    > This example will run ILAMB for a BGC case on fewer variables.
-   > **DO THIS for the tutorial**, it takes about 30 minutes on the 4x5 resolution example provided.
+   > **DO THIS for the tutorial**, when you run ILAMB (below) it will take about 30 minutes on the 4x5 resolution example provided.
 ```
 ../../helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type BGC_subset --cupid-root ../../
+```
+
+   > To run full ILAMB anlayses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
+```
+../../helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type BGC --cupid-root ../../
 ```
 
    > OR, for the full ILAMB output on an SP case: (not tested at this time)
 ```
 ../../helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type SP --cupid-root ../../
 ```
+
 - **HINT:** If you want to add more models to the comparison, just add them to the `model_setup.txt` file that was just created
 
 ---
