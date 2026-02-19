@@ -67,14 +67,14 @@ CUPiD needs a python environment with specific packages installed to run the CUP
 
 To run CUPiD itself we use the (cupid-infrastructure) environment, then CUPiD runs the diagnostics notebooks with (cupid-analysis). We will use mamba to install these environments and the --yes option to avoid mamba waiting for approval before continuing with the install:
 
-## Install (cupid-infrastructure) and (cupid-analysis)
+### Install (cupid-infrastructure) and (cupid-analysis)
 
 ```
 cd ${CUPID_ROOT}
 mamba env create -f environments/cupid-infrastructure.yml --yes && \
 mamba env create -f environments/cupid-analysis.yml --yes
 ```
-Managing these python environments is kind of slow and may take 10-15 minutes.  The last line printed to the screen will do a pip install on some of the external packages we'll use (e.g. ILAMB).  This also take a bit of time and only will return your command line contol after it's finished.  While this is running, you can keep reading this page and learning more about CUPiD.
+**BE PATIENT** Managing these python environments is kind of slow and may take 10-15 minutes.  The last line printed to the screen will say something about doing a pip install on some of the external packages we'll use (e.g. ILAMB).  This also takes a bit of time.  Your command line will return after it's finished.  While this is running, you can keep reading this page and learning more about CUPiD.
 
 **Notes:**
 
