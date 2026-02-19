@@ -1235,6 +1235,12 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Same climate, the change to ndep is a normalized RMS of 1.e-4
   * Affects only BGC cases when Coupled to CAM or CAM LND_TUNING_MODE
 
+* ctsm5.4.020: Address carbon cycle and fire biases in CESM3 development runs by updating namelist defaults
+  * Clm6 diffs, greater than roundoff, due to changes in defaults
+  * LMWG_dev issue number(s):
+    * https://github.com/NCAR/LMWG_dev/issues/141
+    * https://github.com/NCAR/LMWG_dev/issues/143
+
 * ctsm5.4.0
 
 (When to use Answer-changing test process?)
