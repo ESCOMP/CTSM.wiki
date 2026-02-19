@@ -1,7 +1,7 @@
 # Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) with CUPiD for an existing case
 
 ## Background:
-The Land Diagnostics Framework (LDF) was shamelessly built on top of work in CAM to built the Atmosphere Diagnostics Framework (ADF).  The implementation and development of LDF is very much a work in progress and contributions to improve the workflow, usability, and capabilities are welcome. 
+The Land Diagnostics Framework (LDF) was shamelessly built on top of work in CAM to construct the the Atmosphere Diagnostics Framework (ADF).  The implementation and development of LDF is very much a work in progress and contributions to improve the workflow, usability, and capabilities are welcome. 
 
 The LDF:
 - Creates single variable timeseries and monthly climatological means for a defined periods 
