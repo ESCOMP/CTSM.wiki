@@ -83,7 +83,7 @@ If you remove the --yes flag, mamba will ask you to confirm the installation aft
 
 
 ### Congratulations!
-You've cloned CTSM enabled with CUPiD and created the conda environments to start you analyses!
+You've cloned CTSM enabled with CUPiD and created the conda environments.  Let's learn a bit about CUPID before you start your analyses!
 
 ---
 ---
