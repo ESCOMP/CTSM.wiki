@@ -103,7 +103,12 @@ conda activate cupid-analysis
 ## 5) Run CUPID diagnostics and webpage
 
 After LDF has finished you can build CUPID web pages
+- First exit your interactive casper session
+```
+exit
+```
 
+- Then run cupid diagnostics and webpage
 ```
 conda deactivate 
 conda activate cupid-infrastructure
