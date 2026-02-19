@@ -116,15 +116,19 @@ After ILAMB has finished you can build CUPID web pages
 ```
 exit
 ```
-- Then run cupid diagnostics and webpage
+- Then run cupid diagnostics
 ```
 conda deactivate 
 conda activate cupid-infrastructure
 cupid-diagnostics -lnd
+```
+
+- After diagnostics finish, run cupid webpage
+```
 cupid-webpage
 ```
 
-**Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun ILAMB later.
+**Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun LDF and ILAMB later.
 
 ---
 ## 6) View the CUPiD and ILAMB webpages
