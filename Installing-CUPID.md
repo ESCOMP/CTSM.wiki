@@ -7,7 +7,7 @@ TOC
 ## 1.) Checkout CTSM with CUPiD
 
 ``` shell
-cd /work/$USER
+cd /glade//work/$USER
 git clone --origin escomp -b CUPiD https://github.com/ESCOMP/CTSM.git ctsm_cupid_2026
 cd ctsm_cupid_2026
 ./bin/git-fleximod update
@@ -53,7 +53,7 @@ The rest of this tutorial will refer to the location with CUPiD in the CTSM chec
 Most of you are using bash or zsh, which have been the default shell on Linux and Unix computers for a while now. To set the environment variable run
 
 ``` shell
-cd /work/$USER
+cd /glade/work/$USER
 cd ctsm_cupid_2026
 cd tools/CUPiD
 export CUPID_ROOT=`pwd -P`
