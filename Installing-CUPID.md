@@ -13,6 +13,30 @@ cd ctsm_cupid_2026
 ./bin/git-fleximod update
 ```
 
+You will see something like this:
+
+```
+                 rtm up to date.
+              mosart up to date.
+                cism up to date.
+Recursively checking out submodules of cism
+          ccs_config up to date.
+          mpi-serial up to date.
+               share up to date.
+               cdeps up to date.
+Recursively checking out submodules of cdeps
+               cmeps up to date.
+               cupid updated to 6b12f0b093e2f9f0d91061960975270b63cfad5a
+Recursively checking out submodules of cupid
+           mizuRoute up to date.
+Recursively checking out submodules of mizuRoute
+          parallelio up to date.
+               fates up to date.
+Recursively checking out submodules of fates
+                cime up to date.
+Recursively checking out submodules of cime
+```
+
 ### 2.): Install CUPiD Environments
 CUPiD is available from the NCAR organization on [github.com](https://github.com/NCAR/CUPiD). And comes with the version of CTSM that you checked out above (in the tools/CUPiD subdirectory). It requires conda to manage a few different python environments. The NCAR system administrators provide conda through a module, which you can access by running
 
