@@ -29,7 +29,7 @@ mkdir /glade/work/$USER/ctsm5.4
 export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000 
 
 ./create_newcase --case /glade/work/$USER/ctsm5.4/$CASE
---compset I2000Clm60BgcCropCrujra --res f45_g37 --run-unsupported
+--compset I2000Clm60BgcCropCrujra --res f45_g37  --user-mods-dirs CUPiD --run-unsupported
 
 cd /glade/work/$USER/ctsm5.4/$CASE
 ```
