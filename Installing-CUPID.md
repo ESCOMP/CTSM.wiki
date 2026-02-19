@@ -74,10 +74,11 @@ cd ${CUPID_ROOT}
 mamba env create -f environments/cupid-infrastructure.yml --yes && \
 mamba env create -f environments/cupid-analysis.yml --yes
 ```
+Managing these python environments is kind of slow and may take 10-15 minutes.  The last line printed to the screen will do a pip install on some of the external packages we'll use (e.g. ILAMB).  This also take a bit of time and only will return your command line contol after it's finished.  While this is running, you can keep reading this page and learning more about CUPiD.
 
-Notes:
+**Notes:**
 
-This is two separate commands separated by &&; the second command (installing (cupid-analysis)) will only run if the first command (installing (cupid-infrastructure) finishes successfully). Also, the \ is a line continuation operator - without it, the command would be on a single line and very long.
+In the command above you're executing two separate commands separated by &&; the second command (installing (cupid-analysis)) will only run if the first command (installing (cupid-infrastructure) finishes successfully). Also, the \ is a line continuation operator - without it, the command would be on a single line and very long.
 
 If you remove the --yes flag, mamba will ask you to confirm the installation after it determines what packages will be installed.
 
