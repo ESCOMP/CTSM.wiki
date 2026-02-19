@@ -8,7 +8,7 @@ TOC
 
 ``` shell
 cd /work/$USER
-git clone --origin -b CUPiD escomp https://github.com/ESCOMP/CTSM.git ctsm_cupid_2026
+git clone --origin escomp -b CUPiD https://github.com/ESCOMP/CTSM.git ctsm_cupid_2026
 cd ctsm_cupid_2026
 ./bin/git-fleximod update
 ```
