@@ -82,6 +82,8 @@ This is two separate commands separated by &&; the second command (installing (c
 If you remove the --yes flag, mamba will ask you to confirm the installation after it determines what packages will be installed.
 
 
+### Congratulations!
+You've cloned CTSM enabled with CUPiD and created the conda environments to start you analyses!
 
 ---
 ---
