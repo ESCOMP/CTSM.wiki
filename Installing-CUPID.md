@@ -50,16 +50,16 @@ At this point you should have an open terminal in JupyterHub and the current wor
 
 The rest of this tutorial will refer to the location with CUPiD in the CTSM checkout as ${CUPID_ROOT}. To be able to copy and paste blocks of commands directly, we need to add the variable to your environment.
 
-Most of you are using bash or zsh, which have been the default shell on Linux and Unix computers for a while now. To set the environment variable run
+This tutorial assumes you're using a bash shell, which most of you are using by default Linux and Unix computers. We'll set that by default here and set an environment variable for CUPID_ROOT
 
 ``` shell
+bash
 cd tools/CUPiD
 export CUPID_ROOT=`pwd -P`
 ```
 
 Note: This environment variable only exists in this specific terminal. It will need to exported again if you open a separate terminal, unless you modify your start files (see the [NCAR documentation for this process](https://ncar-hpc-docs.readthedocs.io/en/latest/environment-and-software/user-environment/customizing/) for more information).
 
-### Using a different shell?
 
 ### 2.2) Install two conda environments for CUPiD 
 CUPiD needs a python environment with specific packages installed to run the CUPiD tools, while the diagnostic notebooks provided with CUPiD need a different set of packages.
