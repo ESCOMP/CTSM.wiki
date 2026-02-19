@@ -48,12 +48,13 @@ module load conda
 
 At this point you should have an open terminal in JupyterHub and the current working directory should be your ctsm_cupid_2026 workshop directory.
 
+TODO add instructions for getting onto jupyterhub and navigating into the right directory.
+
 The rest of this tutorial will refer to the location with CUPiD in the CTSM checkout as ${CUPID_ROOT}. To be able to copy and paste blocks of commands directly, we need to add the variable to your environment.
 
-This tutorial assumes you're using a bash shell, which most of you are using by default Linux and Unix computers. We'll set that by default here and set an environment variable for CUPID_ROOT
+This tutorial assumes you're using a bash shell, which most of you are using by default Linux and Unix computers. We'll the environment variable CUPID_ROOT
 
 ``` shell
-bash
 cd tools/CUPiD
 export CUPID_ROOT=`pwd -P`
 ```
