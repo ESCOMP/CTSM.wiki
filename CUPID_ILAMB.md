@@ -113,6 +113,12 @@ mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILA
 mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 ```
 
+**BE PATIENT** You'll see the following message on the screen stating: 
+```
+Setting up model results from model_setup.txt
+````
+This also takes a while, so let ILAMB do it's thing... this example takes about 30 minutes to complete.
+
 ---
 ## 5) Run CUPID diagnostics and webpage
 
