@@ -1,7 +1,10 @@
-# Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) with CUPiD for an existing case
+# Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) and [ILAMB](http://ilamb.org) with CUPiD for an existing case
 
 ## Background:
+
 The Land Diagnostics Framework (LDF) was shamelessly built on top of work in CAM to construct the the Atmosphere Diagnostics Framework (ADF).  The implementation and development of LDF is very much a work in progress and contributions to improve the workflow, usability, and capabilities are welcome. 
+
+The International Land Model Benchmarking package (ILAMB) was built as part of the DOE's RUBISCO project and provides a way to compare model cases with various observations.
 
 The LDF:
 - Creates single variable timeseries and monthly climatological means for a defined periods 
@@ -9,26 +12,33 @@ The LDF:
 - Plots mean annual timeseries for requested variables
 - Plots annual and seasonal mean contour plots (from climatological means)
 - Plots regional climatologies and time series for defined regions and quantities.
-- [A sample output from LDF is in this link](https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST/lnd/computed_notebooks/_build/html/infrastructure/index.html).  
+- [A sample output from LDF is in this link](https://webext.cgd.ucar.edu/I20TR/ctsm5.4.004_bgc_f09_131_HIST/lnd/computed_notebooks/_build/html/infrastructure/index.html).
+
+ILAMB:
+- Can work on raw history files or single variable timeseries.
+- Uses dictionaries to translate model variable names and units for comparison with observations.
+- Can compare multiple cases at different spatial resolutions.
+- Requires regular lat-lon grids, so history files from unstructured grids have to be regridded (currently not supported in CUPID).
+
+LDF is included as an external to CUPiD in `CUPiD/externals/LDF`, and ILAMB is an external to CUPiD in `tools/CUPiD/externals/ILAMB`.
 
 NOTE: LDF compares two cases and currently has limited observations available in regional climatology plots. It works when comparing two structured (e.g. f09) or unstructured (ne30) cases. No regridding is required for comparisons of unstructured cases!
 
-LDF is included as an external to CUPiD in `CUPiD/externals/LDF`
-
 ---
-## LDF can be run in CUPiD via the following steps
+## LDF and ILAMB can be run in CUPiD via the following steps
 
 In this tutorial you will:
   1) Set up the CUPID configuration file
-  2) Generate LDF configuration files
+  2) Generate LDF and ILAMB configuration files
   3) Launch an interactive job
-  4) Run LDF
+  4) Run LDF and ILAMB
   5) Run CUPID diagnostics and webpage
-  6) View the LDF webpage
+  6) View the LDF and ILAMB webpage
 
-**NOTE** This tutorial assumes that you've already cloned CTSM with CUPID enabled and have the CUPID conda environments installed.
+**NOTE** This tutorial assumes that you've already cloned CTSM with CUPID enabled (in `${CUPID_ROOT}` and have the CUPID conda environments installed.
 
 ----
+
 ## 1) Set up the CUPID configuration file
 
 ### 1a) Migrate to your CTSM checkout with CUPID and the land_only example 
@@ -56,17 +66,19 @@ ln -s config_full.yml config.yml
 You can customize your post processing by modifying the cases or time period being analyzed, variables being plotted and more.  **This is not needed** for the purposed of this tutorial, but it's helpful to see what's in your CUPID config file, so have a look 
 
 ---
-## 2) Generate LDF configuration files
 
-- This step uses `CUPiD/helper_scripts/generate_ldf_config_file.py` that automatically pulls information from the CUPID `config.yml`  
-- And points to an LDF template that we've provided (for plotting on structured or unstructured grids)
-- The output will be an ldf_config.yml that we can use to run LDF. 
+## 2) Generate LDF and ILAMB configuration files
 
-   > This example will run LDF on structured cases (e.g. f09 or 4x5 grid)
+- This step uses `CUPiD/helper_scripts/generate_ldf_config_file.py` and `CUPiD/helper_scripts/generate_ilamb_config_files.py`, which automatically pulls information from the CUPID `config.yml`
+- The helper scripts require LDF and ILAMB templates that we've provided (for plotting on structured or unstructured grids)
+- The output will be `ldf_config.yml` that we can use to run LDF and two files needed to run ILAMB (`model_setup.txt` and a `.cfg` file).
+
+   > This example will run LDF on structured cases (e.g. f09 or 4x5 grid) and use a reduced set of BGC variables for ILAMB
    > **DO THIS for the tutorial**
 ```
 ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_structured_plots.yaml --out-file ldf_config.yml
 
+${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type BGC_subset --cupid-root ${CUPID_ROOT}
 ```
 
    > This example will run LDF on unstructured cases (ne30 grid)
@@ -74,7 +86,20 @@ ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --
 ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml --out-file ldf_config.yml
 ```
 
+   > To run full ILAMB anlayses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
+```
+${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type BGC --cupid-root ${CUPID_ROOT}
+```
+
+   > OR, for the full ILAMB output on an SP case: (not tested at this time)
+```
+${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type SP --cupid-root ${CUPID_ROOT}
+```
+
+- **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
+
 ---
+
 ## 3) Launch an interactive job on casper
 
 TODO point to the tutorial queue
@@ -84,42 +109,58 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l w
 ```
 
 ---
-## 4) Run LDF
+## 4) Run ILAMB and LDF
 
 - NOTE 1: If an LDF_output dir already exists in `CUPiD/examples/land_only`, remove or rename it 
 - NOTE 2: LDF will generate it's own single variable timeseries and climatology plots in your scratch directory. 
   - If you've already run LDF for a case with the same time periods as you're analyzing here it will reuse those files. 
   - If you're running over a different time period here, however, LDF will get confused by the old files so it's better to remove them.
+- NOTE 3: It does not matter what order you run ILAMB and LDF (there is no dependency between the two). We choose to run ILAMB first because even the smaller configuration takes about 30 minutes.
 
 ```
 module load conda
 module load nco
 conda activate cupid-analysis
+export ILAMB_ROOT=../../ilamb_aux
+mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 ../../externals/LDF/run_adf_diag ldf_config.yml
 ```
 
+   > for the full ILAMB output on a BGC case:
+```
+mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
+```
+
 ---
+
 ## 5) Run CUPID diagnostics and webpage
 
-After LDF has finished you can build CUPID web pages
+After ILAMB and LDF have finished you can build CUPID web pages
+
 - First exit your interactive casper session
+
 ```
 exit
 ```
 
 - Then run cupid diagnostics and webpage
+
 ```
 conda activate cupid-infrastructure
 cupid-diagnostics -lnd
 ```
+
 - After diagnostics finish, run cupid webpage
+
 ```
 cupid-webpage
 ```
+
 **Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun cupid daignostics and webpage with LDF and ILAMB together
 
 ---
-## 6) View the LDF webpage
+
+## 6) View the CUPiD webpage
 
 You can also copy it to your local machine
 - Open a terminal locally
@@ -127,19 +168,19 @@ You can also copy it to your local machine
 - Set your username on derecho in the _export_ command, below. 
 ```
 export DUSER=<derecho user name>
-scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks/_build/html CTSM_2026_webpage
+scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks/_build/html CTSM_2026_CUPiD_webpage
 ```
-To view the webpage, open the `CTSM_2026_webpage` directory on your desktop and then open `index.html`.
+To view the webpage, open the `CTSM_2026_CUPiD_webpage` directory on your desktop and then open `index.html`.
 
 If you want to also save your notebooks from this tutorial, then run this command instead:
 ```
 scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks .
 ```
-Note that `index.html` will be nested under the `_build/html` directory inside `computed_notebooks` rather than in the top level of `CTSM_2026_webpage`.
+Note that `index.html` will be nested under the `_build/html` directory inside `computed_notebooks` rather than in the top level of `CTSM_2026_CUPiD_webpage`.
 
 ---
 ---
 
-### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID_ILAMB) running ILAMB in CUPiD 
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CTSM_Case-With-CUPID) running CUPID with a CTSM case submission
 
 ### [Back](https://github.com/ESCOMP/CTSM/wiki/LMWG-Winter-Meeting-2026:-CTSM%E2%80%90CUPID-Tutorial) to the Main LWMG-CUPiD Tutorial Page
