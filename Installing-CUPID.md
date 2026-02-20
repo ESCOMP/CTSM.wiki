@@ -79,10 +79,22 @@ In the command above you're executing two separate commands separated by &&; the
 
 If you remove the --yes flag, mamba will ask you to confirm the installation after it determines what packages will be installed.
 
+#### Make sure you can use the environments
+
+``` shell
+mamba activate cupid-infrastructure
+```
+
+If you get an error that looks something like "critical libmamba Shell not initialized", you'll need to install mamba for bash.
+
+``` shell
+mamba shell init --shell bash
+```
+
 ### Checkpoint #2
 
 ### Congratulations!
-You've cloned CTSM enabled with CUPiD and created the conda environments.  Let's learn a bit about CUPID before you start your analyses!
+You've cloned CTSM enabled with CUPiD and created the conda environments and made sure you can use them.  Let's learn a bit about CUPID before you start your analyses!
 
 ---
 ---
