@@ -65,13 +65,13 @@ You can customize your post processing by modifying the cases or time period bei
    > This example will run LDF on structured cases (e.g. f09 or 4x5 grid)
    > **DO THIS for the tutorial**
 ```
-../../helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ../../externals/LDF/config_clm_structured_plots.yaml --out-file ldf_config.yml
+${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_structured_plots.yaml --out-file ldf_config.yml
 
 ```
 
    > This example will run LDF on unstructured cases (ne30 grid)
 ```
-../../helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ../../externals/LDF/config_clm_unstructured_plots.yaml --out-file ldf_config.yml
+${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml --out-file ldf_config.yml
 ```
 
 ---
@@ -95,7 +95,7 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l w
 module load conda
 module load nco
 conda activate cupid-analysis
-../../externals/LDF/run_adf_diag ldf_config.yml
+${CUPID_ROOT}/externals/LDF/run_adf_diag ldf_config.yml
 ```
 
 ---
@@ -127,8 +127,8 @@ You can also copy it to your local machine
 - Move to your Desktop
 - Set your username on derecho in the _export_ command, below. 
 ```
-export USER=username
-scp -r $USER@derecho.hpc.ucar.edu:/glade/work/$USER/ctsm_cupid_2026/tools/CUPiD/examples/land_only/computed_notebooks .
+export DUSER=<derecho user name>
+scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/tools/CUPiD/examples/land_only/computed_notebooks .
 ```
 
 
