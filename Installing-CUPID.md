@@ -8,8 +8,10 @@ TOC
 
 ``` shell
 cd /glade/work/$USER
-git clone --origin escomp -b CUPiD https://github.com/ESCOMP/CTSM.git ctsm_cupid_2026
+mkdir ctsm_cupid_2026
 cd ctsm_cupid_2026
+git clone --origin escomp -b CUPiD https://github.com/ESCOMP/CTSM.git
+cd CTSM
 ./bin/git-fleximod update
 ```
 
