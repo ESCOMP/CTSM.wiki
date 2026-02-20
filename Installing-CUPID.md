@@ -107,6 +107,8 @@ You'll see a path to the executable that looks something like:
 
 ### Checkpoint #2
 
+If you aren't familiar with a CTSM checkout, use Linux commands to explore the directory structure. Look at the README and other files to assess what's there.
+
 ### Congratulations!
 You've cloned CTSM enabled with CUPiD and created the conda environments and made sure you can use them.  Let's learn a bit about CUPID before you start your analyses!
 
