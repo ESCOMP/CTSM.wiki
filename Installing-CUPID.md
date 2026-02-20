@@ -82,14 +82,28 @@ If you remove the --yes flag, mamba will ask you to confirm the installation aft
 #### Make sure you can use the environments
 
 ``` shell
-mamba activate cupid-infrastructure
+conda activate cupid-infrastructure
 ```
 
-If you get an error that looks something like "critical libmamba Shell not initialized", you'll need to install mamba for bash.
+If you get an error that looks something like "Shell not initialized", you'll need to install mamba for bash.
 
 ``` shell
-mamba shell init --shell bash
+conda shell init --shell bash
+conda activate cupid-infrastructure
 ```
+
+Now test that cupid-diagnostics is available for you
+
+``` shell
+which cupid-diagnostics
+```
+
+You'll see a path to the executable that looks something like:
+
+```
+/glade/work/erik/conda-envs/cupid-infrastructure/bin/cupid-diagnostics
+```
+
 
 ### Checkpoint #2
 
