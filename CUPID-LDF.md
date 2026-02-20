@@ -109,7 +109,6 @@ exit
 
 - Then run cupid diagnostics and webpage
 ```
-conda deactivate 
 conda activate cupid-infrastructure
 cupid-diagnostics -lnd
 ```
