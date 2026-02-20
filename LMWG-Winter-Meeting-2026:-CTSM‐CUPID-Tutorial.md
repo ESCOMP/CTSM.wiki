@@ -25,12 +25,13 @@ This collaborative effort aims to simplify the user experience of running diagno
 
 ## Technical skills that will help, but you will learn something about:
 - Familiarity with creating/building/running CTSM I compset cases
-- Familiarity with NSF-NCAR JupyterHub
+- Familiarity with NSF-NCAR machine Derecho and Casper as well as JupyterHub
 - Familiarity with git commands
 - Running/modifying Jupyter notebooks will be an optional thing you can do on your own
 
 The outline of what we will go through is:
 
+- [Specific Setup to NSF-NCAR Machines](NCAR-HPC-Specific-Setup-CUPID)
 - [Installing CUPiD](Installing-CUPID)
 - [CUPiD Overview](CUPID-Overview)
 - Running [CUPiD/LDF](CUPID-LDF) for existing case
