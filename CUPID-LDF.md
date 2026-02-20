@@ -136,6 +136,7 @@ If you want to also save your notebooks from this tutorial, then run this comman
 scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks .
 ```
 Note that `index.html` will be nested under the `_build/html` directory inside `computed_notebooks` rather than in the top level of `CTSM_2026_webpage`.
+
 ---
 ---
 
