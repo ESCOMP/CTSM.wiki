@@ -5,9 +5,10 @@
 - Details of the process will change as CUPiD matures
 - Repo locations
 - Exercises for the user:
- - Try it on your own cases
- - Open a PR to improve: LDF and/or CUPiD
- - Develop a new notebook with new analysis for your science for CUPiD
+   - Try it on your own cases
+   - Open a PR to improve: LDF and/or CUPiD
+   - Repeat the tutorial with full LDF and/or ILAMB diagnostics and not just the subset (takes 2+ hours)
+   - Develop a new notebook with new analysis for your science for CUPiD
 
 
 
