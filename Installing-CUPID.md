@@ -2,8 +2,6 @@
 
 This page follows the [CUPiD Installation Documentation](https://ncar.github.io/CUPiD/#installing), with some tweaks specific to the NCAR super computer.
 
-TOC
-
 ## 1) Checkout CTSM with CUPiD
 
 ``` shell
@@ -46,10 +44,6 @@ CUPiD is available from the NCAR organization on [github.com](https://github.com
 module load conda
 ```
 
-### Checkpoint #1
-
-At this point you should have an open terminal in JupyterHub and the current working directory should be your ctsm_cupid_2026 workshop directory.
-
 The rest of this tutorial will refer to the location with CUPiD in the CTSM checkout as ${CUPID_ROOT}. To be able to copy and paste blocks of commands directly, we need to add the variable to your environment.
 
 This tutorial assumes you're using a bash shell, which most of you are using by default Linux and Unix computers. We'll the environment variable CUPID_ROOT
@@ -61,6 +55,9 @@ export CUPID_ROOT=`pwd -P`
 
 Note: This environment variable only exists in this specific terminal. It will need to exported again if you open a separate terminal, unless you modify your start files (see the [NCAR documentation for this process](https://ncar-hpc-docs.readthedocs.io/en/latest/environment-and-software/user-environment/customizing/) for more information).
 
+### Checkpoint #1
+
+At this point you should have an open terminal on casper and the current working directory should be your ctsm_cupid_2026 workshop directory.
 
 ### 2.2) Install two conda environments for CUPiD 
 CUPiD needs a python environment with specific packages installed to run the CUPiD tools, while the diagnostic notebooks provided with CUPiD need a different set of packages.
@@ -82,6 +79,7 @@ In the command above you're executing two separate commands separated by &&; the
 
 If you remove the --yes flag, mamba will ask you to confirm the installation after it determines what packages will be installed.
 
+### Checkpoint #2
 
 ### Congratulations!
 You've cloned CTSM enabled with CUPiD and created the conda environments.  Let's learn a bit about CUPID before you start your analyses!
