@@ -95,7 +95,7 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l w
 module load conda
 module load nco
 conda activate cupid-analysis
-${CUPID_ROOT}/externals/LDF/run_adf_diag ldf_config.yml
+../../externals/LDF/run_adf_diag ldf_config.yml
 ```
 
 ---
