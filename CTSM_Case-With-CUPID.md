@@ -13,25 +13,26 @@ In this tutorial you will:
 
 ### 1a) Log onto derecho
 
-You can do this through jupyter hub or directly on a derecho login node
+Log onto a Derecho login node in your terminal.
 
 ----
 ## 2) Create and customize your case
 
 ### 2a) Create a new case
 
-I like to keep my case directories in a common location (here in work)
+I like to keep my case directories in a common location (here in work). We'll use an environment variable to keep track of it's location.
 
 ```
-cd /glade/work/$USER/ctsm_cupid_2026/cime/scripts/
-mkdir /glade/work/$USER/ctsm5.4
+cd /glade/work/$USER/ctsm_cupid_2026/CTSM/cime/scripts/
+export CASES_ROOT=/glade/work/$USER/ctsm_cupid_2026/cases
+mkdir -p $CASES_ROOT
 
 export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000 
 
-./create_newcase --case /glade/work/$USER/ctsm5.4/$CASE
+./create_newcase --case $CASES_ROOT/$CASE
 --compset I2000Clm60BgcCropCrujra --res f45_g37  --user-mods-dirs CUPiD --run-unsupported
 
-cd /glade/work/$USER/ctsm5.4/$CASE
+cd $CASES_ROOT/$CASE
 ```
   - _What kind of compset is this?_
   - _What resolution are you running?_
