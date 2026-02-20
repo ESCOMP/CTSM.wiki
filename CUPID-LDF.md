@@ -127,10 +127,15 @@ You can also copy it to your local machine
 - Set your username on derecho in the _export_ command, below. 
 ```
 export DUSER=<derecho user name>
-scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/tools/CUPiD/examples/land_only/computed_notebooks .
+scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks/_build/html CTSM_2026_webpage
 ```
+To view the webpage, open the `CTSM_2026_webpage` directory on your desktop and then open `index.html`.
 
-
+If you want to also save your notebooks from this tutorial, then run this command instead:
+```
+scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks .
+```
+Note that `index.html` will be nested under the `_build/html` directory inside `computed_notebooks` rather than in the top level of `CTSM_2026_webpage`.
 ---
 ---
 
