@@ -1,4 +1,13 @@
+# Congratulations for working through this tutorial
 
+- We welcome feedback (open an issue in github)
+- We welcome chocolates and bribes (send to Mike, Erik, Sam^2 and Will)
+- Details of the process will change as CUPiD matures
+- Repo locations
+- Exercises for the user:
+ - Try it on your own cases
+ - Open a PR to improve: LDF and/or CUPiD
+ - Develop a new notebook with new analysis for your science for CUPiD
 
 
 
