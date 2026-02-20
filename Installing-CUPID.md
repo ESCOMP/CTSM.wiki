@@ -16,6 +16,7 @@ cd CTSM
 You will see something like this:
 
 > [!NOTE]
+```
 >                  rtm up to date.
 >               mosart up to date.
 >                 cism up to date.
@@ -35,7 +36,7 @@ You will see something like this:
 > Recursively checking out submodules of fates
 >                 cime up to date.
 > Recursively checking out submodules of cime
-
+```
 
 ## 2) Install CUPiD Environments
 CUPiD is available from the NCAR organization on [github.com](https://github.com/NCAR/CUPiD). And comes with the version of CTSM that you checked out above (in the tools/CUPiD subdirectory). It requires conda to manage a few different python environments. The NCAR system administrators provide conda through a module, which you can access by running
