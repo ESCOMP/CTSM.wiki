@@ -34,8 +34,7 @@ In this tutorial you will:
 ### 1a) Migrate to your CTSM checkout with CUPID and the land_only example 
 
 ```
-cd /glade/work/$USER/ctsm_cupid_2026/tools/CUPiD
-cd examples/land_only
+cd ${CUPID_ROOT}/examples/land_only
 conda activate cupid-infrastructure
 ```
 
