@@ -112,9 +112,7 @@ which cupid-diagnostics
 
 You'll see a path to the executable that looks something like:
 
-```
-/glade/work/erik/conda-envs/cupid-infrastructure/bin/cupid-diagnostics
-```
+  > /glade/work/erik/conda-envs/cupid-infrastructure/bin/cupid-diagnostics
 
 
 ### Checkpoint #2
