@@ -163,6 +163,7 @@ mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC.cfg --build_dir ILAMB_outp
 
 Remember, these tasks take a while. When running ILAMB you'll see a note that says:
 > Setting up model results from model_setup.txt
+
 It make take > 5 minutes, but eventually it will start looking something is happening.
 
 These steps will create directories for ILAMB_output and LDF_output in `${CUPID_ROOT}/examples/land_only`
