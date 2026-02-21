@@ -77,38 +77,38 @@ You can customize your post processing by modifying the cases or time period bei
    > **DO THIS for the tutorial**
 ```
 ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
---cupid-config-loc . \
---ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_structured_plots.yaml \
---out-file ldf_config.yml
+  --cupid-config-loc . \
+  --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_structured_plots.yaml \
+  --out-file ldf_config.yml
 
 ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
---cupid-config-loc . \
---run-type BGC_subset 
---cupid-root ${CUPID_ROOT}
+  --cupid-config-loc . \
+  --run-type BGC_subset 
+  --cupid-root ${CUPID_ROOT}
 ```
 
    > This example will run LDF on unstructured cases (ne30 grid), but because it's assuming unstructured history files CANNOT be run with ILAMB
 ```
 ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
---cupid-config-loc . \
--ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml \
---out-file ldf_config.yml
+  --cupid-config-loc . \
+  --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml \
+  --out-file ldf_config.yml
 ```
 
    > To run full ILAMB analyses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
 ```
 ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
---cupid-config-loc . \
---run-type BGC \
---cupid-root ${CUPID_ROOT}
+  --cupid-config-loc . \
+  --run-type BGC \
+  --cupid-root ${CUPID_ROOT}
 ```
 
    > OR, for the full ILAMB output on an SP case: (not tested at this time)
 ```
 ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
---cupid-config-loc . \
---run-type SP \
---cupid-root ${CUPID_ROOT}
+  --cupid-config-loc . \
+  --run-type SP \
+  --cupid-root ${CUPID_ROOT}
 ```
 
 - **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
@@ -117,13 +117,12 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 
 ## 3) Launch an interactive job on casper
 
-TODO point to the tutorial queue
 ```
 export PBS_ACCOUNT=P93300041
 export QUEUE=tutorial  #could also use casper@casper-pbs
 qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G \
   -l walltime=02:00:00 \
-  -q casper@casper-pbs \
+  -q $QUEUE \
   -A $PBS_ACCOUNT 
 ```
 
@@ -136,12 +135,24 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G \
   - If you're running over a different time period here, however, LDF will get confused by the old files so it's better to remove them.
 - NOTE 3: It does not matter what order you run ILAMB and LDF (there is no dependency between the two). We choose to run ILAMB first because even the smaller configuration takes about 30 minutes.
 
+Set up your environment in the interactive job
 ```
 module load conda
 module load nco
 conda activate cupid-analysis
 export ILAMB_ROOT=../../ilamb_aux
-mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
+```
+
+Run ILAMB and LDF
+```
+mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg \
+  --build_dir ILAMB_output/ \
+  --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet \
+  --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc \
+  --regions global 
+  --model_setup model_setup.txt 
+  --filter .clm2.h0a
+
 ../../externals/LDF/run_adf_diag ldf_config.yml
 ```
 
