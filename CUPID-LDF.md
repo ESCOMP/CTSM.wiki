@@ -96,7 +96,6 @@ ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
   --cupid-config-loc . \
   --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml \
   --out-file ldf_config.yml
-
 ```
 
    > To run full ILAMB analyses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
@@ -105,7 +104,6 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
   --run-type BGC \
   --cupid-root ${CUPID_ROOT}
-
 ```
 
    > OR, for the full ILAMB output on an SP case: (not tested at this time)
@@ -114,7 +112,6 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
   --run-type SP \
   --cupid-root ${CUPID_ROOT}
-
 ```
 
 - **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
