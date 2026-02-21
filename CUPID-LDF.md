@@ -76,24 +76,39 @@ You can customize your post processing by modifying the cases or time period bei
    > This example will run LDF on structured cases (e.g. f09 or 4x5 grid) and use a reduced set of BGC variables for ILAMB
    > **DO THIS for the tutorial**
 ```
-${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_structured_plots.yaml --out-file ldf_config.yml
+${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
+--cupid-config-loc . \
+--ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_structured_plots.yaml \
+--out-file ldf_config.yml
 
-${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type BGC_subset --cupid-root ${CUPID_ROOT}
+${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
+--cupid-config-loc . \
+--run-type BGC_subset 
+--cupid-root ${CUPID_ROOT}
 ```
 
-   > This example will run LDF on unstructured cases (ne30 grid)
+   > This example will run LDF on unstructured cases (ne30 grid), but because it's assuming unstructured history files CANNOT be run with ILAMB
 ```
-${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py --cupid-config-loc . --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml --out-file ldf_config.yml
+${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
+--cupid-config-loc . \
+-ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml \
+--out-file ldf_config.yml
 ```
 
-   > To run full ILAMB anlayses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
+   > To run full ILAMB analyses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
 ```
-${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type BGC --cupid-root ${CUPID_ROOT}
+${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
+--cupid-config-loc . \
+--run-type BGC \
+--cupid-root ${CUPID_ROOT}
 ```
 
    > OR, for the full ILAMB output on an SP case: (not tested at this time)
 ```
-${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py --cupid-config-loc . --run-type SP --cupid-root ${CUPID_ROOT}
+${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
+--cupid-config-loc . \
+--run-type SP \
+--cupid-root ${CUPID_ROOT}
 ```
 
 - **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
@@ -105,7 +120,11 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py --cupid-config-loc .
 TODO point to the tutorial queue
 ```
 export PBS_ACCOUNT=P93300041
-qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G -q casper@casper-pbs -l walltime=02:00:00 -A $PBS_ACCOUNT 
+export QUEUE=tutorial  #could also use casper@casper-pbs
+qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G \
+  -l walltime=02:00:00 \
+  -q casper@casper-pbs \
+  -A $PBS_ACCOUNT 
 ```
 
 ---
