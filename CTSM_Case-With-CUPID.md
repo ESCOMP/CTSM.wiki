@@ -58,14 +58,18 @@ echo "finidat = '/glade/campaign/cesm/development/cross-wg/diagnostic_framework/
 ### 2c) Add CUPiD modifications here
 
 Running CUPiD as part of the case submission process requires setting a number of xml variables.  
-- We set this up for the tutorial case by using the `--user-mods-dirs clm/CUPiD` when we created this case.  
-- You can look at what's being set up by looking in this file `../../CTSM/cime_config/usermods_dirs/clm/CUPiD`
-- The xlm settings are being controlled with shell_commands
+- We set this up for the tutorial case by using the flag `--user-mods-dirs clm/CUPiD` when we created this case.  
+- You can look at what's being set up with usermods by looking in this file `../../CTSM/cime_config/usermods_dirs/clm/CUPiD`
+- The xlm settings for CUPiDare being controlled with shell_commands
 
 ```
 cat ../../CTSM/cime_config/usermods_dirs/clm/CUPiD/shell_commands
 
 ```
+  - _**Look:** What is the base case we're comparing to?_
+  - _**Check:** What is CUPiD actually going to run in this example? Do you want to turn anything else on?_
+  - _**Hint:** setting `./xmlchange CUPID_RUN_LDF=TRUE` could make things more interesting
+
 You can see this is still a work in progress.  We'll work to improve our documentation on how to set this up for the CLM6 release, but hopefully this information is helpful if you want to try things out.
 
 ### 2d) Run in our special tutorial queue
