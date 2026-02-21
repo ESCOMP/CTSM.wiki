@@ -72,7 +72,7 @@ You can customize your post processing by modifying the cases or time period bei
 ## 2) Generate LDF and ILAMB configuration files
 
 - This step uses `CUPiD/helper_scripts/generate_ldf_config_file.py` and `CUPiD/helper_scripts/generate_ilamb_config_files.py`, which automatically pulls information from the CUPID `config.yml`
-- The helper scripts require LDF and ILAMB templates that we've provided (for plotting on structured or unstructured grids)
+- The helper scripts require LDF and ILAMB templates that we've provided 
 - The output will be `ldf_config.yml` that we can use to run LDF and two files needed to run ILAMB (`model_setup.txt` and a `.cfg` file).
 
    > This example will run LDF on structured cases (e.g. f09 or 4x5 grid) and use a reduced set of BGC variables for ILAMB
@@ -166,8 +166,9 @@ mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC.cfg --build_dir ILAMB_outp
 
 Remember, these tasks take a while. When running ILAMB you'll see a note that says:
 > Setting up model results from model_setup.txt
-After ~5 minutes it will start looking something is happening.
+It make take > 5 minutes, but eventually it will start looking something is happening.
 
+These steps will create directories for ILAMB_output and LDF_output in `${CUPID_ROOT}/examples/land_only`
 ---
 
 ## 5) Run CUPID diagnostics and webpage
