@@ -32,6 +32,8 @@
 
   * `CTSM's custom Python environment <https://github.com/ESCOMP/CTSM/wiki/CTSM's-custom-Python-environment>`_
 
+  * `Editing the CTSM documentation <https://escomp.github.io/CTSM/users_guide/working-with-documentation/index.html>`_
+
 * Development guides
 
   CTSM Users:
