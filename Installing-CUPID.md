@@ -4,7 +4,7 @@ This page follows the [CUPiD Installation Documentation](https://ncar.github.io/
 
 ## 1) Checkout CTSM with CUPiD
 
-First make a sandbox to play in
+Make a sandbox to play in
 ``` shell
 cd /glade/work/$USER
 mkdir ctsm_cupid_2026
