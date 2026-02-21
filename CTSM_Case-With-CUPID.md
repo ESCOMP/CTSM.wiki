@@ -74,6 +74,7 @@ You can see this is still a work in progress.  We'll work to improve our documen
 qcmd -- ./case.build 
 ```
 
+  - _**Remember:** building a case takes some time, typically about 5 minutes_
   - _**Check:** does this case look like you'd expect?_
   - **HINT:** You can compare lnd_in files with the baseline case.
 
