@@ -230,7 +230,7 @@ Note that `index.html` will be nested under the `_build/html` directory inside `
 - From there, you have to scroll down a ways to see the `Full ILAMB output` or `Full LDF output`.
 - NOTE: Depending on your browser, the ILAMB landing page may not have the expected colorbars on the overall table of visual model scores. This is a [known issue in ILAMB](https://github.com/rubisco-sfa/ILAMB/issues/99)
 
-<img width="1006" height="602" alt="image" src="https://github.com/user-attachments/assets/8910f745-8c45-4e0b-af41-05adb21c7a41" />
+<img width="1006" height="575" alt="image" src="https://github.com/user-attachments/assets/8910f745-8c45-4e0b-af41-05adb21c7a41" />
 
 
 
