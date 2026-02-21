@@ -4,6 +4,8 @@ This page follows the [CUPiD Installation Documentation](https://ncar.github.io/
 
 ## 1) Checkout CTSM with CUPiD
 
+Open a terminal window and log on to casper
+
 Make a sandbox to play in
 ``` shell
 cd /glade/work/$USER
