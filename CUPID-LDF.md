@@ -222,6 +222,21 @@ scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools
 Note that `index.html` will be nested under the `_build/html` directory inside `computed_notebooks` rather than in the top level of `CTSM_2026_CUPiD_webpage`.
 
 ---
+
+### Congratulations you've run LDF and ILAMB in CUPiD!
+
+- From the main CUPiD webpage you can see the settings from your `config.yml` file to check the cases and time periods of your analysis.
+- On the left sidebar you can navigate to tabs for LDF and ILAMB (see below).  
+- From there, you have to scroll down a ways to see the `Full ILAMB output` or `Full LDF output`.
+
+<img width="1106" height="602" alt="image" src="https://github.com/user-attachments/assets/8910f745-8c45-4e0b-af41-05adb21c7a41" />
+
+
+Depending on your browser, the ILAMB landing page may not have the expected 'stoplight' table of visual model scores. This is a [known issue in ILAMB](https://github.com/rubisco-sfa/ILAMB/issues/99)
+
+<img width="520" height="352" alt="image" src="https://github.com/user-attachments/assets/ac94d4dd-3b76-4c22-87c2-7c52604b7e07" />
+
+---
 ---
 
 ### [Next](https://github.com/ESCOMP/CTSM/wiki/CTSM_Case-With-CUPID) running CUPID with a CTSM case submission
