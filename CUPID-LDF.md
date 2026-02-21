@@ -160,13 +160,17 @@ mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILA
 ```
 mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 ```
+---
+
+These steps will create directories for ILAMB_output and LDF_output in `${CUPID_ROOT}/examples/land_only`
 
 Remember, these tasks take a while. When running ILAMB you'll see a note that says:
 > Setting up model results from model_setup.txt
 
 It make take > 5 minutes, but eventually it will start looking something is happening.
 
-These steps will create directories for ILAMB_output and LDF_output in `${CUPID_ROOT}/examples/land_only`
+LDF gets going faster, but it will throw a bunch of errors, especially for the regional plotting.
+- _Why do you think this happening?_
 
 ---
 
