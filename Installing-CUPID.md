@@ -4,12 +4,22 @@ This page follows the [CUPiD Installation Documentation](https://ncar.github.io/
 
 ## 1) Checkout CTSM with CUPiD
 
+First make a sandbox to play in
 ``` shell
 cd /glade/work/$USER
 mkdir ctsm_cupid_2026
 cd ctsm_cupid_2026
+```
+
+Clone the CUPiD branch of CTSM 
+``` shell
 git clone --origin escomp -b CUPiD https://github.com/ESCOMP/CTSM.git
 cd CTSM
+```
+
+Checkout submodules
+``` shell
+cd ctsm_cupid_2026
 ./bin/git-fleximod update
 ```
 
