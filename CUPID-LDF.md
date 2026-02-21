@@ -189,12 +189,14 @@ exit
 ```
 conda activate cupid-infrastructure
 cupid-diagnostics -lnd
+
 ```
 
 - After diagnostics finish, run cupid webpage
 
 ```
 cupid-webpage
+
 ```
 
 **Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun cupid daignostics and webpage with LDF and ILAMB together
