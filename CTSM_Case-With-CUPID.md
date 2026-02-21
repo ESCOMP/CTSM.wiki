@@ -32,7 +32,11 @@ export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000
 ```
 Now create you new case and move into your case directory
 ```
-./create_newcase --case $CASES_ROOT/$CASE --compset I2000Clm60BgcCropCrujra --res f45_g37  --user-mods-dirs clm/CUPiD --run-unsupported
+./create_newcase --case $CASES_ROOT/$CASE \
+  --compset I2000Clm60BgcCropCrujra \
+  --res f45_g37  --user-mods-dirs clm/CUPiD \
+  --run-unsupported
+
 cd $CASES_ROOT/$CASE
 
 ```
