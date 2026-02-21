@@ -61,7 +61,7 @@ ln -s config_subset.yml config.yml
 ln -s config_full.yml config.yml
 ```
 
-### 1c) Modify the `config.yml` file
+### 1c) Check and Modify the `config.yml` file
 
 You can customize your post processing by modifying the cases or time period being analyzed, variables being plotted and more.  **This is not needed** for the purposed of this tutorial, but it's helpful to see what's in your CUPID config file, so have a look 
 
