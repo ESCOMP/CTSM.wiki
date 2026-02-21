@@ -166,6 +166,7 @@ Remember, these tasks take a while. When running ILAMB you'll see a note that sa
 It make take > 5 minutes, but eventually it will start looking something is happening.
 
 These steps will create directories for ILAMB_output and LDF_output in `${CUPID_ROOT}/examples/land_only`
+
 ---
 
 ## 5) Run CUPID diagnostics and webpage
