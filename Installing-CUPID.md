@@ -19,7 +19,6 @@ cd CTSM
 
 Checkout submodules
 ``` shell
-cd ctsm_cupid_2026
 ./bin/git-fleximod update
 ```
 
