@@ -145,13 +145,7 @@ export ILAMB_ROOT=../../ilamb_aux
 
 Run ILAMB and LDF
 ```
-mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg \
-  --build_dir ILAMB_output/ \
-  --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet \
-  --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc \
-  --regions global 
-  --model_setup model_setup.txt 
-  --filter .clm2.h0a
+mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 
 ../../externals/LDF/run_adf_diag ldf_config.yml
 ```
