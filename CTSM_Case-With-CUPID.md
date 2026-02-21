@@ -50,14 +50,22 @@ echo "use_init_interp = .true." >> user_nl_clm
 echo "finidat = '/glade/campaign/cesm/development/cross-wg/diagnostic_framework/CESM_output_for_testing/ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST/rest/2000-01-01-00000/ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST.clm2.r.2000-01-01-00000.nc' " >> user_nl_clm
 ```
 
-### 2c) Add CUPID modifications here
-```
+### 2c) Add CUPiD modifications here
+
+Running CUPiD as part of the case submission process requires setting a number of xml variables.  
+- We set this up for the tutorial case by using the `--user-mods-dirs clm/CUPiD` when we created this case.  
+- You can look at what's being set up by looking in this file `../../CTSM/cime_config/usermods_dirs/clm/CUPiD`
+- The xlm settings are being controlled with shell_commands
 
 ```
+cat ../../CTSM/cime_config/usermods_dirs/clm/CUPiD/shell_commands
+
+```
+You can see this is still a work in progress.  We'll work to improve our documentation on how to set this up for the CLM6 release, but hopefully this information is helpful if you want to try things out.
 
 ### 2d) Run in our special tutorial queue
 ```
-
+./xmlchange JOB_QUEUE=tutorial
 ```
 
 ### 2e) Setup and build your case
