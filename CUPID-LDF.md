@@ -46,6 +46,7 @@ In this tutorial you will:
 ```
 cd ${CUPID_ROOT}/examples/land_only
 conda activate cupid-infrastructure
+
 ```
 
 ### 1b) Create a softlink for the config file.
@@ -54,6 +55,7 @@ conda activate cupid-infrastructure
    > **DO THIS for the tutorial**
 ```
 ln -s config_subset.yml config.yml
+
 ```
 
    > Alternatively, for the full LDF output on a BGC case
@@ -85,6 +87,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
   --run-type BGC_subset 
   --cupid-root ${CUPID_ROOT}
+
 ```
 
    > This example will run LDF on unstructured cases (ne30 grid), but because it's assuming unstructured history files CANNOT be run with ILAMB
@@ -93,6 +96,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
   --cupid-config-loc . \
   --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml \
   --out-file ldf_config.yml
+
 ```
 
    > To run full ILAMB analyses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
@@ -101,6 +105,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
   --run-type BGC \
   --cupid-root ${CUPID_ROOT}
+
 ```
 
    > OR, for the full ILAMB output on an SP case: (not tested at this time)
@@ -109,6 +114,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
   --run-type SP \
   --cupid-root ${CUPID_ROOT}
+
 ```
 
 - **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
@@ -124,6 +130,7 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G \
   -l walltime=02:00:00 \
   -q $QUEUE \
   -A $PBS_ACCOUNT 
+
 ```
 
 ---
@@ -141,6 +148,7 @@ module load conda
 module load nco
 conda activate cupid-analysis
 export ILAMB_ROOT=../../ilamb_aux
+
 ```
 
 Run ILAMB and LDF
@@ -148,12 +156,17 @@ Run ILAMB and LDF
 mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 
 ../../externals/LDF/run_adf_diag ldf_config.yml
+
 ```
 
    > for the full ILAMB output on a BGC case:
 ```
 mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 ```
+
+Remember, these tasks take a while. When running ILAMB you'll see a note that says:
+> Setting up model results from model_setup.txt
+After ~5 minutes it will start looking something is happening.
 
 ---
 
