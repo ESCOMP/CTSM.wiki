@@ -1,6 +1,6 @@
-# CUPiD Overview
+# 1) CUPiD Overview
 
-# Basic Walkthrough of CUPiD (cupid-diagnostics script and directory structure)
+## Basic Walkthrough of CUPiD (cupid-diagnostics script and directory structure)
 
 While the CUPiD environments install, let’s talk about how CUPiD works. CUPiD can provide diagnostics for a single run, or compare a single run to a single baseline run. Future development will enable comparison of more than two different runs, but the next exercise in this tutorial will be using CUPiD to create diagnostics for a single CESM case that has already been run. This will be done by running the cupid-diagnostics command from the (cupid-infrastructure) environment.
 
