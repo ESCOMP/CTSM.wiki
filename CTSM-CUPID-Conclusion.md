@@ -6,6 +6,7 @@
 - Repo locations
 - Exercises for the user:
    - Try it on your own cases
+   - Try including ILAMB in your post processing analysis of the case from step 4 (this may break things!)
    - Open a PR to improve: LDF and/or CUPiD
    - Repeat the tutorial with full LDF and/or ILAMB diagnostics and not just the subset (takes 2+ hours)
    - Develop a new notebook with new analysis for your science for CUPiD
