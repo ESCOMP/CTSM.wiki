@@ -6,4 +6,4 @@ For the LDF and ILAMB work you'll login to Casper and run jobs interactively on 
 
 ---
 ---
-### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-Overview) to the CUPiD overview page
+### [Next](https://github.com/ESCOMP/CTSM/wiki/Installing-CUPID) to the Installing CUPID page
