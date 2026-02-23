@@ -31,12 +31,12 @@ This collaborative effort aims to simplify the user experience of running diagno
 
 The outline of what we will go through is:
 
-- [Specific Setup to NSF-NCAR Machines](NCAR-HPC-Specific-Setup-CUPID)
-- [Installing CUPiD](Installing-CUPID)
-- [CUPiD Overview](CUPID-Overview)
-- Running [CUPiD/LDF/ILAMB](CUPID-LDF) for existing case
-- Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) post processing turned on
-- [Conclusion](CTSM-CUPID-Conclusion) and next steps
+0) [Specific Setup to NSF-NCAR Machines](NCAR-HPC-Specific-Setup-CUPID)
+1) [Installing CUPiD](Installing-CUPID)
+2) [CUPiD Overview](CUPID-Overview)
+3) Running [CUPiD/LDF/ILAMB](CUPID-LDF) for existing case
+4) Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) post processing turned on
+5) [Conclusion](CTSM-CUPID-Conclusion) and next steps
 
 
 
