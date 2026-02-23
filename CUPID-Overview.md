@@ -1,4 +1,4 @@
-# 1) CUPiD Overview
+# 2) CUPiD Overview
 
 ## Basic Walkthrough of CUPiD (cupid-diagnostics script and directory structure)
 
@@ -90,4 +90,4 @@ If you want to create your own diagnostic notebook, you would add it to the repo
 
 ---
 ---
-### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-LDF) running Land Diagnostics Framework (LDF) in CUPiD
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-LDF) running Land Diagnostics Framework (LDF) and ILAMB in CUPiD
