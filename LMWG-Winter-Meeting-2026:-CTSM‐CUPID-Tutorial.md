@@ -34,8 +34,7 @@ The outline of what we will go through is:
 - [Specific Setup to NSF-NCAR Machines](NCAR-HPC-Specific-Setup-CUPID)
 - [Installing CUPiD](Installing-CUPID)
 - [CUPiD Overview](CUPID-Overview)
-- Running [CUPiD/LDF](CUPID-LDF) for existing case
-- Running [CUPiD/ILAMB](CUPID_ILAMB) for existing case
+- Running [CUPiD/LDF/ILAMB](CUPID-LDF) for existing case
 - Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) post processing turned on
 - [Conclusion](CTSM-CUPID-Conclusion) and next steps
 
