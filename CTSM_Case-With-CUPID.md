@@ -45,25 +45,48 @@ cd $CASES_ROOT/$CASE
   - _What resolution are you running?_
 
 ### 2b) Customize your case
+Here we set some of the CASE XML variables to control how the case will run...
 ```
 ./xmlchange STOP_OPTION=nyears
 ./xmlchange STOP_N=5
 ./xmlchange --subgroup case.run JOB_WALLCLOCK_TIME=1:00:00
 
+# Have it use an existing spunup intiial conditions file and interpolate to your 4x5 degree resolution grid
 echo "use_init_interp = .true." >> user_nl_clm
-
 echo "finidat = '/glade/campaign/cesm/development/cross-wg/diagnostic_framework/CESM_output_for_testing/ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST/rest/2000-01-01-00000/ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST.clm2.r.2000-01-01-00000.nc' " >> user_nl_clm
+```
+
+Check that those changes came through (using the case xmlquery command):
+
+``` shell
+./xmlquery -p JOB,STOP
+```
+
+Will show something like this...
+
+```
+./xmlquery -p JOB_WALL,STOP
+
+Results in group case.cupid
+        JOB_WALLCLOCK_TIME: 00:40:00
+.
+.
+.
+        STOP_DATE: -999
+        STOP_N: 5
+        STOP_OPTION: nyears
 ```
 
 ### 2c) Add CUPiD modifications here
 
 Running CUPiD as part of the case submission process requires setting a number of xml variables.  
 - We set this up for the tutorial case by using the flag `--user-mods-dirs clm/CUPiD` when we created this case.  
-- You can look at what's being set up with usermods by looking in this file `../../CTSM/cime_config/usermods_dirs/clm/CUPiD`
-- The xlm settings for CUPiDare being controlled with shell_commands
+- You can look at what's being set up with usermods by looking in the shell_commands file that was copied to your case
+- The xml settings for CUPiDare being controlled with shell_commands
+- NOTE: You could also put your changes above in the shell_commands file for the case, and run it so they are applied
 
 ```
-cat ../../CTSM/cime_config/usermods_dirs/clm/CUPiD/shell_commands
+cat shell_commands
 
 ```
   - _**Look:** What is the base case we're comparing to?_
@@ -73,13 +96,23 @@ cat ../../CTSM/cime_config/usermods_dirs/clm/CUPiD/shell_commands
 You can see this is still a work in progress.  We'll work to improve our documentation on how to set this up for the CLM6 release, but hopefully this information is helpful if you want to try things out.
 
 ### 2d) Run in our special tutorial queue
+
 ```
-./xmlchange JOB_QUEUE=tutorial
+./xmlchange --force JOB_QUEUE=tutorial
+```
+NOTE: You do need to use the force here! Since this queue isn't one we normally recognize you have to force the change, as otherwise it'll say`ERROR: Unknown Job Queue specified use --force to set`.
+
+### 2e) Setup and create the namelists for your case
+```
+./case.setup
+./preview_namelists
 ```
 
-### 2e) Setup and build your case
-```
-./case.setup  
+At this point make sure the namelist creation is successful. It will fail if there is a problem with one of the XML settings above. And you can take a moment to look over the namelists in the CaseDocs subroutine and make sure they make sense. For example check that the finidat file you set above was actually used in the CaseDocs/lnd_in file it created.
+
+### 2f) Build the case
+
+``` shell
 qcmd -- ./case.build 
 ```
 
@@ -87,7 +120,6 @@ qcmd -- ./case.build
   - _**Check:** does this case look like you'd expect?_
   - **HINT:** You can compare lnd_in files with the baseline case.
 
-----
 ## 3) Submit your case
 ``` 
 ./case.submit 
