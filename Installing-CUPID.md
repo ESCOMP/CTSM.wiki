@@ -1,4 +1,4 @@
-# Installing CUPiD
+# 1) Installing CUPiD
 
 This page follows the [CUPiD Installation Documentation](https://ncar.github.io/CUPiD/#installing), with some tweaks specific to the NCAR super computer.
 
