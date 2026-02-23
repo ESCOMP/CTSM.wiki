@@ -85,7 +85,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
 
 ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
-  --run-type BGC_subset 
+  --run-type BGC_subset \
   --cupid-root ${CUPID_ROOT}
 
 ```
