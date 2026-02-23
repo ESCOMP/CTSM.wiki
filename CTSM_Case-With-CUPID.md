@@ -41,7 +41,10 @@ Now create you new case and move into your case directory
 
 cd $CASES_ROOT/$CASE
 ```
-  - _What kind of compset is this?_ (for example what CESM models are just stubs, what are data and what are active?)
+  - _What kind of compset is this?_
+  - _What CESM components are just stubs?_
+  - _What CESM components just read in data?_ 
+  - _What CESM components are active?_
   - _What resolution are you running?_
 
 ### 2b) Customize your case
