@@ -1,4 +1,4 @@
-# Running a CTSM Case with CUPiD
+# 3) Running a CTSM Case with CUPiD
 
 In this tutorial you will:
   1) Clone CTSM to your work directory
