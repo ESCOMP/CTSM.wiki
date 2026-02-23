@@ -84,14 +84,33 @@ Running CUPiD as part of the case submission process requires setting a number o
 - You can look at what's being set up with usermods by looking in the shell_commands file that was copied to your case
 - The xml settings for CUPiDare being controlled with shell_commands
 - NOTE: You could also put your changes above in the shell_commands file for the case, and run it so they are applied
+- NOTE: Most of the CUPID XML variables are in the env_postprocessing.xml file
+
+``` shell
+./xmlquery -p CUPID
+```
+
+You'll get output that shows all the settings grouped in different sections. Here we highlight a few of them in the cupid_analysis section:
 
 ```
-cat shell_commands
-
+Results in group cupid_analysis
+        CUPID_BASELINE_CASE: ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST
+        CUPID_BASELINE_ROOT: /glade/campaign/cesm/development/cross-wg/diagnostic_framework/CESM_output_for_testing
+        CUPID_BASE_CLIMO_END_YEAR: 1995
+        CUPID_BASE_CLIMO_N_YEAR: 10
+        CUPID_BASE_STARTDATE: 1995-01-01
+        CUPID_BASE_STOP_N: 20
+        CUPID_BASE_STOP_OPTION: nyears
+        CUPID_CLIMO_END_YEAR: 1995
+        CUPID_CLIMO_N_YEAR: 5
+        CUPID_EXAMPLE: land_only
 ```
+
+Will show all the settings for CUPID_* variables in the env*.xml files in your case.
+
   - _**Look:** What is the base case we're comparing to?_
   - _**Check:** What is CUPiD actually going to run in this example? Do you want to turn anything else on?_
-  - _**Hint:** setting `./xmlchange CUPID_RUN_LDF=TRUE` could make things more interesting
+  - _**Hint:** setting `./xmlchange CUPID_RUN_ILAMB=TRUE` could make things more interesting
 
 You can see this is still a work in progress.  We'll work to improve our documentation on how to set this up for the CLM6 release, but hopefully this information is helpful if you want to try things out.
 
