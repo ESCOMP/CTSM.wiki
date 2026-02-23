@@ -1,4 +1,4 @@
-# Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) and [ILAMB](http://ilamb.org) with CUPiD for an existing case
+# 2) Running [LDF](https://github.com/NCAR/ADF/tree/clm-diags) and [ILAMB](http://ilamb.org) with CUPiD for an existing case
 
 ## Background:
 
