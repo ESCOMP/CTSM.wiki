@@ -13,7 +13,7 @@ In this tutorial you will:
 
 ### 1a) Log onto derecho
 
-Log onto a Derecho login node in your terminal.
+Log onto a Derecho login node in your terminal. Make sure you are using the bash shell.
 
 ----
 ## 2) Create and customize your case
