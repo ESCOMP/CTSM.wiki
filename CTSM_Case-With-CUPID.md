@@ -22,16 +22,17 @@ Log onto a Derecho login node in your terminal.
 
 I like to keep my case directories in a common location (here in work). We'll use an environment variable to keep track of it's location.
 
-```
+``` shell
 cd /glade/work/$USER/ctsm_cupid_2026/CTSM/cime/scripts/
 export CASES_ROOT=/glade/work/$USER/ctsm_cupid_2026/cases
 mkdir -p $CASES_ROOT
 
 export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000 
+```
 
-```
 Now create you new case and move into your case directory
-```
+
+``` shell
 ./create_newcase --case $CASES_ROOT/$CASE \
   --compset I2000Clm60BgcCropCrujra \
   --res f45_g37  \
@@ -39,14 +40,15 @@ Now create you new case and move into your case directory
   --run-unsupported
 
 cd $CASES_ROOT/$CASE
-
 ```
-  - _What kind of compset is this?_
+  - _What kind of compset is this?_ (for example what CESM models are just stubs, what are data and what are active?)
   - _What resolution are you running?_
 
 ### 2b) Customize your case
+
 Here we set some of the CASE XML variables to control how the case will run...
-```
+
+``` shell
 ./xmlchange STOP_OPTION=nyears
 ./xmlchange STOP_N=5
 ./xmlchange --subgroup case.run JOB_WALLCLOCK_TIME=1:00:00
@@ -65,8 +67,6 @@ Check that those changes came through (using the case xmlquery command):
 Will show something like this...
 
 ```
-./xmlquery -p JOB_WALL,STOP
-
 Results in group case.cupid
         JOB_WALLCLOCK_TIME: 00:40:00
 .
@@ -110,19 +110,21 @@ Will show all the settings for CUPID_* variables in the env*.xml files in your c
 
   - _**Look:** What is the base case we're comparing to?_
   - _**Check:** What is CUPiD actually going to run in this example? Do you want to turn anything else on?_
+  - _**Check:** What CUPiD example is going to be run? What is the base case that will be compared?
   - _**Hint:** setting `./xmlchange CUPID_RUN_ILAMB=TRUE` could make things more interesting
 
 You can see this is still a work in progress.  We'll work to improve our documentation on how to set this up for the CLM6 release, but hopefully this information is helpful if you want to try things out.
 
 ### 2d) Run in our special tutorial queue
 
-```
+``` shell
 ./xmlchange --force JOB_QUEUE=tutorial
 ```
 NOTE: You do need to use the force here! Since this queue isn't one we normally recognize you have to force the change, as otherwise it'll say`ERROR: Unknown Job Queue specified use --force to set`.
 
 ### 2e) Setup and create the namelists for your case
-```
+
+``` shell
 ./case.setup
 ./preview_namelists
 ```
@@ -140,14 +142,17 @@ qcmd -- ./case.build
   - **HINT:** You can compare lnd_in files with the baseline case.
 
 ## 3) Submit your case
-``` 
+
+
+``` shell
 ./case.submit 
 ```
 
 Now you can spend some time getting to know your neighbors, looking at other tutorial materials, or exploring web pages you made earlier in the tutorial
 
 You can also check progress on your case:
-```
+
+``` shell
 qstat -u $USER
 ```
   - _**Look!** What jobs do you see running or pending in the queue?  How is this different from what you're used to seeing?_
@@ -161,7 +166,7 @@ As in the previous page, you can copy webpages directly to your local machine
 - Move to your Desktop
 - Set your username on derecho in the _export_ command, below. 
 
-```
+``` shell
 export DUSER=<derecho user name>
 scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/cases/ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000/cupid-postprocessing/computed_notebooks/_build/html/LDF .
 
