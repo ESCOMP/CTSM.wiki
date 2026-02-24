@@ -141,7 +141,8 @@ rm -rf /glade/derecho/scratch/$USER/cupid_output/ctsm5.4.002_clm6_BGCcrop_crujra
 
 ``` shell
 ./xmlchange --force JOB_QUEUE=tutorial
-./xmlchange PROJECT=P93300041
+export PROJECT=P93300041
+./xmlchange PROJECT=$PROJECT
 ```
 NOTE: You do need to use the force here! Since this queue isn't one we normally recognize you have to force the change, as otherwise it'll say`ERROR: Unknown Job Queue specified use --force to set`.
 
