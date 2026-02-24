@@ -4,7 +4,7 @@ This page follows the [CUPiD Installation Documentation](https://ncar.github.io/
 
 ## 1) Checkout CTSM with CUPiD
 
-Open a terminal window and log on to casper
+Open a terminal window and log on to casper. If you aren't using bash, startup a bash shell with `bash`.
 
 Make a sandbox to play in
 ``` shell
