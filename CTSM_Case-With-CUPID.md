@@ -112,6 +112,17 @@ Results in group cupid_analysis
         CUPID_EXAMPLE: land_only
 ```
 
+> [NOTE]:
+> It's important to make sure you have a softlink to either the full or subset config file in land_only.
+> This was done in the earlier page, but in case you didn't do it here is what to do.
+
+``` shell
+cd $CUPID_ROOT/examples/land_only
+ln -s config_subset.yml config.yml
+cd -
+```
+
+
 Will show all the settings for CUPID_* variables in the env*.xml files in your case.
 
   - _**Look:** What is the base case we're comparing to?_
