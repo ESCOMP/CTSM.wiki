@@ -116,9 +116,14 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 
 - **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
 
+## Checkpoint #1
+
+You've now created the configuration files to run LDF and ILAMB. Go ahead and spend some time to look over the YAML files created and see what they tell you is going to happen when run.
 ---
 
-## 3) Launch an interactive job on casper
+## 3) Launch an interactive job on Casper
+
+This creates an interactive shell on Casper running in the tutorial queue, using the LMWG project account. It sets up for using 16 processors to run over up to 2 hours of time.
 
 ``` shell
 export PBS_ACCOUNT=P93300041
@@ -149,6 +154,9 @@ export ILAMB_ROOT=../../ilamb_aux
 ```
 
 Run ILAMB and LDF
+
+This uses the MPI (Message Passing Interface) Library to run the job in parallel using the 16 processors you opened up in the interactive shell above.
+
 ``` shell
 mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 
@@ -184,6 +192,8 @@ After ILAMB and LDF have finished you can build CUPID web pages
 exit
 ```
 
+otherwise the session will remain active and prevent other users from using the processors that are now idle!
+
 - Then run cupid diagnostics and webpage
 
 ``` shell
@@ -201,6 +211,10 @@ cupid-webpage
 
 **Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun cupid daignostics and webpage with LDF and ILAMB together
 
+
+## Checkpoint #2
+
+Congratulations! At this point you opened up an interactive session on Casper and ran LDF and ILAMB processing of CTSM ouput files that were created in advance. You then exited out of that session after it completed, and ran the CUPID diagnostics and web page creation. The next step is to examine the plots and ages created.
 ---
 
 ## 6) View the CUPiD webpage
