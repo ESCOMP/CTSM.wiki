@@ -116,7 +116,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 
 - **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
 
-## Checkpoint #1
+### Checkpoint #1
 
 You've now created the configuration files to run LDF and ILAMB. Go ahead and spend some time to look over the YAML files created and see what they tell you is going to happen when run.
 
@@ -213,7 +213,7 @@ cupid-webpage
 **Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun cupid daignostics and webpage with LDF and ILAMB together
 
 
-## Checkpoint #2
+### Checkpoint #2
 
 Congratulations! At this point you opened up an interactive session on Casper and ran LDF and ILAMB processing of CTSM ouput files that were created in advance. You then exited out of that session after it completed, and ran the CUPID diagnostics and web page creation. The next step is to examine the plots and ages created.
 
