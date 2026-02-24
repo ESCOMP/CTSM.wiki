@@ -56,6 +56,10 @@ CUPiD is available from the NCAR organization on [github.com](https://github.com
 module load conda
 ```
 
+> [NOTE]:
+> If this fails you likely need to run this command to get the module command enabled
+> `. $LMOD_ROOT/lmod/init/bash`
+
 The rest of this tutorial will refer to the location with CUPiD in the CTSM checkout as ${CUPID_ROOT}. To be able to copy and paste blocks of commands directly, we need to add the variable to your environment.
 
 This tutorial assumes you're using a bash shell, which most of you are using by default Linux and Unix computers. We'll the environment variable CUPID_ROOT
