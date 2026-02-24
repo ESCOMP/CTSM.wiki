@@ -241,6 +241,8 @@ Note that `index.html` will be nested under the `_build/html` directory inside `
 
 ### Congratulations you've run LDF and ILAMB in CUPiD!
 
+### Checkpoint #3
+
 - From the main CUPiD webpage you can see the settings from your `config.yml` file to check the cases and time periods of your analysis.
 - On the left sidebar you can navigate to tabs for LDF and ILAMB (see below).  
 - From there, you have to scroll down a ways to see the `Full ILAMB output` or `Full LDF output`.
