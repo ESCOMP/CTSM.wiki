@@ -15,7 +15,7 @@ cd ctsm_cupid_2026
 
 Clone the CUPiD branch of CTSM 
 ``` shell
-git clone --origin escomp -b CUPiD https://github.com/ESCOMP/CTSM.git
+git clone --origin escomp -b branch_tags/CUPiD.n01_ctsm5.4.017 https://github.com/ESCOMP/CTSM.git
 cd CTSM
 ```
 
