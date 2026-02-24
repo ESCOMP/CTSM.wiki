@@ -15,6 +15,9 @@ In this tutorial you will:
 
 Log onto a Derecho login node in your terminal. Make sure you are using the bash shell.
 
+> [NOTE]:
+> All but the last set of commands are assumed to run in a terminal on Derecho in the bash shell
+
 ----
 ## 2) Create and customize your case
 
@@ -168,6 +171,9 @@ As in the previous page, you can copy webpages directly to your local machine
 - Open a terminal locally
 - Move to your Desktop
 - Set your username on derecho in the _export_ command, below. 
+
+> [NOTE]:
+> This last bit is run on your Desktop in the bash shell
 
 ``` shell
 export DUSER=<derecho user name>
