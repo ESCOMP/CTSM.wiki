@@ -128,7 +128,7 @@ This creates an interactive shell on Casper running in the tutorial queue, using
 
 ``` shell
 export PBS_ACCOUNT=P93300041
-export QUEUE=tutorial  #could also use tutorial@casper-pbs
+export QUEUE=tutorial@casper-pbs
 qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G \
   -l walltime=02:00:00 \
   -q $QUEUE \
