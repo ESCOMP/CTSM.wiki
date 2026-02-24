@@ -115,7 +115,7 @@ Results in group cupid_analysis
 
 > [NOTE]:
 > It's important to make sure you have a softlink to either the full or subset config file in land_only.
-> This was done in the earlier page, but in case you didn't do it here is what to do.
+> This was done in the earlier page, but in case you didn't do it here are the instructions for it. The link to that page is [here](CUPID-LDF#1b-create-a-softlink-for-the-config-file).
 
 ``` shell
 cd $CUPID_ROOT/examples/land_only
