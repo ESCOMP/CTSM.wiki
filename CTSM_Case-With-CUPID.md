@@ -133,10 +133,11 @@ Will show all the settings for CUPID_* variables in the env*.xml files in your c
 
 You can see this is still a work in progress.  We'll work to improve our documentation on how to set this up for the CLM6 release, but hopefully this information is helpful if you want to try things out.
 
-### 2d) Run in our special tutorial queue
+### 2d) Run in our special tutorial queue with the LMWG account
 
 ``` shell
 ./xmlchange --force JOB_QUEUE=tutorial
+./xmlchange PROJECT=P93300041
 ```
 NOTE: You do need to use the force here! Since this queue isn't one we normally recognize you have to force the change, as otherwise it'll say`ERROR: Unknown Job Queue specified use --force to set`.
 
