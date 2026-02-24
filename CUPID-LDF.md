@@ -43,7 +43,7 @@ In this tutorial you will:
 
 ### 1a) Migrate to your CTSM checkout with CUPID and the land_only example 
 
-```
+``` shell
 cd ${CUPID_ROOT}/examples/land_only
 conda activate cupid-infrastructure
 
@@ -53,13 +53,13 @@ conda activate cupid-infrastructure
 
    > This example will create a subset of LDF output for quicker analyses
    > **DO THIS for the tutorial**
-```
+``` shell
 ln -s config_subset.yml config.yml
 
 ```
 
    > Alternatively, for the full LDF output on a BGC case
-```
+``` shell
 ln -s config_full.yml config.yml
 ```
 
@@ -77,7 +77,7 @@ You can customize your post processing by modifying the cases or time period bei
 
    > This example will run LDF on structured cases (e.g. f09 or 4x5 grid) and use a reduced set of BGC variables for ILAMB
    > **DO THIS for the tutorial**
-```
+``` shell
 ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
   --cupid-config-loc . \
   --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_structured_plots.yaml \
@@ -91,7 +91,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 ```
 
    > This example will run LDF on unstructured cases (ne30 grid), but because it's assuming unstructured history files CANNOT be run with ILAMB
-```
+``` shell
 ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
   --cupid-config-loc . \
   --ldf-template ${CUPID_ROOT}/externals/LDF/config_clm_unstructured_plots.yaml \
@@ -99,7 +99,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ldf_config_file.py \
 ```
 
    > To run full ILAMB analyses for a BGC case use this `--run-type`, when you run ILAMB (below) it will take about 90 minutes on the 4x5 resolution example provided.
-```
+``` shell
 ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
   --run-type BGC \
@@ -107,7 +107,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 ```
 
    > OR, for the full ILAMB output on an SP case: (not tested at this time)
-```
+``` shell
 ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
   --cupid-config-loc . \
   --run-type SP \
@@ -120,9 +120,9 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 
 ## 3) Launch an interactive job on casper
 
-```
+``` shell
 export PBS_ACCOUNT=P93300041
-export QUEUE=tutorial  #could also use casper@casper-pbs
+export QUEUE=tutorial  #could also use tutorial@casper-pbs
 qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G \
   -l walltime=02:00:00 \
   -q $QUEUE \
@@ -140,7 +140,7 @@ qinteractive -l select=1:ncpus=16:mpiprocs=16:mem=100G \
 - NOTE 3: It does not matter what order you run ILAMB and LDF (there is no dependency between the two). We choose to run ILAMB first because even the smaller configuration takes about 30 minutes.
 
 Set up your environment in the interactive job
-```
+``` shell
 module load conda
 module load nco
 conda activate cupid-analysis
@@ -149,7 +149,7 @@ export ILAMB_ROOT=../../ilamb_aux
 ```
 
 Run ILAMB and LDF
-```
+``` shell
 mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 
 ../../externals/LDF/run_adf_diag ldf_config.yml
@@ -157,7 +157,7 @@ mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC_subset.cfg --build_dir ILA
 ```
 
    > for the full ILAMB output on a BGC case:
-```
+``` shell
 mpiexec ilamb-run --config ilamb_nohoff_final_CLM_BGC.cfg --build_dir ILAMB_output/ --df_errs ${ILAMB_ROOT}/quantiles_Whittaker_cmip5v6.parquet --define_regions ${ILAMB_ROOT}/DATA/regions/LandRegions.nc ${ILAMB_ROOT}/DATA/regions/Whittaker.nc --regions global --model_setup model_setup.txt --filter .clm2.h0a
 ```
 ---
@@ -180,13 +180,13 @@ After ILAMB and LDF have finished you can build CUPID web pages
 
 - First exit your interactive casper session
 
-```
+``` shell
 exit
 ```
 
 - Then run cupid diagnostics and webpage
 
-```
+``` shell
 conda activate cupid-infrastructure
 cupid-diagnostics -lnd
 
@@ -194,7 +194,7 @@ cupid-diagnostics -lnd
 
 - After diagnostics finish, run cupid webpage
 
-```
+``` shell
 cupid-webpage
 
 ```
@@ -209,14 +209,14 @@ You can also copy it to your local machine
 - Open a terminal locally
 - Move to your Desktop
 - Set your username on derecho in the _export_ command, below. 
-```
+``` shell
 export DUSER=<derecho user name>
 scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks/_build/html CTSM_2026_CUPiD_webpage
 ```
 To view the webpage, open the `CTSM_2026_CUPiD_webpage` directory on your desktop and then open `index.html`.
 
 If you want to also save your notebooks from this tutorial, then run this command instead:
-```
+``` shell
 scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks .
 ```
 Note that `index.html` will be nested under the `_build/html` directory inside `computed_notebooks` rather than in the top level of `CTSM_2026_CUPiD_webpage`.
