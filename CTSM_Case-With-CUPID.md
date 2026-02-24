@@ -31,7 +31,8 @@ cd /glade/work/$USER/ctsm_cupid_2026/CTSM/cime/scripts/
 export CASES_ROOT=/glade/work/$USER/ctsm_cupid_2026/cases
 mkdir -p $CASES_ROOT
 
-export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000 
+export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000
+
 ```
 
 Now create you new case and move into your case directory
@@ -44,6 +45,7 @@ Now create you new case and move into your case directory
   --run-unsupported
 
 cd $CASES_ROOT/$CASE
+
 ```
   - _What kind of compset is this?_
   - _What CESM components are just stubs?_
@@ -63,12 +65,14 @@ Here we set some of the CASE XML variables to control how the case will run...
 # Have it use an existing spunup intiial conditions file and interpolate to your 4x5 degree resolution grid
 echo "use_init_interp = .true." >> user_nl_clm
 echo "finidat = '/glade/campaign/cesm/development/cross-wg/diagnostic_framework/CESM_output_for_testing/ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST/rest/2000-01-01-00000/ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST.clm2.r.2000-01-01-00000.nc' " >> user_nl_clm
+
 ```
 
 Check that those changes came through (using the case xmlquery command):
 
 ``` shell
 ./xmlquery -p JOB,STOP
+
 ```
 
 Will show something like this...
@@ -95,6 +99,7 @@ Running CUPiD as part of the case submission process requires setting a number o
 
 ``` shell
 ./xmlquery -p CUPID
+
 ```
 
 You'll get output that shows all the settings grouped in different sections. Here we highlight a few of them in the cupid_analysis section:
@@ -121,6 +126,7 @@ Results in group cupid_analysis
 cd $CUPID_ROOT/examples/land_only
 ln -s config_subset.yml config.yml
 cd -
+
 ```
 Will show all the settings for CUPID_* variables in the env*.xml files in your case.
 
@@ -135,6 +141,7 @@ Finally, it's a good idea to make sure the time series and climatology files tha
 
 ```
 rm -rf /glade/derecho/scratch/$USER/cupid_output/ctsm5.4.002_clm6_BGCcrop_crujra_4x5_HIST
+
 ```
 
 ### 2d) Run in our special tutorial queue with the LMWG account
@@ -143,6 +150,7 @@ rm -rf /glade/derecho/scratch/$USER/cupid_output/ctsm5.4.002_clm6_BGCcrop_crujra
 ./xmlchange --force JOB_QUEUE=tutorial
 export PROJECT=P93300041
 ./xmlchange PROJECT=$PROJECT
+
 ```
 NOTE: You do need to use the force here! Since this queue isn't one we normally recognize you have to force the change, as otherwise it'll say`ERROR: Unknown Job Queue specified use --force to set`.
 
@@ -151,6 +159,7 @@ NOTE: You do need to use the force here! Since this queue isn't one we normally 
 ``` shell
 ./case.setup
 ./preview_namelists
+
 ```
 
 At this point make sure the namelist creation is successful. It will fail if there is a problem with one of the XML settings above. And you can take a moment to look over the namelists in the CaseDocs subroutine and make sure they make sense. For example check that the finidat file you set above was actually used in the CaseDocs/lnd_in file it created.
@@ -158,7 +167,8 @@ At this point make sure the namelist creation is successful. It will fail if the
 ### 2f) Build the case
 
 ``` shell
-qcmd -- -A $PROJECT ./case.build 
+qcmd -A $PROJECT -- ./case.build
+
 ```
 
   - _**Remember:** building a case takes some time, typically about 5 minutes_
@@ -170,6 +180,7 @@ qcmd -- -A $PROJECT ./case.build
 
 ``` shell
 ./case.submit 
+
 ```
 
 Now you can spend some time getting to know your neighbors, looking at other tutorial materials, or exploring web pages you made earlier in the tutorial
@@ -178,6 +189,7 @@ You can also check progress on your case:
 
 ``` shell
 qstat -u $USER
+
 ```
   - _**Look!** What jobs do you see running or pending in the queue?  How is this different from what you're used to seeing?_
 
@@ -187,6 +199,7 @@ qstat -u $USER
 
 ``` shell
 ./case.submit --only-job case.cupid
+
 ```
 
 ## 4) Examine the output files and logs created
