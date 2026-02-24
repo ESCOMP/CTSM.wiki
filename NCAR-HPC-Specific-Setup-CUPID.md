@@ -17,6 +17,8 @@ References in YAML files that mention "cam_" just refer to your CLM data files. 
 
 We tried to get a setup that will just work when instructions are followed. But, this process is new and under development, so it admittedly has flaws, and you'll likely see that. We also learn more when things go wrong, so I hope you'll mistype something and experience a job or task failing because of that. The real work of modeling is figuring out how to fix it and move on. And learning is usually about playing with something new to learn how it works. So feel free to try things out, so you learn how to get it to work. Here you have someone to help you, but later when you are on your own it'll be good to have experienced how to identify problems and handle error messaging.
 
+#### Inspect your input and output files and logs as you go along
+
 As part of this look over the various type of log files and output you'll see as well as your input settings and YAML file to prescribe how CUPID works.  Get comfortable checking if directory locations and files exist where expected. 
 
 ---
