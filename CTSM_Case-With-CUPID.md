@@ -185,9 +185,25 @@ qstat -u $USER
 
 ## 4) Examine the output files and logs created
 
+## Checkpoint #1
+
+Congratulations! At this point you have created a case running CTSM, created input namelists, built it, and submitted it to the batch queue. Look around in the files in your case directory. After the case runs, see what appears in the Case run directory, and when the short term archiver runs, see where files get moved to. Once, CUPiD has run see what input and output files it created and where they were put.
+
+#### Suggested paths to capture
+
+``` shell
+export DOUT_S_ROOT=`./xmlquery --value DOUT_S_ROOT`
+export CASEROOT=`./xmlquery --value CASEROOT`
+export RUNDIR=`./xmlquery R--value UNDIR`
+export CIME_OUTPUT_ROOT=`./xmlquery --value CIME_OUTPUT_ROOT`
+export CASE=`./xmlquery --value CASE`
+export CUPID_OUTPUT="$CIME_OUTPUT_ROOT/cupid_output/$CASE"
+
+```
+
 ### CTSM Case Files
 
-After the CTSM case has run output files will be placed in the '$RUNDIR' directory. Input namelist files will be there (identical to the ones under your $CASEDIR/CaseDocs directory. Output log files and history files will also be there. Log files are per component so look for 'cesm.log.*', 'lnd.log.*', 'atm.log.*', 'cpl.log.*', and 'drv.log.*'.
+After the CTSM case has run output files will be placed in the '$RUNDIR' directory. Input namelist files will be there (identical to the ones under your $CASEROOT/CaseDocs directory. Output log files and history files will also be there. Log files are per component so look for 'cesm.log.*', 'lnd.log.*', 'atm.log.*', 'cpl.log.*', and 'drv.log.*'.
 
 > However, note that most of the the history files as well as all of the log files will get moved at the next step. 
 
@@ -199,7 +215,11 @@ After the st_archive script runs, it will copy files into the $DOUT_S_ROOT locat
 
 #### cupid-postprocessing directory under your case directory
 
-After CUPiD runs for your case it will create a 'cupid-postprocessing' directory under your case directory. The top level has the config files used to configure and run CUPiD. Sub-directories have the notebooks, images and web-pages.
+After CUPiD runs for your case it will create a 'cupid-postprocessing' directory under your case directory ($CASEROOT). The top level has the config files used to configure and run CUPiD. Sub-directories have the notebooks, images and web-pages.
+
+#### CUPiD Postprocessing Directory
+
+$CUPID_OUTPUT has the time-series and climatology files created underneath it. These are the data files to make the plots.
 
 ### Batch output
 
