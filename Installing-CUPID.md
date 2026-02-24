@@ -52,7 +52,7 @@ You will see something like this:
 ## 2) Install CUPiD Environments
 CUPiD is available from the NCAR organization on [github.com](https://github.com/NCAR/CUPiD). And comes with the version of CTSM that you checked out above (in the tools/CUPiD subdirectory). It requires conda to manage a few different python environments. The NCAR system administrators provide conda through a module, which you can access by running
 
-```
+``` shell
 module load conda
 ```
 
@@ -78,7 +78,7 @@ To run CUPiD itself we use the (cupid-infrastructure) environment, then CUPiD ru
 
 ### Install (cupid-infrastructure) and (cupid-analysis)
 
-```
+``` shell
 cd ${CUPID_ROOT}
 mamba env create -f environments/cupid-infrastructure.yml --yes && \
 mamba env create -f environments/cupid-analysis.yml --yes
