@@ -119,6 +119,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 ## Checkpoint #1
 
 You've now created the configuration files to run LDF and ILAMB. Go ahead and spend some time to look over the YAML files created and see what they tell you is going to happen when run.
+
 ---
 
 ## 3) Launch an interactive job on Casper
@@ -215,6 +216,7 @@ cupid-webpage
 ## Checkpoint #2
 
 Congratulations! At this point you opened up an interactive session on Casper and ran LDF and ILAMB processing of CTSM ouput files that were created in advance. You then exited out of that session after it completed, and ran the CUPID diagnostics and web page creation. The next step is to examine the plots and ages created.
+
 ---
 
 ## 6) View the CUPiD webpage
