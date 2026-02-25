@@ -4,11 +4,6 @@ We will be using the NSF-NCAR High Performance Computing (HPC) Machines, Derecho
 
 For the LDF and ILAMB work you'll login to Casper and run jobs interactively on Casper. For the CTSM case work -- you'll login to Derecho and work there.
 
-
-### Some quirks between Casper and Derecho
-
-'/glade/work/$USER' on Derecho is the same as '/work/$USER' on Casper
-
 ### Current quirks about CUPiD Operation for Cases
 
 References in YAML files that mention "cam_" just refer to your CLM data files. For example, cam_hist_loc refers to the archive directory where your case is after the short term archiver step, which will be '$SCRATCH/$USER/$CASE/lnd/hist'.
