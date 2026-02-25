@@ -78,11 +78,11 @@ Spoiler alert: you’ll learn a lot more about land_only on the next page.
 
 CUPiD curates a library of notebooks that can be run by cupid-diagnostics if the config.yml file requests it. It contains subdirectories for each component of CESM:
 
-A list of 7 directories: atm, glc, ice, infrastructure, lnd, ocn, rof
+<img width="213" height="294" alt="A list of 7 directories: atm, glc, ice, infrastructure, lnd, ocn, rof" src="https://github.com/user-attachments/assets/16caa08f-214c-4b8a-8114-698b3b1d83b7" />
 
 And then each subdirectory contains one or more notebooks. For example, the lnd/ directory has:
 
-A list of 4 files: Global_Land_Compare_Two_Cases.ipynb  Global_TerrestrialCouplingIndex_VisualCompareObs.ipynb  ILAMB.ipynb  LDF.ipynb
+<img width="431" height="170" alt="A list of 4 files: Global_Land_Compare_Two_Cases.ipynb  Global_TerrestrialCouplingIndex_VisualCompareObs.ipynb  ILAMB.ipynb  LDF.ipynb" src="https://github.com/user-attachments/assets/1bb935dc-0f21-4c09-b4fe-c14c6febe49f" />
 
 Spoiler alert: you’re going to run the LDF and ILAMB notebooks.
 
