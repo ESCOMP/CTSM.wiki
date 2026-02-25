@@ -4,7 +4,7 @@ This page follows the [CUPiD Installation Documentation](https://ncar.github.io/
 
 ## 1) Checkout CTSM with CUPiD
 
-Open a terminal window and log on to casper. If you aren't using bash, startup a bash shell with `bash`.
+Open a terminal window and log on to casper. This tutorial assumes you're using a bash shell, which is the default shell on most Linux and Unix computers. You can check your shell by running `echo $SHELL`, and if it isn't `/bin/bash` you can switch by simply running the command `bash` (if you are intentionally using a different shell, we'll assume you know how translate bash commands like `export` to your shell of choice).
 
 Make a sandbox to play in
 ``` shell
@@ -62,7 +62,7 @@ module load conda
 
 The rest of this tutorial will refer to the location with CUPiD in the CTSM checkout as ${CUPID_ROOT}. To be able to copy and paste blocks of commands directly, we need to add the variable to your environment.
 
-This tutorial assumes you're using a bash shell, which most of you are using by default Linux and Unix computers. We'll the environment variable CUPID_ROOT
+We'll create the environment variable CUPID_ROOT
 
 ``` shell
 cd tools/CUPiD
