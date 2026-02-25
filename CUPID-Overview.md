@@ -80,14 +80,13 @@ CUPiD curates a library of notebooks that can be run by cupid-diagnostics if the
 
 <img width="213" height="294" alt="A list of 7 directories: atm, glc, ice, infrastructure, lnd, ocn, rof" src="https://github.com/user-attachments/assets/16caa08f-214c-4b8a-8114-698b3b1d83b7" />
 
-And then each subdirectory contains one or more notebooks. For example, the lnd/ directory has:
+And then each subdirectory contains one or more notebooks. For example, the `lnd/` directory has:
 
 <img width="431" height="170" alt="A list of 4 files: Global_Land_Compare_Two_Cases.ipynb  Global_TerrestrialCouplingIndex_VisualCompareObs.ipynb  ILAMB.ipynb  LDF.ipynb" src="https://github.com/user-attachments/assets/1bb935dc-0f21-4c09-b4fe-c14c6febe49f" />
 
-Spoiler alert: you’re going to run the LDF and ILAMB notebooks.
+Spoiler alert: you’re going to run LDF and ILAMB, and then CUPiD will run the LDF and ILAMB notebooks to link the webpages together.
 
 If you want to create your own diagnostic notebook, you would add it to the repository in the appropriate subdirectory.
-
 
 ---
 ---
