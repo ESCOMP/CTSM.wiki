@@ -60,9 +60,7 @@ module load conda
 > If this fails you likely need to run this command to get the module command enabled
 > `. $LMOD_ROOT/lmod/init/bash`
 
-The rest of this tutorial will refer to the location with CUPiD in the CTSM checkout as ${CUPID_ROOT}. To be able to copy and paste blocks of commands directly, we need to add the variable to your environment.
-
-We'll create the environment variable CUPID_ROOT
+The rest of this tutorial will refer to the location with CUPiD in the CTSM checkout as `${CUPID_ROOT}`. To be able to copy and paste blocks of commands directly, we need to add the variable to your environment. We'll create the environment variable `CUPID_ROOT` with the following command:
 
 ``` shell
 cd tools/CUPiD
