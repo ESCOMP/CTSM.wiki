@@ -29,7 +29,7 @@ Options:
 
 Notice that cupid-diagnostics has a few options to allow you to run a subset of the default diagnostics, but the CONFIG_PATH argument (which defaults to config.yml) is the important argument. CUPiD provides a set of examples (found in the examples/ directory), each with its own config.yml file.
 
-The [Configuration File](https://ncar.github.io/CUPiD/config.html) page of the CUPiD website goes into more detail looking at the key_metrics example, but in the here we will look at the [config.yml](https://github.com/NCAR/CUPiD/blob/main/examples/land_only/config.yml) file associated with the land_only example.
+The [Configuration File](https://ncar.github.io/CUPiD/config.html) page of the CUPiD website goes into more detail looking at the key_metrics example, but in the here we will look at the [config.yml](https://github.com/wwieder/CUPiD/blob/1c907b4e35968ed40fa9a84f240048e6780fdb13/examples/land_only/config_subset.yml) file associated with the land_only example.
 
 ## Directory Structure of CUPiD
 
