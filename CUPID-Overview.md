@@ -35,7 +35,7 @@ The [Configuration File](https://ncar.github.io/CUPiD/config.html) page of the C
 
 Before we dive into the details of how CUPiD works, let’s take a broader view of the CUPiD directory structure. As you can see in the [CUPiD github repository](https://github.com/NCAR/CUPiD), CUPiD has a bunch of subdirectories. For this walkthrough, we’ll talk about on just four of them:
 
-A list of 11 directories; cupid, environments, examples, and nblibrary are circled
+![A list of 11 directories; cupid, environments, examples, and nblibrary are circled](https://crocodile-cesm.github.io/CrocoGallery/workshop_2025/_images/dir_structure_toplevel.png)
 
 ### cupid/
 
@@ -57,7 +57,7 @@ environments/docs.yml, which builds (cupid-docs) (used to create the CUPiD websi
 
 The examples/ directory contains subdirectories, each with its own config.yml file:
 
-A list of 4 directories: additional_metrics, external_diag_packages, key_metrics, land_only, and regional_ocean
+A list of 5 directories: additional_metrics, external_diag_packages, key_metrics, land_only, and regional_ocean
 
 The directory names give a hint as to what the configuration file will provide:
 
