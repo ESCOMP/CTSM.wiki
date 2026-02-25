@@ -6,7 +6,7 @@ For the LDF and ILAMB work you'll login to Casper and run jobs interactively on 
 
 ### Current quirks about CUPiD Operation for Cases
 
-References in YAML files that mention "cam_" just refer to your CLM data files. For example, cam_hist_loc refers to the archive directory where your case is after the short term archiver step, which will be '$SCRATCH/$USER/$CASE/lnd/hist'.
+References in YAML files that mention "cam_" just refer to your CLM data files. For example, cam_hist_loc refers to the archive directory where your case is after the short term archiver step, which will be `$SCRATCH/$USER/archive/$CASE/lnd/hist`.
 
 ### Embrace things failing
 
