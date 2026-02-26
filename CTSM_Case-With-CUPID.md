@@ -38,11 +38,12 @@ export CASE=ctsm5.4.021_clm6_BGCcrop_crujra_4x5_2000
 Now create you new case and move into your case directory
 
 ``` shell
+export PROJECT=P93300041
 ./create_newcase --case $CASES_ROOT/$CASE \
   --compset I2000Clm60BgcCropCrujra \
   --res f45_g37  \
   --user-mods-dirs clm/CUPiD \
-  --project P93300041 \
+  --project ${PROJECT} \
   --run-unsupported
 
 cd $CASES_ROOT/$CASE
@@ -126,7 +127,7 @@ Results in group cupid_analysis
 ``` shell
 cd $CUPID_ROOT/examples/land_only
 ln -s config_subset.yml config.yml
-cd -
+cd ${CASES_ROOT}/${CASE}
 
 ```
 Will show all the settings for CUPID_* variables in the env*.xml files in your case.
