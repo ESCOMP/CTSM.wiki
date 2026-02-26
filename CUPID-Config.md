@@ -51,3 +51,11 @@ jupyter book table of contents section of config.yml
 This section is used to set the title of the [Jupyter Book](https://jupyterbook.org/en/stable/intro.html) webpage. It should probably be combined with the book_toc section, or maybe it should be a command line argument instead.
 
 jupyter book configuration section of config.yml
+
+
+
+
+---
+---
+
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CTSM_Case-With-CUPID) running CUPID with a CTSM case submission
