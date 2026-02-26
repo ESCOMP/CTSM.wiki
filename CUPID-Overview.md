@@ -90,6 +90,34 @@ And then each subdirectory contains one or more notebooks. For example, the `lnd
 
 If you want to create your own diagnostic notebook, you would add it to the repository in the appropriate subdirectory.
 
+### Checkpoint #2
+
+At this point, `mamba` will hopefully be done creating your environments; we'll wait for everyone to get to that point. In the meantime, if you aren't familiar with a CTSM checkout you can use Linux commands to explore the directory structure. Look at the README and other files to assess what's there.
+
+#### Make sure you can use the environments
+
+``` shell
+conda activate cupid-infrastructure
+```
+
+If you get an error that looks something like "Shell not initialized", you'll need to install mamba for bash.
+
+``` shell
+conda shell init --shell bash
+conda activate cupid-infrastructure
+```
+
+Now test that cupid-diagnostics is available for you
+
+``` shell
+which cupid-diagnostics
+```
+
+You'll see a path to the executable that looks something like `/glade/work/$USER/conda-envs/cupid-infrastructure/bin/cupid-diagnostics`.
+
+### Congratulations!
+You've cloned CTSM enabled with CUPiD and created the conda environments and made sure you can use them.  Let's learn a bit about CUPID before you start your analyses!
+
 ---
 ---
 ### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-LDF) running Land Diagnostics Framework (LDF) and ILAMB in CUPiD
