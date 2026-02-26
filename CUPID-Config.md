@@ -244,7 +244,7 @@ book_config_keys:
 
 ---
 
-### Checkpoint #???
+### Checkpoint #5
 
 At this point you opened up an interactive session on Casper and started to run LDF and ILAMB to process CTSM ouput files that were created in advance. If it is still running for the majority of you, we will move on to providing details of what LDF and ILAMB are doing. If it has finished, though, the next step will be running the CUPiD commands needed to generate the webpage:
 
@@ -293,7 +293,7 @@ Note that `index.html` will be nested under the `_build/html` directory inside `
 
 ### Congratulations you've run LDF and ILAMB in CUPiD!
 
-### Checkpoint #(???+1)
+### Checkpoint #6
 
 At this point, you should be able to look at the CUPiD-generated webpage on your laptop:
 
