@@ -264,6 +264,14 @@ conda activate cupid-infrastructure
 cupid-diagnostics -lnd
 cupid-webpage
 ```
+> [NOTE]:
+> If the above fails you may need to do the following:
+> (This is from ncar.github.io/CUPiD/)
+
+``` shell
+conda activate cupid-analysis
+python -m ipykernel install --user --name=cupid-analysis
+``
 
 **Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun cupid daignostics and webpage with LDF and ILAMB together
 
