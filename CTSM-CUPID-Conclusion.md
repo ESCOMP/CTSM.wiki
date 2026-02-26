@@ -1,12 +1,12 @@
 # 5) Congratulations for working through this tutorial
 
 - We welcome feedback (open an issue in github)
-- We welcome chocolates and bribes (send to Mike, Erik, Sam^2 and Will)
+- We welcome chocolates and bribes (send to Mike, Erik, Sam L., Sam R. and Will)
 - Details of the process will change as CUPiD matures
 - Repo locations
 - Exercises for the user:
    - Try it on your own cases
-   - Try including ILAMB in your post processing analysis of the case from step 4 (this may break things!)
+   - Try including ILAMB in your post processing analysis of the case from page 5 (this may break things!)
    - Open a PR to improve: LDF and/or CUPiD
    - Repeat the tutorial with full LDF and/or ILAMB diagnostics and not just the subset (takes 2+ hours)
    - Develop a new notebook with new analysis for your science for CUPiD
