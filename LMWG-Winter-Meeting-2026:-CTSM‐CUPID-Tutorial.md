@@ -2,6 +2,8 @@
 
 ## Introduction:
 
+<img alt="cupid-logo" src="images/cupid_logo.png" />
+
 Thanks for joining us today! We are glad you are here and excited to talk to you about CTSM and CUPiD and how to use them for your scientific analysis.
 
 ctsm6.0 will include the CESM Unified Postprocessing and Diagnostics ([CUPiD](https://ncar.github.io/CUPiD/)) python framework. For this tutorial we will be using a preliminary version of CTSM with CUPiD enabled
