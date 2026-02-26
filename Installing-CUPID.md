@@ -71,7 +71,11 @@ Note: This environment variable only exists in this specific terminal. It will n
 
 ### Checkpoint #1
 
-At this point you should have an open terminal on casper and the current working directory should be your ctsm_cupid_2026 workshop directory.
+At this point you should have:
+
+1. Logged on to casper
+2. Cloned CTSM (and checkout out all the externals)
+3. Navigated the directory tree so your current working directory is the `tools/CUPiD` subdirectory of your CTSM checkout.
 
 ### 2.2) Install two conda environments for CUPiD 
 CUPiD needs a python environment with specific packages installed to run the CUPiD tools, while the diagnostic notebooks provided with CUPiD need a different set of packages.
