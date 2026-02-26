@@ -1,6 +1,6 @@
 # 5) Congratulations for working through this tutorial
 
-- Thanks so much for taking part!
+- Thanks so much for taking part! We were excited to have you hear today. And look forward to seeing what you do with this for your analysis of CTSM.
 - You are now officially knighted as CTSM-CUPiD squires. Use your new abilities to expand your science and shoot CUPiD arrows at your colleagues to bring them into the CUPiD fold.
 - We welcome feedback (open an issue in github)
 - We welcome chocolates and bribes (send to Mike, Erik, Sam L., Sam R. and Will)
