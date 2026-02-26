@@ -1,5 +1,7 @@
 # 5) Congratulations for working through this tutorial
 
+- Thanks so much for taking part!
+- You are now officially knighted as CTSM-CUPiD squires. Use your new abilities to expand your science and shoot CUPiD arrows at your colleagues to bring them into the CUPiD fold.
 - We welcome feedback (open an issue in github)
 - We welcome chocolates and bribes (send to Mike, Erik, Sam L., Sam R. and Will)
 - Details of the process will change as CUPiD matures
@@ -11,6 +13,7 @@
    - Repeat the tutorial with full LDF and/or ILAMB diagnostics and not just the subset (takes 2+ hours)
    - Develop a new notebook with new analysis for your science for CUPiD
 
+<img width="25%" alt="cupid-logo" src="images/cupid_logo.png" />
 
 
 
