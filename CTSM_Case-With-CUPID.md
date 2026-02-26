@@ -213,7 +213,7 @@ Congratulations! At this point you have created a case running CTSM, created inp
 ``` shell
 export DOUT_S_ROOT=`./xmlquery --value DOUT_S_ROOT`
 export CASEROOT=`./xmlquery --value CASEROOT`
-export RUNDIR=`./xmlquery R--value UNDIR`
+export RUNDIR=`./xmlquery R--value RUNDIR`
 export CIME_OUTPUT_ROOT=`./xmlquery --value CIME_OUTPUT_ROOT`
 export CASE=`./xmlquery --value CASE`
 export CUPID_OUTPUT="$CIME_OUTPUT_ROOT/cupid_output/$CASE"
