@@ -19,6 +19,12 @@ Log onto a Derecho login node in your terminal. Make sure you are using the bash
 > [NOTE]:
 > All but the last set of commands are assumed to run in a terminal on Derecho in the bash shell
 
+### 1b) now that we're on a new machine we need to set your `CUPID_ROOT` again
+```
+cd /glade/work/$USER/ctsm_cupid_2026/CTSM/tools/CUPiD
+export CUPID_ROOT=`pwd -P`
+```
+
 ----
 ## 2) Create and customize your case
 
@@ -134,8 +140,8 @@ Will show all the settings for CUPID_* variables in the env*.xml files in your c
 
   - _**Look:** What is the base case we're comparing to?_
   - _**Check:** What is CUPiD actually going to run in this example? Do you want to turn anything else on?_
-  - _**Check:** What CUPiD example is going to be run? What is the base case that will be compared?
-  - _**Hint:** setting `./xmlchange CUPID_RUN_ILAMB=TRUE` could make things more interesting
+  - _**Check:** What CUPiD example is going to be run? What is the base case that will be compared?_
+  - _**Hint:** setting `./xmlchange CUPID_RUN_ILAMB=TRUE` could make things more interesting_
 
 You can see this is still a work in progress.  We'll work to improve our documentation on how to set this up for the CLM6 release, but hopefully this information is helpful if you want to try things out.
 
@@ -149,17 +155,18 @@ rm -rf /glade/derecho/scratch/$USER/cupid_output/ctsm5.4.002_clm6_BGCcrop_crujra
 ### 2d) Run in our special tutorial queue with the LMWG account
 
 ``` shell
-./xmlchange --force JOB_QUEUE=tutorial
 export PROJECT=P93300041
 ./xmlchange PROJECT=$PROJECT
 
 ```
+
 NOTE: You do need to use the force here! Since this queue isn't one we normally recognize you have to force the change, as otherwise it'll say`ERROR: Unknown Job Queue specified use --force to set`.
 
 ### 2e) Setup and create the namelists for your case
 
 ``` shell
 ./case.setup
+./xmlchange --force JOB_QUEUE=tutorial
 ./preview_namelists
 
 ```
