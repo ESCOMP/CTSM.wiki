@@ -42,6 +42,7 @@ Now create you new case and move into your case directory
   --compset I2000Clm60BgcCropCrujra \
   --res f45_g37  \
   --user-mods-dirs clm/CUPiD \
+  --account P93300041 \
   --run-unsupported
 
 cd $CASES_ROOT/$CASE
