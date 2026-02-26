@@ -185,6 +185,10 @@ It make take > 5 minutes, but eventually it will start looking something is happ
 LDF gets going faster, but it will throw a bunch of errors, especially for the regional plotting.
 - _Why do you think this happening?_
 
+### Checkpoint #4
+
+At this point, everyone should be running LDF. We'll learn a little more about CUPiD (and these packages) while we wait for them to finish. You may need to periodically check on your run to make sure ILAMB gets launched after LDF finishes.
+
 ---
 ---
 
