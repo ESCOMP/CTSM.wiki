@@ -89,38 +89,11 @@ mamba env create -f environments/cupid-analysis.yml --yes
 
 **Notes:**
 
-In the command above you're executing two separate commands separated by &&; the second command (installing (cupid-analysis)) will only run if the first command (installing (cupid-infrastructure) finishes successfully). Also, the \ is a line continuation operator - without it, the command would be on a single line and very long.
+* In the command above you're executing two separate commands separated by &&; the second command (installing (cupid-analysis)) will only run if the first command (installing (cupid-infrastructure) finishes successfully).
+* The \ is a line continuation operator - without it, the command would be on a single line and very long.
+* If you remove the --yes flag, mamba will ask you to confirm the installation after it determines what packages will be installed.
 
-If you remove the --yes flag, mamba will ask you to confirm the installation after it determines what packages will be installed.
-
-#### Make sure you can use the environments
-
-``` shell
-conda activate cupid-infrastructure
-```
-
-If you get an error that looks something like "Shell not initialized", you'll need to install mamba for bash.
-
-``` shell
-conda shell init --shell bash
-conda activate cupid-infrastructure
-```
-
-Now test that cupid-diagnostics is available for you
-
-``` shell
-which cupid-diagnostics
-```
-
-You'll see a path to the executable that looks something like `/glade/work/$USER/conda-envs/cupid-infrastructure/bin/cupid-diagnostics`.
-
-
-### Checkpoint #2
-
-If you aren't familiar with a CTSM checkout, use Linux commands to explore the directory structure. Look at the README and other files to assess what's there.
-
-### Congratulations!
-You've cloned CTSM enabled with CUPiD and created the conda environments and made sure you can use them.  Let's learn a bit about CUPID before you start your analyses!
+While these environments get installed, we'll talk a little bit about how CUPiD is structured.
 
 ---
 ---
