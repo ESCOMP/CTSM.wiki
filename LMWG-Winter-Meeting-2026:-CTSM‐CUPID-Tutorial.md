@@ -37,8 +37,9 @@ The outline of what we will go through is:
 1) [Installing CUPiD](Installing-CUPID)
 2) [CUPiD Overview](CUPID-Overview)
 3) Running [CUPiD/LDF/ILAMB](CUPID-LDF) for existing case
-4) Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) post processing turned on
-5) [Conclusion](CTSM-CUPID-Conclusion) and next steps
+4) Examine the [CUPiD Config](CUPID-Config) file (config.yml)
+5) Running a [CTSM case with CUPiD](CTSM_Case-With-CUPID) post processing turned on
+6) [Conclusion](CTSM-CUPID-Conclusion) and next steps
 
 
 
