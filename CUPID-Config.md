@@ -253,6 +253,9 @@ At this point you opened up an interactive session on Casper and started to run 
 ``` shell
 exit
 ```
+> [NOTE]:
+> Exiting the Casper interactive shell will return you back to your login node
+> It will also remove any conda environments you activated, or any environment variable settings you did while in the shell
 
 otherwise the session will remain active and prevent other users from using the processors that are now idle! When you are back on a login node, run `cupid-diagnostics` and `cupid-webpage` (in that order):
 
