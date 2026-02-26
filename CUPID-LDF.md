@@ -260,4 +260,4 @@ Note that `index.html` will be nested under the `_build/html` directory inside `
 ---
 ---
 
-### [Next](https://github.com/ESCOMP/CTSM/wiki/CTSM_Case-With-CUPID) running CUPID with a CTSM case submission
+### [Next](https://github.com/ESCOMP/CTSM/wiki/CUPID-Config) examining the CUPiD Config file
