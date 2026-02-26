@@ -4,7 +4,7 @@ While we’re waiting for CUPiD, let’s revisit the `config.yml` file -- it’s
 
 ## `data_sources` Section
 
-The first section in the config.yml file is data_sources:
+The first section in the `config.yml` file is `data_sources`:
 
 ```yaml
 ################
