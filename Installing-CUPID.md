@@ -112,9 +112,7 @@ Now test that cupid-diagnostics is available for you
 which cupid-diagnostics
 ```
 
-You'll see a path to the executable that looks something like:
-
-  > /glade/work/erik/conda-envs/cupid-infrastructure/bin/cupid-diagnostics
+You'll see a path to the executable that looks something like `/glade/work/$USER/conda-envs/cupid-infrastructure/bin/cupid-diagnostics`.
 
 
 ### Checkpoint #2
