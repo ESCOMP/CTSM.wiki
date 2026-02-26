@@ -1,6 +1,6 @@
 # CUPiD Configuration
 
-While we’re waiting for CUPiD, let’s revisit the `config.yml` file -- it’s broken into a few distinct sections.
+While we’re waiting for ILAMB and LDF to run, let’s revisit the `config.yml` file -- it’s broken into a few distinct sections.
 
 ## `data_sources` Section
 
@@ -241,6 +241,65 @@ book_config_keys:
 
   title: CLM Key Metrics   # Title of your jupyter book
 ```
+
+---
+
+### Checkpoint #???
+
+At this point you opened up an interactive session on Casper and started to run LDF and ILAMB to process CTSM ouput files that were created in advance. If it is still running for the majority of you, we will move on to providing details of what LDF and ILAMB are doing. If it has finished, though, the next step will be running the CUPiD commands needed to generate the webpage:
+
+- First exit your interactive casper session
+
+``` shell
+exit
+```
+
+otherwise the session will remain active and prevent other users from using the processors that are now idle! When you are back on a login node, run `cupid-diagnostics` and `cupid-webpage` (in that order):
+
+``` shell
+conda activate cupid-infrastructure
+cupid-diagnostics -lnd
+cupid-webpage
+```
+
+**Note:** you can always remove a computed notebook & re-run cupid-diagnostics to get an updated version, e.g. if you run this before the LDF output exists and you want to rerun cupid daignostics and webpage with LDF and ILAMB together
+
+---
+
+### Viewing the CUPiD webpage
+
+The easiest way to look at the CUPiD webpage will be to copy it to your laptop:
+
+- Open a terminal locally
+- Move to your Desktop
+- Set your username on derecho in the _export_ command, and then use `scp` to copy data from a remote machine
+
+``` shell
+export DUSER=<derecho user name>
+scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks/_build/html CTSM_2026_CUPiD_webpage
+```
+
+To view the webpage, open the `CTSM_2026_CUPiD_webpage` directory on your desktop and then open `index.html`.
+
+If you want to also save your notebooks from this tutorial, then run this command instead:
+
+``` shell
+scp -r $DUSER@derecho.hpc.ucar.edu:/glade/work/$DUSER/ctsm_cupid_2026/CTSM/tools/CUPiD/examples/land_only/computed_notebooks .
+```
+
+Note that `index.html` will be nested under the `_build/html` directory inside `computed_notebooks` rather than in the top level of `CTSM_2026_CUPiD_webpage`.
+
+---
+
+### Congratulations you've run LDF and ILAMB in CUPiD!
+
+### Checkpoint #(???+1)
+
+At this point, you should be able to look at the CUPiD-generated webpage on your laptop:
+
+<img width="1006" height="575" alt="image" src="https://github.com/user-attachments/assets/8910f745-8c45-4e0b-af41-05adb21c7a41" />
+
+Again, we might need to come back to these steps after learning more about LDF and ILAMB.
 
 ---
 ---
