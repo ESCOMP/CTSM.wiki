@@ -116,7 +116,7 @@ ${CUPID_ROOT}/helper_scripts/generate_ilamb_config_files.py \
 
 - **HINT:** If you want to add more models to the ILAMB comparison, just add them to the `model_setup.txt` file that was just created.
 
-### Checkpoint #1
+### Checkpoint #3
 
 You've now created the configuration files to run LDF and ILAMB. Go ahead and spend some time to look over the YAML files created and see what they tell you is going to happen when run.
 
