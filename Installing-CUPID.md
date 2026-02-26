@@ -26,7 +26,6 @@ Checkout submodules
 
 You will see something like this:
 
-> [!NOTE]
 ```
 >                  rtm up to date.
 >               mosart up to date.
