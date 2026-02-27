@@ -87,7 +87,7 @@ Will show something like this...
 
 ```
 Results in group case.cupid
-        JOB_WALLCLOCK_TIME: 00:40:00
+        JOB_WALLCLOCK_TIME: 01:00:00
 .
 .
 .
@@ -101,15 +101,20 @@ Results in group case.cupid
 Running CUPiD as part of the case submission process requires setting a number of xml variables.  
 - We set this up for the tutorial case by using the flag `--user-mods-dirs clm/CUPiD` when we created this case.  
 - You can look at what's being set up with usermods by looking in the shell_commands file that was copied to your case
-- The xml settings for CUPiDare being controlled with shell_commands
+- The xml settings for CUPiD are being controlled with shell_commands
 - NOTE: You could also put your changes above in the shell_commands file for the case, and run it so they are applied
 - NOTE: Most of the CUPID XML variables are in the env_postprocessing.xml file
 
+First we'll make sure we turn on LDF output
 ``` shell
-./xmlquery -p CUPID
+./xmlchange CUPID_RUN_LDF=TRUE
 
 ```
 
+Then look at all the CUPiD xml settings
+```
+./xmlquery -p CUPID
+```
 You'll get output that shows all the settings grouped in different sections. Here we highlight a few of them in the cupid_analysis section:
 
 ```
