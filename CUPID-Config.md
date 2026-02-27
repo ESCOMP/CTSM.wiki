@@ -312,6 +312,13 @@ At this point, you should be able to look at the CUPiD-generated webpage on your
 
 Again, we might need to come back to these steps after learning more about LDF and ILAMB.
 
+Note there are known issues with seeing colors on the [ILAMB landing page](https://github.com/rubisco-sfa/ILAMB/issues/99).  Below are instructions that can help get around the issue:
+  - go into the output folder where your index.html file is
+  - type `python3 -m http.server`
+    > it should show something like this:
+    > Serving HTTP on :: port 8000 (http://[::]:8000/) ...
+   - Copy paste that (`http://[::]:8000/`) into a web browser, and you should be able to see the colors
+
 ---
 ---
 
