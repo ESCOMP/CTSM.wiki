@@ -1242,6 +1242,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * https://github.com/NCAR/LMWG_dev/issues/143
 
 * ctsm5.4.022: Change to using the ifx compiler and some more fixes related to it
-  * We expect roundoff diffs (haven't confirmed) with the intel compiler on derecho only, due to the updated ccs_config submodule
+  * Expect roundoff diffs (not verified) with the intel compiler on derecho only, due to the updated ccs_config submodule
+
+* ctsm5.4.024: Update derecho_intel again and some fixes for it
+  * Roundoff diffs (not verified) with derecho_intel only
 
 (When to use Answer-changing test process?)
