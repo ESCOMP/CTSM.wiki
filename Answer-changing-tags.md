@@ -1247,4 +1247,7 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.4.024: Update derecho_intel again and some fixes for it
   * Roundoff diffs (not verified) with derecho_intel only
 
+* ctsm5.4.026: Transfer biophysical variables for output with FATES dimensions
+  * Changes answers relative to baseline: Yes, fates only
+
 (When to use Answer-changing test process?)
