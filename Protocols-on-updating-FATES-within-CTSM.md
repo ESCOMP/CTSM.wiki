@@ -81,7 +81,7 @@ For example, if `ctsm5.1.dev061` involved a FATES update to `fates-sci.1.50.0_ap
 (NOTE: If the FATES tag is not made because it needs to be coordinated with the CTSM testing see the section below)
 3. Run the aux_clm testing (https://github.com/ESCOMP/CTSM/wiki/System-Testing-Guide#pre-merge-system-testing ), comparing against the previous CTSM tag
 4. Run the fates test list, comparing against the latest existing FATES baselines (these should have been created with the FATES tag you are pulling in, but in the context of an earlier CTSM tag). These should generate baselines with the FATES suite baseline naming convention (e.g., fates-sci.1.50.0_api.17.0.0-ctsm5.1.dev061)
-5. The changes are presented as a Pull Request to CTSM and approved as a normal CTSM tag \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
+5. The changes are presented as a Pull Request to CTSM and approved as a normal CTSM tag \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags.md)\)
 
 ## FATES Updates that include API changes
 
@@ -122,5 +122,5 @@ If integrator didn't do the testing:
 1. Review the ChangeLog (maybe do simple updates for clarity or have author update if really needed)
 1. Update the date in the ChangeLog if a day or more has passed (commit and push it to the PR branch)
 
-Finally, complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags)\)
+Finally, complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags.md)\)
 
