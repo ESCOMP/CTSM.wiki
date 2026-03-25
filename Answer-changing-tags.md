@@ -1249,5 +1249,14 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 
 * ctsm5.4.026: Transfer biophysical variables for output with FATES dimensions
   * Changes answers relative to baseline: Yes, fates only
+  * fates tag update: sci.1.89.0_api.43.0.0 -> sci.1.91.1_api.43.1.0
+
+* ctsm5.4.027: Some final namelist default changes needed
+  * Answers change more than roundoff, slightly modified climate: https://github.com/NCAR/cesm_dev/issues/304 B-case that sets `n_melt_glcmec = 1`
+  * clm6_0: n_melt_glcmec = 1 (previously 10) changes answers for all simulations, new paramfile changes answers when coupled or using a CAM lnd_tuning_mode, changed finidats affect certain cases
+  * clm4_5: double precision n_melt_glcmec (previously single) may change answers some and changed finidats affect certain cases
+
+* ctsm5.4.0
+  * 
 
 (When to use Answer-changing test process?)
