@@ -1,3 +1,20 @@
+## March 26
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+   - LMWG and BGCWG > 140 registered and > 40 talks
+   - WIE-MIP funding awarded. Congratulations, Dave!
+
+- Announcement:
+
+### Data Nugget: Generic Crops parameter choice
+
+### methane, hillslope and documentation
+- Developing [slide deck is here](https://docs.google.com/presentation/d/1AemEKZreqs1EzC-2-rOn01AHuRSo30NgixwNX_G9Nlw/edit?usp=sharing).
+- Rough methane calibration 
+- Preliminary hillslope hydrology results
+- Documentation updates
+
 ## Feb 12
 ### Updates and Announcements (10 minutes)
 - Welcome:  
