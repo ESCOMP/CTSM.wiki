@@ -1256,7 +1256,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * clm6_0: n_melt_glcmec = 1 (previously 10) changes answers for all simulations, new paramfile changes answers when coupled or using a CAM lnd_tuning_mode, changed finidats affect certain cases
   * clm4_5: double precision n_melt_glcmec (previously single) may change answers some and changed finidats affect certain cases
 
-* ctsm5.4.0
+* ctsm5.4.028: Update to cmeps version with roundoff changes when running with CISM
+
+* ctsm5.4.0xx: 
   * 
 
 (When to use Answer-changing test process?)
