@@ -1258,6 +1258,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 
 * ctsm5.4.028: Update to cmeps version with roundoff changes when running with CISM
 
+* ctsm5.4.030: Add FATES namelist option for land use transition logic
+  * Changes answers relative to baseline, fates only but not satellite phenology mode
+
 * ctsm5.4.0xx: 
   * 
 
