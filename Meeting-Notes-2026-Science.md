@@ -1,3 +1,16 @@
+## April 16
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+   - Documentation working session successful, thanks Erik, Sam, & Sam 
+   - 
+
+- Announcement:
+   - Ying Sun new external co-chair
+   - Documentation Collaboration II April 23 1-4.
+
+### Land Predictability, initialization and ESPAT involvement, Meg. 
+
 ## March 26
 ### Updates and Announcements (10 minutes)
 - Welcome:  
