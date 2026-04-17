@@ -10,6 +10,7 @@
    - Documentation Collaboration II April 23 1-4.
 
 ### Land Predictability, initialization and ESPAT involvement, Meg. 
+  - [Slides here](https://docs.google.com/presentation/d/1JxydqEvg-f9iwWvqEpT9V1oXb1EORchTiJ8LeD104vw/edit?usp=sharing)
 
 ## March 26
 ### Updates and Announcements (10 minutes)
