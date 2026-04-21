@@ -1259,9 +1259,13 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.4.028: Update to cmeps version with roundoff changes when running with CISM
 
 * ctsm5.4.030: Add FATES namelist option for land use transition logic
-  * Changes answers relative to baseline, fates only but not satellite phenology mode
+  * b4b except for FATES, though FATESsp also b4b
+
+* ctsm5.4.033: Update fates tag with missing land use data check fix
+  * b4b except for FATES due to the following git submodules updated:
+    * fates: sci.1.92.0_api.44.0.0 --> sci.1.92.1_api.44.1.0
+    * fates/tools/landusedata: v0.1.1 --> v0.4.1
 
 * ctsm5.4.0xx: 
-  * 
 
 (When to use Answer-changing test process?)
