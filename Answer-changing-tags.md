@@ -1266,6 +1266,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * fates: sci.1.92.0_api.44.0.0 --> sci.1.92.1_api.44.1.0
     * fates/tools/landusedata: v0.1.1 --> v0.4.1
 
-* ctsm5.4.0xx: 
+* ctsm5.4.034: Bug fix to the FATES land use driver input code
+  * Landuse tests are not B4B, otherwise B4B
+
+* ctsm5.4.0..
 
 (When to use Answer-changing test process?)
