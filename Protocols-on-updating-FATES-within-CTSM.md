@@ -3,7 +3,7 @@
 * [CTSM/FATES Developer](#ctsmfates-developer)
 
 Also refer to FATES User's Guide here:
-https://fates-users-guide.readthedocs.io/en/latest/developer/Tags-and-releases.html
+https://fates-users-guide.readthedocs.io/en/latest/index.html
 
 # [Introduction]:
 
