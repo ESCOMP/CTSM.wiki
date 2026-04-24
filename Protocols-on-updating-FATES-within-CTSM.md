@@ -2,6 +2,9 @@
 * [FATES User](#fates-user)
 * [CTSM/FATES Developer](#ctsmfates-developer)
 
+Also refer to FATES User's Guide here:
+https://fates-users-guide.readthedocs.io/en/latest/developer/Tags-and-releases.html
+
 # [Introduction]:
 
 The FATES code is an submodule to CTSM and an optional configuration. The version of FATES that CTSM points to is a version under the standard NGEET repository. FATES users and developers however, may have need to update the default version of FATES pointed to in CTSM tags and will need to update their FATES submodule pointed to in CTSM to a different tag or branch, as well as their own fork of FATES. Some of the core CTSM developers are also responsible to update the version of FATES pointed to by default CTSM as well as do the needed testing with the new version of FATES for CTSM. So this guide is divided into those two functions. Updating the FATES version for one's own use, and update FATES for CTSM tags.
