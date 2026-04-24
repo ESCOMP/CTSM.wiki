@@ -33,7 +33,7 @@ These next steps are what you do to create a new FATES branch from your fork, to
 1. `cd src/fates`
 1. `git remote add $GITUSER git@github.com:$GITUSER/fates.git  # Add a remote for your fork`
 1. Create branch from origin remote (NGEET) branch or tag:
-i.e. `git checkout -b <newbranch> origin/master`
+i.e. `git checkout -b <newbranch> origin/main`
 1. Send the new branch to your fork
 i.e. `git push -u $GITUSER <newbranch>  # Note, assumes step 2 above`
 1. `cd ../..`
@@ -98,7 +98,7 @@ In this case the FATES tag isn't complete, because it has to be coordinated with
 1. Create a PR in CTSM for the update
 1. Get approvals for the FATES PR and get it scheduled for next in line
 1. Get the CTSM PR scheduled for next in line
-1. Merge the latest version of FATES master into your FATES branch
+1. Merge the latest version of FATES main into your FATES branch
 1. Merge the latest version of CTSM master into your CTSM branch
 1. Create the baselines for the fates test lists for the previous CTSM tag
    - To create the baselines, check out the baseline CTSM tag (i.e., the latest CTSM tag, which your CTSM branch should now be up-to-date with) and update the FATES submodule to the baseline FATES tag (i.e., the latest FATES tag, which your FATES branch should now be up-to-date with); create the baselines from there.
