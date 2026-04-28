@@ -1269,6 +1269,10 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.4.034: Bug fix to the FATES land use driver input code
   * Landuse tests are not B4B, otherwise B4B
 
+* ctsm5.4.036: Complete the FATES-CLM nitrogen coupling
+  * A necessary update in order of operations (ooo) in CNNDynamicsMod.F90 changed the outcome from b4b to roundoff in most configurations, though Sp and FatesSp are b4b
+  * A post in the PR (https://github.com/ESCOMP/CTSM/pull/3409#issuecomment-4238969834) explains how I confirmed b4b when I removed the change in ooo
+
 * ctsm5.4.0..
 
 (When to use Answer-changing test process?)
