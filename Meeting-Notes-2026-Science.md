@@ -2,9 +2,24 @@
 ### Updates and Announcements (10 minutes)
 - Welcome:  
 - Wins: 
-   - Documentation working session successful, thanks Erik, Sam, & Sam 
-   - 
+   - PR made to complete the FATES-CLM nitrogen coupling!
+   - Documentation party 2 successful
+   - WIEMIP runs with Hillslope hydrology look like a reality.
+- Announcement:
+   - CESM workshop June 15-17.  [Please register & present](https://www.cesm.ucar.edu/events/workshops/cesm).
 
+### Data nugget:
+  - How do we calculate crop yields in CESM 2.2? [Forum Post](https://bb.cgd.ucar.edu/cesm/threads/how-to-calculate-crop-yield-tonnes-ha-simulated-by-clm5.12130/#post-63893)
+
+### Maoya Bassiouni 
+- New water stress function with intermediate complexity between BTRAN and plant hydraulics.
+
+
+## April 16
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+   - Documentation working session successful, thanks Erik, Sam, & Sam 
 - Announcement:
    - Ying Sun new external co-chair
    - Documentation Collaboration II April 23 1-4.
