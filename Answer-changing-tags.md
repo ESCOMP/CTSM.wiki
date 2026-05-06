@@ -1273,6 +1273,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * A necessary update in order of operations (ooo) in CNNDynamicsMod.F90 changed the outcome from b4b to roundoff in most configurations, though Sp and FatesSp are b4b
   * A post in the PR (https://github.com/ESCOMP/CTSM/pull/3409#issuecomment-4238969834) explains how I confirmed b4b when I removed the change in ooo
 
-* ctsm5.4.0..
+* ctsm5.4.037: Fix for FATES year-boundary restart issue
+  * Roundoff diffs in FATES with restarts written (Sam L.'s interpretation: The diffs presumably appear in the "continue" simulations)
+  * Diffs to state fields usually grow to greater than roundoff as the simulation progresses
+
 
 (When to use Answer-changing test process?)
