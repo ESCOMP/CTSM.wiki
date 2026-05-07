@@ -31,6 +31,7 @@ Do not close any issues your PR resolves; instead, wait for the merge of b4b-dev
 * You can search the CTSM Github using `is:pr base:b4b-dev` for PRs that will be or have been merged to b4b-dev.  
   * Add `is:closed sort:updated-desc` to get a view that lets you see what has been most recently merged to b4b-dev. (Although this can be misleading if someone adds a comment or changes labels after the merge.)  
   * Or add `is:open` to look at open PRs only. Alternatively, look at this [column](https://github.com/ESCOMP/CTSM/projects/6#column-19804383) of the Upcoming Tags project.
+  * Sam L.'s favorite method is to look at b4b-dev's `git log` and search for "Merge pull req" because any PRs merged to master are easy to weed out due to their new tags; I stop scrolling when I find the last merge of master to b4b-dev.
 
 ### Procedure
 
