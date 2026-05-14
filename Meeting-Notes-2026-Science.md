@@ -13,7 +13,7 @@
 
 ### Data nugget:
   - Postprocessing tips, including relevant variables: [Crops](https://github.com/ESCOMP/CTSM/issues/2494), [irrigation](https://github.com/ESCOMP/CTSM/issues/1640#issuecomment-4421899203), [above/belowground biomass](https://github.com/ESCOMP/CTSM/issues/3995)
-   - CTSM documentation vs. external repositories / workflows? 
+   - Scripts, too! CTSM documentation vs. external repositories / workflows? 
 
 ### CLM6 simulations & papers
   - [Skeleton outline](https://docs.google.com/document/d/1TJHy0jYrpDxRyUBnTb-HXpNmYJp85PHmEas7hv_BwX8/edit?usp=sharing) 
