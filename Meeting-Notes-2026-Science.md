@@ -1,3 +1,20 @@
+## May 14
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+   - Will: NSC Allocation for WIE-MIP simulations awarded
+   - Sam R: NASA Biocrust project funded!
+- Announcement:
+   - Documentation Party III: Thursday, May 28
+
+### Data nugget:
+  - [ADF for hillslope hydrology spinup](https://webext.cgd.ucar.edu/I1850/wetlands.n03.ctsm5.4.029_f09noCrop_HH_165/wetlands.n03.ctsm5.4.029_f09noCrop_HH_165_pSASU_1_180_vs_wetlands.n03.ctsm5.4.029_f09noCrop_flat_164_pSASU_1_180/website/html_img/mean_diag_RegionalClimo.html) vs. 'flat' model.
+  - Next steps 1% CO2 (RAD, BGC & COU) experiments to diagnose TCRE
+
+### CLM6 simulations & papers
+  - [Skeleton outline](https://docs.google.com/document/d/1TJHy0jYrpDxRyUBnTb-HXpNmYJp85PHmEas7hv_BwX8/edit?usp=sharing) 
+
+
 ## April 30
 ### Updates and Announcements (10 minutes)
 - Welcome:  
