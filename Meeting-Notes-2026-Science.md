@@ -4,12 +4,16 @@
 - Wins: 
    - Will: NSC Allocation for WIE-MIP simulations awarded
    - Sam R: NASA Biocrust project funded!
+   - CTSM PR #4000 made last week, which included a number of documentation PRs
+
 - Announcement:
    - Documentation Party III: Thursday, May 28
+   - [ADF for hillslope hydrology spinup](https://webext.cgd.ucar.edu/I1850/wetlands.n03.ctsm5.4.029_f09noCrop_HH_165/wetlands.n03.ctsm5.4.029_f09noCrop_HH_165_pSASU_1_180_vs_wetlands.n03.ctsm5.4.029_f09noCrop_flat_164_pSASU_1_180/website/html_img/mean_diag_RegionalClimo.html) vs. 'flat' model.
+   - Next steps 1% CO2 (RAD, BGC & COU) experiments to diagnose TCRE
 
 ### Data nugget:
-  - [ADF for hillslope hydrology spinup](https://webext.cgd.ucar.edu/I1850/wetlands.n03.ctsm5.4.029_f09noCrop_HH_165/wetlands.n03.ctsm5.4.029_f09noCrop_HH_165_pSASU_1_180_vs_wetlands.n03.ctsm5.4.029_f09noCrop_flat_164_pSASU_1_180/website/html_img/mean_diag_RegionalClimo.html) vs. 'flat' model.
-  - Next steps 1% CO2 (RAD, BGC & COU) experiments to diagnose TCRE
+  - Postprocessing tips, including relevant variables: [Crops](https://github.com/ESCOMP/CTSM/issues/2494), [irrigation](https://github.com/ESCOMP/CTSM/issues/1640#issuecomment-4421899203), [above/belowground biomass](https://github.com/ESCOMP/CTSM/issues/3995)
+   - CTSM documentation vs. external repositories / workflows? 
 
 ### CLM6 simulations & papers
   - [Skeleton outline](https://docs.google.com/document/d/1TJHy0jYrpDxRyUBnTb-HXpNmYJp85PHmEas7hv_BwX8/edit?usp=sharing) 
