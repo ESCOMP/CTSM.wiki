@@ -4,6 +4,7 @@
    - Carolina Corcuera, SOARS from Stony Brook
    - Je-Yu (Leo) Chou, CI-Compass
    - Nazanin Tavakoli, from GMU
+   - Max Bouman, from DLR
 
 - Wins: 
 
