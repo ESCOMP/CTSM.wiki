@@ -1277,5 +1277,11 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Roundoff diffs in FATES with restarts written (Sam L.'s interpretation: The diffs presumably appear in the "continue" simulations)
   * Diffs to state fields usually grow to greater than roundoff as the simulation progresses
 
+* ctsm5.4.040: Updating the clm6 paramfiles
+  * Larger than roundoff, possibly climate changing diffs in clm6 cases only
+  * LMWG_dev issue number(s):
+    * https://github.com/NCAR/LMWG_dev/issues/164
+    * https://github.com/NCAR/LMWG_dev/issues/167
+    * Not changing finidat files in the defaults at this time due to various non-standard things in these test simulations
 
 (When to use Answer-changing test process?)
