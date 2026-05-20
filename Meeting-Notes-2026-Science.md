@@ -1,3 +1,23 @@
+## May 21
+### Updates and Announcements (10 minutes)
+- Welcome:  
+   - Carolina Corcuera, SOARS from Stony Brook
+   - Je-Yu (Leo) Chou, CI-Compass
+   - Nazanin Tavakoli, from GMU
+
+- Wins: 
+
+- Announcement:
+   - Documentation Party III: Thursday, May 28
+
+### Alice DuVivier
+  - CESM 3 simulations with focus on polar BGC & Arctic geoengineering experiments
+  - Interest in the LWMG?  Also, what land output should we save?
+
+### Shuyue Li
+   - Water use efficiency of real world vegetation and vegetation in CLM
+
+
 ## May 14
 ### Updates and Announcements (10 minutes)
 - Welcome:  
