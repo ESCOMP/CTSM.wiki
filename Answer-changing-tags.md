@@ -1284,4 +1284,10 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * https://github.com/NCAR/LMWG_dev/issues/167
     * Not changing finidat files in the defaults at this time due to various non-standard things in these test simulations
 
+* ctsm5.4.042: Move $nl_flags->{'use_hillslope'} to a more effective spot in CLMBuildNamelist.pm
+  * Fixes bug hillslope_fsat_equals_zero = .false. (was intended to be .true.) when use_hillslope = .true.
+  * Answers change more than roundoff for hillslope hydrology cases only
+
+* ctsm5.4.0...
+
 (When to use Answer-changing test process?)
