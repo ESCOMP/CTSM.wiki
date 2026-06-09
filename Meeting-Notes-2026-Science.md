@@ -1,6 +1,15 @@
 ## June 11
 
-- Nazanin presents
+### Updates and Announcements (10 minutes)
+- Welcome:  
+- Wins: 
+- Announcement:
+
+### Data Nugget
+- CESM3 hist case + 1% CO2 results for WIEMIP
+
+### Nazanin Tavakoli 
+- Using a machine learning algorithm to look at the mismatch between model and observations in evaporation–soil moisture regimes.
 
 
 ## May 21
