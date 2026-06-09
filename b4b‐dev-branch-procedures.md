@@ -4,9 +4,12 @@ This page contains procedures around our b4b-dev branch. For notes from our disc
 
 All code examples assume (a) your feature branch is named `feature-branch,` (b) your name for the CTSM repo remote is `escomp`, (c) you already have a PR to `b4b-dev` for `feature-branch` that has been approved.
 
+<a name="rebase"></a>
 1. If your branch is based off of master rather than b4b-dev, rebase to b4b-dev. (You could also start a new branch off b4b-dev, then cherry-pick your commits to there. Note that these are more or less the same thing, but rebasing is more automated.)  
    	`git rebase b4b-dev feature-branch; git push`  
-   1. If you get a message about updates being rejected because “the remote contains work that you do not have locally” or something, you will need to `git push --force`.  
+   1. If you get a message about updates being rejected because “the remote contains work that you do not have locally” or something, you will need to `git push --force`.
+> [!NOTE]
+> Do NOT undo the merge to master by hand, as that will give b4b-dev the wrong tag description and bring in that reversion when b4b-dev is merged to master (essentially reverting those changes from master).
 2. Ensure you have the latest version of the b4b-dev branch in your local repo:  
    	`git checkout b4b-dev; git pull`  
 3. Merge b4b-dev branch into your feature branch (resolving any conflicts): (reports “Already up to date.” if you don’t have anything missing from b4b-dev)  
