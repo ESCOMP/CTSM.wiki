@@ -5,7 +5,7 @@
 - Wins: 
 - Announcement:
 
-### Data Nugget
+### Data Nugget (10 minutes)
 - CESM3 hist case + 1% CO2 results for WIEMIP
 
 ### Nazanin Tavakoli 
