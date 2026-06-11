@@ -4,7 +4,7 @@
 - Welcome:  
 
 - Wins: 
-   - Sam Rabin received a CISL Special Recognition Award for Collaboration in Advancing CI/CD Across NCAR
+   - Sam Rabin received a CISL Special Recognition _Award for Collaboration in Advancing CI/CD Across NCAR_
 
 - Announcement:
    - CLM tutorial: November 16-20
@@ -14,7 +14,9 @@
  
 ### Data Nugget (10 minutes)
 - CESM3 hist case + 1% CO2 results for WIEMIP
-   - [ILAMB CESM3_dev runs ](https://webext.cgd.ucar.edu/BLTHIST/b.e30_alpha08o.BHISTC_MTt4s.ne30_t232_wgx3.330_branch/_build_BHIST330/)vs CESM2 (thanks Keith!)
+   - [ILAMB CESM3_dev runs](https://webext.cgd.ucar.edu/BLTHIST/b.e30_alpha08o.BHISTC_MTt4s.ne30_t232_wgx3.330_branch/_build_BHIST330/)vs CESM2 (thanks Keith!)
+   - WIEMIP 1% CO2 runs [CTRL vs COU](https://webext.cgd.ucar.edu/I1850/wiemip_1pct/clm6_hh_ukesm_cou_1850_2000_vs_clm6_hh_ukesm_ctrl_1850_2000/website/) & 
+[BGC vs RAD](https://webext.cgd.ucar.edu/I1850/wiemip_1pct/clm6_hh_ukesm_rad_1850_2000_vs_clm6_hh_ukesm_bgc_1850_2000/website/index.html)
 
 ### Nazanin Tavakoli 
 - Using a machine learning algorithm to look at the mismatch between model and observations in evaporation–soil moisture regimes.
