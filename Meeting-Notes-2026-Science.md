@@ -2,11 +2,19 @@
 
 ### Updates and Announcements (10 minutes)
 - Welcome:  
-- Wins: 
-- Announcement:
 
+- Wins: 
+   - Sam Rabin received a CISL Special Recognition Award for Collaboration in Advancing CI/CD Across NCAR
+
+- Announcement:
+   - CLM tutorial: November 16-20
+       - Cap 60 people?
+       - No funding to support travel, lodging, ground transportation or food.
+       - Will require ~$100 registration fee
+ 
 ### Data Nugget (10 minutes)
 - CESM3 hist case + 1% CO2 results for WIEMIP
+   - [ILAMB CESM3_dev runs ](https://webext.cgd.ucar.edu/BLTHIST/b.e30_alpha08o.BHISTC_MTt4s.ne30_t232_wgx3.330_branch/_build_BHIST330/)vs CESM2 (thanks Keith!)
 
 ### Nazanin Tavakoli 
 - Using a machine learning algorithm to look at the mismatch between model and observations in evaporation–soil moisture regimes.
