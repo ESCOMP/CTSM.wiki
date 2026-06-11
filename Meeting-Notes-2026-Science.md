@@ -7,6 +7,7 @@
    - Sam Rabin received a CISL Special Recognition _Award for Collaboration in Advancing CI/CD Across NCAR_
 
 - Announcement:
+   - CESM workshop next week
    - CLM tutorial: November 16-20
        - Cap 60 people?
        - No funding to support travel, lodging, ground transportation or food.
