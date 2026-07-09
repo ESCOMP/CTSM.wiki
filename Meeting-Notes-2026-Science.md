@@ -1,3 +1,22 @@
+## July 9
+
+### Updates and Announcements (10 minutes)
+- Welcome:  
+
+- Wins: 
+   - Sam Rabin received an "On-the-Spot" award for spreading the documentation love
+   - CESM tutorial
+
+- Announcement:
+   - CLM tutorial: November 16-19 [Registration link here](https://forms.gle/NLNtMTm74rwRiXnd7))
+
+### CESM Workshop & Tutorial reflections thoughts (10 minutes)
+
+### Open floor
+- ??
+- [WIEMIP results](https://github.com/NCAR/LMWG_dev/issues/169) posted here
+
+
 ## June 11
 
 ### Updates and Announcements (10 minutes)
