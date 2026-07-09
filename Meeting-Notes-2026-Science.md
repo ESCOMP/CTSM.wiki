@@ -8,7 +8,7 @@
    - CESM tutorial
 
 - Announcement:
-   - CLM tutorial: November 16-19 [Registration link here](https://forms.gle/NLNtMTm74rwRiXnd7))
+   - CLM tutorial: November 16-19 [Registration link here](https://forms.gle/NLNtMTm74rwRiXnd7)
 
 ### CESM Workshop & Tutorial reflections thoughts (10 minutes)
 
