@@ -6,6 +6,7 @@
 - Wins: 
    - Sam Rabin received an "On-the-Spot" award for spreading the documentation love
    - CESM tutorial
+   - Updates / questions for CGD Leadership
 
 - Announcement:
    - CLM tutorial: November 16-19 [Registration link here](https://forms.gle/NLNtMTm74rwRiXnd7)
