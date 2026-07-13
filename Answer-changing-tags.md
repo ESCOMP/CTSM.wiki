@@ -1291,4 +1291,16 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.4.043: Overflow respiration bug fixes
   * Larger than roundoff, reduces N limitation in MIMICS simulations, else b4b
 
+* ctsm5.4.045: Update mizuRoute and CISM submodules
+  * Changes answers relative to baseline for compsets with mizuRoute or CISM
+  * CISM Update is for reproducible sums for CISM which should just be a roundoff level change
+  * For mizuRoute, routing algorithm changes will change answers beyond roundoff, but shouldn't change climate
+  * Defaults change also:
+    * timestep from daily to hourly
+    * headwaters drain at top of headwater not bottom
+    * qgwl_runoff_option to negative to match MOSART
+    * ice_runoff now True to match MOSART
+
+* ctsm5.4.0
+
 (When to use Answer-changing test process?)
