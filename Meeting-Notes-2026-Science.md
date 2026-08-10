@@ -1,3 +1,15 @@
+## Aug 10
+
+### Updates and Announcements (10 minutes)
+- Welcome:  
+
+- Wins: 
+
+- Announcement:
+   - CLM tutorial: November 16-19 [Registration link here](https://forms.gle/NLNtMTm74rwRiXnd7)
+
+### Presentation and Discussion on work with the ML-Canopy model by Zhiyi Zhou and Yan Chen, both at CSU.
+
 ## July 9
 
 ### Updates and Announcements (10 minutes)
