@@ -4,9 +4,17 @@
 - Welcome:  
 
 - Wins: 
-
+   - Naoki ran CESM3-mizuRoute simulation!
+   - Dave ran a CESM tutorial solo in Brazil
+ 
 - Announcement:
+   - Anna Trugman from UCSB visiting next week.  Can people do a hike / meal one day?
    - CLM tutorial: November 16-19 [Registration link here](https://forms.gle/NLNtMTm74rwRiXnd7)
+
+### Data nugget:
+   - Latest CLM6 spinup ([LMWG_dev #174](https://github.com/NCAR/LMWG_dev/issues/174);Wetland branch w/ Sean's arctic phenology fix); thanks Sam L.
+      - [LDF plots](https://webext.cgd.ucar.edu/I1850/wetlands.n04.ctsm5.4.044_f09BgcCrop_flat_174_pSASU_141_160_vs_ctsm5.4.CMIP7_ciso_ctsm5.3.075_f09_124_pSASU_141_160/ldf/website/index.html)
+      - [ILAMB results](https://webext.cgd.ucar.edu/I1850/wetlands.n04.ctsm5.4.044_f09BgcCrop_flat_174_pSASU_141_160_vs_ctsm5.4.CMIP7_ciso_ctsm5.3.075_f09_124_pSASU_141_160/ilamb/index.html)
 
 ### Presentation and Discussion on work with the ML-Canopy model by Zhiyi Zhou and Yan Chen, both at CSU.
 
