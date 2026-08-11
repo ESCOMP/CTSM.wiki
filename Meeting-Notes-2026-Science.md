@@ -16,7 +16,8 @@
       - [LDF plots](https://webext.cgd.ucar.edu/I1850/wetlands.n04.ctsm5.4.044_f09BgcCrop_flat_174_pSASU_141_160_vs_ctsm5.4.CMIP7_ciso_ctsm5.3.075_f09_124_pSASU_141_160/ldf/website/index.html)
       - [ILAMB results](https://webext.cgd.ucar.edu/I1850/wetlands.n04.ctsm5.4.044_f09BgcCrop_flat_174_pSASU_141_160_vs_ctsm5.4.CMIP7_ciso_ctsm5.3.075_f09_124_pSASU_141_160/ilamb/index.html)
 
-### Presentation and Discussion on work with the ML-Canopy model by Zhiyi Zhou and Yan Chen, both at CSU.
+### ML-Canopy work
+  - Zhiyi Zhou and Yan Chen, both at CSU will present and lead discussion
 
 ## July 9
 
