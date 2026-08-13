@@ -4,8 +4,9 @@
 - Welcome:  
 
 - Wins: 
-   - Naoki ran CESM3-mizuRoute simulation!
+   - Naoki ran CESM3-mizuRoute simulations!
    - Dave ran a CESM tutorial solo in Brazil
+   - Sam R promoted to SE III.
  
 - Announcement:
    - Anna Trugman from UCSB visiting next week.  Can people do a hike / meal one day?
