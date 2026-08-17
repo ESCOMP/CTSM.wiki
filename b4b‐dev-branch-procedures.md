@@ -52,7 +52,7 @@ All code examples assume your name for the CTSM repo remote is `escomp`.
    	`git merge --no-ff latest-master-tag-or-hash`  
 5. Resolve any conflicts from the above. If unclear, contact author(s) of conflicting PR(s) for guidance. (`git blame` on the `b4b-dev` branch can help identify authors.)  
 6. `./bin/git-fleximod update`  
-7. Perform any necessary testing—aux\_clm at least, unless model code isn’t actually being touched. Compare against the latest master tag and generate baselines for the next master tag. Very important to open up permissions on the new izumi baseline: `chmod a+r -R <baseline>`.
+7. Perform any necessary testing—aux\_clm at least, unless model code isn’t actually being touched. Compare against the latest master tag and generate baselines for the next master tag.
 8. If testing shows true diffs (i.e., not just expected NLFAIL or differing field lists):  
    1. Identify the responsible PR(s). (`git bisect` can help with this.)  
    2. Contact the author(s) to see if they can suggest a quick fix. Consider your time resources and interest level; it’s your prerogative as the Dev Merger.  
