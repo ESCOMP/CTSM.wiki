@@ -1301,8 +1301,9 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
     * qgwl_runoff_option to negative to match MOSART
     * ice_runoff now True to match MOSART
 
-* ctsm5.4.051
+* ctsm5.4.051: Update compsets to use DGLC adjust Fates compsets/tests, remove clm4_5/VIC/BGCDV/NWP%BGC compsets/tests
+  * Compsets without Gs in the alias change the climate over Greenland because the topography it's downscaled to is now determined by DGLC
 
-* ctsm5.4.052
+* ctsm5.4.053: 
 
 (When to use Answer-changing test process?)
