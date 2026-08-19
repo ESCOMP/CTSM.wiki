@@ -1304,6 +1304,8 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
 * ctsm5.4.051: Update compsets to use DGLC adjust Fates compsets/tests, remove clm4_5/VIC/BGCDV/NWP%BGC compsets/tests
   * Compsets without Gs in the alias change the climate over Greenland because the topography it's downscaled to is now determined by DGLC
 
-* ctsm5.4.053: 
+* ctsm5.4.053: Resolve problems with running PLUMBER2 sites
+  * PLUMBER2 site simulations change: Same climate (larger than roundoff likely) for sites that ran previously
+  * Sites that didn't run previously, now run
 
 (When to use Answer-changing test process?)
