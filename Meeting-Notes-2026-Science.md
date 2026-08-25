@@ -1,5 +1,35 @@
-## Aug 13
+## Aug 27
+### Updates and Announcements (10 minutes)
+[Link to slides](https://docs.google.com/presentation/d/1kmLsOkhMjKP_4pUfl2My1IMR-EgkYzh3dICcvkXU3zk/edit?usp=sharing)
+- Welcome:  
+   - Baptiste Wijas, Cary Institute & Microbe Net^Net
 
+- Wins: 
+   - Sam Levis earned an on-the-spot award for CESM Forum responses
+   - Keith improved the Run_tower script to support BGC spinup at PLUMBER2 sites (latest [ctsm5.4.053](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.4.053))
+   - 35 students registered for CLM tutorial
+ 
+- Visitors, collaborators, and access to computing:
+  - Challenges, issues, questions?  contact help@ucar.edu 
+  - See also update to [NCAR GitHub Organization](https://docs.google.com/document/d/1rc53Q8OJ-hOfWOihtdsqd5F_zaJsPKXutNugiyA9QdQ/edit?tab=t.0#heading=h.5a7tzlr92i18)
+
+### Baptiste shares (10 minutes)
+
+### CLM and CESM development runs (20 minutes)
+  - CESM status
+  - CLM historical case  
+
+### CLM tutorial planning (15 minutes)
+
+
+## Aug 20
+### Updates and Announcements (10 minutes)
+- Round robin introductions for Anna
+
+### Anna Trugman, TSS affiliate scientist and UCSB faculty shares research interests  
+
+
+## Aug 13
 ### Updates and Announcements (10 minutes)
 - Welcome:  
 
