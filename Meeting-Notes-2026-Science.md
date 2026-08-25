@@ -1,6 +1,6 @@
 ## Aug 27
-### Updates and Announcements (10 minutes)
 [Link to slides](https://docs.google.com/presentation/d/1kmLsOkhMjKP_4pUfl2My1IMR-EgkYzh3dICcvkXU3zk/edit?usp=sharing)
+### Updates and Announcements (10 minutes)
 - Welcome:  
    - Baptiste Wijas, Cary Institute & Microbe Net^Net
 
