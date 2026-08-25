@@ -6,7 +6,7 @@
 
 - Wins: 
    - Sam Levis earned an on-the-spot award for CESM Forum responses
-   - Keith improved the Run_tower script to support BGC spinup at PLUMBER2 sites (latest [ctsm5.4.053](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.4.053))
+   - Keith improved the Run_tower script to support BGC spinup at PLUMBER2 sites (latest tag: ctsm5.4.053)
    - 35 students registered for CLM tutorial
  
 - Visitors, collaborators, and access to computing:
