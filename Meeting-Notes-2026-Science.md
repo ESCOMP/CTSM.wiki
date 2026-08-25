@@ -22,6 +22,7 @@
 ### CLM tutorial planning (15 minutes)
 
 
+---
 ## Aug 20
 ### Updates and Announcements (10 minutes)
 - Round robin introductions for Anna
@@ -29,6 +30,7 @@
 ### Anna Trugman, TSS affiliate scientist and UCSB faculty shares research interests  
 
 
+---
 ## Aug 13
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -50,8 +52,9 @@
 ### ML-Canopy work
   - Zhiyi Zhou and Yan Chen, both at CSU will present and lead discussion
 
-## July 9
 
+---
+## July 9
 ### Updates and Announcements (10 minutes)
 - Welcome:  
 
@@ -70,8 +73,8 @@
 - [WIEMIP results](https://github.com/NCAR/LMWG_dev/issues/169) posted here
 
 
+---
 ## June 11
-
 ### Updates and Announcements (10 minutes)
 - Welcome:  
 
@@ -95,6 +98,7 @@
 - Using a machine learning algorithm to look at the mismatch between model and observations in evaporation–soil moisture regimes.
 
 
+---
 ## May 21
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -116,6 +120,7 @@
    - Water use efficiency of real world vegetation and vegetation in CLM
 
 
+---
 ## May 14
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -137,6 +142,7 @@
   - [Skeleton outline](https://docs.google.com/document/d/1TJHy0jYrpDxRyUBnTb-HXpNmYJp85PHmEas7hv_BwX8/edit?usp=sharing) 
 
 
+----
 ## April 30
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -154,6 +160,7 @@
 - New water stress function with intermediate complexity between BTRAN and plant hydraulics.
 
 
+---
 ## April 16
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -166,6 +173,8 @@
 ### Land Predictability, initialization and ESPAT involvement, Meg. 
   - [Slides here](https://docs.google.com/presentation/d/1JxydqEvg-f9iwWvqEpT9V1oXb1EORchTiJ8LeD104vw/edit?usp=sharing)
 
+
+----
 ## March 26
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -184,6 +193,8 @@
 - Preliminary hillslope hydrology results
 - Documentation updates
 
+
+----
 ## Feb 12
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -199,6 +210,7 @@
   - [Slides](https://docs.google.com/presentation/d/1m3SNT_4kCsoeMILAk-h0bR6rkWVRGi41Z6FfbsWBtLQ/edit?usp=sharing)
 
 
+----
 ## Feb 5
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -222,6 +234,7 @@
   - [slides](https://docs.google.com/presentation/d/1kqB6ewP7LINtWGKYQ_hHNABGZv1I0GTHC6Pr5oI1j3A/edit?usp=sharing)
 
 
+----
 ## Jan 22
 ### Updates and Announcements (10 minutes)
 - Welcome:  
@@ -239,6 +252,7 @@
 - You can see it in the [original publication.](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018ms001583)
 
 
+-----
 ## Jan 8
 ### Updates and Announcements (10 minutes)
 - Welcome:  
