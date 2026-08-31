@@ -17,9 +17,8 @@ A workplan of assignments for people to accomplish the list of requirements shou
 
 ## Required testing
 
-- Run the following tests: namelist, python, aux_clm, ctsm_sci, fates, mosart, rtm
-- ctsm_sci baselines have a ctsm_sci- prefix to the tag name
-- FATES baselines have the normal fates- prefix with the FATES version and then the CTSM version
+- Run the following tests: namelist, python, ctsm-release, mosart, rtm
+- ctsm_release baselines have a ctsm_release- prefix to the tag name (ctsm_sci baselines can also be compared to them with ctsm_sci prefix)
 - mosart baselines have the mosart version as a prefix
 - rtm baselines have the rtm version as a prefix
 - Simulations should be performed and verified at least working up to the final version (normally spinup and transient for standard resolution)
@@ -36,7 +35,7 @@ There's two parts for this:
 
 #### Baseline test namelists
 
-- Compare baseline test namelists between previous ctsm_sci testrun and new tag, all the way back to the ctsm_sci of the last minor version.
+- Compare baseline test namelists between previous ctsm_sci testrun and new tag, all the way back to the ctsm_release of the last minor version.
 
 Make sure differences are expected. One way to ensure the differences are expected is to save the output to a log file and then to use `grep -v` to filter out the expected differences.
 
