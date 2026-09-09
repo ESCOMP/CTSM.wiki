@@ -1308,4 +1308,11 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * PLUMBER2 site simulations change: Same climate (larger than roundoff likely) for sites that ran previously
   * Sites that didn't run previously, now run
 
+* ctsm5.4.055: Add temporal smoothing of DYNBAL conservation correction fluxes
+  * Larger than roundoff changes in transient cases (Hist, SSP), cases with an evolving ice sheet (active CISM), FATES cases, and cases that start mid-year from a restart file that had non-zero values in the old dribblers
+  * Same vs. new climate depends on the configuration and what variables are of interest
+  * Non-BGC I compset cases have diffs only in limited variables: The ctsm5.4.055 update directly affects only sensible heat and liquid and ice runoff fluxes, so the only changes are in these fluxes and related ROF variables
+  * Some BGC cases have more extensive diffs, I (Bill Sacks) think due to the feedback of ROF on CH4; for a few long BGC tests with extensive diffs, I
+verified that, by changing the compset to one using SROF, the set of variables with diffs became small (similar to the set of variables with diffs in non-BGC cases)
+
 (When to use Answer-changing test process?)
