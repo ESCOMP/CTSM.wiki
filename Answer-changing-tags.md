@@ -1315,4 +1315,12 @@ https://github.com/ESCOMP/MOSART/issues/103#issuecomment-2479679014
   * Some BGC cases have more extensive diffs, I (Bill Sacks) think due to the feedback of ROF on CH4; for a few long BGC tests with extensive diffs, I
 verified that, by changing the compset to one using SROF, the set of variables with diffs became small (similar to the set of variables with diffs in non-BGC cases)
 
+* ctsm5.4.056: Merge the wetlands branch to master
+  * Larger than roundoff diffs, subtly new climate, mainly due to change in albedo
+  * Main updates coming in with the wetlands branch:
+    * Changes to snow-covered fraction and inundated fraction where the two overlap.
+    * Changes to the methane parameterization. Best evaluation of updates (1) and (2): https://webext.cgd.ucar.edu/I20TR/ctsm5.4.024_f19_wetlandCH4_151_HIST/ctsm5.4.024_f19_wetlandCH4_151_HIST_1850_2023_vs_ctsm5.4.024_f19_150_HIST_1850_2023/website
+    * Changes to phenology to improve high-lat survivability by allowing plants to green up after the summer solstice. Best evaluation of (3): https://github.com/NCAR/LMWG_dev/issues/174
+
+
 (When to use Answer-changing test process?)
