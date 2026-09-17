@@ -1322,5 +1322,12 @@ verified that, by changing the compset to one using SROF, the set of variables w
     * Changes to the methane parameterization. Best evaluation of updates (1) and (2): https://webext.cgd.ucar.edu/I20TR/ctsm5.4.024_f19_wetlandCH4_151_HIST/ctsm5.4.024_f19_wetlandCH4_151_HIST_1850_2023_vs_ctsm5.4.024_f19_150_HIST_1850_2023/website
     * Changes to phenology to improve high-lat survivability by allowing plants to green up after the summer solstice. Best evaluation of (3): https://github.com/NCAR/LMWG_dev/issues/174
 
+* ctsm5.4.057: CDEPS/CMEPS updates for CPLHIST mode and 1850 ndep from DATM
+  * 1850Clm60Bgc compsets and Spinup compsets simulate new climate
+  * 1850Clm60Bgc compsets use NDEP from preliminary DATM 1850 spinup file
+  * Spinup compsets (CPLHIST-CESM3 mode) use preliminary CPLHIST data
+
+* ctsm5.4.0..:
+  *
 
 (When to use Answer-changing test process?)
