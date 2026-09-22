@@ -5,7 +5,7 @@
 - Wins: 
   - Erik earned an On-the-Spot award from Bill Sacks for juggling various pieces for the CESM3 release (lately DATM).
   - Full CLM-U documentation is in the [tech note](https://escomp.github.io/CTSM/tech_note/Urban/CLMU_Tech_Note.html)!  
-    - Sam Levis and Claude took
+    - Sam Levis and Claude converted ~200 page word document with figures & formula into the 21st century.
   - Wetland branch merged to master 
  
 - Announcements:
