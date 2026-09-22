@@ -1,25 +1,32 @@
 ## Sept 24
-### Updates and Announcements (10 minutes)
+### Updates and Announcements (15 minutes)
 - Welcome:  
 
 - Wins: 
   - Erik earned an On-the-Spot award from Bill Sacks for juggling various pieces for the CESM3 release (lately DATM).
+    - PR with CDEPS/CMEPS updates for CPLHIST mode 
     - Even uses the CLM6-CAM7 parameter file in an I case! 
   - Full CLM-U documentation is in the [tech note](https://escomp.github.io/CTSM/tech_note/Urban/CLMU_Tech_Note.html)!  
-    - Sam Levis and Claude converted ~200 page word document with figures & formula into the 21st century.
-  - Wetland branch merged to master 
+    - Sam Levis and Claude converted ~200 page word document with figures & formulas into the 21st century.
+  - A/C dehumidification PR merged to master (default off), thanks Cathy & Keith 
+  - Wetland branch merged to master (thanks Sean, Erik, & Sam L)
+  - WIEMIP simulations completed & uploaded
+     - 14 1% CO2 experiments (1850-2000)
+     - 1 Historical experiment
+     - 24 overshoot experiments (2024-2100)
+   - TRENDY simulations completed and submitted
  
 - Announcements:
   - CLM tutorial Nov 16-19.
   - Land Model and Biogeochemistry WG meeting scheduled Feb 9-11, 2027
 
-### CESM3 update
+### CESM3 update (10 minutes)
 - beta10 tag made
 - Land spinup completed (3x!) with CPL_HIST forcing
   - Details on LMWG_dev with links to [LDF plots](https://webext.cgd.ucar.edu/I1850/wetlands_CplHist_380_ne30_BgcCrop_180_pSASU/)
 - Starting PI control runs
 
-### Land Surface Model Summit 2
+### Land Surface Model Summit 2 reflections (35 minutes)
 [Link to slides](https://docs.google.com/presentation/d/1b_ZJqhkE0kXjeHdhXWAxOZn9NSEvHrcu6S31uvpjP_8/edit?usp=sharing)
 
 
