@@ -1,3 +1,27 @@
+## Sept 24
+### Updates and Announcements (10 minutes)
+- Welcome:  
+
+- Wins: 
+  - Erik earned an On-the-Spot award from Bill Sacks for juggling various pieces for the CESM3 release (lately DATM).
+  - Full CLM-U documentation is in the [tech note](https://escomp.github.io/CTSM/tech_note/Urban/CLMU_Tech_Note.html)!  
+    - Sam Levis and Claude took
+  - Wetland branch merged to master 
+ 
+- Announcements:
+  - CLM tutorial Nov 16-19.
+  - Land Model and Biogeochemistry WG meeting scheduled Feb 9-11, 2027
+
+### CESM3 update
+- beta10 tag made
+- Land spinup completed (3x!) with CPL_HIST forcing
+  - Details on LMWG_dev with links to [LDF plots](https://webext.cgd.ucar.edu/I1850/wetlands_CplHist_380_ne30_BgcCrop_180_pSASU/)
+- Starting PI control runs
+
+### Land Surface Model Summit 2
+[Link to slides](https://docs.google.com/presentation/d/1b_ZJqhkE0kXjeHdhXWAxOZn9NSEvHrcu6S31uvpjP_8/edit?usp=sharing)
+
+
 ## Aug 27
 [Link to slides](https://docs.google.com/presentation/d/1kmLsOkhMjKP_4pUfl2My1IMR-EgkYzh3dICcvkXU3zk/edit?usp=sharing)
 ### Updates and Announcements (10 minutes)
