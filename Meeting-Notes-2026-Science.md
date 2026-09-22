@@ -3,6 +3,7 @@
 - Welcome:  
 
 - Wins: 
+  - Adrianna's talk as part of the Nature Conservancy - NCAR series
   - Erik earned an On-the-Spot award from Bill Sacks for juggling various pieces for the CESM3 release (lately DATM).
     - PR with CDEPS/CMEPS updates for CPLHIST mode 
     - Even uses the CLM6-CAM7 parameter file in an I case! 
