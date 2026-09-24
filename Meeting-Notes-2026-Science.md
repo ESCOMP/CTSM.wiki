@@ -3,10 +3,12 @@
 - Welcome:  
 
 - Wins: 
+  - Naoki has balance checks passing for mizuRoute
+     - This is a big accomplishment for getting mizuRoute as the default river model.
   - Adrianna's talk as part of the Nature Conservancy - NCAR series
   - Erik earned an On-the-Spot award from Bill Sacks for juggling various pieces for the CESM3 release (lately DATM).
     - PR with CDEPS/CMEPS updates for CPLHIST mode 
-    - Even uses the CLM6-CAM7 parameter file in an I case! 
+    - Thoughtfully uses the CLM6-CAM7 parameter file in an I case! 
   - Full CLM-U documentation is in the [tech note](https://escomp.github.io/CTSM/tech_note/Urban/CLMU_Tech_Note.html)!  
     - Sam Levis and Claude converted ~200 page word document with figures & formulas into the 21st century.
   - A/C dehumidification PR merged to master (default off), thanks Cathy & Keith 
