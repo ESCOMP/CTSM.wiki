@@ -10,7 +10,7 @@
     - PR with CDEPS/CMEPS updates for CPLHIST mode 
     - Thoughtfully uses the CLM6-CAM7 parameter file in an I case! 
   - Full CLM-U documentation is in the [tech note](https://escomp.github.io/CTSM/tech_note/Urban/CLMU_Tech_Note.html)!  
-    - Sam Levis and Claude converted ~200 page word document with figures & formulas into the 21st century.
+    - Sam Levis (earned an On-the-Spot award) and Claude converted ~200 page word document with figures & formulas into the 21st century.
   - A/C dehumidification PR merged to master (default off), thanks Cathy & Keith 
   - Wetland branch merged to master (thanks Sean, Erik, & Sam L)
   - WIEMIP simulations completed & uploaded
