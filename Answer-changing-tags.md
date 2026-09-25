@@ -1327,7 +1327,10 @@ verified that, by changing the compset to one using SROF, the set of variables w
   * 1850Clm60Bgc compsets use NDEP from preliminary DATM 1850 spinup file
   * Spinup compsets (CPLHIST-CESM3 mode) use preliminary CPLHIST data
 
-* ctsm5.4.0..:
-  *
+* ctsm5.4.060: Update CDEPS/CMEPS to versions with reproducible sums to fix some failing tests
+  * Potentially roundoff-level differences in a few coupled fields when using compsets with either DGLC or CISM AND BFBFLAG==TRUE
+  * The exact restart tests that change PE layouts, which previously failed, now PASS
+  * Bill Sacks did the evaluation for this in the CMEPS/CDEPS tags
+  * Most tests were identical, which gives us confidence that the change often doesn't change answers or only does so when run long enough
 
 (When to use Answer-changing test process?)
