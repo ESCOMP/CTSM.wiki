@@ -1333,4 +1333,7 @@ verified that, by changing the compset to one using SROF, the set of variables w
   * Bill Sacks did the evaluation for this in the CMEPS/CDEPS tags
   * Most tests were identical, which gives us confidence that the change often doesn't change answers or only does so when run long enough
 
+* ctsm5.4.063: Move CTSM tests from t232 to t233
+  * Changes answers relative to the baseline, only in cases with grids that changed to the t233 grid, and only due to the grid update
+
 (When to use Answer-changing test process?)
