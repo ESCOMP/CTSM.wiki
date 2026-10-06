@@ -1,3 +1,18 @@
+## Oct 8
+### Updates and Announcements (10 minutes)
+- Welcome:  
+
+- Wins: 
+  - Coupled model seems to have a stable climate, new land spinup underway
+
+- Announcements:
+  - CLM tutorial Nov 16-19.
+  - Land Model and Biogeochemistry WG meeting scheduled Feb 9-11, 2027
+
+### Mozhgan shares results from new CONUS-CTSM experiments
+- Website:  https://project.cgd.ucar.edu/projects/ctsm-conus/
+
+
 ## Sept 24
 ### Updates and Announcements (15 minutes)
 - Welcome:  
