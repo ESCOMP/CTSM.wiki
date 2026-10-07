@@ -8,6 +8,8 @@
 - Announcements:
   - CLM tutorial Nov 16-19.
   - Land Model and Biogeochemistry WG meeting scheduled Feb 9-11, 2027
+  - Is there any interest in preserving CLP_HIST output from CMIP6 runs?
+    - If so, what's most important?
 
 ### Mozhgan shares results from new CONUS-CTSM experiments
 - Website:  https://project.cgd.ucar.edu/projects/ctsm-conus/
