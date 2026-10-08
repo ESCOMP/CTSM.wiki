@@ -128,6 +128,7 @@ Examples of README files to go over
 
 ## Additional tasks
 
+- Create and checkin the WhatsNewINCTSMX.Y.ZZZ document for the version, move the old one to the docs level
 - Run standard simulations with the final tag (f09 1850-spinup, transient-historical)
 - Upgrade to a release (on github under tag) if simulations are good
 - Upgrade updated version to a release once simulations are good in a follow on tag
