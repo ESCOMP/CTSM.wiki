@@ -6,6 +6,7 @@
   - Coupled model seems to have a stable climate, new land spinup underway
 
 - Announcements:
+  - CTSM 5.5 release branch coming soon (for CESM3 tag)
   - CLM tutorial Nov 16-19.
   - Land Model and Biogeochemistry WG meeting scheduled Feb 9-11, 2027
   - Is there any interest in preserving CLP_HIST output from CMIP6 runs?
