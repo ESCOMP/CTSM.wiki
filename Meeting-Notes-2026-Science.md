@@ -1,3 +1,17 @@
+## Oct 22
+### Updates and Announcements (10 minutes)
+- Welcome:  
+
+- Wins: 
+  - CLM-FATES is running in the PI control spin up of NorESM3!
+
+- Announcements:
+
+### Jen Valentine:
+  - Increasing diurnal temperature range in CLM, a comparison with field observations.
+
+
+
 ## Oct 8
 ### Updates and Announcements (10 minutes)
 - Welcome:  
