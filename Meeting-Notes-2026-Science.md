@@ -1,13 +1,24 @@
 ## Oct 22
-### Updates and Announcements (10 minutes)
+### Updates and Announcements (5 minutes)
 - Welcome:  
 
 - Wins: 
   - CLM-FATES is running in the PI control spin up of NorESM3!
 
 - Announcements:
+  - CLM Tutorial practical review, Nov 5 from 1-3 Mountain.  [Draft progress here](https://ncar.github.io/CLM-Tutorial/README.html)
+  - Registration is closing soon for the [6th Annual Land Data Assimilation (DA) Community Virtual Workshop](https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faimesproject.org%2F6th-annual-land-data-assimilation-community-workshop%2F&data=05%7C02%7Candrew.fox%40NASA.GOV%7C18557fd864724b3e886808df2fa12576%7C7005d45845be48ae8140d43da96dd17b%7C0%7C0%7C639282041641492933%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=zWdW4ZeY8LRNYV1su%2F3INb6cEPvskSN7k2bQYg3AOPE%3D&reserved=0), taking place October 27–28, 2026. 
+Please [Register Here](https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fforms.gle%2Fdsk98Rgpn2Rf2NUa6&data=05%7C02%7Candrew.fox%40NASA.GOV%7C18557fd864724b3e886808df2fa12576%7C7005d45845be48ae8140d43da96dd17b%7C0%7C0%7C639282041641519073%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=4lkx6wlHCbvuzOhv96b8b9xKpJqaC%2FOSoZLZWO7AU90%3D&reserved=0) by Friday, October 23, 2026.
 
-### Jen Valentine:
+### Data Nugget: CESM3 data workflow (10 minutes)
+  - We have too little disk space and too much data.  Redundant data is not really an option.
+  - Proposal to:
+    1. Create single variable timeseries; 
+    2. Regrid from ne30 to 1 degree; &
+    3. CMORize (rename & change units).
+  - CLM variables at native resolution won't be saved. 
+
+### Jen Valentine (45 minutes):
   - Increasing diurnal temperature range in CLM, a comparison with field observations.
 
 
