@@ -20,6 +20,9 @@ Please [Register Here](https://gcc02.safelinks.protection.outlook.com/?url=https
   - CLM variables at native resolution won't be saved. 
   - Request to add meta-data on variable calculations from CMORized data.
   - Moving forward this may be a workflow for all CESM and CLM post processing.
+  - How do we handle subgrid output that may not be in the CMORized data request?
+    - Is there a detriment to regridding subgrid data?
+    - Is there a risk to not saving data on the native resolution? 
 
 ### Jen Valentine (45 minutes):
   - Increasing diurnal temperature range in CLM, a comparison with field observations.
