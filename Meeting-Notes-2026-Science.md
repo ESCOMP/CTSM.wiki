@@ -15,9 +15,11 @@ Please [Register Here](https://gcc02.safelinks.protection.outlook.com/?url=https
   - We have too little disk space and too much data.  Redundant data is not really an option.
   - Proposal to:
     1. Create single variable timeseries; 
-    2. Regrid from ne30 to 1 degree; &
-    3. CMORize (rename & change units).
+    2. CMORize (rename & change units).
+    3. Regrid from ne30 to 1 degree; &
   - CLM variables at native resolution won't be saved. 
+  - Request to add meta-data on variable calculations from CMORized data.
+  - Moving forward this may be a workflow for all CESM and CLM post processing.
 
 ### Jen Valentine (45 minutes):
   - Increasing diurnal temperature range in CLM, a comparison with field observations.
