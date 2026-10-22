@@ -4,6 +4,7 @@
 
 - Wins: 
   - CLM-FATES is running in the PI control spin up of NorESM3!
+  - riding bikes over fallen leaves is fun
 
 - Announcements:
   - CLM Tutorial practical review, Nov 5 from 1-3 Mountain.  [Draft progress here](https://ncar.github.io/CLM-Tutorial/README.html)
