@@ -1336,4 +1336,8 @@ verified that, by changing the compset to one using SROF, the set of variables w
 * ctsm5.4.063: Move CTSM tests from t232 to t233
   * Changes answers relative to the baseline, only in cases with grids that changed to the t233 grid, and only due to the grid update
 
+* ctsm5.4.066: Add bc_out to FATES restart and remove litter flux recalculations
+  * Changes answers relative to baseline only for one FATES testmod
+  * Expected DIFF in FATES_MEANLIQVOL_DROUGHTPHEN_PF and FATES_MEANSMP_DROUGHTPHEN_PF only due to ngeet/fates#1389 (sci.1.92.11_api.46.0.0)
+
 (When to use Answer-changing test process?)
