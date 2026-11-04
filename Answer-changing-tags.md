@@ -1340,4 +1340,7 @@ verified that, by changing the compset to one using SROF, the set of variables w
   * Changes answers relative to baseline only for one FATES testmod
   * Expected DIFF in FATES_MEANLIQVOL_DROUGHTPHEN_PF and FATES_MEANSMP_DROUGHTPHEN_PF only due to ngeet/fates#1389 (sci.1.92.11_api.46.0.0)
 
+* ctsm5.4.068: Move CTSM tests from gx (POP) grids to tx (MOM) grids
+  * Changes answers relative to baseline for cases with grids that changed from a gx (POP) to a tx (MOM) grid
+
 (When to use Answer-changing test process?)
