@@ -4,6 +4,7 @@
 
 - Wins: 
   - CLM Tutorial.  Thanks to all who contributed.
+  - Erik: 30 years at NCAR!  Thanks for your contributions.
 
 ### Data Nugget: CESM3 data workflow (5 minutes)
   - We have too little disk space and too much data.  Redundant data is not really an option.
