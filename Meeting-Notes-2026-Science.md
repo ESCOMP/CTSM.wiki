@@ -1,3 +1,22 @@
+## Dec 3
+### Updates and Announcements (5 minutes)
+- Welcome:  
+
+- Wins: 
+  - CLM Tutorial.  Thanks to all who contributed.
+
+### Data Nugget: CESM3 data workflow (5 minutes)
+  - We have too little disk space and too much data.  Redundant data is not really an option.
+  - Proposal to:
+    1. Create single variable timeseries; 
+    2. CMORize (rename & change units).
+    3. Regrid select variables from ne30 to 1 degree; &
+  - CMORized & select CLM variables at native resolution WILL be saved. 
+
+### AGU Sneak Peak
+  - Daniel
+  - Samar
+
 ## Oct 22
 ### Updates and Announcements (5 minutes)
 - Welcome:  
