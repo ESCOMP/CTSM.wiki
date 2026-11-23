@@ -130,4 +130,7 @@ Finally, complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](htt
 ## Tagging on fates-dev
 Near releases, there will need to be a fixed FATES branch tag used on main development, so any work with newer FATES development tags while that happens need to go to the fates-dev branch. The tagging process for FATES as outlined above is the same with the following exceptions:
 1. Tagnames are named by this convention: branch_tags/fates-dev.nXX.ctsmX.Y.ZZZ
-Baselines are named by this convention: fates-sci.1.B.C_api.D.E.F-fates-dev.nXX.ctsmX.Y.ZZZ
+1. Baselines are named by this convention: fates-sci.1.B.C_api.D.E.F-fates-dev.nXX.ctsmX.Y.ZZZ
+1. The ChangeLog/ChangeSum isn't updated (PR's/tags will be used to understand the history along the branch)
+1. The log for tags will be from copying the PR description
+1. fates-dev branch tags, won't have to be in the queue for master, so may be able to happen faster
