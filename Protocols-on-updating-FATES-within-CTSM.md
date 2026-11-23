@@ -127,3 +127,7 @@ If integrator didn't do the testing:
 
 Finally, complete the CTSM tag as for other CTSM tags \(see [CTSM checklist](https://github.com/ESCOMP/CTSM/blob/master/doc/README.CHECKLIST.master_tags.md)\)
 
+## Tagging on fates-dev
+Near releases, there will need to be a fixed FATES branch tag used on main development, so any work with newer FATES development tags while that happens need to go to the fates-dev branch. The tagging process for FATES as outlined above is the same with the following exceptions:
+1. Tagnames are named by this convention: branch_tags/fates-dev.nXX.ctsmX.Y.ZZZ
+Baselines are named by this convention: fates-sci.1.B.C_api.D.E.F-fates-dev.nXX.ctsmX.Y.ZZZ
