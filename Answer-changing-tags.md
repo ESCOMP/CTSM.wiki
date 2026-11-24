@@ -1343,4 +1343,8 @@ verified that, by changing the compset to one using SROF, the set of variables w
 * ctsm5.4.068: Move CTSM tests from gx (POP) grids to tx (MOM) grids
   * Changes answers relative to baseline for cases with grids that changed from a gx (POP) to a tx (MOM) grid
 
+* ctsm5.4.070: Update FATES to fates maint branch: sci.1.95.1_api.47.0.0-maint-ctsm6.0-r01
+  * New climate, only in FATES cases: Climate was evaluated by NorESM and others running simulations, for example the TRENDY simulations
+  * FATES simulations with CTSM will be run with this tag after it's made
+
 (When to use Answer-changing test process?)
