@@ -1,6 +1,6 @@
 We should adapt the guidelines given here
 
-https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions
+https://escomp.github.io/CTSM/dev_guide/clm-coding-conventions.html
 
 as well as the "List of common problems to watch out for" given here
 
