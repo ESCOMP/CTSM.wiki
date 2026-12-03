@@ -4,6 +4,7 @@
 
 - Wins: 
   - CLM Tutorial.  Thanks to all who contributed.
+  - CLM-FATES tag made.  Spinups are underway.
   - Erik: 30 years at NCAR!  Thanks for your contributions.
 
 ### Data Nugget: CESM3 data workflow (5 minutes)
