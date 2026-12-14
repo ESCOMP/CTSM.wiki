@@ -1347,4 +1347,11 @@ verified that, by changing the compset to one using SROF, the set of variables w
   * New climate, only in FATES cases: Climate was evaluated by NorESM and others running simulations, for example the TRENDY simulations
   * FATES simulations with CTSM will be run with this tag after it's made
 
+* ctsm5.4.072:
+  * 
+
+* ctsm5.4.073:
+  * 
+
+
 (When to use Answer-changing test process?)
