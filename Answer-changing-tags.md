@@ -1347,11 +1347,13 @@ verified that, by changing the compset to one using SROF, the set of variables w
   * New climate, only in FATES cases: Climate was evaluated by NorESM and others running simulations, for example the TRENDY simulations
   * FATES simulations with CTSM will be run with this tag after it's made
 
-* ctsm5.4.072:
-  * 
+* ctsm5.4.072: Merge claude-bug-fixes to master
+  * Larger than roundoff diffs from the baseline (1) in diagnostic output as detailed in PRs #4343, #4384, #4387 and (2) in transient PLUMBER2, NEON, and NEON-FATES cases through a small change in orbital parameters (insolation) as detailed in PR #4341.
 
-* ctsm5.4.073:
-  * 
+* ctsm5.4.073: Ice impedance bugfix for baseflow
+  * Same climate, slightly lower baseflow and water table depth
+  * Simulation documented in LMWG_dev issue #195 with diagnostics at https://webext.cgd.ucar.edu/swensosc/ADF_unstruct_imped_fix_all_mods/plots/imped_fix_1980_2019_vs_control_1980_2009/website
 
+* ctsm5.4.0..
 
 (When to use Answer-changing test process?)
