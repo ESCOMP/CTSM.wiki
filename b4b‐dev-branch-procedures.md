@@ -74,7 +74,7 @@ All code examples assume your name for the CTSM repo remote is `escomp`.
        1. For PR description simply note the tag that is being merged back into b4b-dev and remove all other PR template fields.  
        2. Check the box to override the PR approval requirement.
     5. Unlock the `b4b-dev` branch on [Github](https://github.com/ESCOMP/CTSM/settings/branches): Click that link, then Edit b4b-dev, then look for the word Lock.
-    6. Merge using the Github interface.  
+    6. Merge using the Github interface.  *SLEVIS SUGGESTION FOR EDIT: Move step (5) after (6 + 7) since overriding PR approval requirements gets around the need to unlock the b4b-dev branch; this way we complete the checks in (7) prior to unlocking the branch.*
     7. Check that b4b-dev is now identical to the latest master:
 
        `git checkout master; git pull`
